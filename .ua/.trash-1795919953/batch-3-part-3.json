@@ -1,0 +1,967 @@
+{
+  "nodes": [
+    {
+      "id": "function:desktop-app/src/renderer/src/store/searchViewStore.ts:useSearchViewStore.runSearch",
+      "type": "function",
+      "name": "useSearchViewStore.runSearch",
+      "filePath": "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "lineRange": [
+        37,
+        57
+      ],
+      "summary": "Stores a trimmed query, resets web mode and conditionally persists search history.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/searchViewStore.ts:useSearchViewStore.setMode",
+      "type": "function",
+      "name": "useSearchViewStore.setMode",
+      "filePath": "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "lineRange": [
+        59,
+        59
+      ],
+      "summary": "Implements useSearchViewStore.setMode within searchViewStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/searchViewStore.ts:useSearchViewStore.clear",
+      "type": "function",
+      "name": "useSearchViewStore.clear",
+      "filePath": "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "lineRange": [
+        61,
+        61
+      ],
+      "summary": "Implements useSearchViewStore.clear within searchViewStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "type": "file",
+      "name": "settingsStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "summary": "Merges persisted preferences with defaults and saves settings to localStorage.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/settingsStore.ts:TuyChon",
+      "type": "class",
+      "name": "TuyChon",
+      "filePath": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "lineRange": [
+        4,
+        17
+      ],
+      "summary": "Declares the shape of TuyChon used in settingsStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/settingsStore.ts:SettingsState",
+      "type": "class",
+      "name": "SettingsState",
+      "filePath": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "lineRange": [
+        30,
+        36
+      ],
+      "summary": "Declares the shape of SettingsState used in settingsStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/settingsStore.ts:readLocal",
+      "type": "function",
+      "name": "readLocal",
+      "filePath": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "lineRange": [
+        38,
+        51
+      ],
+      "summary": "Implements readLocal within settingsStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/settingsStore.ts:writeLocal",
+      "type": "function",
+      "name": "writeLocal",
+      "filePath": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "lineRange": [
+        53,
+        59
+      ],
+      "summary": "Implements writeLocal within settingsStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.nap",
+      "type": "function",
+      "name": "useSettingsStore.nap",
+      "filePath": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "lineRange": [
+        64,
+        66
+      ],
+      "summary": "Implements useSettingsStore.nap within settingsStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.dat",
+      "type": "function",
+      "name": "useSettingsStore.dat",
+      "filePath": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "lineRange": [
+        68,
+        72
+      ],
+      "summary": "Implements useSettingsStore.dat within settingsStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.resetToDefaults",
+      "type": "function",
+      "name": "useSettingsStore.resetToDefaults",
+      "filePath": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "lineRange": [
+        74,
+        77
+      ],
+      "summary": "Implements useSettingsStore.resetToDefaults within settingsStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "type": "file",
+      "name": "shortcutStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "summary": "Persists configurable start-page shortcut tiles.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/shortcutStore.ts:Shortcut",
+      "type": "class",
+      "name": "Shortcut",
+      "filePath": "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "lineRange": [
+        6,
+        10
+      ],
+      "summary": "Declares the shape of Shortcut used in shortcutStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/shortcutStore.ts:ShortcutState",
+      "type": "class",
+      "name": "ShortcutState",
+      "filePath": "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "lineRange": [
+        12,
+        16
+      ],
+      "summary": "Declares the shape of ShortcutState used in shortcutStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/shortcutStore.ts:useShortcutStore.add",
+      "type": "function",
+      "name": "useShortcutStore.add",
+      "filePath": "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "lineRange": [
+        27,
+        40
+      ],
+      "summary": "Implements useShortcutStore.add within shortcutStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/shortcutStore.ts:useShortcutStore.remove",
+      "type": "function",
+      "name": "useShortcutStore.remove",
+      "filePath": "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "lineRange": [
+        42,
+        43
+      ],
+      "summary": "Implements useShortcutStore.remove within shortcutStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "type": "file",
+      "name": "sidePanelStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "summary": "Persists rail entries and pinned state while managing open panel selection.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/sidePanelStore.ts:RailItem",
+      "type": "class",
+      "name": "RailItem",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        11,
+        15
+      ],
+      "summary": "Declares the shape of RailItem used in sidePanelStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/sidePanelStore.ts:SidePanelState",
+      "type": "class",
+      "name": "SidePanelState",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        17,
+        32
+      ],
+      "summary": "Declares the shape of SidePanelState used in sidePanelStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:normalizeUrl",
+      "type": "function",
+      "name": "normalizeUrl",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        34,
+        46
+      ],
+      "summary": "Implements normalizeUrl within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.openPanel",
+      "type": "function",
+      "name": "useSidePanelStore.openPanel",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        56,
+        56
+      ],
+      "summary": "Implements useSidePanelStore.openPanel within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.openApp",
+      "type": "function",
+      "name": "useSidePanelStore.openApp",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        58,
+        58
+      ],
+      "summary": "Implements useSidePanelStore.openApp within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.closePanel",
+      "type": "function",
+      "name": "useSidePanelStore.closePanel",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        60,
+        60
+      ],
+      "summary": "Implements useSidePanelStore.closePanel within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.togglePanel",
+      "type": "function",
+      "name": "useSidePanelStore.togglePanel",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        62,
+        67
+      ],
+      "summary": "Implements useSidePanelStore.togglePanel within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.setPinned",
+      "type": "function",
+      "name": "useSidePanelStore.setPinned",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        69,
+        69
+      ],
+      "summary": "Implements useSidePanelStore.setPinned within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.addApp",
+      "type": "function",
+      "name": "useSidePanelStore.addApp",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        71,
+        76
+      ],
+      "summary": "Implements useSidePanelStore.addApp within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.addSite",
+      "type": "function",
+      "name": "useSidePanelStore.addSite",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        78,
+        87
+      ],
+      "summary": "Implements useSidePanelStore.addSite within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.removeItem",
+      "type": "function",
+      "name": "useSidePanelStore.removeItem",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        89,
+        94
+      ],
+      "summary": "Implements useSidePanelStore.removeItem within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.partialize",
+      "type": "function",
+      "name": "useSidePanelStore.partialize",
+      "filePath": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "lineRange": [
+        98,
+        98
+      ],
+      "summary": "Implements useSidePanelStore.partialize within sidePanelStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "file",
+      "name": "tabStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "summary": "Synchronizes native tab snapshots, records navigation and forwards tab commands through the preload bridge.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/tabStore.ts:TabInfo",
+      "type": "class",
+      "name": "TabInfo",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        10,
+        17
+      ],
+      "summary": "Declares the shape of TabInfo used in tabStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/tabStore.ts:TabsSnapshot",
+      "type": "class",
+      "name": "TabsSnapshot",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        19,
+        22
+      ],
+      "summary": "Declares the shape of TabsSnapshot used in tabStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/tabStore.ts:TabStoreState",
+      "type": "class",
+      "name": "TabStoreState",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        24,
+        38
+      ],
+      "summary": "Declares the shape of TabStoreState used in tabStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.init",
+      "type": "function",
+      "name": "useTabStore.init",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        45,
+        112
+      ],
+      "summary": "Implements useTabStore.init within tabStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.applySnapshot",
+      "type": "function",
+      "name": "useTabStore.applySnapshot",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        74,
+        108
+      ],
+      "summary": "Implements useTabStore.applySnapshot within tabStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.newTab",
+      "type": "function",
+      "name": "useTabStore.newTab",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        114,
+        117
+      ],
+      "summary": "Implements useTabStore.newTab within tabStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.closeTab",
+      "type": "function",
+      "name": "useTabStore.closeTab",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        119,
+        121
+      ],
+      "summary": "Destroys a native view, removes its tab and chooses a surviving tab or creates home.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.switchTab",
+      "type": "function",
+      "name": "useTabStore.switchTab",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        123,
+        128
+      ],
+      "summary": "Implements useTabStore.switchTab within tabStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.navigate",
+      "type": "function",
+      "name": "useTabStore.navigate",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        130,
+        135
+      ],
+      "summary": "Handles internal home or validates a URL before loading it into a native content view.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.goBack",
+      "type": "function",
+      "name": "useTabStore.goBack",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        137,
+        146
+      ],
+      "summary": "Pops the back stack, pushes the current URL forward and suppresses the replay record.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.goForward",
+      "type": "function",
+      "name": "useTabStore.goForward",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        148,
+        157
+      ],
+      "summary": "Pops the forward stack, pushes the current URL back and suppresses the replay record.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.reload",
+      "type": "function",
+      "name": "useTabStore.reload",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        159,
+        164
+      ],
+      "summary": "Implements useTabStore.reload within tabStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.canGoBack",
+      "type": "function",
+      "name": "useTabStore.canGoBack",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        166,
+        169
+      ],
+      "summary": "Implements useTabStore.canGoBack within tabStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.canGoForward",
+      "type": "function",
+      "name": "useTabStore.canGoForward",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "lineRange": [
+        171,
+        174
+      ],
+      "summary": "Implements useTabStore.canGoForward within tabStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/themeStore.ts",
+      "type": "file",
+      "name": "themeStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "summary": "Persists theme selection and applies the corresponding document theme.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/themeStore.ts:initialTheme",
+      "type": "function",
+      "name": "initialTheme",
+      "filePath": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "lineRange": [
+        7,
+        9
+      ],
+      "summary": "Implements initialTheme within themeStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/themeStore.ts:applyTheme",
+      "type": "function",
+      "name": "applyTheme",
+      "filePath": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "lineRange": [
+        11,
+        14
+      ],
+      "summary": "Implements applyTheme within themeStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/themeStore.ts:ThemeState",
+      "type": "class",
+      "name": "ThemeState",
+      "filePath": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "lineRange": [
+        16,
+        20
+      ],
+      "summary": "Declares the shape of ThemeState used in themeStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/themeStore.ts:useThemeStore.setTheme",
+      "type": "function",
+      "name": "useThemeStore.setTheme",
+      "filePath": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "lineRange": [
+        28,
+        32
+      ],
+      "summary": "Implements useThemeStore.setTheme within themeStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/themeStore.ts:useThemeStore.toggleTheme",
+      "type": "function",
+      "name": "useThemeStore.toggleTheme",
+      "filePath": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "lineRange": [
+        33,
+        33
+      ],
+      "summary": "Implements useThemeStore.toggleTheme within themeStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "type": "file",
+      "name": "zoomStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "summary": "Stores tab zoom steps and dispatches clamped zoom changes to Electron.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/zoomStore.ts:ZoomState",
+      "type": "class",
+      "name": "ZoomState",
+      "filePath": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "lineRange": [
+        7,
+        12
+      ],
+      "summary": "Declares the shape of ZoomState used in zoomStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/zoomStore.ts:stepIndex",
+      "type": "function",
+      "name": "stepIndex",
+      "filePath": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "lineRange": [
+        14,
+        17
+      ],
+      "summary": "Implements stepIndex within zoomStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/zoomStore.ts:zoomFactorOf",
+      "type": "function",
+      "name": "zoomFactorOf",
+      "filePath": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "lineRange": [
+        19,
+        21
+      ],
+      "summary": "Implements zoomFactorOf within zoomStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.applyStep",
+      "type": "function",
+      "name": "useZoomStore.applyStep",
+      "filePath": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "lineRange": [
+        24,
+        33
+      ],
+      "summary": "Implements useZoomStore.applyStep within zoomStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.zoomIn",
+      "type": "function",
+      "name": "useZoomStore.zoomIn",
+      "filePath": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "lineRange": [
+        37,
+        37
+      ],
+      "summary": "Implements useZoomStore.zoomIn within zoomStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.zoomOut",
+      "type": "function",
+      "name": "useZoomStore.zoomOut",
+      "filePath": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "lineRange": [
+        38,
+        38
+      ],
+      "summary": "Implements useZoomStore.zoomOut within zoomStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.reset",
+      "type": "function",
+      "name": "useZoomStore.reset",
+      "filePath": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "lineRange": [
+        39,
+        39
+      ],
+      "summary": "Implements useZoomStore.reset within zoomStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

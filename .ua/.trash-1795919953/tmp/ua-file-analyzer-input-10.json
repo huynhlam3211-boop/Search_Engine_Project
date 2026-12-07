@@ -1,0 +1,41 @@
+{
+  "batchImportData": {
+    "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java"
+    ],
+    "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java": [],
+    "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "language": "java",
+      "sizeLines": 279,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "language": "java",
+      "sizeLines": 277,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "language": "java",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "language": "java",
+      "sizeLines": 241,
+      "fileCategory": "code"
+    }
+  ]
+}

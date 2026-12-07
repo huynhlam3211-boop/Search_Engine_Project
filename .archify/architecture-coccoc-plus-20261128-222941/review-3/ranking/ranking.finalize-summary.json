@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\ranking.json",
+    "sha256": "39503e799435919f80d0d7d7411d5ab1f3db6c6c3eac179c3b654580ebb03c61",
+    "bytes": 7457
+  },
+  "artifact": {
+    "path": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\ranking.html",
+    "sha256": "2d9b78dc8106ef1d622e326f5209e376fa0f4ea4e0fb53454fd2dac78ad5a78b",
+    "bytes": 940325
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-3\\ranking\\ranking.finalize.json",
+    "summaryReceipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-3\\ranking\\ranking.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-3\\ranking\\ranking.browser-check.json"
+  },
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2",
+    "count": 14
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-28T15:31:28.401Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 10480,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

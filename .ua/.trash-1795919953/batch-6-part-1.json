@@ -1,0 +1,1884 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "type": "file",
+      "name": "PhraseNode.java",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "summary": "Retrieves documents containing all phrase terms through an AND node, then validates consecutive token positions.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode",
+      "type": "class",
+      "name": "PhraseNode",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "lineRange": [
+        20,
+        55
+      ],
+      "summary": "Retrieves documents containing all phrase terms through an AND node, then validates consecutive token positions.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.evaluate",
+      "type": "function",
+      "name": "PhraseNode.evaluate",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "lineRange": [
+        22,
+        40
+      ],
+      "summary": "Uses an AND node for rough term co-occurrence and keeps only IDs passing positional phrase validation.",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.estimatedSize",
+      "type": "function",
+      "name": "PhraseNode.estimatedSize",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "lineRange": [
+        42,
+        49
+      ],
+      "summary": "Implements PhraseNode.estimatedSize; returns min == Integer.MAX_VALUE ? 0 : min.",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.describe",
+      "type": "function",
+      "name": "PhraseNode.describe",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "lineRange": [
+        51,
+        54
+      ],
+      "summary": "Implements PhraseNode.describe; returns \"\\\"\" + String.join(\" \", terms) + \"\\\"\".",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "type": "file",
+      "name": "QueryNode.java",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "summary": "Defines AST evaluation, cardinality estimation, and diagnostic descriptions for query composites.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/query/ast/QueryNode.java:QueryNode",
+      "type": "class",
+      "name": "QueryNode",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "lineRange": [
+        40,
+        59
+      ],
+      "summary": "Defines AST evaluation, cardinality estimation, and diagnostic descriptions for query composites.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "type": "file",
+      "name": "TermNode.java",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "summary": "Materializes document IDs from a single term posting list and estimates count from document frequency.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode",
+      "type": "class",
+      "name": "TermNode",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "lineRange": [
+        15,
+        31
+      ],
+      "summary": "Materializes document IDs from a single term posting list and estimates count from document frequency.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.evaluate",
+      "type": "function",
+      "name": "TermNode.evaluate",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "lineRange": [
+        17,
+        20
+      ],
+      "summary": "Implements TermNode.evaluate; returns PostingListMerger.docIdsOf(index.getPostings(term)).",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.estimatedSize",
+      "type": "function",
+      "name": "TermNode.estimatedSize",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "lineRange": [
+        22,
+        25
+      ],
+      "summary": "Implements TermNode.estimatedSize; returns index.getDocumentFrequency(term).",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.describe",
+      "type": "function",
+      "name": "TermNode.describe",
+      "filePath": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "lineRange": [
+        27,
+        30
+      ],
+      "summary": "Implements TermNode.describe; returns term.",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "type": "file",
+      "name": "CandidateFilter.java",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "summary": "Defines applicability and post-retrieval filtering using index and parsed-query context.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter",
+      "type": "class",
+      "name": "CandidateFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "lineRange": [
+        30,
+        54
+      ],
+      "summary": "Defines applicability and post-retrieval filtering using index and parsed-query context.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.apply",
+      "type": "function",
+      "name": "CandidateFilter.apply",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "lineRange": [
+        36,
+        36
+      ],
+      "summary": "Loc danh sach ung vien. Danh sach dau vao va dau ra deu SAP XEP TANG DAN theo docId — bat bien nay phai duoc moi cai dat giu.",
+      "tags": [
+        "method",
+        "query",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.name",
+      "type": "function",
+      "name": "CandidateFilter.name",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "lineRange": [
+        39,
+        39
+      ],
+      "summary": "Ten ngan gon, dung lam nhan khi do chi phi tung tang.",
+      "tags": [
+        "method",
+        "query",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "type": "file",
+      "name": "MaxCandidatesFilter.java",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "summary": "Caps candidate lists by retaining the first document IDs, trading ranking completeness for bounded scoring work.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter",
+      "type": "class",
+      "name": "MaxCandidatesFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "lineRange": [
+        26,
+        61
+      ],
+      "summary": "Caps candidate lists by retaining the first document IDs, trading ranking completeness for bounded scoring work.",
+      "tags": [
+        "query",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.MaxCandidatesFilter@33",
+      "type": "function",
+      "name": "MaxCandidatesFilter.MaxCandidatesFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "lineRange": [
+        33,
+        35
+      ],
+      "summary": "Initializes MaxCandidatesFilter from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.MaxCandidatesFilter@37",
+      "type": "function",
+      "name": "MaxCandidatesFilter.MaxCandidatesFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "lineRange": [
+        37,
+        42
+      ],
+      "summary": "Initializes MaxCandidatesFilter from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.isApplicable",
+      "type": "function",
+      "name": "MaxCandidatesFilter.isApplicable",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "lineRange": [
+        44,
+        47
+      ],
+      "summary": "Implements MaxCandidatesFilter.isApplicable; returns true.",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.apply",
+      "type": "function",
+      "name": "MaxCandidatesFilter.apply",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "lineRange": [
+        49,
+        55
+      ],
+      "summary": "Returns the existing list below the cap or copies the first maxCandidates IDs; this is doc-ID truncation, not score-aware pruning.",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.name",
+      "type": "function",
+      "name": "MaxCandidatesFilter.name",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "lineRange": [
+        57,
+        60
+      ],
+      "summary": "Implements MaxCandidatesFilter.name; returns \"max-candidates\".",
+      "tags": [
+        "method",
+        "query",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "type": "file",
+      "name": "QuerySyllables.java",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "summary": "Builds exact and accent-insensitive query syllable sets for title matching and snippet highlighting.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables",
+      "type": "class",
+      "name": "QuerySyllables",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "lineRange": [
+        47,
+        121
+      ],
+      "summary": "Builds exact and accent-insensitive query syllable sets for title matching and snippet highlighting.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.from",
+      "type": "function",
+      "name": "QuerySyllables.from",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "lineRange": [
+        59,
+        76
+      ],
+      "summary": "Splits query terms at underscores into exact syllables and enables accentless matching only for unaccented query syllables.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.matches",
+      "type": "function",
+      "name": "QuerySyllables.matches",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "lineRange": [
+        79,
+        89
+      ],
+      "summary": "Tu nay co khop truy van khong (theo quy tac chinh xac / long o tren).",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.isEmpty",
+      "type": "function",
+      "name": "QuerySyllables.isEmpty",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "lineRange": [
+        91,
+        93
+      ],
+      "summary": "Implements QuerySyllables.isEmpty; returns exact.isEmpty().",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.titleMatchRatio",
+      "type": "function",
+      "name": "QuerySyllables.titleMatchRatio",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "lineRange": [
+        103,
+        115
+      ],
+      "summary": "Counts title-word matches and divides by distinct query syllables, clamping the bonus to one.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.stripPunctuation",
+      "type": "function",
+      "name": "QuerySyllables.stripPunctuation",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "lineRange": [
+        118,
+        120
+      ],
+      "summary": "Bo dau cau, giu chu va so (dung lop Unicode nen khong xoa dau tieng Viet).",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "type": "file",
+      "name": "RelevanceScorer.java",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "summary": "Defines direct and prepared document-scoring strategies, with a nested functional interface for query-bound scoring.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer",
+      "type": "class",
+      "name": "RelevanceScorer",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "lineRange": [
+        30,
+        88
+      ],
+      "summary": "Defines direct and prepared document-scoring strategies, with a nested functional interface for query-bound scoring.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.score@39",
+      "type": "function",
+      "name": "RelevanceScorer.score",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "lineRange": [
+        39,
+        39
+      ],
+      "summary": "Tinh diem lien quan cua docId doi voi truy van. @param queryTermFrequency so lan moi term xuat hien trong truy van @param docId tai lieu can cham diem @param index chi muc chua posting list va thong ke corpus",
+      "tags": [
+        "method",
+        "ranking",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.name",
+      "type": "function",
+      "name": "RelevanceScorer.name",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "lineRange": [
+        48,
+        48
+      ],
+      "summary": "Ten ngan gon cua mo hinh, dung lam nhan trong bang ket qua danh gia. Cac lop Decorator tu GHEP ten cua lop ben trong, nen mot cau hinh long nhau cho ra nhan mo ta day du, vi du: \"BM25(k1=1.2,b=0.75) + PR x0.30 + title x0.10\".",
+      "tags": [
+        "method",
+        "ranking",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "type": "file",
+      "name": "ResultRanker.java",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "summary": "Prepares the scorer once, scores all candidates, selects top-N with MinHeap, and decompresses only selected bodies for snippets.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker",
+      "type": "class",
+      "name": "ResultRanker",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "lineRange": [
+        42,
+        169
+      ],
+      "summary": "Prepares the scorer once, scores all candidates, selects top-N with MinHeap, and decompresses only selected bodies for snippets.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.ResultRanker@46",
+      "type": "function",
+      "name": "ResultRanker.ResultRanker",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "lineRange": [
+        46,
+        48
+      ],
+      "summary": "Initializes ResultRanker from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.ResultRanker@50",
+      "type": "function",
+      "name": "ResultRanker.ResultRanker",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "lineRange": [
+        50,
+        52
+      ],
+      "summary": "Initializes ResultRanker from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.rank",
+      "type": "function",
+      "name": "ResultRanker.rank",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "lineRange": [
+        88,
+        130
+      ],
+      "summary": "Prepares relevance once, retains a scored record per candidate, selects topN, then decompresses selected bodies and creates snippets.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main",
+      "type": "function",
+      "name": "ResultRanker.main",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "lineRange": [
+        133,
+        168
+      ],
+      "summary": "Runs the ResultRanker standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "type": "file",
+      "name": "ScorerFactory.java",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "summary": "Selects TF-IDF or BM25 from configuration and wraps the base strategy with PageRank, title and crawl-recency decorators.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory",
+      "type": "class",
+      "name": "ScorerFactory",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "lineRange": [
+        38,
+        113
+      ],
+      "summary": "Selects TF-IDF or BM25 from configuration and wraps the base strategy with PageRank, title and crawl-recency decorators.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@59",
+      "type": "function",
+      "name": "ScorerFactory.ScorerFactory",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "lineRange": [
+        59,
+        60
+      ],
+      "summary": "Initializes ScorerFactory from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@63",
+      "type": "function",
+      "name": "ScorerFactory.ScorerFactory",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "lineRange": [
+        63,
+        66
+      ],
+      "summary": "Initializes ScorerFactory from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@68",
+      "type": "function",
+      "name": "ScorerFactory.ScorerFactory",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "lineRange": [
+        68,
+        76
+      ],
+      "summary": "Initializes ScorerFactory from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.createBase",
+      "type": "function",
+      "name": "ScorerFactory.createBase",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "lineRange": [
+        79,
+        87
+      ],
+      "summary": "Selects BM25 or TF-IDF from scorerType and rejects unsupported configuration strings.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@95",
+      "type": "function",
+      "name": "ScorerFactory.create",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "lineRange": [
+        95,
+        97
+      ],
+      "summary": "Wraps a base scorer in enabled PageRank, title and recency decorators according to weights and available data.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@99",
+      "type": "function",
+      "name": "ScorerFactory.create",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "lineRange": [
+        99,
+        112
+      ],
+      "summary": "Wraps a base scorer in enabled PageRank, title and recency decorators according to weights and available data.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "type": "file",
+      "name": "PageRankBoostScorer.java",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "summary": "Multiplies an inner relevance score by a bounded log-normalized PageRank boost.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer",
+      "type": "class",
+      "name": "PageRankBoostScorer",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "lineRange": [
+        57,
+        116
+      ],
+      "summary": "Multiplies an inner relevance score by a bounded log-normalized PageRank boost.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.PageRankBoostScorer",
+      "type": "function",
+      "name": "PageRankBoostScorer.PageRankBoostScorer",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "lineRange": [
+        70,
+        88
+      ],
+      "summary": "Initializes PageRankBoostScorer from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.score",
+      "type": "function",
+      "name": "PageRankBoostScorer.score",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "lineRange": [
+        90,
+        93
+      ],
+      "summary": "Implements PageRankBoostScorer.score; returns prepare(queryTermFrequency, index).score(docId).",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.prepare",
+      "type": "function",
+      "name": "PageRankBoostScorer.prepare",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "lineRange": [
+        95,
+        110
+      ],
+      "summary": "Wraps a prepared base scorer with log-normalized PageRank multiplication, preserving zero relevance.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.name",
+      "type": "function",
+      "name": "PageRankBoostScorer.name",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "lineRange": [
+        112,
+        115
+      ],
+      "summary": "Implements PageRankBoostScorer.name; returns String.format(\"%s + PR x%.2f\", inner.name(), weight).",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "type": "file",
+      "name": "RecencyBoostScorer.java",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "summary": "Multiplies an inner score by normalized crawl-time recency derived from corpus timestamps.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer",
+      "type": "class",
+      "name": "RecencyBoostScorer",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "lineRange": [
+        26,
+        94
+      ],
+      "summary": "Multiplies an inner score by normalized crawl-time recency derived from corpus timestamps.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.RecencyBoostScorer",
+      "type": "function",
+      "name": "RecencyBoostScorer.RecencyBoostScorer",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "lineRange": [
+        39,
+        58
+      ],
+      "summary": "Initializes RecencyBoostScorer from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.score",
+      "type": "function",
+      "name": "RecencyBoostScorer.score",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "lineRange": [
+        60,
+        63
+      ],
+      "summary": "Implements RecencyBoostScorer.score; returns prepare(queryTermFrequency, index).score(docId).",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.prepare",
+      "type": "function",
+      "name": "RecencyBoostScorer.prepare",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "lineRange": [
+        65,
+        88
+      ],
+      "summary": "Wraps a prepared scorer with clamped timestamp-range multiplication, leaving missing timestamps unchanged.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.name",
+      "type": "function",
+      "name": "RecencyBoostScorer.name",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "lineRange": [
+        90,
+        93
+      ],
+      "summary": "Implements RecencyBoostScorer.name; returns String.format(\"%s + recency x%.2f\", inner.name(), weight).",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.prepare",
+      "type": "function",
+      "name": "RelevanceScorer.prepare",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "lineRange": [
+        85,
+        87
+      ],
+      "summary": "Default adapter captures a query/index and delegates each document to the direct score method.",
+      "tags": [
+        "method",
+        "interface",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.isApplicable",
+      "type": "function",
+      "name": "CandidateFilter.isApplicable",
+      "filePath": "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "lineRange": [
+        47,
+        49
+      ],
+      "summary": "Default applicability allows the candidate filter to run.",
+      "tags": [
+        "method",
+        "interface",
+        "java"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "target": "class:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.evaluate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.evaluate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.estimatedSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.estimatedSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.describe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.describe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "target": "file:backend/src/main/java/com/vnsearch/query/PostingListMerger.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.evaluate",
+      "target": "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.matchesPhrase",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.estimatedSize",
+      "target": "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getDocumentFrequency",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode",
+      "target": "class:backend/src/main/java/com/vnsearch/query/ast/QueryNode.java:QueryNode",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "target": "class:backend/src/main/java/com/vnsearch/query/ast/QueryNode.java:QueryNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "target": "class:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.evaluate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.evaluate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.estimatedSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.estimatedSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.describe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode",
+      "target": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.describe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "target": "file:backend/src/main/java/com/vnsearch/query/PostingListMerger.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.evaluate",
+      "target": "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.docIdsOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.evaluate",
+      "target": "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getPostings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.estimatedSize",
+      "target": "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getDocumentFrequency",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode",
+      "target": "class:backend/src/main/java/com/vnsearch/query/ast/QueryNode.java:QueryNode",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "target": "class:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.apply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.apply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "target": "file:backend/src/main/java/com/vnsearch/query/QueryParser.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "target": "class:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.MaxCandidatesFilter@33",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.MaxCandidatesFilter@33",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.MaxCandidatesFilter@37",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.MaxCandidatesFilter@37",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.isApplicable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.isApplicable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.apply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.apply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter",
+      "target": "class:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.from",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.from",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.matches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.matches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.isEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.isEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.titleMatchRatio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.titleMatchRatio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.stripPunctuation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.stripPunctuation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.from",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.stripDiacritics",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.matches",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.stripDiacritics",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.titleMatchRatio",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.matches",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.titleMatchRatio",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.stripPunctuation",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.score@39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.score@39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.ResultRanker@46",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.ResultRanker@46",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.ResultRanker@50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.ResultRanker@50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.rank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.rank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "target": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.rank",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@59",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@59",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@63",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@63",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@68",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@68",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.createBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.createBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@95",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@95",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@99",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@99",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@99",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.createBase",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.PageRankBoostScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.PageRankBoostScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.score",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.score",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.score",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.prepare",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.name",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.name",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.RecencyBoostScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.RecencyBoostScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.score",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.isApplicable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.isApplicable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

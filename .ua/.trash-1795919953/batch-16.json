@@ -1,0 +1,53 @@
+{
+  "nodes": [
+    {
+      "id": "config:backend/src/main/resources/application.properties",
+      "type": "config",
+      "name": "application.properties",
+      "filePath": "backend/src/main/resources/application.properties",
+      "summary": "Configuration or persisted data for backend/src/main/resources/application.properties; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "properties"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:backend/src/main/resources/vietnamese-bigrams.txt",
+      "type": "document",
+      "name": "vietnamese-bigrams.txt",
+      "filePath": "backend/src/main/resources/vietnamese-bigrams.txt",
+      "summary": "Project documentation or language-resource data in backend/src/main/resources/vietnamese-bigrams.txt.",
+      "tags": [
+        "docs",
+        "txt"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:backend/src/main/resources/vietnamese-stopwords.txt",
+      "type": "document",
+      "name": "vietnamese-stopwords.txt",
+      "filePath": "backend/src/main/resources/vietnamese-stopwords.txt",
+      "summary": "Project documentation or language-resource data in backend/src/main/resources/vietnamese-stopwords.txt.",
+      "tags": [
+        "docs",
+        "txt"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:backend/src/main/resources/vietnamese-words.txt",
+      "type": "document",
+      "name": "vietnamese-words.txt",
+      "filePath": "backend/src/main/resources/vietnamese-words.txt",
+      "summary": "Project documentation or language-resource data in backend/src/main/resources/vietnamese-words.txt.",
+      "tags": [
+        "docs",
+        "txt"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": []
+}

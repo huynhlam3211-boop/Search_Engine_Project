@@ -1,0 +1,26 @@
+[
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.electron-fix\\package.json.staged",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\desktop-app\\package.json"
+  },
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.electron-fix\\electron-runtime.mjs",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\desktop-app\\scripts\\electron-runtime.mjs"
+  },
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.electron-fix\\launch-electron.mjs",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\desktop-app\\scripts\\launch-electron.mjs"
+  },
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.electron-fix\\electron-runtime.test.mjs",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\desktop-app\\scripts\\electron-runtime.test.mjs"
+  },
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.electron-fix\\src\\main\\index.ts.staged",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\desktop-app\\src\\main\\index.ts"
+  },
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.electron-fix\\README.md.staged",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\desktop-app\\README.md"
+  }
+]

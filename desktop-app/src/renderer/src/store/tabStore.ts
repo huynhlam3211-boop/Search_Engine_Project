@@ -157,7 +157,13 @@ export const useTabStore = create<TabStoreState>((set, get) => ({
   },
 
   reload: () => {
-    const { activeTabId } = get()
+    const { activeTabId, tabs } = get()
+    const activeTab = tabs.find((tab) => tab.id === activeTabId)
+    const search = useSearchViewStore.getState()
+    if (activeTab?.url === HOME_URL && search.query) {
+      search.refresh()
+      return
+    }
     if (activeTabId) {
       window.browser.reload(activeTabId)
     }

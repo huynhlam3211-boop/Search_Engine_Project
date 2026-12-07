@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\query-processing.json",
+    "sha256": "1de72374c3ae07e99eea12934de9f8d48f61c30dcbf03017744d4783d18c74e2",
+    "bytes": 7541
+  },
+  "artifact": {
+    "path": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\query-processing.html",
+    "sha256": "4c38e0c78705078b3d34149ad3b451aba9f7781d6ecb167415c0540a5ed09714",
+    "bytes": 943752
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-2\\query-processing\\query-processing.finalize.json",
+    "summaryReceipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-2\\query-processing\\query-processing.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-2\\query-processing\\query-processing.browser-check.json"
+  },
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2",
+    "count": 14
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-28T15:31:28.401Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 9099,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

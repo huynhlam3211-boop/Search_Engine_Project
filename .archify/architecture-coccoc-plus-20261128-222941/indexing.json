@@ -1,0 +1,224 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "CocCoc-Plus | Indexing Pipeline",
+    "locale": "en",
+    "output": ".archify/architecture-coccoc-plus-20261128-222941/indexing.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/KietAnhCS/CocCoc-Plus.git",
+      "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2"
+    },
+    "parentHref": "system-architecture.html",
+    "legend": {
+      "entries": {
+        "backend": {
+          "label": "Processing"
+        },
+        "database": {
+          "label": "Data / cache"
+        },
+        "messagebus": {
+          "label": "Local events"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "prepare",
+      "label": "Prepare corpus"
+    },
+    {
+      "id": "build",
+      "label": "Tokenize & build"
+    },
+    {
+      "id": "ready",
+      "label": "Refresh search state"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "load",
+      "type": "backend",
+      "label": "Load corpus",
+      "sublabel": "Crawled JSON; then seed JSON",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 137,
+          "end_line": 181
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 221,
+          "end_line": 226
+        }
+      ],
+      "lane": "prepare",
+      "col": 0
+    },
+    {
+      "id": "ids",
+      "type": "backend",
+      "label": "Normalize docIds",
+      "sublabel": "Sort; reassign 0..N-1",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+          "line": 93,
+          "end_line": 103
+        }
+      ],
+      "lane": "prepare",
+      "col": 1
+    },
+    {
+      "id": "text",
+      "type": "backend",
+      "label": "Compose index text",
+      "sublabel": "Title + description + body",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+          "line": 89,
+          "end_line": 102
+        }
+      ],
+      "lane": "prepare",
+      "col": 2
+    },
+    {
+      "id": "tokenize",
+      "type": "backend",
+      "label": "Vietnamese tokenizer",
+      "sublabel": "NFC + DP + stopword removal",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+          "line": 157,
+          "end_line": 169
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+          "line": 234,
+          "end_line": 266
+        }
+      ],
+      "lane": "build",
+      "col": 2
+    },
+    {
+      "id": "postings",
+      "type": "database",
+      "label": "Append postings",
+      "sublabel": "Term -> docId, TF, positions",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+          "line": 115,
+          "end_line": 158
+        }
+      ],
+      "lane": "build",
+      "col": 1
+    },
+    {
+      "id": "persist",
+      "type": "backend",
+      "label": "Persist index snapshot",
+      "sublabel": "Delta + VByte postings in JSON",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+          "line": 377,
+          "end_line": 385
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+          "line": 51,
+          "end_line": 57
+        }
+      ],
+      "lane": "build",
+      "col": 0
+    },
+    {
+      "id": "derive",
+      "type": "backend",
+      "label": "Refresh derived state",
+      "sublabel": "PageRank + scorer + Trie + cache",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 229,
+          "end_line": 249
+        }
+      ],
+      "lane": "ready",
+      "col": 0
+    }
+  ],
+  "edges": [
+    {
+      "id": "load-to-ids",
+      "from": "load",
+      "to": "ids"
+    },
+    {
+      "id": "ids-to-text",
+      "from": "ids",
+      "to": "text"
+    },
+    {
+      "id": "text-to-tokenize",
+      "from": "text",
+      "to": "tokenize"
+    },
+    {
+      "id": "tokenize-to-postings",
+      "from": "tokenize",
+      "to": "postings"
+    },
+    {
+      "id": "postings-to-persist",
+      "from": "postings",
+      "to": "persist"
+    },
+    {
+      "id": "persist-to-derive",
+      "from": "persist",
+      "to": "derive"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Fast startup",
+      "items": [
+        "A valid, nonempty persisted index bypasses rebuilding. Unreadable, incompatible or empty snapshots fall back to corpus loading.",
+        "Empty corpus sources are skipped; no usable source leaves an empty index."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Index invariants",
+      "items": [
+        "Both document and query parsing use the same tokenizer. The implementation uses maximum-weight dynamic programming segmentation.",
+        "Below 2,000 documents, tokenization and insertion run sequentially. At 2,000 or more, batches of 512 tokenize in parallel, then insert sequentially.",
+        "Insertion always follows increasing docId order. Accented and accent-free terms share the same positions."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Storage & refresh",
+      "items": [
+        "Body text is compressed separately in memory; document metadata remains available without decompression.",
+        "Persistence failures are logged and serving continues with the in-memory index. PageRank, scorer, suggestions and cache are then refreshed."
+      ]
+    }
+  ]
+}

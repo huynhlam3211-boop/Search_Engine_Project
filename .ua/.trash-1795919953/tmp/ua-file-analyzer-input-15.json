@@ -1,0 +1,56 @@
+{
+  "batchImportData": {
+    "README.md": [],
+    "crawl-stats.bat": [],
+    "crawl-stats.ps1": [],
+    "crawl.bat": [],
+    "docker-compose.yml": [],
+    "start.bat": [],
+    "stop.bat": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 180,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "crawl-stats.bat",
+      "language": "batch",
+      "sizeLines": 52,
+      "fileCategory": "script"
+    },
+    {
+      "path": "crawl-stats.ps1",
+      "language": "powershell",
+      "sizeLines": 762,
+      "fileCategory": "script"
+    },
+    {
+      "path": "crawl.bat",
+      "language": "batch",
+      "sizeLines": 9,
+      "fileCategory": "script"
+    },
+    {
+      "path": "docker-compose.yml",
+      "language": "yaml",
+      "sizeLines": 34,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "start.bat",
+      "language": "batch",
+      "sizeLines": 38,
+      "fileCategory": "script"
+    },
+    {
+      "path": "stop.bat",
+      "language": "batch",
+      "sizeLines": 10,
+      "fileCategory": "script"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "removeNodeIds": [],
+  "renameNodes": [
+    {
+      "oldId": "function:desktop-app/src/renderer/src/components/TabBar.tsx:onMouseDown.cleanup",
+      "newId": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag.onMouseDown.cleanup",
+      "newName": "useWindowDrag.onMouseDown.cleanup",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/renderer/src/components/TabBar.tsx:onMouseDown.onMove",
+      "newId": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag.onMouseDown.onMove",
+      "newName": "useWindowDrag.onMouseDown.onMove",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.apply",
+      "newId": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.init.apply",
+      "newName": "useDownloadStore.init.apply",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.applySnapshot",
+      "newId": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.init.applySnapshot",
+      "newName": "useTabStore.init.applySnapshot",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/main/tabManager.ts:TabManager.sync",
+      "newId": "function:desktop-app/src/main/tabManager.ts:TabManager.bindViewEvents.sync",
+      "newName": "TabManager.bindViewEvents.sync",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/preload/index.ts:browserApi.listener",
+      "newId": "function:desktop-app/src/preload/index.ts:browserApi.onTabsChanged.listener",
+      "newName": "browserApi.onTabsChanged.listener",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/preload/index.ts:browserApi.listener@45",
+      "newId": "function:desktop-app/src/preload/index.ts:browserApi.onShortcut.listener",
+      "newName": "browserApi.onShortcut.listener",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/preload/index.ts:browserApi.listener@50",
+      "newId": "function:desktop-app/src/preload/index.ts:browserApi.onFoundInPage.listener",
+      "newName": "browserApi.onFoundInPage.listener",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/preload/index.ts:downloadsApi.listener",
+      "newId": "function:desktop-app/src/preload/index.ts:downloadsApi.onChanged.listener",
+      "newName": "downloadsApi.onChanged.listener",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/preload/index.ts:windowApi.listener",
+      "newId": "function:desktop-app/src/preload/index.ts:windowApi.onMaximizeChanged.listener",
+      "newName": "windowApi.onMaximizeChanged.listener",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    },
+    {
+      "oldId": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:trackedTabIds",
+      "newId": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:getState.trackedTabIds",
+      "newName": "getState.trackedTabIds",
+      "reason": "Preserve full lexical ownership: this is a nested declaration, not a new method on the outer class/store."
+    }
+  ],
+  "removeEdges": [],
+  "addEdges": [],
+  "notes": [
+    "Do not apply by matching names alone: rewrite node IDs and every edge endpoint using renameNodes map. Refresh source symbol catalog names the same way. No frontend declarations need removal."
+  ]
+}

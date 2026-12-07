@@ -1,0 +1,325 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "CocCoc-Plus | Crawling Pipeline",
+    "locale": "en",
+    "output": ".archify/architecture-coccoc-plus-20261128-222941/crawling.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/KietAnhCS/CocCoc-Plus.git",
+      "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2"
+    },
+    "parentHref": "system-architecture.html",
+    "legend": {
+      "entries": {
+        "backend": {
+          "label": "Processing"
+        },
+        "database": {
+          "label": "Data / cache"
+        },
+        "messagebus": {
+          "label": "Local events"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "acquire",
+      "label": "Acquire a page"
+    },
+    {
+      "id": "accept",
+      "label": "Accept & publish"
+    },
+    {
+      "id": "discover",
+      "label": "Discover the next URLs"
+    },
+    {
+      "id": "output",
+      "label": "Persist & observe"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "seed",
+      "type": "backend",
+      "label": "Seed intake",
+      "sublabel": "Canonicalize + URL rules",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 505,
+          "end_line": 514
+        }
+      ],
+      "lane": "acquire",
+      "col": 0
+    },
+    {
+      "id": "frontier",
+      "type": "backend",
+      "label": "URL frontier",
+      "sublabel": "Priority queues + host delay",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java",
+          "line": 92,
+          "end_line": 141
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 563,
+          "end_line": 588
+        }
+      ],
+      "lane": "acquire",
+      "col": 1
+    },
+    {
+      "id": "fetch",
+      "type": "backend",
+      "label": "Robots & download",
+      "sublabel": "Allowed URLs; DNS + retries",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 584,
+          "end_line": 615
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+          "line": 93,
+          "end_line": 122
+        }
+      ],
+      "lane": "acquire",
+      "col": 2
+    },
+    {
+      "id": "parse",
+      "type": "backend",
+      "label": "Parse & validate",
+      "sublabel": "Keep VI/EN; reject duplicates",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 615,
+          "end_line": 638
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+          "line": 79,
+          "end_line": 93
+        }
+      ],
+      "lane": "accept",
+      "col": 2
+    },
+    {
+      "id": "store",
+      "type": "database",
+      "label": "Store accepted page",
+      "sublabel": "URL-keyed ContentStorage",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+          "line": 41,
+          "end_line": 48
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 631,
+          "end_line": 638
+        }
+      ],
+      "lane": "accept",
+      "col": 1
+    },
+    {
+      "id": "bus",
+      "type": "messagebus",
+      "label": "Publish PageEvent",
+      "sublabel": "Synchronous local handlers",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 296,
+          "end_line": 327
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 660,
+          "end_line": 666
+        }
+      ],
+      "lane": "accept",
+      "col": 0
+    },
+    {
+      "id": "extract",
+      "type": "backend",
+      "label": "Extract outlinks",
+      "sublabel": "Write full link graph back",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java",
+          "line": 120,
+          "end_line": 142
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 343,
+          "end_line": 359
+        }
+      ],
+      "lane": "discover",
+      "col": 0
+    },
+    {
+      "id": "filter",
+      "type": "backend",
+      "label": "Filter child URLs",
+      "sublabel": "Depth/domain + Bloom seen test",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java",
+          "line": 144,
+          "end_line": 158
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+          "line": 97,
+          "end_line": 108
+        }
+      ],
+      "lane": "discover",
+      "col": 1
+    },
+    {
+      "id": "save",
+      "type": "database",
+      "label": "Save crawl corpus",
+      "sublabel": "Checkpoint + final JSON",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+          "line": 191,
+          "end_line": 208
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+          "line": 109,
+          "end_line": 129
+        }
+      ],
+      "lane": "output",
+      "col": 2
+    },
+    {
+      "id": "side",
+      "type": "backend",
+      "label": "Images & analytics",
+      "sublabel": "Other PageEvent subscribers",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 302,
+          "end_line": 322
+        }
+      ],
+      "lane": "output",
+      "col": 0
+    }
+  ],
+  "edges": [
+    {
+      "id": "seed-to-frontier",
+      "from": "seed",
+      "to": "frontier"
+    },
+    {
+      "id": "frontier-to-fetch",
+      "from": "frontier",
+      "to": "fetch"
+    },
+    {
+      "id": "fetch-to-parse",
+      "from": "fetch",
+      "to": "parse",
+      "label": "download succeeds"
+    },
+    {
+      "id": "parse-to-store",
+      "from": "parse",
+      "to": "store",
+      "label": "language + dedup pass"
+    },
+    {
+      "id": "store-to-bus",
+      "from": "store",
+      "to": "bus",
+      "label": "save succeeds"
+    },
+    {
+      "id": "bus-to-extract",
+      "from": "bus",
+      "to": "extract"
+    },
+    {
+      "id": "extract-to-filter",
+      "from": "extract",
+      "to": "filter"
+    },
+    {
+      "id": "filter-to-frontier",
+      "from": "filter",
+      "to": "frontier",
+      "role": "return",
+      "label": "accepted URL"
+    },
+    {
+      "id": "bus-to-side",
+      "from": "bus",
+      "to": "side"
+    },
+    {
+      "id": "store-to-save",
+      "from": "store",
+      "to": "save",
+      "label": "checkpoint / finish"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Acceptance gates",
+      "items": [
+        "Robots-denied URLs are skipped. Download failures report an error and skip the page.",
+        "Foreign-language pages, duplicate bodies and already-stored URLs return before PageEvent publication.",
+        "Seeds pass URL rules but are enqueued even when previously marked seen, allowing resume."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Discovery loop",
+      "items": [
+        "Full outlinks are stored before filtering child URLs, preserving PageRank graph evidence.",
+        "Only child URLs passing URL rules and the Bloom seen test are sent back to the frontier. Bloom false positives can skip unseen URLs.",
+        "Workers stop at the page budget or after repeated checks find no queued or active work."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Persistence",
+      "items": [
+        "ContentStorage is initially in memory. The runner/checkpoint listener serializes the corpus to JSON.",
+        "Image handlers produce image records; this diagram does not imply every image is downloaded as a binary file."
+      ]
+    }
+  ]
+}

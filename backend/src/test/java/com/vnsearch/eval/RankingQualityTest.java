@@ -121,11 +121,9 @@ class RankingQualityTest {
                         + " hoặc corpus không còn term nào thoả điều kiện document frequency.");
 
         EvaluationHarness harness = new EvaluationHarness(index, pageRank);
-        // Dùng ĐÚNG cấu hình mặc định của ứng dụng (xem application.properties:
-        // app.ranking.scorer=tfidf, beta=0.30, gamma=0.10). Đo một cấu hình khác
-        // với cấu hình đang phục vụ thì con số đo được không nói lên điều gì.
-        EvaluationHarness.RankingConfig config = EvaluationHarness.RankingConfig.of(
-                "TF-IDF + PageRank + title (mặc định)", new TfIdfScorer(), pageRank, 0.30, 0.10);
+        // Exercise the same default scorer as the application, without lowering thresholds.
+        EvaluationHarness.RankingConfig config = new EvaluationHarness.RankingConfig(
+                "BM25F (default)", new com.vnsearch.ranking.ScorerFactory().create(pageRank));
 
         List<Double> reciprocalRanks = new ArrayList<>(queries.size());
         double hitsAtFive = 0;

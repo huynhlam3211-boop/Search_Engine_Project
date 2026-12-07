@@ -1,0 +1,4349 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "type": "file",
+      "name": "ImageStorePreloader.java",
+      "filePath": "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "summary": "Loads persisted image metadata into the shared in-memory image store during backend startup.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader",
+      "type": "class",
+      "name": "ImageStorePreloader",
+      "filePath": "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "lineRange": [
+        57,
+        98
+      ],
+      "summary": "Loads persisted image metadata into the shared in-memory image store during backend startup.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.ImageStorePreloader",
+      "type": "function",
+      "name": "ImageStorePreloader.ImageStorePreloader",
+      "filePath": "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "lineRange": [
+        75,
+        77
+      ],
+      "summary": "Constructs ImageStorePreloader and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@79",
+      "type": "function",
+      "name": "ImageStorePreloader.preload",
+      "filePath": "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "lineRange": [
+        79,
+        97
+      ],
+      "summary": "Implements preload for ImageStorePreloader; source operations include pathFor, currentTimeMillis, loadQuietly, isEmpty, info, addAll, pageCount.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@80",
+      "type": "function",
+      "name": "ImageStorePreloader.preload",
+      "filePath": "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "lineRange": [
+        80,
+        97
+      ],
+      "summary": "Implements preload for ImageStorePreloader; source operations include pathFor, currentTimeMillis, loadQuietly, isEmpty, info, addAll, pageCount.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "type": "file",
+      "name": "FeedController.java",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "summary": "Builds newest-crawled document cards with representative images and stable pagination.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController",
+      "type": "class",
+      "name": "FeedController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "lineRange": [
+        53,
+        176
+      ],
+      "summary": "Builds newest-crawled document cards with representative images and stable pagination.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.FeedController",
+      "type": "function",
+      "name": "FeedController.FeedController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "lineRange": [
+        74,
+        77
+      ],
+      "summary": "Constructs FeedController and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.feed",
+      "type": "function",
+      "name": "FeedController.feed",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "lineRange": [
+        79,
+        139
+      ],
+      "summary": "Sorts all indexed document ids by crawl timestamp, scans for up to 200 image-backed cards, and slices a stable page.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.toCard",
+      "type": "function",
+      "name": "FeedController.toCard",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "lineRange": [
+        141,
+        152
+      ],
+      "summary": "Implements to card for FeedController; source operations include put, getUrl, getTitle, isBlank, snippetOf, imageUrl, altText, host, getCrawledAt.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.snippetOf",
+      "type": "function",
+      "name": "FeedController.snippetOf",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "lineRange": [
+        163,
+        175
+      ],
+      "summary": "Implements snippet of for FeedController; source operations include getMetaDescription, isBlank, getBodyText, strip, replaceAll, length, substring, trim.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "type": "file",
+      "name": "ImageSearchController.java",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "summary": "Searches text-ranked pages, retrieves representative images, demotes missing-alt images, and paginates results.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController",
+      "type": "class",
+      "name": "ImageSearchController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "lineRange": [
+        54,
+        201
+      ],
+      "summary": "Searches text-ranked pages, retrieves representative images, demotes missing-alt images, and paginates results.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController.ImageSearchController",
+      "type": "function",
+      "name": "ImageSearchController.ImageSearchController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "lineRange": [
+        95,
+        98
+      ],
+      "summary": "Constructs ImageSearchController and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController.searchImages",
+      "type": "function",
+      "name": "ImageSearchController.searchImages",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "lineRange": [
+        100,
+        200
+      ],
+      "summary": "Retrieves up to 300 text-ranked pages, gathers their representative images, stably groups missing-alt images last, and slices the requested page.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "type": "file",
+      "name": "CheckpointCrawlListener.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "summary": "Periodically persists crawl snapshots and optional image metadata while isolating checkpoint failures.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "type": "class",
+      "name": "CheckpointCrawlListener",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        66,
+        239
+      ],
+      "summary": "Periodically persists crawl snapshots and optional image metadata while isolating checkpoint failures.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.CheckpointCrawlListener@109",
+      "type": "function",
+      "name": "CheckpointCrawlListener.CheckpointCrawlListener",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        109,
+        111
+      ],
+      "summary": "Constructs CheckpointCrawlListener and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.CheckpointCrawlListener@131",
+      "type": "function",
+      "name": "CheckpointCrawlListener.CheckpointCrawlListener",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        131,
+        138
+      ],
+      "summary": "Constructs CheckpointCrawlListener and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@140",
+      "type": "function",
+      "name": "CheckpointCrawlListener.onPageCrawled",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        140,
+        161
+      ],
+      "summary": "Implements on page crawled for CheckpointCrawlListener; source operations include pageNumber, isDueForCheckpoint, compareAndSet, debug, submit, write, set.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@168",
+      "type": "function",
+      "name": "CheckpointCrawlListener.onFinished",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        168,
+        178
+      ],
+      "summary": "Implements on finished for CheckpointCrawlListener; source operations include shutdown, awaitTermination, warn, currentThread, interrupt.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.isDueForCheckpoint",
+      "type": "function",
+      "name": "CheckpointCrawlListener.isDueForCheckpoint",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        199,
+        202
+      ],
+      "summary": "Implements is due for checkpoint for CheckpointCrawlListener; source operations include max.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.write",
+      "type": "function",
+      "name": "CheckpointCrawlListener.write",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        204,
+        233
+      ],
+      "summary": "Implements write for CheckpointCrawlListener; source operations include currentTimeMillis, get, saveToJson, pathFor, size, info, warn, toString.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.getLastCheckpointPages",
+      "type": "function",
+      "name": "CheckpointCrawlListener.getLastCheckpointPages",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        236,
+        238
+      ],
+      "summary": "Returns last checkpoint pages from CheckpointCrawlListener state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@141",
+      "type": "function",
+      "name": "CheckpointCrawlListener.onPageCrawled",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        141,
+        161
+      ],
+      "summary": "Implements on page crawled for CheckpointCrawlListener; source operations include pageNumber, isDueForCheckpoint, compareAndSet, debug, submit, write, set.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@169",
+      "type": "function",
+      "name": "CheckpointCrawlListener.onFinished",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "lineRange": [
+        169,
+        178
+      ],
+      "summary": "Implements on finished for CheckpointCrawlListener; source operations include shutdown, awaitTermination, warn, currentThread, interrupt.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "type": "file",
+      "name": "MultiDomainCrawlRunner.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "summary": "Command-line multi-domain crawler supporting corpus continuation, image persistence, checkpoints, and reports.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "type": "class",
+      "name": "MultiDomainCrawlRunner",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "lineRange": [
+        60,
+        389
+      ],
+      "summary": "Command-line multi-domain crawler supporting corpus continuation, image persistence, checkpoints, and reports.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.main",
+      "type": "function",
+      "name": "MultiDomainCrawlRunner.main",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "lineRange": [
+        99,
+        214
+      ],
+      "summary": "Implements main for MultiDomainCrawlRunner; source operations include parseInt, equalsIgnoreCase, of, exists, loadFromJson, printf, size, ImageStore, pathFor, loadQuietly, isEmpty, addAll, create, getHost, add, stripLanguageLabel,.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.concat",
+      "type": "function",
+      "name": "MultiDomainCrawlRunner.concat",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "lineRange": [
+        216,
+        220
+      ],
+      "summary": "Implements concat for MultiDomainCrawlRunner; source operations include addAll, copyOf.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.distinctSeedHosts",
+      "type": "function",
+      "name": "MultiDomainCrawlRunner.distinctSeedHosts",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "lineRange": [
+        223,
+        232
+      ],
+      "summary": "Implements distinct seed hosts for MultiDomainCrawlRunner; source operations include create, getHost, add, size.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.stripLanguageLabel",
+      "type": "function",
+      "name": "MultiDomainCrawlRunner.stripLanguageLabel",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "lineRange": [
+        243,
+        254
+      ],
+      "summary": "Implements strip language label for MultiDomainCrawlRunner; source operations include indexOf, substring, toLowerCase, contains.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printBlockStatistics",
+      "type": "function",
+      "name": "MultiDomainCrawlRunner.printBlockStatistics",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "lineRange": [
+        260,
+        307
+      ],
+      "summary": "Implements print block statistics for MultiDomainCrawlRunner; source operations include println, getDnsResolver, printf, getCachedHostCount, hitRate, getResolveFailures, getHtmlDownloader, getDownloadedCount, getRetryCount, getFailedCount, getLangu.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printStatistics",
+      "type": "function",
+      "name": "MultiDomainCrawlRunner.printStatistics",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "lineRange": [
+        309,
+        382
+      ],
+      "summary": "Implements print statistics for MultiDomainCrawlRunner; source operations include println, printf, size, stream, mapToInt, getOutlinks, sum, isEmpty, merge, hostOf, getUrl, entrySet, sorted, compare, getValue, forEach, getKey, getLanguage, is.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.hostOf",
+      "type": "function",
+      "name": "MultiDomainCrawlRunner.hostOf",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "lineRange": [
+        385,
+        388
+      ],
+      "summary": "Implements host of for MultiDomainCrawlRunner.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "file",
+      "name": "ImageFound.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "summary": "Immutable image metadata event including source page, dimensions, alt text, and optional byte fingerprint.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound",
+      "type": "class",
+      "name": "ImageFound",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "lineRange": [
+        47,
+        108
+      ],
+      "summary": "Immutable image metadata event including source page, dimensions, alt text, and optional byte fingerprint.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.metadataOnly",
+      "type": "function",
+      "name": "ImageFound.metadataOnly",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "lineRange": [
+        68,
+        71
+      ],
+      "summary": "Implements metadata only for ImageFound; source operations include ImageFound.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@91",
+      "type": "function",
+      "name": "ImageFound.isDownloaded",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "lineRange": [
+        91,
+        94
+      ],
+      "summary": "Implements is downloaded for ImageFound.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@104",
+      "type": "function",
+      "name": "ImageFound.missingAlt",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "lineRange": [
+        104,
+        107
+      ],
+      "summary": "Implements missing alt for ImageFound; source operations include isBlank.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@92",
+      "type": "function",
+      "name": "ImageFound.isDownloaded",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "lineRange": [
+        92,
+        94
+      ],
+      "summary": "Implements is downloaded for ImageFound.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@105",
+      "type": "function",
+      "name": "ImageFound.missingAlt",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "lineRange": [
+        105,
+        107
+      ],
+      "summary": "Implements missing alt for ImageFound; source operations include isBlank.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "type": "file",
+      "name": "ImageQuality.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "summary": "Deterministically compares representative image candidates using content clues, dimensions, and stable tie breaks.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality",
+      "type": "class",
+      "name": "ImageQuality",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "lineRange": [
+        65,
+        221
+      ],
+      "summary": "Deterministically compares representative image candidates using content clues, dimensions, and stable tie breaks.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.ImageQuality",
+      "type": "function",
+      "name": "ImageQuality.ImageQuality",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "lineRange": [
+        105,
+        106
+      ],
+      "summary": "Constructs ImageQuality and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.compare",
+      "type": "function",
+      "name": "ImageQuality.compare",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "lineRange": [
+        138,
+        159
+      ],
+      "summary": "Implements compare for ImageQuality; source operations include tier, estimatedWidth, missingAlt.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.isBetter",
+      "type": "function",
+      "name": "ImageQuality.isBetter",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "lineRange": [
+        162,
+        164
+      ],
+      "summary": "Implements is better for ImageQuality; source operations include compare.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.tier",
+      "type": "function",
+      "name": "ImageQuality.tier",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "lineRange": [
+        166,
+        182
+      ],
+      "summary": "Implements tier for ImageQuality; source operations include imageUrl, toLowerCase, matcher, find, estimatedWidth.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.estimatedWidth",
+      "type": "function",
+      "name": "ImageQuality.estimatedWidth",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "lineRange": [
+        191,
+        209
+      ],
+      "summary": "Implements estimated width for ImageQuality; source operations include declaredWidth, imageUrl, matcher, find, parseOrZero, group.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.parseOrZero",
+      "type": "function",
+      "name": "ImageQuality.parseOrZero",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "lineRange": [
+        211,
+        220
+      ],
+      "summary": "Implements parse or zero for ImageQuality; source operations include parseInt.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "type": "file",
+      "name": "ImageStorage.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "summary": "Reads and writes persisted image metadata snapshots through Jackson.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage",
+      "type": "class",
+      "name": "ImageStorage",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "lineRange": [
+        67,
+        168
+      ],
+      "summary": "Reads and writes persisted image metadata snapshots through Jackson.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.ImageStorage",
+      "type": "function",
+      "name": "ImageStorage.ImageStorage",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "lineRange": [
+        72,
+        73
+      ],
+      "summary": "Constructs ImageStorage and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.pathFor",
+      "type": "function",
+      "name": "ImageStorage.pathFor",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "lineRange": [
+        91,
+        99
+      ],
+      "summary": "Implements path for for ImageStorage; source operations include isBlank, IllegalArgumentException, endsWith, substring, length.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.saveToJson",
+      "type": "function",
+      "name": "ImageStorage.saveToJson",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "lineRange": [
+        109,
+        133
+      ],
+      "summary": "Implements save to json for ImageStorage; source operations include of, getParent, createDirectories, ObjectMapper, enable, resolveSibling, getFileName, writeValue, toFile, move.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.loadFromJson",
+      "type": "function",
+      "name": "ImageStorage.loadFromJson",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "lineRange": [
+        144,
+        148
+      ],
+      "summary": "Implements load from json for ImageStorage; source operations include ObjectMapper, readValue, File, of.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.loadQuietly",
+      "type": "function",
+      "name": "ImageStorage.loadQuietly",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "lineRange": [
+        158,
+        167
+      ],
+      "summary": "Implements load quietly for ImageStorage; source operations include exists, of, loadFromJson.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "type": "file",
+      "name": "ImageStore.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "summary": "Stores at most one best image per page with concurrent per-key updates and bounded page count.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "type": "class",
+      "name": "ImageStore",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        70,
+        274
+      ],
+      "summary": "Stores at most one best image per page with concurrent per-key updates and bounded page count.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.add",
+      "type": "function",
+      "name": "ImageStore.add",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        99,
+        138
+      ],
+      "summary": "Atomically retains the better representative image per page using ConcurrentHashMap.compute and ImageQuality.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.forPage",
+      "type": "function",
+      "name": "ImageStore.forPage",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        153,
+        156
+      ],
+      "summary": "Implements for page for ImageStore; source operations include get, of.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.forPages",
+      "type": "function",
+      "name": "ImageStore.forPages",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        172,
+        190
+      ],
+      "summary": "Walks page URLs in ranking order, returns representative images up to a limit, and suppresses repeated image URLs.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.all",
+      "type": "function",
+      "name": "ImageStore.all",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        204,
+        206
+      ],
+      "summary": "Implements all for ImageStore; source operations include values.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.addAll",
+      "type": "function",
+      "name": "ImageStore.addAll",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        219,
+        230
+      ],
+      "summary": "Implements add all for ImageStore; source operations include add.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.pageCount",
+      "type": "function",
+      "name": "ImageStore.pageCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        232,
+        234
+      ],
+      "summary": "Returns page count from ImageStore state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.imageCount",
+      "type": "function",
+      "name": "ImageStore.imageCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        237,
+        239
+      ],
+      "summary": "Returns image count from ImageStore state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getReplacedCount",
+      "type": "function",
+      "name": "ImageStore.getReplacedCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        242,
+        244
+      ],
+      "summary": "Returns replaced count from ImageStore state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getRejectedCount",
+      "type": "function",
+      "name": "ImageStore.getRejectedCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        247,
+        249
+      ],
+      "summary": "Returns rejected count from ImageStore state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getDroppedByPageLimitCount",
+      "type": "function",
+      "name": "ImageStore.getDroppedByPageLimitCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        251,
+        253
+      ],
+      "summary": "Returns dropped by page limit count from ImageStore state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.clear",
+      "type": "function",
+      "name": "ImageStore.clear",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        256,
+        258
+      ],
+      "summary": "Implements clear for ImageStore.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.snapshot",
+      "type": "function",
+      "name": "ImageStore.snapshot",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "lineRange": [
+        261,
+        273
+      ],
+      "summary": "Implements snapshot for ImageStore; source operations include put, size, get.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "type": "file",
+      "name": "SearchResult.java",
+      "filePath": "backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "summary": "Immutable response record carrying document URL, title, snippet, and score.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/model/SearchResult.java:SearchResult",
+      "type": "class",
+      "name": "SearchResult",
+      "filePath": "backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "lineRange": [
+        24,
+        26
+      ],
+      "summary": "Immutable response record carrying document URL, title, snippet, and score.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "type": "file",
+      "name": "ImageStorageTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "summary": "Regression tests for ImageStorage, including image, derivesImagePathFromCorpusPath, writesAndReadsBackEveryField, keepsMetadataOnlyRecordsIntact, writesFileEvenWhenThereAreNoImages, createsMissingParentDirectories, leavesNoTempFileBehi.",
+      "tags": [
+        "test",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "type": "class",
+      "name": "ImageStorageTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        18,
+        184
+      ],
+      "summary": "Declares ImageStorageTest and its source-defined state and operations.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.image",
+      "type": "function",
+      "name": "ImageStorageTest.image",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        20,
+        22
+      ],
+      "summary": "Implements image for ImageStorageTest; source operations include metadataOnly.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@24",
+      "type": "function",
+      "name": "ImageStorageTest.derivesImagePathFromCorpusPath",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        24,
+        31
+      ],
+      "summary": "Implements derives image path from corpus path for ImageStorageTest; source operations include assertEquals, pathFor.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@45",
+      "type": "function",
+      "name": "ImageStorageTest.writesAndReadsBackEveryField",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        45,
+        58
+      ],
+      "summary": "Implements writes and reads back every field for ImageStorageTest; source operations include ImageFound, resolve, toString, saveToJson, of, loadFromJson, assertEquals, size, get, assertTrue, isDownloaded, assertFalse, missingAlt.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@60",
+      "type": "function",
+      "name": "ImageStorageTest.keepsMetadataOnlyRecordsIntact",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        60,
+        73
+      ],
+      "summary": "Implements keeps metadata only records intact for ImageStorageTest; source operations include image, resolve, toString, saveToJson, of, loadFromJson, get, assertEquals, assertFalse, isDownloaded, assertTrue, missingAlt.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@82",
+      "type": "function",
+      "name": "ImageStorageTest.writesFileEvenWhenThereAreNoImages",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        82,
+        90
+      ],
+      "summary": "Implements writes file even when there are no images for ImageStorageTest; source operations include resolve, toString, saveToJson, of, assertTrue, exists, assertEquals, loadFromJson.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@92",
+      "type": "function",
+      "name": "ImageStorageTest.createsMissingParentDirectories",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        92,
+        99
+      ],
+      "summary": "Implements creates missing parent directories for ImageStorageTest; source operations include resolve, toString, saveToJson, of, image, assertEquals, loadFromJson, size.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@108",
+      "type": "function",
+      "name": "ImageStorageTest.leavesNoTempFileBehind",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        108,
+        115
+      ],
+      "summary": "Implements leaves no temp file behind for ImageStorageTest; source operations include resolve, toString, saveToJson, of, image, assertFalse, exists.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@124",
+      "type": "function",
+      "name": "ImageStorageTest.overwritesInsteadOfAppending",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        124,
+        136
+      ],
+      "summary": "Implements overwrites instead of appending for ImageStorageTest; source operations include resolve, toString, saveToJson, of, image, loadFromJson, assertEquals, size, get, imageUrl.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@147",
+      "type": "function",
+      "name": "ImageStorageTest.writesOneFieldPerLineForTheStatsScript",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        147,
+        166
+      ],
+      "summary": "Implements writes one field per line for the stats script for ImageStorageTest; source operations include resolve, toString, saveToJson, of, image, readAllLines, stream, map, filter, startsWith, toList, assertLinesMatch.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@175",
+      "type": "function",
+      "name": "ImageStorageTest.loadQuietlyNeverThrows",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        175,
+        183
+      ],
+      "summary": "Implements load quietly never throws for ImageStorageTest; source operations include assertEquals, of, loadQuietly, resolve, toString, writeString.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@25",
+      "type": "function",
+      "name": "ImageStorageTest.derivesImagePathFromCorpusPath",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        25,
+        31
+      ],
+      "summary": "Implements derives image path from corpus path for ImageStorageTest; source operations include assertEquals, pathFor.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@46",
+      "type": "function",
+      "name": "ImageStorageTest.writesAndReadsBackEveryField",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        46,
+        58
+      ],
+      "summary": "Implements writes and reads back every field for ImageStorageTest; source operations include ImageFound, resolve, toString, saveToJson, of, loadFromJson, assertEquals, size, get, assertTrue, isDownloaded, assertFalse, missingAlt.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@61",
+      "type": "function",
+      "name": "ImageStorageTest.keepsMetadataOnlyRecordsIntact",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        61,
+        73
+      ],
+      "summary": "Implements keeps metadata only records intact for ImageStorageTest; source operations include image, resolve, toString, saveToJson, of, loadFromJson, get, assertEquals, assertFalse, isDownloaded, assertTrue, missingAlt.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@83",
+      "type": "function",
+      "name": "ImageStorageTest.writesFileEvenWhenThereAreNoImages",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        83,
+        90
+      ],
+      "summary": "Implements writes file even when there are no images for ImageStorageTest; source operations include resolve, toString, saveToJson, of, assertTrue, exists, assertEquals, loadFromJson.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@93",
+      "type": "function",
+      "name": "ImageStorageTest.createsMissingParentDirectories",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        93,
+        99
+      ],
+      "summary": "Implements creates missing parent directories for ImageStorageTest; source operations include resolve, toString, saveToJson, of, image, assertEquals, loadFromJson, size.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@109",
+      "type": "function",
+      "name": "ImageStorageTest.leavesNoTempFileBehind",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        109,
+        115
+      ],
+      "summary": "Implements leaves no temp file behind for ImageStorageTest; source operations include resolve, toString, saveToJson, of, image, assertFalse, exists.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@125",
+      "type": "function",
+      "name": "ImageStorageTest.overwritesInsteadOfAppending",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        125,
+        136
+      ],
+      "summary": "Implements overwrites instead of appending for ImageStorageTest; source operations include resolve, toString, saveToJson, of, image, loadFromJson, assertEquals, size, get, imageUrl.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@148",
+      "type": "function",
+      "name": "ImageStorageTest.writesOneFieldPerLineForTheStatsScript",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        148,
+        166
+      ],
+      "summary": "Implements writes one field per line for the stats script for ImageStorageTest; source operations include resolve, toString, saveToJson, of, image, readAllLines, stream, map, filter, startsWith, toList, assertLinesMatch.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@176",
+      "type": "function",
+      "name": "ImageStorageTest.loadQuietlyNeverThrows",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "lineRange": [
+        176,
+        183
+      ],
+      "summary": "Implements load quietly never throws for ImageStorageTest; source operations include assertEquals, of, loadQuietly, resolve, toString, writeString.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "type": "file",
+      "name": "ImageStoreTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "summary": "Regression tests for ImageStore, including setUp, image, sized, storesOneImagePerPage, unknownPageGivesEmptyListNotNull, aSecondImageNeverGrowsThePage, keepsTheWiderImage, resultDoesNotDependOnArrivalOrder, aLogoLosesToAnArticlePhoto.",
+      "tags": [
+        "test",
+        "regression"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "type": "class",
+      "name": "ImageStoreTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        23,
+        323
+      ],
+      "summary": "Declares ImageStoreTest and its source-defined state and operations.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@27",
+      "type": "function",
+      "name": "ImageStoreTest.setUp",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        27,
+        30
+      ],
+      "summary": "Updates up on ImageStoreTest.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "function",
+      "name": "ImageStoreTest.image",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        33,
+        35
+      ],
+      "summary": "Implements image for ImageStoreTest; source operations include metadataOnly.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "function",
+      "name": "ImageStoreTest.sized",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        37,
+        39
+      ],
+      "summary": "Implements sized for ImageStoreTest; source operations include metadataOnly.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@41",
+      "type": "function",
+      "name": "ImageStoreTest.storesOneImagePerPage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        41,
+        48
+      ],
+      "summary": "Implements stores one image per page for ImageStoreTest; source operations include assertTrue, add, image, assertEquals, forPage, size, pageCount, imageCount.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@50",
+      "type": "function",
+      "name": "ImageStoreTest.unknownPageGivesEmptyListNotNull",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        50,
+        53
+      ],
+      "summary": "Implements unknown page gives empty list not null for ImageStoreTest; source operations include assertEquals, of, forPage.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@59",
+      "type": "function",
+      "name": "ImageStoreTest.aSecondImageNeverGrowsThePage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        59,
+        67
+      ],
+      "summary": "Implements a second image never grows the page for ImageStoreTest; source operations include add, sized, assertEquals, forPage, size, imageCount.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@70",
+      "type": "function",
+      "name": "ImageStoreTest.keepsTheWiderImage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        70,
+        76
+      ],
+      "summary": "Implements keeps the wider image for ImageStoreTest; source operations include add, sized, assertEquals, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@85",
+      "type": "function",
+      "name": "ImageStoreTest.resultDoesNotDependOnArrivalOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        85,
+        97
+      ],
+      "summary": "Implements result does not depend on arrival order for ImageStoreTest; source operations include ImageStore, add, sized, assertEquals, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@105",
+      "type": "function",
+      "name": "ImageStoreTest.aLogoLosesToAnArticlePhoto",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        105,
+        113
+      ],
+      "summary": "Implements a logo loses to an article photo for ImageStoreTest; source operations include add, metadataOnly, assertEquals, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@116",
+      "type": "function",
+      "name": "ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        116,
+        124
+      ],
+      "summary": "Implements svg loses to a photo even without declared size for ImageStoreTest; source operations include add, metadataOnly, assertEquals, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@132",
+      "type": "function",
+      "name": "ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        132,
+        138
+      ],
+      "summary": "Implements keeps a decorative image when it is the only one for ImageStoreTest; source operations include add, metadataOnly, assertEquals, forPage, size.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@145",
+      "type": "function",
+      "name": "ImageStoreTest.forPagesKeepsThePageOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        145,
+        156
+      ],
+      "summary": "Implements for pages keeps the page order for ImageStoreTest; source operations include add, image, forPages, of, assertEquals, size, get, imageUrl.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@159",
+      "type": "function",
+      "name": "ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        159,
+        165
+      ],
+      "summary": "Implements for pages shows a repeated image only once for ImageStoreTest; source operations include add, image, assertEquals, forPages, of, size.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@173",
+      "type": "function",
+      "name": "ImageStoreTest.repeatedReadsGiveTheSameOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        173,
+        187
+      ],
+      "summary": "Implements repeated reads give the same order for ImageStoreTest; source operations include add, image, forPages, assertEquals.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@193",
+      "type": "function",
+      "name": "ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        193,
+        209
+      ],
+      "summary": "Implements consecutive slices cover everything exactly once for ImageStoreTest; source operations include add, image, forPages, assertEquals, size, min, subList, forEach, imageUrl.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@211",
+      "type": "function",
+      "name": "ImageStoreTest.forPagesRespectsTheLimit",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        211,
+        221
+      ],
+      "summary": "Implements for pages respects the limit for ImageStoreTest; source operations include add, image, assertEquals, forPages, size.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@227",
+      "type": "function",
+      "name": "ImageStoreTest.addAllCollapsesAnOldMultiImageFile",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        227,
+        240
+      ],
+      "summary": "Implements add all collapses an old multi image file for ImageStoreTest; source operations include of, sized, addAll, assertEquals, pageCount, all, size, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@242",
+      "type": "function",
+      "name": "ImageStoreTest.nullImageIsIgnored",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        242,
+        247
+      ],
+      "summary": "Implements null image is ignored for ImageStoreTest; source operations include assertFalse, add, assertEquals, imageCount, addAll.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@249",
+      "type": "function",
+      "name": "ImageStoreTest.clearEmptiesTheStore",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        249,
+        255
+      ],
+      "summary": "Implements clear empties the store for ImageStoreTest; source operations include add, image, clear, assertEquals, pageCount, of, forPage.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@257",
+      "type": "function",
+      "name": "ImageStoreTest.snapshotReportsTheHeadlineNumbers",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        257,
+        268
+      ],
+      "summary": "Implements snapshot reports the headline numbers for ImageStoreTest; source operations include add, sized, snapshot, assertEquals, get.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@278",
+      "type": "function",
+      "name": "ImageStoreTest.isThreadSafeUnderConcurrentWrites",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        278,
+        315
+      ],
+      "summary": "Implements is thread safe under concurrent writes for ImageStoreTest; source operations include newFixedThreadPool, CountDownLatch, synchronizedList, submit, add, sized, image, countDown, assertTrue, await, shutdownNow, assertEquals, of, pageCount, all, si.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@317",
+      "type": "function",
+      "name": "ImageStoreTest.respectsThePageLimit",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        317,
+        322
+      ],
+      "summary": "Implements respects the page limit for ImageStoreTest; source operations include assertEquals, getDroppedByPageLimitCount.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@28",
+      "type": "function",
+      "name": "ImageStoreTest.setUp",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "Updates up on ImageStoreTest.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@42",
+      "type": "function",
+      "name": "ImageStoreTest.storesOneImagePerPage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        42,
+        48
+      ],
+      "summary": "Implements stores one image per page for ImageStoreTest; source operations include assertTrue, add, image, assertEquals, forPage, size, pageCount, imageCount.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@51",
+      "type": "function",
+      "name": "ImageStoreTest.unknownPageGivesEmptyListNotNull",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        51,
+        53
+      ],
+      "summary": "Implements unknown page gives empty list not null for ImageStoreTest; source operations include assertEquals, of, forPage.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@60",
+      "type": "function",
+      "name": "ImageStoreTest.aSecondImageNeverGrowsThePage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        60,
+        67
+      ],
+      "summary": "Implements a second image never grows the page for ImageStoreTest; source operations include add, sized, assertEquals, forPage, size, imageCount.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@71",
+      "type": "function",
+      "name": "ImageStoreTest.keepsTheWiderImage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        71,
+        76
+      ],
+      "summary": "Implements keeps the wider image for ImageStoreTest; source operations include add, sized, assertEquals, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@86",
+      "type": "function",
+      "name": "ImageStoreTest.resultDoesNotDependOnArrivalOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        86,
+        97
+      ],
+      "summary": "Implements result does not depend on arrival order for ImageStoreTest; source operations include ImageStore, add, sized, assertEquals, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@106",
+      "type": "function",
+      "name": "ImageStoreTest.aLogoLosesToAnArticlePhoto",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        106,
+        113
+      ],
+      "summary": "Implements a logo loses to an article photo for ImageStoreTest; source operations include add, metadataOnly, assertEquals, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@117",
+      "type": "function",
+      "name": "ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        117,
+        124
+      ],
+      "summary": "Implements svg loses to a photo even without declared size for ImageStoreTest; source operations include add, metadataOnly, assertEquals, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@133",
+      "type": "function",
+      "name": "ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        133,
+        138
+      ],
+      "summary": "Implements keeps a decorative image when it is the only one for ImageStoreTest; source operations include add, metadataOnly, assertEquals, forPage, size.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@146",
+      "type": "function",
+      "name": "ImageStoreTest.forPagesKeepsThePageOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        146,
+        156
+      ],
+      "summary": "Implements for pages keeps the page order for ImageStoreTest; source operations include add, image, forPages, of, assertEquals, size, get, imageUrl.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@160",
+      "type": "function",
+      "name": "ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        160,
+        165
+      ],
+      "summary": "Implements for pages shows a repeated image only once for ImageStoreTest; source operations include add, image, assertEquals, forPages, of, size.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@174",
+      "type": "function",
+      "name": "ImageStoreTest.repeatedReadsGiveTheSameOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        174,
+        187
+      ],
+      "summary": "Implements repeated reads give the same order for ImageStoreTest; source operations include add, image, forPages, assertEquals.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@194",
+      "type": "function",
+      "name": "ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        194,
+        209
+      ],
+      "summary": "Implements consecutive slices cover everything exactly once for ImageStoreTest; source operations include add, image, forPages, assertEquals, size, min, subList, forEach, imageUrl.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@212",
+      "type": "function",
+      "name": "ImageStoreTest.forPagesRespectsTheLimit",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        212,
+        221
+      ],
+      "summary": "Implements for pages respects the limit for ImageStoreTest; source operations include add, image, assertEquals, forPages, size.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@228",
+      "type": "function",
+      "name": "ImageStoreTest.addAllCollapsesAnOldMultiImageFile",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        228,
+        240
+      ],
+      "summary": "Implements add all collapses an old multi image file for ImageStoreTest; source operations include of, sized, addAll, assertEquals, pageCount, all, size, forPage, get, imageUrl.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@243",
+      "type": "function",
+      "name": "ImageStoreTest.nullImageIsIgnored",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        243,
+        247
+      ],
+      "summary": "Implements null image is ignored for ImageStoreTest; source operations include assertFalse, add, assertEquals, imageCount, addAll.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@250",
+      "type": "function",
+      "name": "ImageStoreTest.clearEmptiesTheStore",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        250,
+        255
+      ],
+      "summary": "Implements clear empties the store for ImageStoreTest; source operations include add, image, clear, assertEquals, pageCount, of, forPage.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@258",
+      "type": "function",
+      "name": "ImageStoreTest.snapshotReportsTheHeadlineNumbers",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        258,
+        268
+      ],
+      "summary": "Implements snapshot reports the headline numbers for ImageStoreTest; source operations include add, sized, snapshot, assertEquals, get.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@279",
+      "type": "function",
+      "name": "ImageStoreTest.isThreadSafeUnderConcurrentWrites",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        279,
+        315
+      ],
+      "summary": "Implements is thread safe under concurrent writes for ImageStoreTest; source operations include newFixedThreadPool, CountDownLatch, synchronizedList, submit, add, sized, image, countDown, assertTrue, await, shutdownNow, assertEquals, of, pageCount, all, si.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@318",
+      "type": "function",
+      "name": "ImageStoreTest.respectsThePageLimit",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "lineRange": [
+        318,
+        322
+      ],
+      "summary": "Implements respects the page limit for ImageStoreTest; source operations include assertEquals, getDroppedByPageLimitCount.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "target": "class:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "target": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.ImageStorePreloader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader",
+      "target": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.ImageStorePreloader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "target": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@79",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader",
+      "target": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@79",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "target": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@80",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader",
+      "target": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@80",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "class:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.FeedController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.FeedController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.feed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.feed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.toCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.toCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.snippetOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.snippetOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.feed",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.toCard",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 121
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.toCard",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.snippetOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 146
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "target": "class:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController.ImageSearchController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController.ImageSearchController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController.searchImages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController.searchImages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.CheckpointCrawlListener@109",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.CheckpointCrawlListener@109",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.CheckpointCrawlListener@131",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.CheckpointCrawlListener@131",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@140",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@140",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@168",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@168",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.isDueForCheckpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.isDueForCheckpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.write",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.write",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.getLastCheckpointPages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.getLastCheckpointPages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@141",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@141",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@169",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@169",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@140",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.isDueForCheckpoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 143
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@140",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.write",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 156
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.concat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.concat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.distinctSeedHosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.distinctSeedHosts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.stripLanguageLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.stripLanguageLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printBlockStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printBlockStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.hostOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.hostOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.stripLanguageLabel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 142
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.distinctSeedHosts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 162
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printBlockStatistics",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 212
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printStatistics",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 213
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.printStatistics",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java:MultiDomainCrawlRunner.hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 357
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.metadataOnly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.metadataOnly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@91",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@91",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@104",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@104",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@92",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@92",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@105",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@105",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.ImageQuality",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.ImageQuality",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.compare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.compare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.isBetter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.isBetter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.tier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.tier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.estimatedWidth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.estimatedWidth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.parseOrZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.parseOrZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.compare",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.tier",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 146
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.compare",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.estimatedWidth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 151
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.isBetter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.compare",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 163
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.tier",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.estimatedWidth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 173
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.estimatedWidth",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.parseOrZero",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 205
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.ImageStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.ImageStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.pathFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.pathFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.saveToJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.saveToJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.loadFromJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.loadFromJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.loadQuietly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.loadQuietly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.loadQuietly",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java:ImageStorage.loadFromJson",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 163
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.forPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.forPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.forPages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.forPages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.all",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.all",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.addAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.addAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.pageCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.pageCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.imageCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.imageCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getReplacedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getReplacedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getRejectedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getRejectedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getDroppedByPageLimitCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.getDroppedByPageLimitCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.snapshot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.snapshot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.addAll",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.add",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 225
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "target": "class:backend/src/main/java/com/vnsearch/model/SearchResult.java:SearchResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@60",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@60",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@82",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@82",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@92",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@92",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@108",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@108",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@124",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@124",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@147",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@147",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@175",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@175",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@25",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@25",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@46",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@46",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@61",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@61",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@83",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@83",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@93",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@93",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@109",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@109",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@125",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@125",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@148",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@148",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@176",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@176",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@60",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 62
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@92",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 96
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@108",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 112
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@124",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 131
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@147",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 151
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@27",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@59",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@59",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@70",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@70",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@85",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@85",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@105",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@105",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@116",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@116",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@132",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@132",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@145",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@145",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@159",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@159",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@173",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@173",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@193",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@193",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@211",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@211",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@227",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@227",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@242",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@242",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@249",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@249",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@257",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@257",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@278",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@278",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@317",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@317",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@28",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@28",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@42",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@42",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@51",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@51",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@60",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@60",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@71",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@71",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@86",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@86",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@106",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@106",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@117",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@117",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@133",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@133",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@146",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@146",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@160",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@160",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@174",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@174",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@194",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@194",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@212",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@212",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@228",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@228",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@243",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@243",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@250",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@250",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@258",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@258",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@279",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@279",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@318",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@318",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@41",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 43
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@59",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 63
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@70",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 73
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@85",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 93
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@145",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 148
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@159",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 162
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@173",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 176
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@193",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 197
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@211",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 215
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@227",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 233
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@249",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 251
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@257",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 261
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@278",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.sized",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 292
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@278",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.image",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 294
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.add",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java:ImageQuality.isBetter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/controller/FeedController.java:FeedController.feed",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.forPage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/controller/ImageSearchController.java:ImageSearchController.searchImages",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java:ImageStore.forPages",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

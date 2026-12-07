@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\indexing.json",
+    "sha256": "83251ddc5314e0e7d4b3c72dd5d7fa2da8d6c235c0ead8539c4d31d9bf82201d",
+    "bytes": 5979
+  },
+  "artifact": {
+    "path": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\indexing.html",
+    "sha256": "8b90c0f378d26226f06612b217354df6bf4090de9aabf9416760ae4d94019ed1",
+    "bytes": 934827
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-3\\indexing\\indexing.finalize.json",
+    "summaryReceipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-3\\indexing\\indexing.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\review-3\\indexing\\indexing.browser-check.json"
+  },
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2",
+    "count": 10
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-28T15:31:28.401Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 8484,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

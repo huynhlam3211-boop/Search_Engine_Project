@@ -1,0 +1,1845 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 9,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 9,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 9,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "desktop-app/src/main/downloadManager.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 257,
+      "nonEmptyLines": 232,
+      "functions": [
+        {
+          "name": "fileNameOf",
+          "startLine": 250,
+          "endLine": 252,
+          "params": [
+            "path"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "DownloadManager",
+          "startLine": 51,
+          "endLine": 247,
+          "methods": [
+            "constructor",
+            "watch",
+            "startTracking",
+            "measureSpeed",
+            "list",
+            "pause",
+            "resume",
+            "cancel",
+            "openFile",
+            "showInFolder",
+            "remove",
+            "clearFinished",
+            "defaultDirectory",
+            "emit"
+          ],
+          "properties": [
+            "items",
+            "infos",
+            "speedSamples",
+            "sessions"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DownloadManager",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "fileNameOf",
+          "line": 250,
+          "isDefault": false
+        },
+        {
+          "name": "BrowserWindow",
+          "line": 257,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "watch",
+          "callee": "this.sessions.has",
+          "lineNumber": 71
+        },
+        {
+          "caller": "watch",
+          "callee": "this.sessions.add",
+          "lineNumber": 74
+        },
+        {
+          "caller": "watch",
+          "callee": "session.on",
+          "lineNumber": 75
+        },
+        {
+          "caller": "watch",
+          "callee": "this.startTracking",
+          "lineNumber": 75
+        },
+        {
+          "caller": "startTracking",
+          "callee": "randomUUID",
+          "lineNumber": 79
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getURL",
+          "lineNumber": 83
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getFilename",
+          "lineNumber": 84
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getMimeType",
+          "lineNumber": 85
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getTotalBytes",
+          "lineNumber": 90
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getTotalBytes",
+          "lineNumber": 90
+        },
+        {
+          "caller": "startTracking",
+          "callee": "Date.now",
+          "lineNumber": 93
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.items.set",
+          "lineNumber": 98
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.infos.set",
+          "lineNumber": 99
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.speedSamples.set",
+          "lineNumber": 100
+        },
+        {
+          "caller": "startTracking",
+          "callee": "Date.now",
+          "lineNumber": 100
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.emit",
+          "lineNumber": 101
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.on",
+          "lineNumber": 103
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.infos.get",
+          "lineNumber": 104
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getReceivedBytes",
+          "lineNumber": 108
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getSavePath",
+          "lineNumber": 109
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getTotalBytes",
+          "lineNumber": 110
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getTotalBytes",
+          "lineNumber": 111
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.isPaused",
+          "lineNumber": 114
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.measureSpeed",
+          "lineNumber": 115
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.emit",
+          "lineNumber": 116
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.once",
+          "lineNumber": 119
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.infos.get",
+          "lineNumber": 120
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getReceivedBytes",
+          "lineNumber": 124
+        },
+        {
+          "caller": "startTracking",
+          "callee": "item.getSavePath",
+          "lineNumber": 125
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.items.delete",
+          "lineNumber": 133
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.speedSamples.delete",
+          "lineNumber": 134
+        },
+        {
+          "caller": "startTracking",
+          "callee": "this.emit",
+          "lineNumber": 135
+        },
+        {
+          "caller": "measureSpeed",
+          "callee": "this.speedSamples.get",
+          "lineNumber": 151
+        },
+        {
+          "caller": "measureSpeed",
+          "callee": "Date.now",
+          "lineNumber": 152
+        },
+        {
+          "caller": "measureSpeed",
+          "callee": "this.speedSamples.set",
+          "lineNumber": 154
+        },
+        {
+          "caller": "measureSpeed",
+          "callee": "this.speedSamples.set",
+          "lineNumber": 162
+        },
+        {
+          "caller": "measureSpeed",
+          "callee": "Math.max",
+          "lineNumber": 163
+        },
+        {
+          "caller": "measureSpeed",
+          "callee": "Math.round",
+          "lineNumber": 163
+        },
+        {
+          "caller": "list",
+          "callee": "[...this.infos.values()].sort",
+          "lineNumber": 168
+        },
+        {
+          "caller": "list",
+          "callee": "this.infos.values",
+          "lineNumber": 168
+        },
+        {
+          "caller": "pause",
+          "callee": "this.items.get(id)?.pause",
+          "lineNumber": 172
+        },
+        {
+          "caller": "pause",
+          "callee": "this.items.get",
+          "lineNumber": 172
+        },
+        {
+          "caller": "resume",
+          "callee": "this.items.get",
+          "lineNumber": 176
+        },
+        {
+          "caller": "resume",
+          "callee": "item?.canResume",
+          "lineNumber": 180
+        },
+        {
+          "caller": "resume",
+          "callee": "item.resume",
+          "lineNumber": 181
+        },
+        {
+          "caller": "cancel",
+          "callee": "this.items.get(id)?.cancel",
+          "lineNumber": 186
+        },
+        {
+          "caller": "cancel",
+          "callee": "this.items.get",
+          "lineNumber": 186
+        },
+        {
+          "caller": "openFile",
+          "callee": "this.infos.get",
+          "lineNumber": 191
+        },
+        {
+          "caller": "openFile",
+          "callee": "shell.openPath",
+          "lineNumber": 198
+        },
+        {
+          "caller": "showInFolder",
+          "callee": "this.infos.get",
+          "lineNumber": 203
+        },
+        {
+          "caller": "showInFolder",
+          "callee": "shell.showItemInFolder",
+          "lineNumber": 205
+        },
+        {
+          "caller": "remove",
+          "callee": "this.items.get(id)?.cancel",
+          "lineNumber": 218
+        },
+        {
+          "caller": "remove",
+          "callee": "this.items.get",
+          "lineNumber": 218
+        },
+        {
+          "caller": "remove",
+          "callee": "this.items.delete",
+          "lineNumber": 219
+        },
+        {
+          "caller": "remove",
+          "callee": "this.infos.delete",
+          "lineNumber": 220
+        },
+        {
+          "caller": "remove",
+          "callee": "this.speedSamples.delete",
+          "lineNumber": 221
+        },
+        {
+          "caller": "remove",
+          "callee": "this.emit",
+          "lineNumber": 222
+        },
+        {
+          "caller": "clearFinished",
+          "callee": "this.infos.delete",
+          "lineNumber": 230
+        },
+        {
+          "caller": "clearFinished",
+          "callee": "this.speedSamples.delete",
+          "lineNumber": 231
+        },
+        {
+          "caller": "clearFinished",
+          "callee": "this.emit",
+          "lineNumber": 234
+        },
+        {
+          "caller": "defaultDirectory",
+          "callee": "app.getPath",
+          "lineNumber": 239
+        },
+        {
+          "caller": "emit",
+          "callee": "this.chrome.isDestroyed",
+          "lineNumber": 243
+        },
+        {
+          "caller": "emit",
+          "callee": "this.chrome.send",
+          "lineNumber": 244
+        },
+        {
+          "caller": "emit",
+          "callee": "this.list",
+          "lineNumber": 244
+        },
+        {
+          "caller": "fileNameOf",
+          "callee": "basename",
+          "lineNumber": 251
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "desktop-app/src/main/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 97,
+      "nonEmptyLines": 82,
+      "functions": [
+        {
+          "name": "createWindow",
+          "startLine": 23,
+          "endLine": 70,
+          "params": [
+            "incognito"
+          ]
+        },
+        {
+          "name": "openWindow",
+          "startLine": 95,
+          "endLine": 97,
+          "params": [
+            "incognito"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "openWindow",
+          "line": 95,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createWindow",
+          "callee": "tabManager.onSession",
+          "lineNumber": 44
+        },
+        {
+          "caller": "createWindow",
+          "callee": "downloadManager.watch",
+          "lineNumber": 44
+        },
+        {
+          "caller": "createWindow",
+          "callee": "registerIpcHandlers",
+          "lineNumber": 46
+        },
+        {
+          "caller": "createWindow",
+          "callee": "registerWindowControls",
+          "lineNumber": 47
+        },
+        {
+          "caller": "createWindow",
+          "callee": "tabManager.snapshot",
+          "lineNumber": 53
+        },
+        {
+          "caller": "createWindow",
+          "callee": "tabManager.createTab",
+          "lineNumber": 54
+        },
+        {
+          "caller": "createWindow",
+          "callee": "tabManager.closeTab",
+          "lineNumber": 56
+        },
+        {
+          "caller": "createWindow",
+          "callee": "windows.add",
+          "lineNumber": 60
+        },
+        {
+          "caller": "createWindow",
+          "callee": "mainWindow.on",
+          "lineNumber": 61
+        },
+        {
+          "caller": "createWindow",
+          "callee": "windows.delete",
+          "lineNumber": 61
+        },
+        {
+          "caller": "createWindow",
+          "callee": "mainWindow.on",
+          "lineNumber": 66
+        },
+        {
+          "caller": "createWindow",
+          "callee": "registerIpcHandlers",
+          "lineNumber": 66
+        },
+        {
+          "caller": "createWindow",
+          "callee": "tabManager.onChromeReady",
+          "lineNumber": 68
+        },
+        {
+          "caller": "createWindow",
+          "callee": "mainWindow.show",
+          "lineNumber": 68
+        },
+        {
+          "caller": "openWindow",
+          "callee": "createWindow",
+          "lineNumber": 96
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/main/ipcHandler.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 89,
+      "nonEmptyLines": 78,
+      "functions": [
+        {
+          "name": "registerIpcHandlers",
+          "startLine": 38,
+          "endLine": 89,
+          "params": [
+            "tabManager",
+            "downloadManager"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "registerIpcHandlers",
+          "line": 38,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.removeHandler",
+          "lineNumber": 43
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.removeAllListeners",
+          "lineNumber": 46
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 51
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.snapshot",
+          "lineNumber": 51
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 52
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.createTab",
+          "lineNumber": 53
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 55
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.closeTab",
+          "lineNumber": 55
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 56
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.switchTab",
+          "lineNumber": 56
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 57
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.navigate",
+          "lineNumber": 57
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 58
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.reload",
+          "lineNumber": 58
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 59
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.print",
+          "lineNumber": 59
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 60
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.setZoom",
+          "lineNumber": 61
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 66
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.findInPage",
+          "lineNumber": 69
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 71
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.stopFindInPage",
+          "lineNumber": 71
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.on",
+          "lineNumber": 73
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.setPanelWidth",
+          "lineNumber": 73
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.on",
+          "lineNumber": 74
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "tabManager.setOverlay",
+          "lineNumber": 74
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 78
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.list",
+          "lineNumber": 78
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 79
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.pause",
+          "lineNumber": 79
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 80
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.resume",
+          "lineNumber": 80
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 81
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.cancel",
+          "lineNumber": 81
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 84
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.openFile",
+          "lineNumber": 84
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 85
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.showInFolder",
+          "lineNumber": 85
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 86
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.remove",
+          "lineNumber": 86
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 87
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.clearFinished",
+          "lineNumber": 87
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "ipcMain.handle",
+          "lineNumber": 88
+        },
+        {
+          "caller": "registerIpcHandlers",
+          "callee": "downloadManager.defaultDirectory",
+          "lineNumber": 88
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/main/tabManager.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 470,
+      "nonEmptyLines": 419,
+      "functions": [
+        {
+          "name": "incognitoSession",
+          "startLine": 45,
+          "endLine": 47,
+          "params": []
+        },
+        {
+          "name": "shortcutName",
+          "startLine": 59,
+          "endLine": 93,
+          "params": [
+            "input"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "TabManager",
+          "startLine": 95,
+          "endLine": 470,
+          "methods": [
+            "constructor",
+            "chromeContents",
+            "onSession",
+            "hasIncognitoTab",
+            "onChromeReady",
+            "snapshot",
+            "createTab",
+            "closeTab",
+            "switchTab",
+            "navigate",
+            "reload",
+            "findInPage",
+            "stopFindInPage",
+            "print",
+            "setZoom",
+            "setPanelWidth",
+            "setOverlay",
+            "layoutChrome",
+            "layoutTabView",
+            "layoutAll",
+            "createView",
+            "destroyView",
+            "bindViewEvents",
+            "forwardShortcuts",
+            "emit"
+          ],
+          "properties": [
+            "window",
+            "chromeView",
+            "tabs",
+            "order",
+            "activeTabId",
+            "nextTabId",
+            "panelWidth",
+            "overlay",
+            "onSessionCreated"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HOME_URL",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "TabManager",
+          "line": 95,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "incognitoSession",
+          "callee": "session.fromPartition",
+          "lineNumber": 46
+        },
+        {
+          "caller": "shortcutName",
+          "callee": "input.key.toLowerCase",
+          "lineNumber": 60
+        },
+        {
+          "caller": "constructor",
+          "callee": "join",
+          "lineNumber": 119
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.chromeView.webContents.on",
+          "lineNumber": 142
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.chromeView.webContents.getURL",
+          "lineNumber": 143
+        },
+        {
+          "caller": "constructor",
+          "callee": "event.preventDefault",
+          "lineNumber": 145
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.createTab",
+          "lineNumber": 146
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.chromeView.webContents.setWindowOpenHandler",
+          "lineNumber": 151
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.createTab",
+          "lineNumber": 152
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.window.contentView.addChildView",
+          "lineNumber": 155
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.layoutChrome",
+          "lineNumber": 156
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.chromeView.webContents.loadURL",
+          "lineNumber": 159
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.chromeView.webContents.loadFile",
+          "lineNumber": 161
+        },
+        {
+          "caller": "constructor",
+          "callee": "join",
+          "lineNumber": 161
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.window.on",
+          "lineNumber": 164
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.layoutAll",
+          "lineNumber": 164
+        },
+        {
+          "caller": "constructor",
+          "callee": "this.createTab",
+          "lineNumber": 166
+        },
+        {
+          "caller": "onSession",
+          "callee": "callback",
+          "lineNumber": 184
+        },
+        {
+          "caller": "hasIncognitoTab",
+          "callee": "[...this.tabs.values()].some",
+          "lineNumber": 189
+        },
+        {
+          "caller": "hasIncognitoTab",
+          "callee": "this.tabs.values",
+          "lineNumber": 189
+        },
+        {
+          "caller": "onChromeReady",
+          "callee": "this.chromeView.webContents.once",
+          "lineNumber": 193
+        },
+        {
+          "caller": "snapshot",
+          "callee": "this.order.map",
+          "lineNumber": 198
+        },
+        {
+          "caller": "snapshot",
+          "callee": "this.tabs.get",
+          "lineNumber": 198
+        },
+        {
+          "caller": "createTab",
+          "callee": "this.tabs.set",
+          "lineNumber": 205
+        },
+        {
+          "caller": "createTab",
+          "callee": "this.order.push",
+          "lineNumber": 209
+        },
+        {
+          "caller": "createTab",
+          "callee": "this.navigate",
+          "lineNumber": 213
+        },
+        {
+          "caller": "createTab",
+          "callee": "this.layoutAll",
+          "lineNumber": 215
+        },
+        {
+          "caller": "createTab",
+          "callee": "this.emit",
+          "lineNumber": 216
+        },
+        {
+          "caller": "closeTab",
+          "callee": "this.tabs.get",
+          "lineNumber": 222
+        },
+        {
+          "caller": "closeTab",
+          "callee": "this.destroyView",
+          "lineNumber": 227
+        },
+        {
+          "caller": "closeTab",
+          "callee": "this.tabs.delete",
+          "lineNumber": 228
+        },
+        {
+          "caller": "closeTab",
+          "callee": "this.order.indexOf",
+          "lineNumber": 229
+        },
+        {
+          "caller": "closeTab",
+          "callee": "this.order.filter",
+          "lineNumber": 230
+        },
+        {
+          "caller": "closeTab",
+          "callee": "this.createTab",
+          "lineNumber": 234
+        },
+        {
+          "caller": "closeTab",
+          "callee": "Math.min",
+          "lineNumber": 239
+        },
+        {
+          "caller": "closeTab",
+          "callee": "this.layoutAll",
+          "lineNumber": 241
+        },
+        {
+          "caller": "closeTab",
+          "callee": "this.emit",
+          "lineNumber": 242
+        },
+        {
+          "caller": "switchTab",
+          "callee": "this.tabs.has",
+          "lineNumber": 246
+        },
+        {
+          "caller": "switchTab",
+          "callee": "this.layoutAll",
+          "lineNumber": 250
+        },
+        {
+          "caller": "switchTab",
+          "callee": "this.emit",
+          "lineNumber": 251
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.tabs.get",
+          "lineNumber": 255
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.destroyView",
+          "lineNumber": 261
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.layoutAll",
+          "lineNumber": 263
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.emit",
+          "lineNumber": 264
+        },
+        {
+          "caller": "navigate",
+          "callee": "resolveNavigable",
+          "lineNumber": 272
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.emit",
+          "lineNumber": 275
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.navigate",
+          "lineNumber": 279
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.createView",
+          "lineNumber": 283
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.layoutAll",
+          "lineNumber": 285
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.emit",
+          "lineNumber": 286
+        },
+        {
+          "caller": "navigate",
+          "callee": "view.webContents.loadURL(target).catch",
+          "lineNumber": 288
+        },
+        {
+          "caller": "navigate",
+          "callee": "view.webContents.loadURL",
+          "lineNumber": 288
+        },
+        {
+          "caller": "navigate",
+          "callee": "this.emit",
+          "lineNumber": 290
+        },
+        {
+          "caller": "reload",
+          "callee": "this.tabs.get(id)?.view?.webContents.reload",
+          "lineNumber": 295
+        },
+        {
+          "caller": "reload",
+          "callee": "this.tabs.get",
+          "lineNumber": 295
+        },
+        {
+          "caller": "findInPage",
+          "callee": "this.tabs.get",
+          "lineNumber": 310
+        },
+        {
+          "caller": "findInPage",
+          "callee": "contents.stopFindInPage",
+          "lineNumber": 315
+        },
+        {
+          "caller": "findInPage",
+          "callee": "contents.findInPage",
+          "lineNumber": 318
+        },
+        {
+          "caller": "stopFindInPage",
+          "callee": "this.tabs.get(id)?.view?.webContents.stopFindInPage",
+          "lineNumber": 329
+        },
+        {
+          "caller": "stopFindInPage",
+          "callee": "this.tabs.get",
+          "lineNumber": 329
+        },
+        {
+          "caller": "print",
+          "callee": "this.tabs.get(id)?.view?.webContents.print",
+          "lineNumber": 333
+        },
+        {
+          "caller": "print",
+          "callee": "this.tabs.get",
+          "lineNumber": 333
+        },
+        {
+          "caller": "setZoom",
+          "callee": "this.tabs.get(id)?.view?.webContents.setZoomFactor",
+          "lineNumber": 340
+        },
+        {
+          "caller": "setZoom",
+          "callee": "this.tabs.get",
+          "lineNumber": 340
+        },
+        {
+          "caller": "setZoom",
+          "callee": "clampZoomFactor",
+          "lineNumber": 340
+        },
+        {
+          "caller": "setPanelWidth",
+          "callee": "Math.max",
+          "lineNumber": 344
+        },
+        {
+          "caller": "setPanelWidth",
+          "callee": "Math.round",
+          "lineNumber": 344
+        },
+        {
+          "caller": "setPanelWidth",
+          "callee": "this.layoutAll",
+          "lineNumber": 345
+        },
+        {
+          "caller": "setOverlay",
+          "callee": "this.layoutAll",
+          "lineNumber": 350
+        },
+        {
+          "caller": "layoutChrome",
+          "callee": "this.window.getContentBounds",
+          "lineNumber": 354
+        },
+        {
+          "caller": "layoutChrome",
+          "callee": "this.chromeView.setBounds",
+          "lineNumber": 355
+        },
+        {
+          "caller": "layoutTabView",
+          "callee": "this.window.getContentBounds",
+          "lineNumber": 359
+        },
+        {
+          "caller": "layoutTabView",
+          "callee": "view.setBounds",
+          "lineNumber": 360
+        },
+        {
+          "caller": "layoutTabView",
+          "callee": "Math.max",
+          "lineNumber": 363
+        },
+        {
+          "caller": "layoutTabView",
+          "callee": "Math.max",
+          "lineNumber": 364
+        },
+        {
+          "caller": "layoutAll",
+          "callee": "this.layoutChrome",
+          "lineNumber": 369
+        },
+        {
+          "caller": "layoutAll",
+          "callee": "entry.view.setVisible",
+          "lineNumber": 375
+        },
+        {
+          "caller": "layoutAll",
+          "callee": "this.layoutTabView",
+          "lineNumber": 377
+        },
+        {
+          "caller": "createView",
+          "callee": "incognitoSession",
+          "lineNumber": 384
+        },
+        {
+          "caller": "createView",
+          "callee": "this.onSessionCreated",
+          "lineNumber": 385
+        },
+        {
+          "caller": "createView",
+          "callee": "this.window.contentView.addChildView",
+          "lineNumber": 399
+        },
+        {
+          "caller": "createView",
+          "callee": "this.layoutTabView",
+          "lineNumber": 400
+        },
+        {
+          "caller": "createView",
+          "callee": "this.bindViewEvents",
+          "lineNumber": 401
+        },
+        {
+          "caller": "createView",
+          "callee": "this.forwardShortcuts",
+          "lineNumber": 402
+        },
+        {
+          "caller": "destroyView",
+          "callee": "this.window.contentView.removeChildView",
+          "lineNumber": 410
+        },
+        {
+          "caller": "destroyView",
+          "callee": "entry.view.webContents.close",
+          "lineNumber": 411
+        },
+        {
+          "caller": "sync",
+          "callee": "this.emit",
+          "lineNumber": 419
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "wc.on",
+          "lineNumber": 422
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "sync",
+          "lineNumber": 422
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "wc.on",
+          "lineNumber": 423
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "sync",
+          "lineNumber": 423
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "wc.on",
+          "lineNumber": 424
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "sync",
+          "lineNumber": 424
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "wc.on",
+          "lineNumber": 425
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "sync",
+          "lineNumber": 425
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "wc.on",
+          "lineNumber": 426
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "sync",
+          "lineNumber": 426
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "wc.on",
+          "lineNumber": 430
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "this.chromeView.webContents.isDestroyed",
+          "lineNumber": 431
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "this.chromeView.webContents.send",
+          "lineNumber": 434
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "wc.setWindowOpenHandler",
+          "lineNumber": 444
+        },
+        {
+          "caller": "bindViewEvents",
+          "callee": "this.createTab",
+          "lineNumber": 445
+        },
+        {
+          "caller": "forwardShortcuts",
+          "callee": "wc.on",
+          "lineNumber": 451
+        },
+        {
+          "caller": "forwardShortcuts",
+          "callee": "shortcutName",
+          "lineNumber": 455
+        },
+        {
+          "caller": "forwardShortcuts",
+          "callee": "event.preventDefault",
+          "lineNumber": 459
+        },
+        {
+          "caller": "forwardShortcuts",
+          "callee": "this.chromeView.webContents.send",
+          "lineNumber": 460
+        },
+        {
+          "caller": "emit",
+          "callee": "this.chromeView.webContents.isDestroyed",
+          "lineNumber": 465
+        },
+        {
+          "caller": "emit",
+          "callee": "this.chromeView.webContents.send",
+          "lineNumber": 468
+        },
+        {
+          "caller": "emit",
+          "callee": "this.snapshot",
+          "lineNumber": 468
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "desktop-app/src/main/urlPolicy.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 108,
+      "nonEmptyLines": 93,
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/main/urlPolicy.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 119,
+      "functions": [
+        {
+          "name": "resolveNavigable",
+          "startLine": 71,
+          "endLine": 111,
+          "params": [
+            "input"
+          ]
+        },
+        {
+          "name": "clampZoomFactor",
+          "startLine": 124,
+          "endLine": 130,
+          "params": [
+            "factor"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HOME_URL",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "resolveNavigable",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "MIN_ZOOM",
+          "line": 114,
+          "isDefault": false
+        },
+        {
+          "name": "MAX_ZOOM",
+          "line": 115,
+          "isDefault": false
+        },
+        {
+          "name": "clampZoomFactor",
+          "line": 124,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "resolveNavigable",
+          "callee": "input.trim",
+          "lineNumber": 75
+        },
+        {
+          "caller": "resolveNavigable",
+          "callee": "ABSOLUTE_URL.test",
+          "lineNumber": 90
+        },
+        {
+          "caller": "resolveNavigable",
+          "callee": "SCHEME_WITHOUT_SLASHES.test",
+          "lineNumber": 90
+        },
+        {
+          "caller": "resolveNavigable",
+          "callee": "ABSOLUTE_URL.test",
+          "lineNumber": 94
+        },
+        {
+          "caller": "resolveNavigable",
+          "callee": "ALLOWED_PROTOCOLS.has",
+          "lineNumber": 103
+        },
+        {
+          "caller": "resolveNavigable",
+          "callee": "parsed.toString",
+          "lineNumber": 110
+        },
+        {
+          "caller": "clampZoomFactor",
+          "callee": "Number.isFinite",
+          "lineNumber": 126
+        },
+        {
+          "caller": "clampZoomFactor",
+          "callee": "Math.min",
+          "lineNumber": 129
+        },
+        {
+          "caller": "clampZoomFactor",
+          "callee": "Math.max",
+          "lineNumber": 129
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/main/windowControls.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 94,
+      "nonEmptyLines": 81,
+      "functions": [
+        {
+          "name": "registerWindowControls",
+          "startLine": 5,
+          "endLine": 94,
+          "params": [
+            "window",
+            "chrome"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "registerWindowControls",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "stopDrag",
+          "callee": "clearInterval",
+          "lineNumber": 10
+        },
+        {
+          "caller": "restoreUnderCursor",
+          "callee": "window.getBounds",
+          "lineNumber": 16
+        },
+        {
+          "caller": "restoreUnderCursor",
+          "callee": "window.unmaximize",
+          "lineNumber": 18
+        },
+        {
+          "caller": "restoreUnderCursor",
+          "callee": "window.getBounds",
+          "lineNumber": 19
+        },
+        {
+          "caller": "restoreUnderCursor",
+          "callee": "window.setPosition",
+          "lineNumber": 20
+        },
+        {
+          "caller": "restoreUnderCursor",
+          "callee": "Math.round",
+          "lineNumber": 20
+        },
+        {
+          "caller": "startDrag",
+          "callee": "stopDrag",
+          "lineNumber": 24
+        },
+        {
+          "caller": "startDrag",
+          "callee": "screen.getCursorScreenPoint",
+          "lineNumber": 25
+        },
+        {
+          "caller": "startDrag",
+          "callee": "window.isMaximized",
+          "lineNumber": 26
+        },
+        {
+          "caller": "startDrag",
+          "callee": "restoreUnderCursor",
+          "lineNumber": 27
+        },
+        {
+          "caller": "startDrag",
+          "callee": "window.getBounds",
+          "lineNumber": 30
+        },
+        {
+          "caller": "startDrag",
+          "callee": "setInterval",
+          "lineNumber": 34
+        },
+        {
+          "caller": "startDrag",
+          "callee": "window.isDestroyed",
+          "lineNumber": 35
+        },
+        {
+          "caller": "startDrag",
+          "callee": "stopDrag",
+          "lineNumber": 36
+        },
+        {
+          "caller": "startDrag",
+          "callee": "screen.getCursorScreenPoint",
+          "lineNumber": 39
+        },
+        {
+          "caller": "startDrag",
+          "callee": "window.setPosition",
+          "lineNumber": 40
+        },
+        {
+          "caller": "notifyMaximizeChanged",
+          "callee": "chrome.isDestroyed",
+          "lineNumber": 45
+        },
+        {
+          "caller": "notifyMaximizeChanged",
+          "callee": "chrome.send",
+          "lineNumber": 46
+        },
+        {
+          "caller": "notifyMaximizeChanged",
+          "callee": "window.isMaximized",
+          "lineNumber": 46
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.removeAllListeners",
+          "lineNumber": 58
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.removeHandler",
+          "lineNumber": 60
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.removeHandler",
+          "lineNumber": 61
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.on",
+          "lineNumber": 63
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.minimize",
+          "lineNumber": 63
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.on",
+          "lineNumber": 64
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.close",
+          "lineNumber": 64
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.on",
+          "lineNumber": 65
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.setFullScreen",
+          "lineNumber": 65
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.isFullScreen",
+          "lineNumber": 65
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.on",
+          "lineNumber": 66
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.on",
+          "lineNumber": 67
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.on",
+          "lineNumber": 77
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "import('./index').then",
+          "lineNumber": 78
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "import",
+          "lineNumber": 78
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "module.openWindow",
+          "lineNumber": 78
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.handle",
+          "lineNumber": 81
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.isMaximized",
+          "lineNumber": 81
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "ipcMain.handle",
+          "lineNumber": 82
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.isMaximized",
+          "lineNumber": 83
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.unmaximize",
+          "lineNumber": 84
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.maximize",
+          "lineNumber": 86
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.isMaximized",
+          "lineNumber": 88
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.on",
+          "lineNumber": 91
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.on",
+          "lineNumber": 92
+        },
+        {
+          "caller": "registerWindowControls",
+          "callee": "window.on",
+          "lineNumber": 93
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/preload/index.d.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 13,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/preload/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 120,
+      "nonEmptyLines": 110,
+      "callGraph": [
+        {
+          "caller": "listener",
+          "callee": "callback",
+          "lineNumber": 40
+        },
+        {
+          "caller": "listener",
+          "callee": "callback",
+          "lineNumber": 45
+        },
+        {
+          "caller": "listener",
+          "callee": "callback",
+          "lineNumber": 50
+        },
+        {
+          "caller": "listener",
+          "callee": "callback",
+          "lineNumber": 79
+        },
+        {
+          "caller": "listener",
+          "callee": "callback",
+          "lineNumber": 95
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

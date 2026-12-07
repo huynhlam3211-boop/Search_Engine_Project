@@ -85,4 +85,8 @@ public interface RelevanceScorer {
     default DocumentScorer prepare(Map<String, Integer> queryTermFrequency, SearchIndex index) {
         return docId -> score(queryTermFrequency, docId, index);
     }
+    /** Ordered original text is required for exact phrase boosting; legacy scorers ignore it. */
+    default DocumentScorer prepare(String originalQuery, Map<String, Integer> terms, SearchIndex index) {
+        return prepare(terms, index);
+    }
 }

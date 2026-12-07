@@ -1,0 +1,206 @@
+{
+  "progression": [
+    {
+      "part": 1,
+      "title": "Crawling pipeline",
+      "tourOrders": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Indexing pipeline",
+      "tourOrders": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Query processing pipeline",
+      "tourOrders": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Ranking algorithms",
+      "tourOrders": [
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "totalFiles": 36,
+  "totalBatches": 3,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "theme": "Crawling pipeline và điểm vào indexing: thực thi, frontier, tải HTML, event, corpus, tài liệu thành posting",
+      "files": [
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "tourOrder": 1
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+          "tourOrder": 1
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+          "tourOrder": 2
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+          "tourOrder": 2
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java",
+          "tourOrder": 2
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+          "tourOrder": 3
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+          "tourOrder": 3
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+          "tourOrder": 3
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+          "tourOrder": 3
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+          "tourOrder": 4
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+          "tourOrder": 4
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+          "tourOrder": 4
+        }
+      ]
+    },
+    {
+      "batchIndex": 2,
+      "theme": "Indexing pipeline chuyên sâu và đầu query: tokenizer DP, nén/lưu posting, AST, giao và kiểm tra vị trí",
+      "files": [
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java",
+          "tourOrder": 5
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+          "tourOrder": 5
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java",
+          "tourOrder": 5
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+          "tourOrder": 6
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+          "tourOrder": 6
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/index/Posting.java",
+          "tourOrder": 6
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+          "tourOrder": 7
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+          "tourOrder": 7
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+          "tourOrder": 7
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/PostingListMerger.java",
+          "tourOrder": 8
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/ast/AndNode.java",
+          "tourOrder": 8
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+          "tourOrder": 8
+        }
+      ]
+    },
+    {
+      "batchIndex": 3,
+      "theme": "Query processing hoàn tất và ranking algorithms: lọc/nới lỏng, TF-IDF, BM25, PageRank/decorator, top-K và snippet",
+      "files": [
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+          "tourOrder": 9
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java",
+          "tourOrder": 9
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+          "tourOrder": 9
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java",
+          "tourOrder": 10
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+          "tourOrder": 10
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+          "tourOrder": 10
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+          "tourOrder": 11
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+          "tourOrder": 11
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+          "tourOrder": 11
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+          "tourOrder": 12
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+          "tourOrder": 12
+        },
+        {
+          "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+          "tourOrder": 12
+        }
+      ]
+    }
+  ]
+}

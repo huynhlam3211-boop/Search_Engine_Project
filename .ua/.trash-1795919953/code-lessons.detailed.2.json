@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T15:59:47.939112+00:00",
+  "files": {
+    "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java": {
+      "overview": "Lớp này quyết định cách ghép một dãy âm tiết thành các từ dựa trên tổng trọng số, trước khi tokenizer tạo token đưa vào chỉ mục. Hãy đọc segment từ đầu đến cuối rồi quay lại relax và traceBack: ba phương thức mô tả đầy đủ quy hoạch động, cập nhật và khôi phục lời giải. Nó sử dụng trie của từ điển, không dùng một thư viện NLP ngoài để phân đoạn.",
+      "sections": [
+        {
+          "title": "Nhận trie và trọng số",
+          "lineRange": [
+            69,
+            81
+          ],
+          "explanation": "Hai trường final giữ trie và điểm dành cho âm tiết chưa biết; constructor nhận VietnameseWordDictionary hoặc nhận trực tiếp trie để có thể kiểm tra bằng trọng số tự tạo. Những trường này không phải mảng làm việc dùng chung giữa các lần segment. Vì vậy mỗi lời gọi có thể giữ trạng thái tính toán riêng, miễn trie không bị sửa trong lúc đọc.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Khởi tạo lời giải tiền tố",
+          "lineRange": [
+            92,
+            102
+          ],
+          "explanation": "best[i] lưu tổng điểm lớn nhất cho i âm tiết đầu; trace[i] lưu vị trí tiền nhiệm của phương án đó. Mọi điểm ban đầu là âm vô cùng, riêng best[0]=0 biểu diễn tiền tố rỗng đã tới được. Hai mảng dài n+1 tạo chi phí bộ nhớ O(n); đầu vào rỗng trả ngay mốc {0}.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Duyệt các cạnh khả thi",
+          "lineRange": [
+            104,
+            130
+          ],
+          "explanation": "Với mỗi vị trí i đã tới được, mã luôn cho phép một cạnh âm tiết đơn với unknownSyllableWeight để tên riêng hoặc từ lạ không làm đứt đường đi. Sau đó trie.root, idOf và child được dùng để mở rộng tiền tố tới tối đa MAX_SYLLABLES; khi gặp NONE thì cắt nhánh, còn một nút là từ sẽ tạo cập nhật từ best[i]. Đây là tìm đường có tổng trọng số cao nhất trên đồ thị vị trí chỉ đi về phía trước. Có tối đa bốn bước trie mỗi i nên chi phí chuyển trạng thái kỳ vọng O(n), chưa kể xử lý độ dài chuỗi âm tiết.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Cập nhật có điều kiện",
+          "lineRange": [
+            132,
+            141
+          ],
+          "explanation": "segment giao kết quả cho traceBack sau khi đã duyệt các vị trí theo thứ tự tăng. relax chỉ thay best[to] và trace[to] khi score lớn hơn nghiêm ngặt giá trị hiện có, nên trường hợp bằng điểm giữ lựa chọn cũ. Bất biến cần tự chứng minh là mỗi trace[to] luôn trỏ tới một vị trí nhỏ hơn to của đường đi tương ứng.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Truy vết thành các mốc",
+          "lineRange": [
+            144,
+            156
+          ],
+          "explanation": "traceBack đi ngược từ n về 0 để đếm số token rồi cấp phát đúng một mảng boundaries. Lượt đi ngược thứ hai điền các mốc từ cuối về đầu, tạo dãy tăng dần dùng cho khoảng [boundaries[k], boundaries[k+1]). Hai lượt đều tuyến tính theo số token và không thay đổi trie hay các trường của segmenter.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java": {
+      "overview": "VietnameseTokenizer biến văn bản thành Token gồm term có dấu, term không dấu và vị trí trong chuỗi token được giữ lại. Nó nối pipeline chuẩn hóa ký tự, phân đoạn theo từ điển, lọc stopword và tạo alias cho inverted index. Khi đọc truy vấn và khi lập chỉ mục phải sử dụng cách tách từ tương thích; nếu ranh giới token khác nhau thì chỉ xóa dấu không đủ bảo đảm khớp.",
+      "sections": [
+        {
+          "title": "Token và từ điển chung",
+          "lineRange": [
+            86,
+            133
+          ],
+          "explanation": "Hai Pattern được biên dịch sẵn để dùng lại, còn record Token gom ba giá trị đầu ra của việc tách từ. DictionaryHolder khởi tạo một VietnameseWordDictionary khi được truy cập lần đầu; constructor mặc định gọi sharedDictionary thay vì nạp lại toàn bộ từ điển. Constructor có tham số nhận từ điển cụ thể, đọc stopword và tạo MaxWeightSegmenter; đây là điểm nối trực tiếp tới bài học quy hoạch động.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Đọc và chuẩn hóa âm tiết",
+          "lineRange": [
+            135,
+            170
+          ],
+          "explanation": "loadResourceLines đọc UTF-8, chuẩn hóa NFC/chữ thường, bỏ dòng trống hoặc dòng chú thích, rồi đưa stopword vào HashSet. splitIntoSyllables áp cùng chuẩn Unicode và locale, thay ký tự ngoài chữ/số/khoảng trắng bằng khoảng trắng và gom khoảng trắng trước khi split. Chi phí phụ thuộc số ký tự văn bản, không chỉ số token cuối cùng. Thiếu resource bị báo lỗi thay vì tự dùng một danh sách từ dừng tưởng tượng.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Sinh khóa không dấu",
+          "lineRange": [
+            177,
+            219
+          ],
+          "explanation": "stripDiacritics xử lý riêng đ/Đ vì đây không phải chỉ là một dấu kết hợp, sau đó dùng NFD và bỏ các combining mark. indexOfMark tìm dấu đầu tiên, còn isCombiningMark kiểm tra ba nhóm Unicode của dấu. Nếu không có dấu cần loại, phương thức trả chuỗi đã chuẩn hóa thay vì dựng thêm StringBuilder. Đây là phép quét theo số ký tự, được gọi cho mỗi token cần alias.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Tên mô tả tokenizer",
+          "lineRange": [
+            225,
+            232
+          ],
+          "explanation": "name trả chuỗi chứa tên MaxWeightDP, giới hạn âm tiết và số mục từ/stopword. IndexPersistence dùng chuỗi này để phát hiện một số trường hợp chỉ mục được tạo bởi tokenizer khác. Đây không phải hash nội dung từ điển: thay các mục mà vẫn giữ cùng số lượng có thể không đổi tên mô tả.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Tạo token và vị trí",
+          "lineRange": [
+            234,
+            267
+          ],
+          "explanation": "tokenize gọi splitIntoSyllables rồi segmenter.segment, đọc từng cặp mốc để tạo từ ghép có dấu gạch dưới hoặc âm tiết đơn. Chỉ âm tiết đơn bị kiểm tra stopword; một từ ghép không bị loại vì các thành phần của nó cũng là từ dừng. position chỉ tăng khi token được thêm vào danh sách, vì vậy phrase search dùng vị trí token đã chuẩn hóa và có thể bắc qua stopword đã bị bỏ. Bộ nhớ tạm cho âm tiết, mốc DP và token là tuyến tính theo đầu vào/đầu ra; dữ liệu từ điển chung là phần thường trực khác.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Ghép từ và chạy ví dụ",
+          "lineRange": [
+            270,
+            313
+          ],
+          "explanation": "joinWithUnderscore tính trước độ dài để nối các âm tiết của một token bằng StringBuilder, không tạo một chuỗi ứng viên mới cho mọi phép tra từ điển. main in tên tokenizer, token và các câu nhập nhằng để minh họa kết quả của resource hiện tại. Những dòng in ví dụ không phải số liệu đo mới trong bài phân tích; muốn kết luận đầu ra thực tế cần chạy đúng chương trình hoặc kiểm thử tương ứng.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java": {
+      "overview": "Lớp này nạp dữ liệu từ có tần suất và danh sách từ ghép bổ sung vào SyllableTrie để MaxWeightSegmenter có thể chấm điểm từng cạnh. Nó cung cấp quy tắc weightOf và các giới hạn mà tokenizer dựa vào, chứ không trực tiếp tách một câu. Phải đọc các hằng số, công thức và resource đang được nạp thay vì coi con số lịch sử trong chú thích là số mục hiện tại.",
+      "sections": [
+        {
+          "title": "Giới hạn và tham số",
+          "lineRange": [
+            64,
+            118
+          ],
+          "explanation": "MAX_SYLLABLES bằng 4 giới hạn số âm tiết của từ mà segmenter xét; PARAM lưu các cặp số mũ theo độ dài từ. UNKNOWN_SYLLABLE_WEIGHT dành cho cạnh một âm tiết lạ, còn CURATED_FREQUENCY gán tần suất cho từ ghép không có số liệu gốc. final trên tham chiếu mảng không khiến các phần tử bất biến, nên mã không công khai PARAM như một cấu hình có thể tùy ý ghi từ ngoài package.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Khởi tạo và hàm điểm",
+          "lineRange": [
+            124,
+            152
+          ],
+          "explanation": "Constructor sao chép param, tạo SyllableTrie rồi nạp cả vietnamese-words.txt lẫn vietnamese-bigrams.txt. weightOf dùng chỉ số theo syllables-1 để tính pow(log2(frequency+3),freqPower) nhân pow(syllables,lenPower). Vì từ điển lưu trọng số, segmenter so sánh được hai cách chia câu hợp lệ thay vì luôn lấy từ dài nhất. Chi phí nạp không nằm trong mỗi lần tokenize khi dùng dictionary chung.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Đọc từng nguồn từ điển",
+          "lineRange": [
+            159,
+            193
+          ],
+          "explanation": "load phân biệt resource có cột tần suất với resource thủ công: nguồn đầu tách bằng tab và gọi parsePositiveInt, nguồn sau dùng CURATED_FREQUENCY. Dòng trống, chú thích hoặc định dạng không hợp lệ bị bỏ; thiếu resource và lỗi đọc được báo thành ngoại lệ. Việc duyệt tuyến tính theo tổng ký tự của các dòng cộng chi phí thêm các âm tiết vào trie. Không có lời gọi API mạng trong đường nạp này.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Phân tích số và thêm từ",
+          "lineRange": [
+            203,
+            237
+          ],
+          "explanation": "parsePositiveInt quét trực tiếp ký tự để tránh cấp phát substring chỉ nhằm đọc số; ký tự không phải chữ số cho -1 và giá trị vượt int được chặn ở Integer.MAX_VALUE. addWord chuẩn hóa, tách âm tiết, bỏ từ vượt bốn âm tiết hoặc chứa âm tiết rỗng rồi gọi trie.insert với weightOf. wordCount và compoundCount đếm những dòng được chấp nhận qua đường này, nên không nên tự diễn giải chúng thành một phép băm kiểm chứng nội dung resource. Số chuyển trie cho một từ bị chặn bởi giới hạn âm tiết, còn xử lý chuỗi vẫn tính theo độ dài ký tự.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Hợp đồng đọc của tokenizer",
+          "lineRange": [
+            247,
+            265
+          ],
+          "explanation": "normalize dùng NFC và chữ thường tiếng Việt, cùng hướng chuẩn hóa với phía tokenizer để các khóa tra cứu tương thích. trie trả cấu trúc dùng cho segmenter, còn wordCount và compoundCount cung cấp số đếm đã tích lũy. Đường sử dụng bình thường chỉ đọc trie sau khi constructor nạp xong; lớp không tự chứng minh an toàn nếu một bên khác tiếp tục sửa đối tượng trie nhận được.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/CompressedPostings.java": {
+      "overview": "CompressedPostings là biểu diễn ghi đĩa của một posting list, gồm số posting và ba mảng byte. Nó tận dụng các bất biến của InvertedIndex để bỏ tần suất dư thừa và nén số nguyên, rồi toPostings khôi phục lại các đối tượng Posting. Đừng nhầm lớp này với một posting list nén vẫn được duyệt trực tiếp trong đường truy vấn hiện tại: khi load, các posting được giải mã đầy đủ.",
+      "sections": [
+        {
+          "title": "Định dạng ba mảng",
+          "lineRange": [
+            76,
+            95
+          ],
+          "explanation": "Record giữ count, docIds, offsets và positions; EMPTY tái sử dụng biểu diễn rỗng. of cấp phát mảng docId dài count, offset dài count+1 và danh sách tham chiếu tới từng đoạn vị trí. Offset dư một phần tử là mốc cuối để cùng công thức hiệu hai phần tử áp dụng được cho cả posting cuối.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Kiểm tra rồi mã hóa",
+          "lineRange": [
+            97,
+            124
+          ],
+          "explanation": "Với mỗi posting, of buộc termFrequency bằng số vị trí; nếu khác thì ném ngoại lệ vì giải nén sẽ suy tần suất từ độ dài đoạn. running tạo offset tích lũy, còn các mảng vị trí gốc được tham chiếu trong danh sách segments thay vì sao chép ở bước gom. VByteCodec.encodeSorted mã hóa docId/offset theo delta, còn encodeSegments đặt lại mốc delta khi sang tài liệu khác. Với p posting và z vị trí, tổng công việc O(p+z) cùng các bộ đệm kết quả; không có bước sort trong hàm này.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Khôi phục posting gốc",
+          "lineRange": [
+            127,
+            146
+          ],
+          "explanation": "toPostings giải mã các docId và offset, tính sizes[i]=cumulative[i+1]-cumulative[i], rồi nhờ decodeSegments tái tạo vị trí từng tài liệu. Nó tạo một Posting mới với tf bằng độ dài đoạn vị trí. Ví dụ các tần suất [2,1,3] tương ứng offset [0,2,3,6], nên cả ba tần suất được khôi phục bằng phép trừ kề nhau. Kết quả trong bộ nhớ cần O(p+z), không chỉ O(p).",
+          "tourOrder": 6
+        },
+        {
+          "title": "Đếm byte đã mã hóa",
+          "lineRange": [
+            149,
+            151
+          ],
+          "explanation": "totalBytes cộng độ dài ba mảng byte, là phép O(1) do độ dài mảng được lưu sẵn. Giá trị này không bao gồm header đối tượng Java, các khóa term, metadata, base64/JSON trên đĩa hay toàn bộ heap của search engine.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/IndexPersistence.java": {
+      "overview": "IndexPersistence chịu trách nhiệm chuyển InvertedIndex thành dữ liệu JSON có phiên bản và nạp lại để bỏ qua việc lập chỉ mục từ đầu. Đường chạy thực tế là save/load với kiểm tra định dạng và tên tokenizer; phần saveRaw/main phía dưới là công cụ so sánh định dạng. Hãy tách lỗi đọc cache dẫn xuất khỏi corpus nguồn: hàm này ném lỗi có thông tin để bên điều phối quyết định dựng lại.",
+      "sections": [
+        {
+          "title": "Cấu hình JSON và lưu",
+          "lineRange": [
+            43,
+            58
+          ],
+          "explanation": "createMapper đăng ký JavaTimeModule và ghi thời gian không theo timestamp số, phù hợp trường thời điểm trong metadata. save tạo thư mục cha nếu cần rồi ghi index.exportData, nơi các posting đã được chuyển sang CompressedPostings. Chi phí phụ thuộc toàn bộ dữ liệu xuất ra và I/O; đây không phải thao tác O(1) chỉ vì thân hàm ngắn. Mã dùng writeValue trực tiếp tới tệp, không có một bước atomic rename tại đây.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Nạp và kiểm tra phiên bản",
+          "lineRange": [
+            74,
+            86
+          ],
+          "explanation": "load đọc InvertedIndex.IndexData và chuyển lỗi kiểu dữ liệu Jackson thành thông báo không tương thích định dạng. Sau đó nó so version với FORMAT_VERSION, kiểm tra tokenizer rồi gọi InvertedIndex.importData để khôi phục posting và trạng thái dẫn xuất. Đường này đọc/giải mã toàn bộ chỉ mục, nên bộ nhớ và thời gian tỷ lệ dữ liệu được nạp. Nó không chỉ giữ các byte posting nén và chờ từng truy vấn mới giải mã.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Nhận diện tokenizer khác",
+          "lineRange": [
+            104,
+            139
+          ],
+          "explanation": "checkTokenizerMatches chấp nhận dữ liệu cũ thiếu stored name nhưng in cảnh báo; nếu tên khác current.name thì ném IOException. Chuỗi name có mô tả thuật toán và số đếm tài nguyên, hữu ích nhưng không phải hash nội dung từ điển. formatMismatchMessage mô tả khác biệt phiên bản, còn load(path) tạo tokenizer mặc định rồi gọi overload có tokenizer. Trong luồng ứng dụng cần dùng đúng tokenizer chung để việc index và parse query tương thích.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Mốc so sánh không nén",
+          "lineRange": [
+            148,
+            164
+          ],
+          "explanation": "RawIndexData và saveRaw chỉ phục vụ phép so sánh định dạng: mã xuất biểu diễn nén hiện tại rồi giải mã posting trở lại thành Map<String,List<Posting>>. Tham số indent bật định dạng đẹp của Jackson. Không coi cấu trúc mốc đo này là định dạng được load mặc định của ứng dụng.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Chương trình đo minh họa",
+          "lineRange": [
+            175,
+            222
+          ],
+          "explanation": "main đọc corpus, xây chỉ mục, tạo thư mục tạm rồi ghi ba cách biểu diễn để in kích thước. Cuối cùng nó nạp lại bản nén và so sánh số term, số tài liệu, độ dài trung bình và một posting mẫu nếu có. Đây là một kiểm tra mẫu trong công cụ dòng lệnh, không phải chứng minh rằng mọi posting đều đã được so sánh ở đây. Các con số chỉ xuất hiện khi thực sự chạy chương trình; bài học này không tự tạo một kết quả benchmark.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/Posting.java": {
+      "overview": "Một Posting biểu diễn sự xuất hiện của một term trong một tài liệu bằng docId, termFrequency và các vị trí int[]. Kiểu dữ liệu này nối inverted index với cả scoring lẫn phrase search, nên tính đúng của vị trí và tần suất phải được giữ qua nén/giải nén. Record khóa các tham chiếu trường, nhưng mảng vị trí vẫn cần được người dùng coi là chỉ đọc.",
+      "sections": [
+        {
+          "title": "Dữ liệu và constructor thực",
+          "lineRange": [
+            43,
+            57
+          ],
+          "explanation": "Record khai báo ba thành phần; compact constructor có thật tại dòng 48–52 đổi positions null thành một mảng rỗng dùng chung. positionCount trả độ dài mảng trong O(1). Constructor này không kiểm tra tf bằng độ dài và cũng không sao chép mảng, vì vậy các bất biến mạnh hơn phải đến từ nơi tạo Posting hoặc CompressedPostings.of. Đây là constructor được viết rõ trong nguồn, khác với việc tự đặt tên một constructor không có thân trong mã.",
+          "tourOrder": 6
+        },
+        {
+          "title": "So sánh nội dung mảng",
+          "lineRange": [
+            59,
+            73
+          ],
+          "explanation": "equals so docId, tần suất và Arrays.equals trên vị trí; hashCode dùng Arrays.hashCode theo cùng nội dung. Record mặc định không cho đúng ngữ nghĩa mong muốn với trường mảng nếu chỉ so danh tính tham chiếu, nên hai phương thức này được viết lại. Chi phí equals/hashCode có thể tuyến tính theo số vị trí; chỉnh sửa mảng sau khi dùng đối tượng làm khóa hash sẽ phá tính ổn định của khóa.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Biểu diễn để quan sát",
+          "lineRange": [
+            75,
+            79
+          ],
+          "explanation": "toString in cả docId, tf và Arrays.toString của positions để hỗ trợ đọc ví dụ và gỡ lỗi. Vì nó duyệt các vị trí để tạo chuỗi, chi phí tăng theo số vị trí được in. Không nhầm cách hiển thị này với định dạng nén dùng khi lưu chỉ mục.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/QueryParser.java": {
+      "overview": "QueryParser chuyển chuỗi người dùng thành ParsedQuery rồi thành cây QueryNode để bước truy xuất có cấu trúc rõ ràng. Nó nhận Tokenizer qua constructor, tách cú pháp trước rồi tokenize từng thành phần theo quy tắc của pipeline. Đây là bộ quét cho một tập cú pháp cụ thể, không phải một parser Boolean đầy đủ với mọi phép nhóm ngoặc.",
+      "sections": [
+        {
+          "title": "Hợp đồng truy vấn có cấu trúc",
+          "lineRange": [
+            40,
+            77
+          ],
+          "explanation": "Các hằng số quy định regex cụm có ngoặc kép, từ khóa OR phân biệt chữ hoa và tiền tố site:. ParsedQuery giữ mustTerms, phrases, excludedTerms, orGroups và siteFilter; constructor ngắn đặt OR rỗng/site null, còn isEmpty chỉ kiểm tra phần khẳng định. Một truy vấn chỉ có loại trừ không có tập nền để truy hồi. Constructor nhận tokenizer cho phép giữ cách phân đoạn query giống lúc tạo index.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Tách riêng cụm có ngoặc",
+          "lineRange": [
+            79,
+            99
+          ],
+          "explanation": "parse trả cấu trúc rỗng cho null hoặc chuỗi trắng, rồi Matcher tìm các cụm có ngoặc kép. Phần ngoài ngoặc được ghép vào remaining và cụm không trắng được lưu riêng. Nhờ vậy từ của cụm không bị đồng thời đưa vào must-term rồi đếm hai lần trong trọng số query. Hai phần này sẽ được tokenize theo các ranh giới khác nhau ở phía dưới.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Nhận toán tử theo từ thô",
+          "lineRange": [
+            101,
+            146
+          ],
+          "explanation": "Vòng lặp xét từng từ phân cách bởi khoảng trắng để nhận site:, OR và dấu trừ đầu từ. OR lấy từ thô cuối của mustRaw và các từ ngay sau OR để lập nhóm, nên không được tự suy ra rằng mọi cụm nhiều từ là một vế hoàn chỉnh như trong parser tổng quát. Site-filter hợp lệ sau cùng ghi đè site trước đó; dấu trừ đơn lẻ không trở thành must-term. Chi phí quét phụ thuộc độ dài chuỗi, còn ý nghĩa của cú pháp phải bám đúng cách tiêu thụ các phần tử words này.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Tokenize đúng ranh giới cú pháp",
+          "lineRange": [
+            148,
+            178
+          ],
+          "explanation": "Các mustRaw được nối lại rồi tokenize chung để ghép từ có ngữ cảnh; các cụm có ngoặc tokenize riêng từng cụm. Mỗi vế thô của nhóm OR được tokenize rồi tất cả term của các vế được gom thành alternatives; nếu chỉ còn một term thì chuyển nó về must-term. Chú thích nói Longest Matching là dấu vết cũ: lời gọi thực sự đi qua tokenizer được truyền vào, hiện dùng MaxWeightDP. Không đoán sẵn đầu ra tiếng Việt khi chưa xem resource và kết quả tokenizer.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Xây cây rồi giao hợp đồng",
+          "lineRange": [
+            194,
+            225
+          ],
+          "explanation": "buildAst tạo TermNode, PhraseNode và OrNode cho phần khẳng định, rồi bọc các term bị loại trong NotNode. Không có nhánh khẳng định thì trả null, còn trường hợp bình thường trả một AndNode chứa các con. tokenizeToTerms chỉ lấy token.term từ tokenizer; nó không tự xóa dấu riêng cho mọi term. Việc duyệt AST và tìm tài liệu nằm ở các lớp evaluate, không diễn ra trong buildAst.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Theo dõi ví dụ thật",
+          "lineRange": [
+            228,
+            247
+          ],
+          "explanation": "main liệt kê ba chuỗi query có cụm, OR hoặc site-filter và in các trường ParsedQuery cùng describe của cây. Hãy dùng ví dụ để đi từng chỉ số i của vòng words trước khi giải thích một OR group. Các lệnh in là công cụ quan sát; bài học không coi chúng là một bộ kiểm thử đã chạy hoặc một bảo đảm ngữ nghĩa khác với mã.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java": {
+      "overview": "QueryNode là giao diện gốc của cây truy vấn, nối parser với các phép truy xuất trên SearchIndex. Nó quy định ba thao tác: lấy docId, ước lượng số kết quả và mô tả cây. Thiết kế sealed làm tập kiểu con được phép triển khai trở nên rõ ràng trong mã.",
+      "sections": [
+        {
+          "title": "Giới hạn kiểu và truy xuất",
+          "lineRange": [
+            40,
+            49
+          ],
+          "explanation": "sealed interface cùng permits liệt kê TermNode, PhraseNode, AndNode, OrNode và NotNode là các kiểu triển khai được phép. evaluate nhận một SearchIndex rồi trả danh sách Integer docId; hợp đồng của hệ truy xuất dựa trên kết quả đã sắp tăng theo ID. Interface không tự chứng minh độ phức tạp: mỗi kiểu con có thuật toán và cấp phát khác nhau.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Ước lượng và mô tả cây",
+          "lineRange": [
+            51,
+            58
+          ],
+          "explanation": "estimatedSize cung cấp thông tin để AndNode chọn nhánh hẹp trước mà không cần đánh giá toàn bộ kết quả chỉ để biết nên bắt đầu ở đâu. describe trả chuỗi phục vụ giải thích/gỡ lỗi thay vì tham gia tính điểm. Với TermNode, ước lượng là df chính xác; với cây tổ hợp đó có thể chỉ là cận hoặc ước lượng thô. Không dùng số ước lượng như một điểm relevance.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/TermNode.java": {
+      "overview": "TermNode là lá đơn giản nhất của cây: giữ một term và truy xuất các tài liệu có term đó. Nó sử dụng SearchIndex thay vì phụ thuộc trực tiếp một implementation cụ thể. Đây là điểm nên đọc đầu tiên trước các nút AND hoặc phrase.",
+      "sections": [
+        {
+          "title": "Từ posting thành docId",
+          "lineRange": [
+            15,
+            20
+          ],
+          "explanation": "evaluate gọi index.getPostings(term) rồi PostingListMerger.docIdsOf để tạo danh sách ID mới. Lookup term có chi phí kỳ vọng O(1) trong InvertedIndex, nhưng bước sao chép duyệt df(t) posting nên cả thời gian lẫn đầu ra đều O(df(t)). Chính cấp phát List<Integer> này cho thấy đường AST hiện tại đã vật chất hóa ID, không duyệt hoàn toàn bằng PostingCursor.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Ước lượng rẻ và nhãn",
+          "lineRange": [
+            22,
+            30
+          ],
+          "explanation": "estimatedSize trả index.getDocumentFrequency(term), là kích thước posting list và kỳ vọng O(1) với implementation hiện tại. AndNode sử dụng giá trị này để thử nhánh ít kết quả trước. describe chỉ trả term làm nhãn, không bổ sung một cú pháp hay một bước lọc khác.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/PostingListMerger.java": {
+      "overview": "Lớp tiện ích này chứa thuật toán trên posting/docId và phép kiểm tra vị trí cho cụm từ. Đọc intersect và union để nắm bất biến danh sách đã sắp xếp, rồi đọc matchesPhrase để thấy vì sao cần giữ int[] positions trong chỉ mục. Các helper cursor/galloping cũng được cài đặt nhưng cần kiểm tra call site trước khi mô tả chúng là đường chạy của truy vấn HTTP.",
+      "sections": [
+        {
+          "title": "Trích danh sách ID",
+          "lineRange": [
+            48,
+            60
+          ],
+          "explanation": "Constructor private ngăn tạo đối tượng tiện ích không cần thiết. docIdsOf duyệt một posting list và thêm docId vào ArrayList có sức chứa dự kiến bằng số posting. Nó giữ thứ tự nguồn nhưng không tự sort hoặc khử trùng, nên phụ thuộc bất biến posting của index. Với p posting, công việc và danh sách kết quả đều O(p), gồm chi phí boxing Integer nếu phải cấp phát.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Giao hai dãy đã sắp",
+          "lineRange": [
+            63,
+            83
+          ],
+          "explanation": "intersect giữ hai con trỏ i,j; hai ID bằng nhau thì thêm một ID và tiến cả hai, khác nhau thì bỏ qua phía nhỏ hơn. Do danh sách tăng dần, ID nhỏ hơn không thể xuất hiện trong phần còn lại của phía kia. Mỗi con trỏ chỉ tiến nên thời gian O(m+n) và bộ nhớ đầu ra O(min(m,n)) trong trường hợp xấu nhất. Ví dụ có thật trong main cho giao [3,5].",
+          "tourOrder": 8
+        },
+        {
+          "title": "Hợp và loại ID trùng",
+          "lineRange": [
+            86,
+            112
+          ],
+          "explanation": "union dùng cùng cách so sánh hai đầu nhưng giữ cả phần tử chỉ xuất hiện một phía. Khi hai ID bằng nhau nó thêm một lần rồi tiến cả hai, cuối cùng chép phần đuôi còn lại. Chi phí O(m+n) thời gian và O(m+n) đầu ra; nó không xây HashSet trung gian. Giả định đầu vào đã là dãy tăng và không chứa trùng trong từng danh sách vẫn quan trọng.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Các helper cursor hiện có",
+          "lineRange": [
+            123,
+            189
+          ],
+          "explanation": "intersectCursors dùng next khi gặp nhau và skipTo khi hai docId lệch, giúp nhảy qua khoảng lớn qua ArrayPostingCursor. intersectAll sắp posting list ngắn trước, dùng cursor ở giao đầu rồi kết hợp cursor với danh sách kết quả cho các giao sau. Đây là thuật toán có thật; tuy nhiên AndNode.evaluate hiện gọi intersect trên List<Integer>, và PhraseNode lọc thô qua AndNode. Vì vậy không tự gán lợi ích galloping cho mọi truy vấn chỉ từ sự tồn tại của helper. Chi phí một skipTo dựa trên khoảng nhảy log(gap+1), còn danh sách kết quả vẫn phải cấp phát.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Kiểm tra vị trí liên tiếp",
+          "lineRange": [
+            207,
+            239
+          ],
+          "explanation": "matchesPhrase lấy mỗi mảng vị trí một lần qua index.getPositions, rồi thử từng vị trí start của term đầu. Với term thứ i, Arrays.binarySearch phải tìm được start+i; chỉ cần một vị trí đầu thỏa mọi term là trả true. Chi phí một tài liệu gồm tìm posting theo từng term và tối đa f0 lần tìm kiếm nhị phân trên các mảng vị trí còn lại, cộng O(h) tham chiếu mảng tạm cho h term. Vị trí là token sau segmentation/lọc stopword của văn bản index, không phải offset ký tự hoặc yêu cầu giữ nguyên dấu câu; nó có thể bắc qua stopword đã bỏ và ranh giới title/description/body đã nối.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Đối chiếu ví dụ cụ thể",
+          "lineRange": [
+            242,
+            258
+          ],
+          "explanation": "main tạo hai posting list với ID và vị trí khai báo tường minh, rồi in intersect, union và intersectCursors. Ví dụ cho phép tính tay giao [3,5] và hợp [1,2,3,5,7,8] mà không bị ảnh hưởng bởi cách tách từ điển. Hãy so sánh kết quả các helper trên cùng đầu vào trước khi suy luận khác biệt hiệu năng; các lệnh in này không phải một phép đo latency mới.",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/AndNode.java": {
+      "overview": "AndNode là nút tổ hợp yêu cầu các nhánh khẳng định cùng khớp, sau đó loại tài liệu thuộc các nhánh NOT. Nó dùng ước lượng kích thước để làm hẹp kết quả trung gian sớm. Đường evaluate hiện tại thao tác trên List<Integer> đã lấy từ các nút con, là chi tiết quan trọng khi phân tích bộ nhớ hoặc so với các helper cursor.",
+      "sections": [
+        {
+          "title": "Tách phần khẳng định và NOT",
+          "lineRange": [
+            27,
+            48
+          ],
+          "explanation": "evaluate trả rỗng khi không có con và chia children thành positives với negatives bằng instanceof. Nếu chỉ có NOT, nó ném UnsupportedOperationException thay vì duyệt gần cả corpus để dựng tập bù. Tập nền cho phép trừ phải được tạo từ ít nhất một điều kiện khẳng định. Hai danh sách tạm cần O(k) tham chiếu với k nhánh con.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Giao nhánh nhỏ trước",
+          "lineRange": [
+            50,
+            58
+          ],
+          "explanation": "positives được sort theo estimatedSize; accumulator bắt đầu bằng kết quả nhánh nhỏ nhất rồi được giao với từng nhánh tiếp theo. Rỗng là phần tử hấp thụ của phép giao nên mã dừng ngay khi không còn ID. Sort thêm O(k log k) lần so sánh ước lượng, ngoài chi phí evaluate các con và các lượt intersect tuyến tính theo kích thước danh sách. Dòng 57 gọi PostingListMerger.intersect chứ không gọi intersectAll hoặc intersectCursors.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Trừ điều kiện loại trừ",
+          "lineRange": [
+            60,
+            67
+          ],
+          "explanation": "Sau các giao khẳng định, từng NotNode được áp qua evaluateAgainst trên accumulator hiện có. Nhờ giới hạn trên tập đã truy xuất, pipeline tránh tự tạo toàn bộ tập tài liệu phủ định. Nếu bộ kết quả đã rỗng thì không chạy các phép trừ tiếp. NOT vì vậy có vai trò phụ thuộc ngữ cảnh AND trong cách cài đặt này.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Ước lượng và diễn giải",
+          "lineRange": [
+            69,
+            88
+          ],
+          "explanation": "estimatedSize lấy giá trị nhỏ nhất của các con khẳng định và bỏ qua NOT, phản ánh cận trên của phép giao. describe gọi mô tả các con rồi nối bằng AND để người đọc nhìn cây. Ước lượng không phải kết quả đã được tính và không dùng để xếp hạng relevance. Với cây sâu, việc hỏi ước lượng cũng đi qua cấu trúc con chứ không mặc nhiên O(1).",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java": {
+      "overview": "PhraseNode xử lý một danh sách term cần xuất hiện liên tiếp theo thứ tự trong chuỗi token đã index. Nó dùng hai giai đoạn: tìm tài liệu có đủ term, rồi kiểm chứng vị trí chỉ trong tập nhỏ đó. Cụm có ngoặc trong truy vấn vì vậy không tương đương so khớp nguyên văn chuỗi HTML ban đầu.",
+      "sections": [
+        {
+          "title": "Lọc thô bằng cây AND",
+          "lineRange": [
+            20,
+            31
+          ],
+          "explanation": "evaluate tạo TermNode cho từng term rồi gọi new AndNode(asTerms).evaluate(index). Điều kiện cùng tồn tại là điều kiện cần của liên tiếp, nên bước này thu nhỏ tập cần kiểm tra vị trí. Nó dùng đúng đường giao List<Integer> của AndNode, không tự chuyển sang helper intersectCursors. Danh sách nút tạm cần O(h) với h term, ngoài các danh sách ID được truy xuất.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Xác nhận bằng vị trí token",
+          "lineRange": [
+            33,
+            40
+          ],
+          "explanation": "Mỗi ID trong rough được kiểm tra bằng PostingListMerger.matchesPhrase rồi thêm vào exact nếu thỏa. Không có lời gọi đọc/gỡ nén body hoặc so sánh lại toàn văn trong vòng này; dữ liệu quyết định là positions trong posting. Positions được tokenizer đánh số sau khi loại stopword, trên văn bản title+description+body do index nối lại. Vì vậy “liên tiếp” ở đây là liên tiếp trong biểu diễn đã chuẩn hóa, có thể vượt stopword hay ranh giới trường mà văn bản gốc phân biệt.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Cận kích thước và hiển thị",
+          "lineRange": [
+            42,
+            54
+          ],
+          "explanation": "estimatedSize lấy df nhỏ nhất trong các term vì kết quả cụm không thể lớn hơn tập tài liệu có term hiếm nhất. Nó cần O(h) lượt hỏi document frequency; cụm rỗng cho ước lượng 0 và evaluate cũng trả rỗng. describe thêm ngoặc kép quanh các term để gỡ lỗi, không chạy lại tokenizer hoặc thay đổi ranh giới cụm.",
+          "tourOrder": 8
+        }
+      ]
+    }
+  }
+}

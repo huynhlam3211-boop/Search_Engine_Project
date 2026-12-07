@@ -1,7 +1,6 @@
 package com.vnsearch.query.ast;
 
 import com.vnsearch.index.SearchIndex;
-import com.vnsearch.query.PostingListMerger;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -17,7 +16,9 @@ import java.util.List;
  * <p>Neu bo buoc loc tho, phai chay {@code matchesPhrase} tren toan bo 5.011
  * tai lieu thay vi vai chuc — cham hon khoang 100 lan.
  */
-public record PhraseNode(List<String> terms) implements QueryNode {
+public record PhraseNode(List<String> terms, String original) implements QueryNode {
+
+    public PhraseNode(List<String> terms) { this(terms, null); }
 
     @Override
     public List<Integer> evaluate(SearchIndex index) {
@@ -32,7 +33,7 @@ public record PhraseNode(List<String> terms) implements QueryNode {
 
         List<Integer> exact = new ArrayList<>(rough.size());
         for (int docId : rough) {
-            if (PostingListMerger.matchesPhrase(index, terms, docId)) { // loc chinh xac
+            if (index.matchesPhrase(terms, original, docId)) { // loc chinh xac
                 exact.add(docId);
             }
         }

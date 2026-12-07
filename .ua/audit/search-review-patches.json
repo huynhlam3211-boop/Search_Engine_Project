@@ -1,0 +1,8 @@
+{
+  "removeNodes": [],
+  "rewriteReferences": {},
+  "notes": [
+    "Audited search-owned functions for overlapping same-name declaration ranges and record headers. No duplicate annotated-method nodes or record-header constructors found.",
+    "Explicit constructors in nested ParsedQuery, ResolvedQuery, WordFrequency and Entry are source-declared bodies; generated canonical record constructors/accessors were not synthesized."
+  ]
+}

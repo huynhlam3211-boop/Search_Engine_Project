@@ -1,0 +1,182 @@
+{
+  "batchFiles": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "language": "java",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "language": "java",
+      "sizeLines": 370,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "language": "java",
+      "sizeLines": 246,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "language": "java",
+      "sizeLines": 302,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java",
+      "language": "java",
+      "sizeLines": 675,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java",
+      "language": "java",
+      "sizeLines": 166,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/PoolBuilder.java",
+      "language": "java",
+      "sizeLines": 174,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java",
+      "language": "java",
+      "sizeLines": 170,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java",
+      "language": "java",
+      "sizeLines": 294,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "language": "java",
+      "sizeLines": 458,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java",
+      "language": "java",
+      "sizeLines": 157,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/Posting.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java",
+      "language": "java",
+      "sizeLines": 266,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "language": "java",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java",
+      "language": "java",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "language": "java",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "backend/src/main/java/com/vnsearch/crawler/ContentParser.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java": [],
+    "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java": [],
+    "backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Posting.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/PoolBuilder.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/index/InvertedIndex.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java"
+    ],
+    "backend/src/main/java/com/vnsearch/index/Posting.java": [],
+    "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java"
+    ],
+    "backend/src/main/java/com/vnsearch/model/WebDocument.java": [],
+    "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/PageRankService.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ]
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus"
+}

@@ -1,0 +1,384 @@
+{
+  "nodes": [
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:KeyIcon",
+      "type": "function",
+      "name": "KeyIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        597,
+        604
+      ],
+      "summary": "Implements KeyIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:UsersIcon",
+      "type": "function",
+      "name": "UsersIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        606,
+        614
+      ],
+      "summary": "Implements UsersIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:LinkIcon",
+      "type": "function",
+      "name": "LinkIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        616,
+        623
+      ],
+      "summary": "Implements LinkIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:DatabaseIcon",
+      "type": "function",
+      "name": "DatabaseIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        625,
+        633
+      ],
+      "summary": "Implements DatabaseIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ChartIcon",
+      "type": "function",
+      "name": "ChartIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        635,
+        642
+      ],
+      "summary": "Implements ChartIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:UserIcon",
+      "type": "function",
+      "name": "UserIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        645,
+        652
+      ],
+      "summary": "Implements UserIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:EyeIcon",
+      "type": "function",
+      "name": "EyeIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        654,
+        661
+      ],
+      "summary": "Implements EyeIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:EyeOffIcon",
+      "type": "function",
+      "name": "EyeOffIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        663,
+        670
+      ],
+      "summary": "Implements EyeOffIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/apps.tsx",
+      "type": "file",
+      "name": "apps.tsx",
+      "filePath": "desktop-app/src/renderer/src/lib/apps.tsx",
+      "summary": "Defines rail application metadata and associated icons.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/apps.tsx:SideApp",
+      "type": "class",
+      "name": "SideApp",
+      "filePath": "desktop-app/src/renderer/src/lib/apps.tsx",
+      "lineRange": [
+        3,
+        10
+      ],
+      "summary": "Declares the shape of SideApp used in apps.tsx.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/apps.tsx:letter",
+      "type": "function",
+      "name": "letter",
+      "filePath": "desktop-app/src/renderer/src/lib/apps.tsx",
+      "lineRange": [
+        12,
+        27
+      ],
+      "summary": "Implements letter within apps.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/apps.tsx:findApp",
+      "type": "function",
+      "name": "findApp",
+      "filePath": "desktop-app/src/renderer/src/lib/apps.tsx",
+      "lineRange": [
+        242,
+        245
+      ],
+      "summary": "Implements findApp within apps.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/format.test.ts",
+      "type": "file",
+      "name": "format.test.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/format.test.ts",
+      "summary": "Exercises format.ts behavior with concrete Vitest cases.",
+      "tags": [
+        "test",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "type": "file",
+      "name": "format.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "summary": "Formats display dates and relative time.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:count",
+      "type": "function",
+      "name": "count",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        14,
+        19
+      ],
+      "summary": "Implements count within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:compact",
+      "type": "function",
+      "name": "compact",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        27,
+        39
+      ],
+      "summary": "Implements compact within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:percent",
+      "type": "function",
+      "name": "percent",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        42,
+        50
+      ],
+      "summary": "Implements percent within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:bytes",
+      "type": "function",
+      "name": "bytes",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        53,
+        66
+      ],
+      "summary": "Implements bytes within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:millis",
+      "type": "function",
+      "name": "millis",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        69,
+        77
+      ],
+      "summary": "Implements millis within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:dateTime",
+      "type": "function",
+      "name": "dateTime",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        86,
+        101
+      ],
+      "summary": "Implements dateTime within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:relativeTime",
+      "type": "function",
+      "name": "relativeTime",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        111,
+        144
+      ],
+      "summary": "Implements relativeTime within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:dayLabel",
+      "type": "function",
+      "name": "dayLabel",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        147,
+        150
+      ],
+      "summary": "Implements dayLabel within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/format.ts:shortUrl",
+      "type": "function",
+      "name": "shortUrl",
+      "filePath": "desktop-app/src/renderer/src/lib/format.ts",
+      "lineRange": [
+        159,
+        167
+      ],
+      "summary": "Implements shortUrl within format.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

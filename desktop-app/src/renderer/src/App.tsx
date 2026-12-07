@@ -23,6 +23,7 @@ function App(): JSX.Element {
   const tabs = useTabStore((state) => state.tabs)
   const activeTabId = useTabStore((state) => state.activeTabId)
   const query = useSearchViewStore((state) => state.query)
+  const searchRequestId = useSearchViewStore((state) => state.requestId)
   const overlayCount = useOverlayStore((state) => state.count)
   const panelOpen = useSidePanelStore((state) => state.open)
   const napTuyChon = useSettingsStore((state) => state.nap)
@@ -73,7 +74,8 @@ function App(): JSX.Element {
 
       <div className="flex min-h-0 flex-1">
         <main className="relative min-w-0 flex-1 bg-surface">
-          {showInternalContent && (query ? <SearchResultList key={query} /> : <NewTabPage />)}
+          {showInternalContent &&
+            (query ? <SearchResultList key={`${searchRequestId}|${query}`} /> : <NewTabPage />)}
 
           {/* Ba lớp nội bộ, tự ẩn khi chưa mở. Nằm TRONG <main> để chúng phủ
               đúng khung nội dung, giữ nguyên hàng thẻ và thanh địa chỉ — chúng

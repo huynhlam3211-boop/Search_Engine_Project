@@ -1,0 +1,1846 @@
+{
+  "nodes": [
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.confidenceIntervalIsCentred",
+      "type": "function",
+      "name": "SignificanceTestTest.confidenceIntervalIsCentred",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "lineRange": [
+        212,
+        222
+      ],
+      "summary": "Tests confidence interval is centred using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.randomizationPValueHasFloor",
+      "type": "function",
+      "name": "SignificanceTestTest.randomizationPValueHasFloor",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "lineRange": [
+        224,
+        244
+      ],
+      "summary": "Tests randomization p value has floor using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.resultsAreReproducible",
+      "type": "function",
+      "name": "SignificanceTestTest.resultsAreReproducible",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "lineRange": [
+        246,
+        253
+      ],
+      "summary": "Tests results are reproducible using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.swappingArgumentsFlipsSignOnly",
+      "type": "function",
+      "name": "SignificanceTestTest.swappingArgumentsFlipsSignOnly",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "lineRange": [
+        255,
+        267
+      ],
+      "summary": "Tests swapping arguments flips sign only using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.mismatchedLengthsRejected",
+      "type": "function",
+      "name": "SignificanceTestTest.mismatchedLengthsRejected",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "lineRange": [
+        269,
+        274
+      ],
+      "summary": "Tests mismatched lengths rejected using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.singleObservationDegradesGracefully",
+      "type": "function",
+      "name": "SignificanceTestTest.singleObservationDegradesGracefully",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "lineRange": [
+        276,
+        285
+      ],
+      "summary": "Tests single observation degrades gracefully using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.constantNonZeroDifferenceDoesNotProduceNaN",
+      "type": "function",
+      "name": "SignificanceTestTest.constantNonZeroDifferenceDoesNotProduceNaN",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "lineRange": [
+        287,
+        297
+      ],
+      "summary": "Tests constant non zero difference does not produce na n using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "type": "file",
+      "name": "CompressedPostingsTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "summary": "Test fixtures and regression assertions for CompressedPostings.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "type": "class",
+      "name": "CompressedPostingsTest",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        20,
+        130
+      ],
+      "summary": "Test fixtures and regression assertions for CompressedPostings.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "function",
+      "name": "CompressedPostingsTest.posting",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        22,
+        25
+      ],
+      "summary": "Tests posting using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.handWorkedExample",
+      "type": "function",
+      "name": "CompressedPostingsTest.handWorkedExample",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        27,
+        45
+      ],
+      "summary": "Tests hand worked example using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.roundTripRestoresTermFrequency",
+      "type": "function",
+      "name": "CompressedPostingsTest.roundTripRestoresTermFrequency",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        47,
+        56
+      ],
+      "summary": "Tests round trip restores term frequency using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.emptyList",
+      "type": "function",
+      "name": "CompressedPostingsTest.emptyList",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        58,
+        65
+      ],
+      "summary": "Tests empty list using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.postingWithoutPositions",
+      "type": "function",
+      "name": "CompressedPostingsTest.postingWithoutPositions",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        67,
+        72
+      ],
+      "summary": "Tests posting without positions using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.positionsResetAtPostingBoundary",
+      "type": "function",
+      "name": "CompressedPostingsTest.positionsResetAtPostingBoundary",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        74,
+        80
+      ],
+      "summary": "Tests positions reset at posting boundary using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.enforcesTermFrequencyInvariant",
+      "type": "function",
+      "name": "CompressedPostingsTest.enforcesTermFrequencyInvariant",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        82,
+        90
+      ],
+      "summary": "Tests enforces term frequency invariant using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.randomisedRoundTrip",
+      "type": "function",
+      "name": "CompressedPostingsTest.randomisedRoundTrip",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        92,
+        116
+      ],
+      "summary": "Tests randomised round trip using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.largeGapsUseMultipleBytes",
+      "type": "function",
+      "name": "CompressedPostingsTest.largeGapsUseMultipleBytes",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "lineRange": [
+        118,
+        129
+      ],
+      "summary": "Tests large gaps use multiple bytes using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "type": "file",
+      "name": "PostingCursorTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "summary": "Test fixtures and regression assertions for PostingCursor.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "type": "class",
+      "name": "PostingCursorTest",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        13,
+        117
+      ],
+      "summary": "Test fixtures and regression assertions for PostingCursor.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "function",
+      "name": "PostingCursorTest.postings",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        15,
+        21
+      ],
+      "summary": "Tests postings using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.emptyCursorIsImmediatelyExhausted",
+      "type": "function",
+      "name": "PostingCursorTest.emptyCursorIsImmediatelyExhausted",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        23,
+        29
+      ],
+      "summary": "Tests empty cursor is immediately exhausted using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.iteratesInAscendingOrder",
+      "type": "function",
+      "name": "PostingCursorTest.iteratesInAscendingOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        31,
+        43
+      ],
+      "summary": "Tests iterates in ascending order using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnExactMatch",
+      "type": "function",
+      "name": "PostingCursorTest.skipToLandsOnExactMatch",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        45,
+        50
+      ],
+      "summary": "Tests skip to lands on exact match using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnFirstGreaterWhenNoExactMatch",
+      "type": "function",
+      "name": "PostingCursorTest.skipToLandsOnFirstGreaterWhenNoExactMatch",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        52,
+        57
+      ],
+      "summary": "Tests skip to lands on first greater when no exact match using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBeyondEndExhaustsCursor",
+      "type": "function",
+      "name": "PostingCursorTest.skipToBeyondEndExhaustsCursor",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        59,
+        64
+      ],
+      "summary": "Tests skip to beyond end exhausts cursor using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBackwardsIsNoOp",
+      "type": "function",
+      "name": "PostingCursorTest.skipToBackwardsIsNoOp",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        66,
+        72
+      ],
+      "summary": "Tests skip to backwards is no op using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingFindsEveryTargetInLargeList",
+      "type": "function",
+      "name": "PostingCursorTest.gallopingFindsEveryTargetInLargeList",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        74,
+        86
+      ],
+      "summary": "Tests galloping finds every target in large list using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingMatchesLinearScanOnEveryPosition",
+      "type": "function",
+      "name": "PostingCursorTest.gallopingMatchesLinearScanOnEveryPosition",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        88,
+        106
+      ],
+      "summary": "Tests galloping matches linear scan on every position using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.exposesTermFrequencyAndPositions",
+      "type": "function",
+      "name": "PostingCursorTest.exposesTermFrequencyAndPositions",
+      "filePath": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "lineRange": [
+        108,
+        116
+      ],
+      "summary": "Tests exposes term frequency and positions using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "type": "file",
+      "name": "VByteCodecTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "summary": "Test fixtures and regression assertions for VByteCodec.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "type": "class",
+      "name": "VByteCodecTest",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        14,
+        153
+      ],
+      "summary": "Test fixtures and regression assertions for VByteCodec.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.emptyListEncodesToEmptyArray",
+      "type": "function",
+      "name": "VByteCodecTest.emptyListEncodesToEmptyArray",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        16,
+        21
+      ],
+      "summary": "Tests empty list encodes to empty array using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.roundTripPreservesValues",
+      "type": "function",
+      "name": "VByteCodecTest.roundTripPreservesValues",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        23,
+        28
+      ],
+      "summary": "Tests round trip preserves values using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.smallDeltasUseOneByteEach",
+      "type": "function",
+      "name": "VByteCodecTest.smallDeltasUseOneByteEach",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        30,
+        35
+      ],
+      "summary": "Tests small deltas use one byte each using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.compressionBeatsRawIntOnRealisticPostingList",
+      "type": "function",
+      "name": "VByteCodecTest.compressionBeatsRawIntOnRealisticPostingList",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        37,
+        51
+      ],
+      "summary": "Tests compression beats raw int on realistic posting list using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.handlesLargeDeltasSpanningMultipleBytes",
+      "type": "function",
+      "name": "VByteCodecTest.handlesLargeDeltasSpanningMultipleBytes",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        53,
+        58
+      ],
+      "summary": "Tests handles large deltas spanning multiple bytes using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.randomSortedListsRoundTrip",
+      "type": "function",
+      "name": "VByteCodecTest.randomSortedListsRoundTrip",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        60,
+        73
+      ],
+      "summary": "Tests random sorted lists round trip using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.rejectsUnsortedInput",
+      "type": "function",
+      "name": "VByteCodecTest.rejectsUnsortedInput",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        75,
+        79
+      ],
+      "summary": "Tests rejects unsorted input using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.rejectsNegativeValues",
+      "type": "function",
+      "name": "VByteCodecTest.rejectsNegativeValues",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        81,
+        85
+      ],
+      "summary": "Tests rejects negative values using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.encodedSizeMatchesActualEncoding",
+      "type": "function",
+      "name": "VByteCodecTest.encodedSizeMatchesActualEncoding",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        87,
+        94
+      ],
+      "summary": "Tests encoded size matches actual encoding using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentsRoundTripPreservesEachSegment",
+      "type": "function",
+      "name": "VByteCodecTest.segmentsRoundTripPreservesEachSegment",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        98,
+        112
+      ],
+      "summary": "Tests segments round trip preserves each segment using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentBoundaryResetsDeltaBase",
+      "type": "function",
+      "name": "VByteCodecTest.segmentBoundaryResetsDeltaBase",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        114,
+        124
+      ],
+      "summary": "Tests segment boundary resets delta base using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentsRejectUnsortedWithinSegment",
+      "type": "function",
+      "name": "VByteCodecTest.segmentsRejectUnsortedWithinSegment",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        126,
+        130
+      ],
+      "summary": "Tests segments reject unsorted within segment using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.manySegmentsRoundTripOnRandomData",
+      "type": "function",
+      "name": "VByteCodecTest.manySegmentsRoundTripOnRandomData",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "lineRange": [
+        132,
+        152
+      ],
+      "summary": "Tests many segments round trip on random data using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "type": "file",
+      "name": "VietnameseTokenizerTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "summary": "Test fixtures and regression assertions for VietnameseTokenizer.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "type": "class",
+      "name": "VietnameseTokenizerTest",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        12,
+        105
+      ],
+      "summary": "Test fixtures and regression assertions for VietnameseTokenizer.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.emptyAndBlankTextReturnsEmptyList",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.emptyAndBlankTextReturnsEmptyList",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        16,
+        21
+      ],
+      "summary": "Tests empty and blank text returns empty list using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stopwordsAreRemoved",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.stopwordsAreRemoved",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        23,
+        27
+      ],
+      "summary": "Tests stopwords are removed using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundWordsAreMerged",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.compoundWordsAreMerged",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        29,
+        33
+      ],
+      "summary": "Tests compound words are merged using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.singleSyllableWordsNotInDictionaryStayUnmerged",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.singleSyllableWordsNotInDictionaryStayUnmerged",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        35,
+        40
+      ],
+      "summary": "Tests single syllable words not in dictionary stay unmerged using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.ambiguousPhraseIsSegmentedByGlobalScoreNotGreedily",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.ambiguousPhraseIsSegmentedByGlobalScoreNotGreedily",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        47,
+        50
+      ],
+      "summary": "Tests ambiguous phrase is segmented by global score not greedily using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.sameCompoundIsStillMergedInAnUnambiguousSentence",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.sameCompoundIsStillMergedInAnUnambiguousSentence",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        53,
+        56
+      ],
+      "summary": "Tests same compound is still merged in an unambiguous sentence using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundIsNotDroppedWhenOneSyllableIsAStopword",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.compoundIsNotDroppedWhenOneSyllableIsAStopword",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        65,
+        69
+      ],
+      "summary": "Tests compound is not dropped when one syllable is a stopword using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.dictionaryIsSharedAcrossInstances",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.dictionaryIsSharedAcrossInstances",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        72,
+        77
+      ],
+      "summary": "Tests dictionary is shared across instances using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.diacriticFormIsProvidedForEachToken",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.diacriticFormIsProvidedForEachToken",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        79,
+        85
+      ],
+      "summary": "Tests diacritic form is provided for each token using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stripDiacriticsHandlesDStroke",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.stripDiacriticsHandlesDStroke",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        87,
+        90
+      ],
+      "summary": "Tests strip diacritics handles d stroke using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.punctuationIsStripped",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.punctuationIsStripped",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        92,
+        98
+      ],
+      "summary": "Tests punctuation is stripped using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "function",
+      "name": "VietnameseTokenizerTest.terms",
+      "filePath": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "lineRange": [
+        100,
+        104
+      ],
+      "summary": "Tests terms using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "type": "file",
+      "name": "QueryParserTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "summary": "Test fixtures and regression assertions for QueryParser.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.mismatchedLengthsRejected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.singleObservationDegradesGracefully",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.singleObservationDegradesGracefully",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.constantNonZeroDifferenceDoesNotProduceNaN",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.constantNonZeroDifferenceDoesNotProduceNaN",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.handWorkedExample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.handWorkedExample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.roundTripRestoresTermFrequency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.roundTripRestoresTermFrequency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.emptyList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.emptyList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.postingWithoutPositions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.postingWithoutPositions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.positionsResetAtPostingBoundary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.positionsResetAtPostingBoundary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.enforcesTermFrequencyInvariant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.enforcesTermFrequencyInvariant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.randomisedRoundTrip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.randomisedRoundTrip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.largeGapsUseMultipleBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.largeGapsUseMultipleBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.handWorkedExample",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.roundTripRestoresTermFrequency",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.postingWithoutPositions",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.positionsResetAtPostingBoundary",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.randomisedRoundTrip",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.largeGapsUseMultipleBytes",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.emptyCursorIsImmediatelyExhausted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.emptyCursorIsImmediatelyExhausted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.iteratesInAscendingOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.iteratesInAscendingOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnExactMatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnExactMatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnFirstGreaterWhenNoExactMatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnFirstGreaterWhenNoExactMatch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBeyondEndExhaustsCursor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBeyondEndExhaustsCursor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBackwardsIsNoOp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBackwardsIsNoOp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingFindsEveryTargetInLargeList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingFindsEveryTargetInLargeList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingMatchesLinearScanOnEveryPosition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingMatchesLinearScanOnEveryPosition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.exposesTermFrequencyAndPositions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.exposesTermFrequencyAndPositions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.iteratesInAscendingOrder",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnExactMatch",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnFirstGreaterWhenNoExactMatch",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBeyondEndExhaustsCursor",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBackwardsIsNoOp",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingFindsEveryTargetInLargeList",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingMatchesLinearScanOnEveryPosition",
+      "target": "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.emptyListEncodesToEmptyArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.emptyListEncodesToEmptyArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.roundTripPreservesValues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.roundTripPreservesValues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.smallDeltasUseOneByteEach",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.smallDeltasUseOneByteEach",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.compressionBeatsRawIntOnRealisticPostingList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.compressionBeatsRawIntOnRealisticPostingList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.handlesLargeDeltasSpanningMultipleBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.handlesLargeDeltasSpanningMultipleBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.randomSortedListsRoundTrip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.randomSortedListsRoundTrip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.rejectsUnsortedInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.rejectsUnsortedInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.rejectsNegativeValues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.rejectsNegativeValues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.encodedSizeMatchesActualEncoding",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.encodedSizeMatchesActualEncoding",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentsRoundTripPreservesEachSegment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentsRoundTripPreservesEachSegment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentBoundaryResetsDeltaBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentBoundaryResetsDeltaBase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentsRejectUnsortedWithinSegment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentsRejectUnsortedWithinSegment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.manySegmentsRoundTripOnRandomData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.manySegmentsRoundTripOnRandomData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.emptyAndBlankTextReturnsEmptyList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.emptyAndBlankTextReturnsEmptyList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stopwordsAreRemoved",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stopwordsAreRemoved",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundWordsAreMerged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundWordsAreMerged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.singleSyllableWordsNotInDictionaryStayUnmerged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.singleSyllableWordsNotInDictionaryStayUnmerged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.ambiguousPhraseIsSegmentedByGlobalScoreNotGreedily",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.ambiguousPhraseIsSegmentedByGlobalScoreNotGreedily",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.sameCompoundIsStillMergedInAnUnambiguousSentence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.sameCompoundIsStillMergedInAnUnambiguousSentence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundIsNotDroppedWhenOneSyllableIsAStopword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundIsNotDroppedWhenOneSyllableIsAStopword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.dictionaryIsSharedAcrossInstances",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.dictionaryIsSharedAcrossInstances",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.diacriticFormIsProvidedForEachToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.diacriticFormIsProvidedForEachToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stripDiacriticsHandlesDStroke",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stripDiacriticsHandlesDStroke",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.punctuationIsStripped",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.punctuationIsStripped",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stopwordsAreRemoved",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundWordsAreMerged",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.singleSyllableWordsNotInDictionaryStayUnmerged",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.ambiguousPhraseIsSegmentedByGlobalScoreNotGreedily",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.sameCompoundIsStillMergedInAnUnambiguousSentence",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundIsNotDroppedWhenOneSyllableIsAStopword",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.punctuationIsStripped",
+      "target": "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.emptyQueryReturnsAllEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.emptyQueryReturnsAllEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "nodes": [
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/ranking.finalize-summary.json",
+      "type": "config",
+      "name": "ranking.finalize-summary.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/ranking.finalize-summary.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/ranking.finalize.json",
+      "type": "config",
+      "name": "ranking.finalize.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/ranking.finalize.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:.archify/architecture-coccoc-plus-20261128-222941/ranking.html",
+      "type": "file",
+      "name": "ranking.html",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/ranking.html",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/ranking.json",
+      "type": "config",
+      "name": "ranking.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/ranking.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.browser-check.json",
+      "type": "config",
+      "name": "search-request-sequence.browser-check.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.browser-check.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.delivery.json",
+      "type": "config",
+      "name": "search-request-sequence.delivery.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.delivery.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.finalize-summary.json",
+      "type": "config",
+      "name": "search-request-sequence.finalize-summary.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.finalize-summary.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.finalize.json",
+      "type": "config",
+      "name": "search-request-sequence.finalize.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.finalize.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:.archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.html",
+      "type": "file",
+      "name": "search-request-sequence.html",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.html",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.json",
+      "type": "config",
+      "name": "search-request-sequence.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/system-architecture.browser-check.json",
+      "type": "config",
+      "name": "system-architecture.browser-check.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.browser-check.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/system-architecture.delivery.json",
+      "type": "config",
+      "name": "system-architecture.delivery.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.delivery.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/system-architecture.finalize-summary.json",
+      "type": "config",
+      "name": "system-architecture.finalize-summary.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.finalize-summary.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/system-architecture.finalize.json",
+      "type": "config",
+      "name": "system-architecture.finalize.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.finalize.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:.archify/architecture-coccoc-plus-20261128-222941/system-architecture.html",
+      "type": "file",
+      "name": "system-architecture.html",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.html",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/system-architecture.json",
+      "type": "config",
+      "name": "system-architecture.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": []
+}

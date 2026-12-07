@@ -1,0 +1,278 @@
+{
+  "batchImportData": {
+    "backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/CrawlListener.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java",
+      "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/SeedUrlValidator.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java": [
+      "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java": [
+      "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java",
+      "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+      "backend/src/main/java/com/vnsearch/crawler/SeedUrlValidator.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java": [
+      "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java"
+    ],
+    "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java": [],
+    "backend/src/main/java/com/vnsearch/service/CrawlJobManager.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java",
+      "backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java",
+      "backend/src/main/java/com/vnsearch/crawler/CrawlListener.java",
+      "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java"
+    ]
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java",
+      "language": "java",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java",
+      "language": "java",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/CrawlListener.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+      "language": "java",
+      "sizeLines": 863,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java",
+      "language": "java",
+      "sizeLines": 151,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+      "language": "java",
+      "sizeLines": 257,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java",
+      "language": "java",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/SeedUrlValidator.java",
+      "language": "java",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java",
+      "language": "java",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java",
+      "language": "java",
+      "sizeLines": 326,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+      "language": "java",
+      "sizeLines": 158,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "language": "java",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "language": "java",
+      "sizeLines": 177,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "language": "java",
+      "sizeLines": 161,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java",
+      "language": "java",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java",
+      "language": "java",
+      "sizeLines": 321,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java",
+      "language": "java",
+      "sizeLines": 286,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java",
+      "language": "java",
+      "sizeLines": 453,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java",
+      "language": "java",
+      "sizeLines": 226,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java",
+      "language": "java",
+      "sizeLines": 158,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/CrawlJobManager.java",
+      "language": "java",
+      "sizeLines": 371,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java",
+      "language": "java",
+      "sizeLines": 229,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java",
+      "language": "java",
+      "sizeLines": 206,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java",
+      "language": "java",
+      "sizeLines": 250,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java",
+      "language": "java",
+      "sizeLines": 229,
+      "fileCategory": "code"
+    }
+  ]
+}

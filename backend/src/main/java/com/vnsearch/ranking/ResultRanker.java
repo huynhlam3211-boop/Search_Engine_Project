@@ -70,7 +70,8 @@ public class ResultRanker {
     }
 
     /** Ung vien da cham diem nhung CHUA sinh snippet (xem giai thich o Javadoc lop). */
-    private record ScoredCandidate(WebDocument document, double finalScore, double pageRankScore) {
+    private record ScoredCandidate(WebDocument document, double finalScore, double pageRankScore,
+                                   int tier, boolean exactAccents, double fieldScore, double qualityScore) {
     }
 
     /**
@@ -91,10 +92,20 @@ public class ResultRanker {
                                     RelevanceScorer scorer,
                                     Map<Integer, Double> pageRankScores,
                                     int topN) {
+        return rank(candidateDocIds, queryTermFrequency, index, scorer, pageRankScores, topN, "");
+    }
+
+    public List<RankedResult> rank(List<Integer> candidateDocIds,
+                                  Map<String, Integer> queryTermFrequency,
+                                  SearchIndex index, RelevanceScorer scorer,
+                                  Map<Integer, Double> pageRankScores, int topN, String originalQuery) {
         // --- GIAI DOAN 0: chuan bi phan chi phu thuoc TRUY VAN, dung MOT lan ---
         // Xem RelevanceScorer#prepare: idf, trong so truy van va tap tieng cua
         // truy van truoc day deu bi tinh lai cho TUNG ung vien.
-        RelevanceScorer.DocumentScorer prepared = scorer.prepare(queryTermFrequency, index);
+        BM25FScorer.Prepared fields = scorer instanceof BM25FScorer bm25f
+                ? bm25f.prepareDetails(originalQuery, queryTermFrequency, index) : null;
+        RelevanceScorer.DocumentScorer prepared = fields == null
+                ? scorer.prepare(originalQuery, queryTermFrequency, index) : null;
 
         // --- GIAI DOAN 1: chi CHAM DIEM, chua sinh snippet ---
         List<ScoredCandidate> scored = new ArrayList<>(candidateDocIds.size());
@@ -104,12 +115,22 @@ public class ResultRanker {
                 continue;
             }
             double pageRank = pageRankScores == null ? 0.0 : pageRankScores.getOrDefault(docId, 0.0);
-            scored.add(new ScoredCandidate(doc, prepared.score(docId), pageRank));
+            if (fields != null) {
+                BM25FScorer.Breakdown detail = fields.explain(docId);
+                scored.add(new ScoredCandidate(doc, detail.finalScore(), pageRank, detail.tier(),
+                        detail.exactAccents(), detail.fieldScore(), detail.qualityScore()));
+            } else {
+                double score = prepared.score(docId);
+                scored.add(new ScoredCandidate(doc, score, pageRank, 0, true, score, pageRank));
+            }
         }
 
         // --- GIAI DOAN 2: top-K bang MinHeap, O(c log K) thay vi O(c log c) ---
         List<ScoredCandidate> top =
-                MinHeap.topK(scored, topN, Comparator.comparingDouble(ScoredCandidate::finalScore));
+                MinHeap.topK(scored, topN, Comparator.comparingInt(ScoredCandidate::tier)
+                        .thenComparingDouble(ScoredCandidate::fieldScore)
+                        .thenComparingDouble(ScoredCandidate::qualityScore)
+                        .thenComparing(c -> c.document().getDocId(), Comparator.reverseOrder()));
 
         // --- GIAI DOAN 3: sinh snippet CHI cho tai lieu thuc su tra ve ---
         QuerySyllables syllables = QuerySyllables.from(queryTermFrequency.keySet());

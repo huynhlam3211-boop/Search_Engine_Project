@@ -1,0 +1,29 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-07T22:35:46.836+07:00  INFO 41400 --- [vnsearch] [           main] com.vnsearch.SearchEngineApplication     : Starting SearchEngineApplication v0.0.1-SNAPSHOT using Java 27.0.1.1 with PID 41400 (C:\Users\ThinkPad\Desktop\2026 kì 1\DSA\project\CocCoc-Plus\backend\target\vnsearch-0.0.1-SNAPSHOT.jar started by ThinkPad in C:\Users\ThinkPad\Desktop\2026 kì 1\DSA\project\CocCoc-Plus\backend)
+2026-12-07T22:35:46.844+07:00  INFO 41400 --- [vnsearch] [           main] com.vnsearch.SearchEngineApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T22:35:48.359+07:00  INFO 41400 --- [vnsearch] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-07T22:35:48.379+07:00  INFO 41400 --- [vnsearch] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-07T22:35:48.380+07:00  INFO 41400 --- [vnsearch] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-07T22:35:48.432+07:00  INFO 41400 --- [vnsearch] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-07T22:35:48.433+07:00  INFO 41400 --- [vnsearch] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1510 ms
+2026-12-07T22:35:48.553+07:00  INFO 41400 --- [vnsearch] [           main] c.vnsearch.config.ImageStorePreloader    : Chua co kho anh tai data/crawled-documents.images.json — tab Hinh anh se trong cho toi phien crawl tiep theo
+2026-12-07T22:35:48.857+07:00  WARN 41400 --- [vnsearch] [           main] c.vnsearch.service.SearchEngineFacade    : Khong doc duoc chi muc dung san tai data/index.json (java.io.IOException: Index source is missing or stale; selected corpus=data/crawled-multi.json). Se dung lai tu corpus goc; xoa file nay de het canh bao.
+2026-12-07T22:36:16.751+07:00  INFO 41400 --- [vnsearch] [           main] com.vnsearch.service.IndexBuilder        : Da dung chi muc: 11058 tai lieu, 100124 term, 26770 ms
+2026-12-07T22:36:16.753+07:00  INFO 41400 --- [vnsearch] [           main] c.vnsearch.service.SearchEngineFacade    : Da nap corpus tu multi-domain CLI corpus @ data/crawled-multi.json (11058 tai lieu)
+2026-12-07T22:36:21.063+07:00  INFO 41400 --- [vnsearch] [           main] c.vnsearch.service.SearchEngineFacade    : Da ghi chi muc ra data/index.json (4309 ms) — lan khoi dong sau se nap thang tu day.
+2026-12-07T22:36:21.541+07:00  INFO 41400 --- [vnsearch] [           main] com.vnsearch.ranking.PageRankService     : PageRank hoi tu sau 54 vong lap (diff cuoi = 9.31e-07, nnz = 549380, do thua = 0.4493%)
+2026-12-07T22:36:22.371+07:00  INFO 41400 --- [vnsearch] [           main] c.vnsearch.service.SearchEngineFacade    : Scorer dang dung: BM25F (strict tiers v2; 60/20/15/5 configurable fields)
+2026-12-07T22:36:22.935+07:00  INFO 41400 --- [vnsearch] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-07T22:36:22.980+07:00  INFO 41400 --- [vnsearch] [           main] com.vnsearch.SearchEngineApplication     : Started SearchEngineApplication in 36.739 seconds (process running for 37.403)
+2026-12-07T22:36:32.168+07:00  INFO 41400 --- [vnsearch] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07T22:36:32.170+07:00  INFO 41400 --- [vnsearch] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-07T22:36:32.172+07:00  INFO 41400 --- [vnsearch] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms

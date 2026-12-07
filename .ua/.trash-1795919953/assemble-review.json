@@ -1,0 +1,24 @@
+{
+  "fixedSectionOk": true,
+  "nodesRecovered": 0,
+  "edgesRestored": 0,
+  "crossBatchEdgesAdded": 0,
+  "typesRemapped": 0,
+  "complexityRemapped": 0,
+  "graphMutated": false,
+  "missingFiles": [],
+  "unknownFiles": [],
+  "danglingEdges": 0,
+  "missingImports": [],
+  "frontendDeclarationsVerified": 455,
+  "frontendDeclarationsUnmatched": [],
+  "frontendQualificationCorrections": 11,
+  "suspiciousJavaInvocationNodes": [],
+  "notes": [
+    "Review intentionally did not mutate assembled graph while search-agent repairs run.",
+    "All frontend class/function nodes matched real TypeScript declarations with exact source start/end lines; nested scopes require qualification corrections in review-patches.json.",
+    "All scan inventory paths have file-level nodes; all deterministic internal imports exist.",
+    "Function call edges inspected: local helpers, imported functions and this-method calls are declaration-backed. Runtime IPC/event and callback dispatch edges are not exhaustive.",
+    "Pre-existing .archify/report artifacts are historical documents; unsupported binary/markup files retain file-level inventory only."
+  ]
+}

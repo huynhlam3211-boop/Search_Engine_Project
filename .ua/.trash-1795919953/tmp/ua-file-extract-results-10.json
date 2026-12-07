@@ -1,0 +1,1764 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 4,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 4,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 279,
+      "nonEmptyLines": 253,
+      "functions": [
+        {
+          "name": "empty",
+          "startLine": 102,
+          "endLine": 105,
+          "params": []
+        },
+        {
+          "name": "from",
+          "startLine": 123,
+          "endLine": 189,
+          "params": [
+            "documents",
+            "docLength",
+            "zone"
+          ]
+        },
+        {
+          "name": "countDistinctTargets",
+          "startLine": 217,
+          "endLine": 229,
+          "params": [
+            "outlinks",
+            "seen"
+          ]
+        },
+        {
+          "name": "newTargetFilter",
+          "startLine": 231,
+          "endLine": 235,
+          "params": [
+            "documentCount"
+          ]
+        },
+        {
+          "name": "lastDays",
+          "startLine": 243,
+          "endLine": 251,
+          "params": [
+            "perDay",
+            "zone"
+          ]
+        },
+        {
+          "name": "toCounted",
+          "startLine": 253,
+          "endLine": 257,
+          "params": [
+            "counts"
+          ]
+        },
+        {
+          "name": "sortedDesc",
+          "startLine": 259,
+          "endLine": 263,
+          "params": [
+            "counts"
+          ]
+        },
+        {
+          "name": "hostOf",
+          "startLine": 265,
+          "endLine": 278,
+          "params": [
+            "url"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CorpusStats",
+          "startLine": 64,
+          "endLine": 279,
+          "methods": [
+            "empty",
+            "from",
+            "countDistinctTargets",
+            "newTargetFilter",
+            "lastDays",
+            "toCounted",
+            "sortedDesc",
+            "hostOf"
+          ],
+          "properties": [
+            "DAYS_TRACKED",
+            "TOP_HOSTS",
+            "TARGET_FILTER_FPR",
+            "ESTIMATED_LINKS_PER_PAGE",
+            "MAX_FILTER_ITEMS"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DAYS_TRACKED",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "empty",
+          "line": 102,
+          "isDefault": false
+        },
+        {
+          "name": "from",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "CorpusStats",
+          "line": 64,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "empty",
+          "callee": "new CorpusStats",
+          "lineNumber": 103
+        },
+        {
+          "caller": "empty",
+          "callee": "List.of",
+          "lineNumber": 104
+        },
+        {
+          "caller": "empty",
+          "callee": "List.of",
+          "lineNumber": 104
+        },
+        {
+          "caller": "empty",
+          "callee": "List.of",
+          "lineNumber": 104
+        },
+        {
+          "caller": "from",
+          "callee": "documents.isEmpty",
+          "lineNumber": 126
+        },
+        {
+          "caller": "from",
+          "callee": "empty",
+          "lineNumber": 127
+        },
+        {
+          "caller": "from",
+          "callee": "new HashMap<>",
+          "lineNumber": 130
+        },
+        {
+          "caller": "from",
+          "callee": "new HashMap<>",
+          "lineNumber": 131
+        },
+        {
+          "caller": "from",
+          "callee": "new HashMap<>",
+          "lineNumber": 132
+        },
+        {
+          "caller": "from",
+          "callee": "newTargetFilter",
+          "lineNumber": 133
+        },
+        {
+          "caller": "from",
+          "callee": "documents.size",
+          "lineNumber": 133
+        },
+        {
+          "caller": "from",
+          "callee": "documents.size",
+          "lineNumber": 135
+        },
+        {
+          "caller": "from",
+          "callee": "hostCounts.merge",
+          "lineNumber": 145
+        },
+        {
+          "caller": "from",
+          "callee": "hostOf",
+          "lineNumber": 145
+        },
+        {
+          "caller": "from",
+          "callee": "document.getUrl",
+          "lineNumber": 145
+        },
+        {
+          "caller": "from",
+          "callee": "document.getLanguage",
+          "lineNumber": 147
+        },
+        {
+          "caller": "from",
+          "callee": "document.getLanguage().isBlank",
+          "lineNumber": 147
+        },
+        {
+          "caller": "from",
+          "callee": "document.getLanguage",
+          "lineNumber": 147
+        },
+        {
+          "caller": "from",
+          "callee": "document.getLanguage",
+          "lineNumber": 148
+        },
+        {
+          "caller": "from",
+          "callee": "languageCounts.merge",
+          "lineNumber": 149
+        },
+        {
+          "caller": "from",
+          "callee": "document.getOutlinks",
+          "lineNumber": 151
+        },
+        {
+          "caller": "from",
+          "callee": "outlinks.isEmpty",
+          "lineNumber": 152
+        },
+        {
+          "caller": "from",
+          "callee": "outlinks.size",
+          "lineNumber": 155
+        },
+        {
+          "caller": "from",
+          "callee": "countDistinctTargets",
+          "lineNumber": 156
+        },
+        {
+          "caller": "from",
+          "callee": "Math.max",
+          "lineNumber": 159
+        },
+        {
+          "caller": "from",
+          "callee": "docLength.applyAsInt",
+          "lineNumber": 159
+        },
+        {
+          "caller": "from",
+          "callee": "document.getCrawledAt",
+          "lineNumber": 163
+        },
+        {
+          "caller": "from",
+          "callee": "crawledAt.isBefore",
+          "lineNumber": 165
+        },
+        {
+          "caller": "from",
+          "callee": "crawledAt.isAfter",
+          "lineNumber": 166
+        },
+        {
+          "caller": "from",
+          "callee": "perDay.merge",
+          "lineNumber": 167
+        },
+        {
+          "caller": "from",
+          "callee": "LocalDate.ofInstant",
+          "lineNumber": 167
+        },
+        {
+          "caller": "from",
+          "callee": "java.util.Arrays.sort",
+          "lineNumber": 171
+        },
+        {
+          "caller": "from",
+          "callee": "documents.size",
+          "lineNumber": 172
+        },
+        {
+          "caller": "from",
+          "callee": "new CorpusStats",
+          "lineNumber": 174
+        },
+        {
+          "caller": "from",
+          "callee": "hostCounts.size",
+          "lineNumber": 176
+        },
+        {
+          "caller": "from",
+          "callee": "sortedDesc",
+          "lineNumber": 185
+        },
+        {
+          "caller": "from",
+          "callee": "MinHeap.topK",
+          "lineNumber": 186
+        },
+        {
+          "caller": "from",
+          "callee": "toCounted",
+          "lineNumber": 186
+        },
+        {
+          "caller": "from",
+          "callee": "Comparator.comparingLong",
+          "lineNumber": 187
+        },
+        {
+          "caller": "from",
+          "callee": "lastDays",
+          "lineNumber": 188
+        },
+        {
+          "caller": "countDistinctTargets",
+          "callee": "seen.mightContain",
+          "lineNumber": 223
+        },
+        {
+          "caller": "countDistinctTargets",
+          "callee": "seen.add",
+          "lineNumber": 224
+        },
+        {
+          "caller": "newTargetFilter",
+          "callee": "Math.min",
+          "lineNumber": 233
+        },
+        {
+          "caller": "newTargetFilter",
+          "callee": "Math.max",
+          "lineNumber": 233
+        },
+        {
+          "caller": "newTargetFilter",
+          "callee": "new BloomFilter",
+          "lineNumber": 234
+        },
+        {
+          "caller": "lastDays",
+          "callee": "LocalDate.now",
+          "lineNumber": 244
+        },
+        {
+          "caller": "lastDays",
+          "callee": "new ArrayList<>",
+          "lineNumber": 245
+        },
+        {
+          "caller": "lastDays",
+          "callee": "today.minusDays",
+          "lineNumber": 247
+        },
+        {
+          "caller": "lastDays",
+          "callee": "days.add",
+          "lineNumber": 248
+        },
+        {
+          "caller": "lastDays",
+          "callee": "new DayCount",
+          "lineNumber": 248
+        },
+        {
+          "caller": "lastDays",
+          "callee": "date.toString",
+          "lineNumber": 248
+        },
+        {
+          "caller": "lastDays",
+          "callee": "perDay.getOrDefault",
+          "lineNumber": 248
+        },
+        {
+          "caller": "toCounted",
+          "callee": "new ArrayList<>",
+          "lineNumber": 254
+        },
+        {
+          "caller": "toCounted",
+          "callee": "counts.size",
+          "lineNumber": 254
+        },
+        {
+          "caller": "toCounted",
+          "callee": "counts.forEach",
+          "lineNumber": 255
+        },
+        {
+          "caller": "toCounted",
+          "callee": "list.add",
+          "lineNumber": 255
+        },
+        {
+          "caller": "toCounted",
+          "callee": "new UsageSnapshot.Counted",
+          "lineNumber": 255
+        },
+        {
+          "caller": "sortedDesc",
+          "callee": "toCounted",
+          "lineNumber": 260
+        },
+        {
+          "caller": "sortedDesc",
+          "callee": "list.sort",
+          "lineNumber": 261
+        },
+        {
+          "caller": "sortedDesc",
+          "callee": "Comparator.comparingLong(UsageSnapshot.Counted::count).reversed",
+          "lineNumber": 261
+        },
+        {
+          "caller": "sortedDesc",
+          "callee": "Comparator.comparingLong",
+          "lineNumber": 261
+        },
+        {
+          "caller": "hostOf",
+          "callee": "URI.create(url).getHost",
+          "lineNumber": 270
+        },
+        {
+          "caller": "hostOf",
+          "callee": "URI.create",
+          "lineNumber": 270
+        },
+        {
+          "caller": "hostOf",
+          "callee": "host.isBlank",
+          "lineNumber": 271
+        },
+        {
+          "caller": "hostOf",
+          "callee": "host.startsWith",
+          "lineNumber": 274
+        },
+        {
+          "caller": "hostOf",
+          "callee": "host.substring",
+          "lineNumber": 274
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 4,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 277,
+      "nonEmptyLines": 249,
+      "functions": [
+        {
+          "name": "BackQueues",
+          "startLine": 104,
+          "endLine": 135,
+          "params": [
+            "queueCount",
+            "politenessDelayMs"
+          ]
+        },
+        {
+          "name": "refillFrom",
+          "startLine": 145,
+          "endLine": 155,
+          "params": [
+            "front"
+          ]
+        },
+        {
+          "name": "poll",
+          "startLine": 163,
+          "endLine": 186,
+          "params": [
+            "now"
+          ]
+        },
+        {
+          "name": "earliestAvailableAt",
+          "startLine": 193,
+          "endLine": 195,
+          "params": []
+        },
+        {
+          "name": "pendingCount",
+          "startLine": 198,
+          "endLine": 200,
+          "params": []
+        },
+        {
+          "name": "boundHostCount",
+          "startLine": 203,
+          "endLine": 205,
+          "params": []
+        },
+        {
+          "name": "queueCount",
+          "startLine": 207,
+          "endLine": 209,
+          "params": []
+        },
+        {
+          "name": "hostOfQueue",
+          "startLine": 212,
+          "endLine": 214,
+          "params": [
+            "slot"
+          ]
+        },
+        {
+          "name": "nextFreeSlot",
+          "startLine": 219,
+          "endLine": 228,
+          "params": []
+        },
+        {
+          "name": "fillSlot",
+          "startLine": 235,
+          "endLine": 250,
+          "params": [
+            "slot",
+            "front"
+          ]
+        },
+        {
+          "name": "bind",
+          "startLine": 252,
+          "endLine": 259,
+          "params": [
+            "slot",
+            "host"
+          ]
+        },
+        {
+          "name": "push",
+          "startLine": 261,
+          "endLine": 269,
+          "params": [
+            "slot",
+            "task"
+          ]
+        },
+        {
+          "name": "markEmpty",
+          "startLine": 271,
+          "endLine": 276,
+          "params": [
+            "slot"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BackQueues",
+          "startLine": 73,
+          "endLine": 277,
+          "methods": [
+            "BackQueues",
+            "refillFrom",
+            "poll",
+            "earliestAvailableAt",
+            "pendingCount",
+            "boundHostCount",
+            "queueCount",
+            "hostOfQueue",
+            "nextFreeSlot",
+            "fillSlot",
+            "bind",
+            "push",
+            "markEmpty"
+          ],
+          "properties": [
+            "queues",
+            "boundHost",
+            "availableAt",
+            "hostToQueue",
+            "ready",
+            "inReady",
+            "freeSlots",
+            "empty",
+            "politenessDelayMs",
+            "pending"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BackQueues",
+          "line": 104,
+          "isDefault": false
+        },
+        {
+          "name": "refillFrom",
+          "line": 145,
+          "isDefault": false
+        },
+        {
+          "name": "poll",
+          "line": 163,
+          "isDefault": false
+        },
+        {
+          "name": "earliestAvailableAt",
+          "line": 193,
+          "isDefault": false
+        },
+        {
+          "name": "pendingCount",
+          "line": 198,
+          "isDefault": false
+        },
+        {
+          "name": "boundHostCount",
+          "line": 203,
+          "isDefault": false
+        },
+        {
+          "name": "queueCount",
+          "line": 207,
+          "isDefault": false
+        },
+        {
+          "name": "hostOfQueue",
+          "line": 212,
+          "isDefault": false
+        },
+        {
+          "name": "BackQueues",
+          "line": 73,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BackQueues",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 106
+        },
+        {
+          "caller": "BackQueues",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 109
+        },
+        {
+          "caller": "BackQueues",
+          "callee": "new ArrayList<>",
+          "lineNumber": 112
+        },
+        {
+          "caller": "BackQueues",
+          "callee": "queues.add",
+          "lineNumber": 114
+        },
+        {
+          "caller": "BackQueues",
+          "callee": "new ArrayDeque<>",
+          "lineNumber": 114
+        },
+        {
+          "caller": "BackQueues",
+          "callee": "new MinHeap<>",
+          "lineNumber": 121
+        },
+        {
+          "caller": "BackQueues",
+          "callee": "Long.compare",
+          "lineNumber": 122
+        },
+        {
+          "caller": "BackQueues",
+          "callee": "Integer.compare",
+          "lineNumber": 128
+        },
+        {
+          "caller": "BackQueues",
+          "callee": "freeSlots.addLast",
+          "lineNumber": 133
+        },
+        {
+          "caller": "refillFrom",
+          "callee": "front.isEmpty",
+          "lineNumber": 146
+        },
+        {
+          "caller": "refillFrom",
+          "callee": "nextFreeSlot",
+          "lineNumber": 147
+        },
+        {
+          "caller": "refillFrom",
+          "callee": "fillSlot",
+          "lineNumber": 151
+        },
+        {
+          "caller": "poll",
+          "callee": "ready.isEmpty",
+          "lineNumber": 164
+        },
+        {
+          "caller": "poll",
+          "callee": "ready.peek",
+          "lineNumber": 167
+        },
+        {
+          "caller": "poll",
+          "callee": "ready.extractMin",
+          "lineNumber": 172
+        },
+        {
+          "caller": "poll",
+          "callee": "queues.get(slot).pollFirst",
+          "lineNumber": 175
+        },
+        {
+          "caller": "poll",
+          "callee": "queues.get",
+          "lineNumber": 175
+        },
+        {
+          "caller": "poll",
+          "callee": "queues.get(slot).isEmpty",
+          "lineNumber": 179
+        },
+        {
+          "caller": "poll",
+          "callee": "queues.get",
+          "lineNumber": 179
+        },
+        {
+          "caller": "poll",
+          "callee": "markEmpty",
+          "lineNumber": 180
+        },
+        {
+          "caller": "poll",
+          "callee": "ready.insert",
+          "lineNumber": 182
+        },
+        {
+          "caller": "earliestAvailableAt",
+          "callee": "ready.isEmpty",
+          "lineNumber": 194
+        },
+        {
+          "caller": "earliestAvailableAt",
+          "callee": "ready.peek",
+          "lineNumber": 194
+        },
+        {
+          "caller": "boundHostCount",
+          "callee": "hostToQueue.size",
+          "lineNumber": 204
+        },
+        {
+          "caller": "queueCount",
+          "callee": "queues.size",
+          "lineNumber": 208
+        },
+        {
+          "caller": "nextFreeSlot",
+          "callee": "freeSlots.isEmpty",
+          "lineNumber": 220
+        },
+        {
+          "caller": "nextFreeSlot",
+          "callee": "freeSlots.peekFirst",
+          "lineNumber": 221
+        },
+        {
+          "caller": "nextFreeSlot",
+          "callee": "freeSlots.pollFirst",
+          "lineNumber": 225
+        },
+        {
+          "caller": "fillSlot",
+          "callee": "front.poll",
+          "lineNumber": 237
+        },
+        {
+          "caller": "fillSlot",
+          "callee": "hostToQueue.get",
+          "lineNumber": 241
+        },
+        {
+          "caller": "fillSlot",
+          "callee": "task.host",
+          "lineNumber": 241
+        },
+        {
+          "caller": "fillSlot",
+          "callee": "push",
+          "lineNumber": 243
+        },
+        {
+          "caller": "fillSlot",
+          "callee": "bind",
+          "lineNumber": 246
+        },
+        {
+          "caller": "fillSlot",
+          "callee": "task.host",
+          "lineNumber": 246
+        },
+        {
+          "caller": "fillSlot",
+          "callee": "push",
+          "lineNumber": 247
+        },
+        {
+          "caller": "bind",
+          "callee": "previous.equals",
+          "lineNumber": 254
+        },
+        {
+          "caller": "bind",
+          "callee": "hostToQueue.remove",
+          "lineNumber": 255
+        },
+        {
+          "caller": "bind",
+          "callee": "hostToQueue.put",
+          "lineNumber": 258
+        },
+        {
+          "caller": "push",
+          "callee": "queues.get(slot).addLast",
+          "lineNumber": 262
+        },
+        {
+          "caller": "push",
+          "callee": "queues.get",
+          "lineNumber": 262
+        },
+        {
+          "caller": "push",
+          "callee": "ready.insert",
+          "lineNumber": 266
+        },
+        {
+          "caller": "markEmpty",
+          "callee": "freeSlots.addLast",
+          "lineNumber": 274
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 9,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 163,
+      "nonEmptyLines": 146,
+      "functions": [
+        {
+          "name": "BloomFilter",
+          "startLine": 50,
+          "endLine": 64,
+          "params": [
+            "expectedItems",
+            "falsePositiveRate"
+          ]
+        },
+        {
+          "name": "BloomFilter",
+          "startLine": 67,
+          "endLine": 71,
+          "params": [
+            "numBits",
+            "numHashes",
+            "rawConfig"
+          ]
+        },
+        {
+          "name": "getNumBits",
+          "startLine": 73,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "getNumHashes",
+          "startLine": 77,
+          "endLine": 79,
+          "params": []
+        },
+        {
+          "name": "add",
+          "startLine": 82,
+          "endLine": 89,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "mightContain",
+          "startLine": 96,
+          "endLine": 106,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "indexFor",
+          "startLine": 108,
+          "endLine": 111,
+          "params": [
+            "h1",
+            "h2",
+            "i"
+          ]
+        },
+        {
+          "name": "setBit",
+          "startLine": 113,
+          "endLine": 115,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "getBit",
+          "startLine": 117,
+          "endLine": 119,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "hash1",
+          "startLine": 125,
+          "endLine": 133,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "hash2",
+          "startLine": 139,
+          "endLine": 149,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 152,
+          "endLine": 162,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "BloomFilter",
+          "startLine": 44,
+          "endLine": 163,
+          "methods": [
+            "BloomFilter",
+            "BloomFilter",
+            "getNumBits",
+            "getNumHashes",
+            "add",
+            "mightContain",
+            "indexFor",
+            "setBit",
+            "getBit",
+            "hash1",
+            "hash2",
+            "main"
+          ],
+          "properties": [
+            "bits",
+            "numBits",
+            "numHashes"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BloomFilter",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "getNumBits",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "getNumHashes",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "add",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "mightContain",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 152,
+          "isDefault": false
+        },
+        {
+          "name": "BloomFilter",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BloomFilter",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 52
+        },
+        {
+          "caller": "BloomFilter",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 55
+        },
+        {
+          "caller": "BloomFilter",
+          "callee": "Math.log",
+          "lineNumber": 57
+        },
+        {
+          "caller": "BloomFilter",
+          "callee": "Math.ceil",
+          "lineNumber": 58
+        },
+        {
+          "caller": "BloomFilter",
+          "callee": "Math.log",
+          "lineNumber": 58
+        },
+        {
+          "caller": "BloomFilter",
+          "callee": "Math.max",
+          "lineNumber": 59
+        },
+        {
+          "caller": "BloomFilter",
+          "callee": "Math.round",
+          "lineNumber": 60
+        },
+        {
+          "caller": "BloomFilter",
+          "callee": "Math.max",
+          "lineNumber": 62
+        },
+        {
+          "caller": "add",
+          "callee": "hash1",
+          "lineNumber": 83
+        },
+        {
+          "caller": "add",
+          "callee": "hash2",
+          "lineNumber": 84
+        },
+        {
+          "caller": "add",
+          "callee": "indexFor",
+          "lineNumber": 86
+        },
+        {
+          "caller": "add",
+          "callee": "setBit",
+          "lineNumber": 87
+        },
+        {
+          "caller": "mightContain",
+          "callee": "hash1",
+          "lineNumber": 97
+        },
+        {
+          "caller": "mightContain",
+          "callee": "hash2",
+          "lineNumber": 98
+        },
+        {
+          "caller": "mightContain",
+          "callee": "indexFor",
+          "lineNumber": 100
+        },
+        {
+          "caller": "mightContain",
+          "callee": "getBit",
+          "lineNumber": 101
+        },
+        {
+          "caller": "indexFor",
+          "callee": "Math.floorMod",
+          "lineNumber": 110
+        },
+        {
+          "caller": "hash1",
+          "callee": "s.getBytes",
+          "lineNumber": 126
+        },
+        {
+          "caller": "hash2",
+          "callee": "s.length",
+          "lineNumber": 141
+        },
+        {
+          "caller": "hash2",
+          "callee": "s.charAt",
+          "lineNumber": 142
+        },
+        {
+          "caller": "main",
+          "callee": "new BloomFilter",
+          "lineNumber": 153
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 154
+        },
+        {
+          "caller": "main",
+          "callee": "filter.getNumBits",
+          "lineNumber": 154
+        },
+        {
+          "caller": "main",
+          "callee": "filter.getNumHashes",
+          "lineNumber": 154
+        },
+        {
+          "caller": "main",
+          "callee": "filter.add",
+          "lineNumber": 156
+        },
+        {
+          "caller": "main",
+          "callee": "filter.add",
+          "lineNumber": 157
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "filter.mightContain",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "filter.mightContain",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 161
+        },
+        {
+          "caller": "main",
+          "callee": "filter.mightContain",
+          "lineNumber": 161
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 241,
+      "nonEmptyLines": 223,
+      "functions": [
+        {
+          "name": "MinHeap",
+          "startLine": 57,
+          "endLine": 60,
+          "params": [
+            "comparator"
+          ]
+        },
+        {
+          "name": "MinHeap",
+          "startLine": 66,
+          "endLine": 70,
+          "params": [
+            "items",
+            "comparator"
+          ]
+        },
+        {
+          "name": "heapify",
+          "startLine": 73,
+          "endLine": 78,
+          "params": []
+        },
+        {
+          "name": "size",
+          "startLine": 80,
+          "endLine": 82,
+          "params": []
+        },
+        {
+          "name": "isEmpty",
+          "startLine": 84,
+          "endLine": 86,
+          "params": []
+        },
+        {
+          "name": "peek",
+          "startLine": 89,
+          "endLine": 94,
+          "params": []
+        },
+        {
+          "name": "insert",
+          "startLine": 97,
+          "endLine": 100,
+          "params": [
+            "item"
+          ]
+        },
+        {
+          "name": "extractMin",
+          "startLine": 103,
+          "endLine": 114,
+          "params": []
+        },
+        {
+          "name": "siftUp",
+          "startLine": 121,
+          "endLine": 133,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "siftDown",
+          "startLine": 140,
+          "endLine": 162,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "topK",
+          "startLine": 187,
+          "endLine": 219,
+          "params": [
+            "items",
+            "k",
+            "cmp"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 222,
+          "endLine": 240,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MinHeap",
+          "startLine": 52,
+          "endLine": 241,
+          "methods": [
+            "MinHeap",
+            "MinHeap",
+            "heapify",
+            "size",
+            "isEmpty",
+            "peek",
+            "insert",
+            "extractMin",
+            "siftUp",
+            "siftDown",
+            "topK",
+            "main"
+          ],
+          "properties": [
+            "heap",
+            "comparator"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MinHeap",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "MinHeap",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "size",
+          "line": 80,
+          "isDefault": false
+        },
+        {
+          "name": "isEmpty",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "peek",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "insert",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "extractMin",
+          "line": 103,
+          "isDefault": false
+        },
+        {
+          "name": "topK",
+          "line": 187,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 222,
+          "isDefault": false
+        },
+        {
+          "name": "MinHeap",
+          "line": 52,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MinHeap",
+          "callee": "Objects.requireNonNull",
+          "lineNumber": 58
+        },
+        {
+          "caller": "MinHeap",
+          "callee": "new ArrayList<>",
+          "lineNumber": 59
+        },
+        {
+          "caller": "MinHeap",
+          "callee": "Objects.requireNonNull",
+          "lineNumber": 67
+        },
+        {
+          "caller": "MinHeap",
+          "callee": "new ArrayList<>",
+          "lineNumber": 68
+        },
+        {
+          "caller": "MinHeap",
+          "callee": "Objects.requireNonNull",
+          "lineNumber": 68
+        },
+        {
+          "caller": "MinHeap",
+          "callee": "heapify",
+          "lineNumber": 69
+        },
+        {
+          "caller": "heapify",
+          "callee": "heap.size",
+          "lineNumber": 75
+        },
+        {
+          "caller": "heapify",
+          "callee": "siftDown",
+          "lineNumber": 76
+        },
+        {
+          "caller": "size",
+          "callee": "heap.size",
+          "lineNumber": 81
+        },
+        {
+          "caller": "isEmpty",
+          "callee": "heap.isEmpty",
+          "lineNumber": 85
+        },
+        {
+          "caller": "peek",
+          "callee": "heap.isEmpty",
+          "lineNumber": 90
+        },
+        {
+          "caller": "peek",
+          "callee": "new NoSuchElementException",
+          "lineNumber": 91
+        },
+        {
+          "caller": "peek",
+          "callee": "heap.get",
+          "lineNumber": 93
+        },
+        {
+          "caller": "insert",
+          "callee": "heap.add",
+          "lineNumber": 98
+        },
+        {
+          "caller": "insert",
+          "callee": "siftUp",
+          "lineNumber": 99
+        },
+        {
+          "caller": "insert",
+          "callee": "heap.size",
+          "lineNumber": 99
+        },
+        {
+          "caller": "extractMin",
+          "callee": "heap.isEmpty",
+          "lineNumber": 104
+        },
+        {
+          "caller": "extractMin",
+          "callee": "new NoSuchElementException",
+          "lineNumber": 105
+        },
+        {
+          "caller": "extractMin",
+          "callee": "heap.get",
+          "lineNumber": 107
+        },
+        {
+          "caller": "extractMin",
+          "callee": "heap.remove",
+          "lineNumber": 108
+        },
+        {
+          "caller": "extractMin",
+          "callee": "heap.size",
+          "lineNumber": 108
+        },
+        {
+          "caller": "extractMin",
+          "callee": "heap.isEmpty",
+          "lineNumber": 109
+        },
+        {
+          "caller": "extractMin",
+          "callee": "heap.set",
+          "lineNumber": 110
+        },
+        {
+          "caller": "extractMin",
+          "callee": "siftDown",
+          "lineNumber": 111
+        },
+        {
+          "caller": "siftUp",
+          "callee": "heap.get",
+          "lineNumber": 122
+        },
+        {
+          "caller": "siftUp",
+          "callee": "heap.get",
+          "lineNumber": 125
+        },
+        {
+          "caller": "siftUp",
+          "callee": "comparator.compare",
+          "lineNumber": 126
+        },
+        {
+          "caller": "siftUp",
+          "callee": "heap.set",
+          "lineNumber": 129
+        },
+        {
+          "caller": "siftUp",
+          "callee": "heap.set",
+          "lineNumber": 132
+        },
+        {
+          "caller": "siftDown",
+          "callee": "heap.size",
+          "lineNumber": 141
+        },
+        {
+          "caller": "siftDown",
+          "callee": "heap.get",
+          "lineNumber": 143
+        },
+        {
+          "caller": "siftDown",
+          "callee": "heap.get",
+          "lineNumber": 147
+        },
+        {
+          "caller": "siftDown",
+          "callee": "heap.get",
+          "lineNumber": 149
+        },
+        {
+          "caller": "siftDown",
+          "callee": "comparator.compare",
+          "lineNumber": 150
+        },
+        {
+          "caller": "siftDown",
+          "callee": "comparator.compare",
+          "lineNumber": 155
+        },
+        {
+          "caller": "siftDown",
+          "callee": "heap.set",
+          "lineNumber": 158
+        },
+        {
+          "caller": "siftDown",
+          "callee": "heap.set",
+          "lineNumber": 161
+        },
+        {
+          "caller": "topK",
+          "callee": "items.isEmpty",
+          "lineNumber": 188
+        },
+        {
+          "caller": "topK",
+          "callee": "new ArrayList<>",
+          "lineNumber": 189
+        },
+        {
+          "caller": "topK",
+          "callee": "new ArrayList<>",
+          "lineNumber": 192
+        },
+        {
+          "caller": "topK",
+          "callee": "Math.min",
+          "lineNumber": 192
+        },
+        {
+          "caller": "topK",
+          "callee": "items.size",
+          "lineNumber": 192
+        },
+        {
+          "caller": "topK",
+          "callee": "seed.add",
+          "lineNumber": 196
+        },
+        {
+          "caller": "topK",
+          "callee": "seed.size",
+          "lineNumber": 197
+        },
+        {
+          "caller": "topK",
+          "callee": "new MinHeap<>",
+          "lineNumber": 198
+        },
+        {
+          "caller": "topK",
+          "callee": "cmp.compare",
+          "lineNumber": 204
+        },
+        {
+          "caller": "topK",
+          "callee": "heap.peek",
+          "lineNumber": 204
+        },
+        {
+          "caller": "topK",
+          "callee": "heap.extractMin",
+          "lineNumber": 205
+        },
+        {
+          "caller": "topK",
+          "callee": "heap.insert",
+          "lineNumber": 206
+        },
+        {
+          "caller": "topK",
+          "callee": "new MinHeap<>",
+          "lineNumber": 210
+        },
+        {
+          "caller": "topK",
+          "callee": "new ArrayList<>",
+          "lineNumber": 213
+        },
+        {
+          "caller": "topK",
+          "callee": "heap.size",
+          "lineNumber": 213
+        },
+        {
+          "caller": "topK",
+          "callee": "heap.isEmpty",
+          "lineNumber": 214
+        },
+        {
+          "caller": "topK",
+          "callee": "result.add",
+          "lineNumber": 215
+        },
+        {
+          "caller": "topK",
+          "callee": "heap.extractMin",
+          "lineNumber": 215
+        },
+        {
+          "caller": "topK",
+          "callee": "java.util.Collections.reverse",
+          "lineNumber": 217
+        },
+        {
+          "caller": "main",
+          "callee": "new MinHeap<Integer>",
+          "lineNumber": 223
+        },
+        {
+          "caller": "main",
+          "callee": "Comparator.naturalOrder",
+          "lineNumber": 223
+        },
+        {
+          "caller": "main",
+          "callee": "java.util.Arrays.asList",
+          "lineNumber": 224
+        },
+        {
+          "caller": "main",
+          "callee": "minHeap.insert",
+          "lineNumber": 226
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.print",
+          "lineNumber": 228
+        },
+        {
+          "caller": "main",
+          "callee": "minHeap.isEmpty",
+          "lineNumber": 229
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.print",
+          "lineNumber": 230
+        },
+        {
+          "caller": "main",
+          "callee": "minHeap.extractMin",
+          "lineNumber": 230
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 232
+        },
+        {
+          "caller": "main",
+          "callee": "new MinHeap<>",
+          "lineNumber": 235
+        },
+        {
+          "caller": "main",
+          "callee": "Comparator.naturalOrder",
+          "lineNumber": 235
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 236
+        },
+        {
+          "caller": "main",
+          "callee": "built.peek",
+          "lineNumber": 236
+        },
+        {
+          "caller": "main",
+          "callee": "topK",
+          "lineNumber": 238
+        },
+        {
+          "caller": "main",
+          "callee": "Comparator.naturalOrder",
+          "lineNumber": 238
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 239
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 10,
+        "functionCount": 12,
+        "classCount": 1
+      }
+    }
+  ]
+}

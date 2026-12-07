@@ -1,0 +1,2647 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-29T02:37:30.718280+00:00",
+  "files": {
+    "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java": {
+      "overview": "CrawlerService điều phối một phiên crawl bằng cách nối frontier, bộ tải HTML, bộ phân tích nội dung, bộ lọc và kho tài liệu. Hãy theo crawl → runWorkers → workerLoop → processPage trước, rồi mới đọc event bus và các biến đồng thời. Đường mặc định dùng bus trong cùng tiến trình; các chú thích nói về Kafka không chứng minh có Kafka transport trong checkout này.",
+      "sections": [
+        {
+          "title": "Trạng thái của phiên crawl",
+          "lineRange": [
+            101,
+            234
+          ],
+          "explanation": "Các trường kết hợp UrlFrontier, DnsResolver, HtmlDownloader, ContentStorage và các bộ lọc; pagesCrawled vừa đếm trang mới vừa cấp docId. restoredDocCount tách số tài liệu cũ khỏi giới hạn trang mới, còn activeWorkers hỗ trợ kiểm tra hết việc. AtomicInteger bảo vệ từng phép cập nhật bộ đếm, không biến toàn bộ pipeline thành một giao dịch nguyên tử.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Chọn bus và kho ảnh",
+          "lineRange": [
+            246,
+            282
+          ],
+          "explanation": "Constructor không tham số tự tạo InProcessCrawlEventBus; constructor nhận bus null cũng trở về chế độ cục bộ. ownsBus quyết định lớp có tự đăng ký các consumer hay không, còn ImageStore có thể vắng mặt khi bên gọi chỉ cần corpus. Đây là các lời gọi Java, không phải endpoint HTTP.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Nối event và đường về",
+          "lineRange": [
+            296,
+            369
+          ],
+          "explanation": "wireInProcessServices đăng ký UrlExtractorService, ImageDownloadService và CrawlAnalyticsService, rồi nối sự kiện URL mới về acceptDiscoveredUrl và outlink về acceptOutlinks. Bộ lọc được truyền qua Supplier để consumer đọc cấu hình phiên hiện tại. acceptDiscoveredUrl không chạy lại markSeenIfNew vì URL đã được đánh dấu ở phía extractor; kiểm tra lần hai sẽ chặn chính URL vừa được nhận.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Khởi tạo và chạy crawl",
+          "lineRange": [
+            372,
+            434
+          ],
+          "explanation": "Overload ngắn chuyển sang overload có previousDocuments. Phiên crawl tạo UrlStorage, UrlFilter và UrlSeenFilter, nối bus, replay lịch sử nếu có, restore corpus, seed URL rồi chạy worker; finally đóng kho URL. Kết quả là danh sách từ ContentStorage, còn việc ghi corpus hoặc dựng index do bên gọi quyết định.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Khôi phục corpus và seed",
+          "lineRange": [
+            457,
+            515
+          ],
+          "explanation": "restore nạp tài liệu cũ, cấp lại id đặc và đánh dấu toàn bộ URL/nội dung cũ trước khi duyệt outlink để enqueue ở depth 1. Hai vòng lặp tách riêng ngăn liên kết tới tài liệu cũ chưa kịp đánh dấu bị tải lại. seed vẫn đưa seed qua frontier dù Bloom đã biết; các bước kiểm tra trùng sau đó có thể dừng trước khi bóc liên kết, nên không được suy ra seed luôn được làm mới.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Worker và điều kiện dừng",
+          "lineRange": [
+            517,
+            601
+          ],
+          "explanation": "runWorkers tạo pool cố định và CountDownLatch, còn workerLoop lấy task, hỏi robots, tăng activeWorkers rồi gọi processPage với giảm đếm trong finally. Frontier rỗng chỉ được coi là hết việc sau nhiều lần quan sát cùng zero activeWorkers; đây là heuristic vì hai phép đọc không nguyên tử. Kiểm tra maxPages ở đầu vòng lặp cũng không khóa chung với lưu tài liệu, nên nhiều worker gần ngưỡng có thể cùng hoàn tất.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Một trang qua pipeline",
+          "lineRange": [
+            604,
+            677
+          ],
+          "explanation": "processPage gọi download → parse → LanguageFilter.accept → ContentSeenFilter.seenBefore → ContentStorage.save, rồi mới tăng đếm và gán id. Trang bị loại không phát PageEvent và không mở rộng frontier. publishPage nhận HTML từ outerHtml, nên chi phí còn gồm serialize DOM và công việc đồng bộ của các subscriber, không chỉ thời gian tải mạng.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Enqueue và thông báo",
+          "lineRange": [
+            679,
+            762
+          ],
+          "explanation": "enqueue áp luật URL rẻ, gọi markSeenIfNew rồi thêm frontier; nó là đường dùng khi restore outlink. Các hàm notify duyệt listener và bắt lỗi riêng từng listener để phần hiển thị tiến độ không làm chết phiên crawl. Chi phí một lần thông báo tuyến tính theo số listener, còn chi phí băm URL phụ thuộc độ dài chuỗi và số vị trí Bloom.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Đọc trạng thái và snapshot",
+          "lineRange": [
+            765,
+            862
+          ],
+          "explanation": "Các getter trả counters hoặc collaborator thực tế; snapshotDocuments gọi contentStorage.all để tạo bản sao danh sách tham chiếu. setJobId bỏ qua giá trị null/rỗng để sự kiện có định danh phiên hợp lệ. Snapshot không phải bản sao sâu từng WebDocument và vẫn chiếm O(N) tham chiếu với N tài liệu.",
+          "tourOrder": 1
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java": {
+      "overview": "MultiDomainCrawlRunner là điểm vào dòng lệnh để crawl nhiều domain, tiếp tục corpus cũ và ghi corpus/ảnh ra đĩa. Nó cấu hình CrawlerService nhưng không gọi IndexBuilder trong main; lập chỉ mục là pipeline tiếp theo. Đọc theo thứ tự tham số → dữ liệu cũ → cấu hình → listener → crawl → lưu kết quả.",
+      "sections": [
+        {
+          "title": "Danh sách seed và nhãn",
+          "lineRange": [
+            63,
+            97
+          ],
+          "explanation": "VIETNAMESE_SEEDS và ENGLISH_SEEDS được ghép thành DEFAULT_SEEDS. LANGUAGE_LABELS chỉ liệt kê www, e, en để hỗ trợ suy domain gốc theo quy tắc cục bộ bên dưới. Danh sách seed là dữ liệu cấu hình, không phải toàn bộ các trang sẽ được thu thập.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Đầu vào và tiếp tục",
+          "lineRange": [
+            99,
+            135
+          ],
+          "explanation": "main đọc maxPages, maxDepth, outputPath và --fresh; nếu không fresh và corpus tồn tại thì loadFromJson trước. ImageStorage.pathFor suy tệp ảnh tương ứng và loadQuietly nạp metadata ảnh cũ vào ImageStore. Việc nạp tốn thời gian theo số byte JSON và bộ nhớ theo corpus/metadata được khôi phục.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Giới hạn và domain",
+          "lineRange": [
+            137,
+            176
+          ],
+          "explanation": "Vòng lặp tạo allowedDomains từ seed rồi builder đặt độ sâu, số trang, số worker, host-prefix exclusions và thời lượng tối đa. Số worker được chặn bởi min(32, distinctSeedHosts()*2), không phải mở vô hạn. Lọc domain chỉ giới hạn nơi crawler đi tới, không thay thế kiểm tra ngôn ngữ của nội dung tải về.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Observer rồi ghi kết quả",
+          "lineRange": [
+            191,
+            214
+          ],
+          "explanation": "Crawler nhận ImageStore và ba listener: thanh tiến độ, log và checkpoint có snapshot corpus/ảnh. main gọi crawl(DEFAULT_SEEDS, config, previous), rồi ghi corpus trước ảnh và in thống kê. Hai lần ghi tệp tuần tự không tạo giao dịch nguyên tử cho cả cặp tệp; CLI này không tự dựng lại index của một backend đang chạy.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Chuẩn hóa domain seed",
+          "lineRange": [
+            216,
+            254
+          ],
+          "explanation": "concat tạo danh sách seed bất biến; distinctSeedHosts dùng tập để đếm host khác nhau. stripLanguageLabel chỉ bỏ nhãn đầu phù hợp nếu phần còn lại còn ít nhất hai nhãn, tránh mở domain quá rộng. Chi phí duyệt seed tuyến tính theo số seed cộng chi phí phân tích chuỗi host.",
+          "tourOrder": 1
+        },
+        {
+          "title": "Đọc thống kê từng khối",
+          "lineRange": [
+            260,
+            388
+          ],
+          "explanation": "printBlockStatistics lấy số liệu từ DNS, downloader, ngôn ngữ, seen-filter và storage để thấy trang bị loại ở đâu. printStatistics tổng hợp corpus và thời gian thực tế, phục vụ kiểm tra một lần crawl. Những con số này là kết quả khi chương trình chạy; không nên coi các ví dụ hay số đo trong chú thích là benchmark vừa được thực thi.",
+          "tourOrder": 1
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java": {
+      "overview": "UrlSeenFilter gộp câu hỏi URL đã gặp chưa với hành động ghi nhận URL mới. Nó bọc BloomFilter không thread-safe bằng một khóa chung và có thể ghi lịch sử qua UrlStorage. Đây là chống trùng URL có dương tính giả, khác với chống trùng nội dung theo fingerprint chính xác.",
+      "sections": [
+        {
+          "title": "Tính dung lượng Bloom",
+          "lineRange": [
+            49,
+            90
+          ],
+          "explanation": "forMaxPages dùng long để tính max(200000, maxPages*200), rồi kẹp về 50000000 trước khi tạo BloomFilter với xác suất cấu hình 0.01. Dung lượng dựa trên số URL có thể gặp, không chỉ số trang lưu, vì một trang sinh nhiều liên kết. Xác suất thiết kế phụ thuộc mức nạp thực tế và không phải bảo đảm cho mọi tập dữ liệu.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Kiểm tra và đánh dấu",
+          "lineRange": [
+            97,
+            110
+          ],
+          "explanation": "markSeenIfNew từ chối URL rỗng, rồi giữ lock trong cả mightContain, add, tăng seenCount và append. Nếu tách kiểm tra/ghi thành hai thao tác, hai worker có thể cùng chấp nhận một URL. Chi phí gồm O(L+k) cho băm chuỗi dài L và k vị trí Bloom; thao tác append có buffering nhưng không nên coi I/O là miễn phí.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Hỏi lại và replay",
+          "lineRange": [
+            113,
+            137
+          ],
+          "explanation": "seenBefore chỉ hỏi membership dưới lock; true nghĩa có thể đã gặp chứ không khẳng định URL có tài liệu đã lưu. replayFromStorage duyệt các dòng trong log và phục hồi các bit cùng counter. Log ghi URL lúc discovery nên có thể chứa URL chưa hề tải; không được đồng nhất nó với corpus hoàn tất.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Counters và phụ thuộc",
+          "lineRange": [
+            140,
+            157
+          ],
+          "explanation": "getSeenCount đọc counter dưới cùng lock, còn getNumBits/getNumHashes chuyển tiếp tham số từ BloomFilter. getUrlStorage trả đối tượng lưu lịch sử mà phiên đang dùng. Những phép đọc này giúp phân biệt số URL đã đánh dấu với số trang thực sự được CrawlerService lưu.",
+          "tourOrder": 2
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java": {
+      "overview": "BackQueues quản lý tầng FIFO theo host và min-heap của các host sớm được phép lấy tác vụ nhất. Mỗi slot chỉ gắn một host; hostToQueue giúp định tuyến URL về slot tương ứng. Lớp này không tự đồng bộ mà dựa vào khóa ở UrlFrontier.",
+      "sections": [
+        {
+          "title": "Mảng slot và min-heap",
+          "lineRange": [
+            75,
+            137
+          ],
+          "explanation": "queues giữ các deque tác vụ, boundHost ghi chủ slot và availableAt ghi thời điểm sẵn sàng. ready là MinHeap<Integer> so thời gian rồi chỉ số slot để có thứ tự phụ ổn định. Các mảng metadata tốn O(H) với H slot, còn tổng URL trong deque tốn O(Q).",
+          "tourOrder": 2
+        },
+        {
+          "title": "Nạp lại tầng sau",
+          "lineRange": [
+            145,
+            155
+          ],
+          "explanation": "refillFrom lặp khi front còn việc, tìm slot trống rồi gọi fillSlot. Một lần gọi có thể chuyển nhiều task, nên không được gán toàn bộ refill là O(1). Số lần chuyển phụ thuộc số URL được kéo khỏi front và chính sách chọn tầng trước.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Lấy host sớm nhất",
+          "lineRange": [
+            163,
+            187
+          ],
+          "explanation": "poll peek slot có availableAt nhỏ nhất; nếu nó chưa tới giờ thì mọi slot trong heap cũng chưa tới giờ. Sau extractMin, hàm lấy task FIFO, cập nhật cooldown và chỉ insert lại khi deque còn hàng. Cập nhật availableAt khi slot đã ra khỏi heap bảo vệ bất biến thứ tự; thao tác heap có chi phí O(log H).",
+          "tourOrder": 2
+        },
+        {
+          "title": "Đọc lịch và xóa lười",
+          "lineRange": [
+            193,
+            228
+          ],
+          "explanation": "earliestAvailableAt nhìn khóa nhỏ nhất mà không quét toàn bộ host. nextFreeSlot bỏ các mục cũ qua empty[] vì một slot có thể đã được nạp gián tiếp sau khi được đưa vào freeSlots. Kỹ thuật xóa lười tránh phải tìm và xóa một phần tử giữa deque.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Định tuyến đúng host",
+          "lineRange": [
+            235,
+            276
+          ],
+          "explanation": "fillSlot kéo task từ front, chuyển về owner hiện có nếu cần, còn bind gỡ mapping host cũ khi đổi chủ slot. push thêm FIFO và chỉ đưa slot vào heap nếu nó chưa ở đó; markEmpty đưa slot về hàng chờ nạp. Ví dụ A1,A2,B1 cần giữ A1/A2 cùng host queue nhưng cho B chạy khi A đang cooldown.",
+          "tourOrder": 2
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java": {
+      "overview": "UrlFrontier là mặt tiền đồng bộ cho hai tầng: ưu tiên URL ở front và lịch sự theo host ở back. Crawler chỉ cần addUrl và nextUrl, nhưng bên trong còn duy trì chống xếp trùng và đếm URL theo host. Đây không phải BFS FIFO toàn cục thuần túy vì chính sách ưu tiên và cooldown có thể đổi thứ tự.",
+      "sections": [
+        {
+          "title": "Các giới hạn và tập chờ",
+          "lineRange": [
+            95,
+            133
+          ],
+          "explanation": "Mặc định có tối đa 500000 URL chờ, 128 back-queue slot và khoảng cách lịch một host 1000ms. enqueued là HashSet URL hiện đang chờ, còn pendingPerHost chỉ giữ host có tác vụ. Bộ nhớ tăng theo số task/URL đang chờ, khác với BloomFilter giữ lịch sử discovery lâu hơn.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Ghép các chiến lược",
+          "lineRange": [
+            135,
+            163
+          ],
+          "explanation": "Các constructor kiểm tra maxSize/prioritizer rồi tạo FrontQueues và BackQueues. Prioritizer quyết định mức ưu tiên; FrontQueueSelector quyết định deque front được lấy. Một khóa bao cả hai tầng vì refill và poll phải thay đổi trạng thái nhất quán.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Thêm URL nguyên tử",
+          "lineRange": [
+            174,
+            200
+          ],
+          "explanation": "addUrl canonicalize URL và tính host/priority trước khi vào synchronized. Trong khóa, hàm kiểm tra URL trùng, trần dung lượng, thêm front và cập nhật tập/map/counter. Phần queue/hash-map có chi phí kỳ vọng hằng số với cấu hình cố định, nhưng parse/canonicalize/băm chuỗi vẫn phụ thuộc độ dài URL.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Lấy hoặc chờ đúng lịch",
+          "lineRange": [
+            208,
+            243
+          ],
+          "explanation": "nextUrl trả null khi totalSize bằng 0; nếu còn việc nó refillFrom rồi poll theo thời gian hiện tại. Khi lấy được task, nó gỡ enqueued, giảm host pending và totalSize; nếu chưa tới lịch thì ngủ ngoài lock. O(log H) mô tả phần heap, không bao gồm mọi chi phí refill, parse hay thời gian ngủ.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Các phép đọc nhất quán",
+          "lineRange": [
+            246,
+            303
+          ],
+          "explanation": "releaseHost xóa mục host khi số URL chờ về 0. size, isEmpty, domainCount và các thống kê queue đều đọc dưới lock để tránh thấy trạng thái dở giữa cập nhật. domainCount là số host có việc chờ, còn activeHostCount là số host đang gắn slot back; hai khái niệm không bằng nhau.",
+          "tourOrder": 2
+        },
+        {
+          "title": "Demo theo dõi bằng tay",
+          "lineRange": [
+            306,
+            320
+          ],
+          "explanation": "main dùng StrictPrioritySelector để demo có kết quả lặp lại được thay vì selector ngẫu nhiên có trọng số. Hãy theo URL .vn, depth và cooldown qua ba lần nextUrl, rồi đối chiếu counter còn lại. Demo nhỏ giúp kiểm tra logic cấu trúc, không phải số đo throughput mạng.",
+          "tourOrder": 2
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/ContentParser.java": {
+      "overview": "ContentParser biến DOM Jsoup thành WebDocument gồm URL, tiêu đề, mô tả, thân bài, gợi ý ngôn ngữ và thời điểm crawl. Nó không tải mạng, tách token hay bóc outlink. Đầu ra còn phải đi qua lọc ngôn ngữ/chống trùng trước khi liên kết được khai thác.",
+      "sections": [
+        {
+          "title": "Tạo WebDocument từ DOM",
+          "lineRange": [
+            38,
+            47
+          ],
+          "explanation": "parse tạo tài liệu rồi gọi ba helper trích xuất nội dung và gán Instant.now. docId và outlinks chưa được hoàn thiện ở đây: CrawlerService cấp id sau khi lưu thành công, còn event xử lý outlink về sau. Vì vậy không nên giả sử tài liệu vừa parse đã sẵn sàng để dựng đồ thị PageRank.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Ngôn ngữ chỉ là gợi ý",
+          "lineRange": [
+            59,
+            70
+          ],
+          "explanation": "extractDeclaredLanguage ưu tiên html lang, rồi content-language và og:locale, cuối cùng gọi LanguageFilter.normalizeLanguageTag. Giá trị tự khai không đáng tin hoàn toàn và LanguageFilter có thể ghi đè theo nội dung thực. Chuỗi en-US vì thế được chuẩn hóa về mã chính nhưng chưa phải kết luận ngôn ngữ.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Mô tả meta có fallback",
+          "lineRange": [
+            72,
+            78
+          ],
+          "explanation": "extractMetaDescription lấy meta name=description trước, rồi mới og:description. Không có thẻ thì trả chuỗi rỗng thay vì null, giúp đầu vào indexableText đơn giản hơn. Đây là dữ liệu do trang cung cấp, không phải đoạn tóm tắt do hệ thống tự sinh.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Bóc thân bài trên clone",
+          "lineRange": [
+            80,
+            84
+          ],
+          "explanation": "extractBodyText clone DOM rồi xóa script, style, nav, header, footer và các phần tử được liệt kê trước khi lấy body.text. Clone giữ DOM gốc cho việc serialize/event và trích xuất khác, đổi lại phải trả thêm thời gian và bộ nhớ theo kích thước cây. Jsoup không chạy JavaScript nên văn bản tạo hoàn toàn ở phía trình duyệt có thể không xuất hiện.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java": {
+      "overview": "ContentStorage giữ corpus đang crawl trong ConcurrentHashMap lấy URL làm khóa. Nó tách nhiệm vụ lưu nội dung thật khỏi ContentSeenFilter chỉ giữ fingerprint. Các hàm JSON là đường chuyển corpus sang đĩa để pipeline indexing đọc sau.",
+      "sections": [
+        {
+          "title": "Một URL một tài liệu",
+          "lineRange": [
+            41,
+            49
+          ],
+          "explanation": "save dùng putIfAbsent và trả true chỉ khi URL chưa có bản ghi. Đây là hàng rào chống trùng URL ở kho nội dung dù các bước discovery trước có cạnh tranh. Tra bảng có chi phí kỳ vọng O(1), còn bộ nhớ giữ cả WebDocument, văn bản và outlink của corpus.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Outlink có thể đến sau",
+          "lineRange": [
+            71,
+            83
+          ],
+          "explanation": "applyOutlinks tìm tài liệu đã lưu rồi setOutlinks bằng ArrayList mới. Nó trả false nếu URL hoặc danh sách không hợp lệ hay chưa có tài liệu, để bên gọi đếm orphan event. Việc copy tốn O(E_d) cho E_d outlink của trang và tránh giữ trực tiếp danh sách thuộc thông điệp.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Snapshot không phải bản sâu",
+          "lineRange": [
+            85,
+            92
+          ],
+          "explanation": "size đọc kích thước map, còn all tạo ArrayList từ values. Snapshot all tốn O(N) tham chiếu nhưng không clone từng WebDocument. Vì tài liệu có thể còn được gắn outlink, bản sao danh sách không đồng nghĩa mọi trường bên trong đã bất biến.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Ghi tệp qua bản tạm",
+          "lineRange": [
+            109,
+            131
+          ],
+          "explanation": "saveToJson cấu hình Jackson cho Instant, ghi JSON sang sibling .tmp rồi thử move với ATOMIC_MOVE và REPLACE_EXISTING. Nếu hệ tệp không hỗ trợ atomic move, code dùng move thường. Chi phí ghi theo tổng byte corpus; tính nguyên tử mạnh hơn chỉ có ở nhánh atomic move được hệ tệp hỗ trợ.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Nạp corpus cho bước sau",
+          "lineRange": [
+            133,
+            137
+          ],
+          "explanation": "loadFromJson deserialize tệp thành WebDocument[] rồi tạo ArrayList. Nó nạp toàn bộ corpus vào RAM, không phải đọc streaming từng tài liệu. IndexBuilder sau đó còn cấp lại docId theo index mới, nên id trong JSON không được xem là định danh web vĩnh viễn.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java": {
+      "overview": "HtmlDownloader tải HTTP(S) và trả DOM Jsoup, đồng thời quản lý timeout, số lần thử và kiểm tra đích. Nó không trích nội dung, tokenize hay xếp hạng. Đọc download trước rồi theo fetchFollowingRedirects và assertTargetAllowed để thấy kiểm tra được đặt trước mỗi kết nối.",
+      "sections": [
+        {
+          "title": "Chính sách tải hữu hạn",
+          "lineRange": [
+            41,
+            81
+          ],
+          "explanation": "Các hằng mặc định đặt timeout 10000ms, maxRetries 2 và MAX_REDIRECTS 5; constructor kiểm tra cấu hình trước khi giữ collaborator DnsResolver. maxRetries 2 nghĩa tối đa ba lần thử trong vòng attempt<=maxRetries. Đây là giới hạn cấu hình, không phải cam kết mọi trang sẽ tải trong đúng từng ấy mili-giây.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Thử lại theo loại lỗi",
+          "lineRange": [
+            93,
+            122
+          ],
+          "explanation": "download tăng retries cho những lần sau lần đầu, gọi fetchFollowingRedirects và cập nhật counters. BlockedTargetException và UnknownHostException được ném ngay, còn lỗi I/O khác có thể đi hết số lần thử. Không có exponential backoff hay lời gọi frontier giữa các lần retry; cooldown frontier không tự áp lại cho mọi retry/hop bên trong phương thức.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Tự theo chuyển hướng",
+          "lineRange": [
+            158,
+            184
+          ],
+          "explanation": "fetchFollowingRedirects gọi assertTargetAllowed trước Jsoup.connect, tắt followRedirects và tự đọc Location. URI.resolve xử lý Location tương đối; vòng hop<=MAX_REDIRECTS có thể thực hiện tối đa sáu lần execute trước khi hết giới hạn. Chi phí mạng phụ thuộc số attempt, hop và độ trễ, còn parse DOM phụ thuộc kích thước HTML.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Kiểm tra trước kết nối",
+          "lineRange": [
+            194,
+            226
+          ],
+          "explanation": "assertTargetAllowed phân tích URI, chỉ nhận http/https, chặn hostname rồi phân giải IP và kiểm tra địa chỉ bằng SeedUrlValidator. Tái sử dụng cùng helper tránh có hai bộ luật khác nhau cho seed và redirect. DnsResolver kiểm tra trước không ghim socket Jsoup vào IP vừa phân giải, nên không được mô tả đây là chống DNS rebinding tuyệt đối.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Lỗi riêng và counters",
+          "lineRange": [
+            233,
+            256
+          ],
+          "explanation": "BlockedTargetException giúp phân biệt đích bị chặn với lỗi mạng đáng thử lại. getDownloadedCount, getFailedCount và getRetryCount phản ánh ba nhóm sự kiện khác nhau; lỗi DNS được DnsResolver đếm riêng. Đọc đúng nơi tăng counter giúp tránh cộng cùng lỗi hai lần trong thống kê.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java": {
+      "overview": "InProcessCrawlEventBus triển khai event bus bằng lời gọi hàm đồng bộ trong JVM. Nó giữ các danh sách subscriber riêng cho trang, URL, outlink và ảnh. Tách contract/consumer không tự biến kiến trúc thành nhiều tiến trình hay cung cấp broker Kafka.",
+      "sections": [
+        {
+          "title": "Subscriber và counters",
+          "lineRange": [
+            55,
+            63
+          ],
+          "explanation": "Bốn CopyOnWriteArrayList giữ các handler, còn AtomicLong ghi thống kê xuất bản/lỗi. Copy-on-write phù hợp khi đăng ký ít và phát sự kiện nhiều: đọc không cần copy mảng, thêm subscriber phải sao chép mảng. Vẫn phải trả thời gian thực thi của từng handler trên luồng gọi publish.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Đăng ký từng loại event",
+          "lineRange": [
+            66,
+            95
+          ],
+          "explanation": "subscribePages, subscribeDiscoveredUrls, subscribeOutlinks và subscribeImages thêm handler khác null rồi return this để nối chuỗi. CrawlerService.wireInProcessServices dùng chính các phương thức này để đóng vòng discovery về frontier. Danh sách không tự khử trùng subscriber, vì vậy bên wiring chịu trách nhiệm tránh đăng ký lại cùng xử lý.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Phát trang đồng bộ",
+          "lineRange": [
+            98,
+            116
+          ],
+          "explanation": "publishPage bỏ qua null, tăng pagesPublished rồi gọi handler.onPage lần lượt trong vòng for. Mỗi handler có try/catch riêng, nên một consumer lỗi không ngăn consumer tiếp theo chạy. Chi phí là O(S) lần dispatch cộng tổng chi phí S handler, không phải chỉ O(1) vì tên event bus.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Các kênh phản hồi",
+          "lineRange": [
+            119,
+            154
+          ],
+          "explanation": "publishDiscoveredUrl, publishOutlinks và publishImage chuyển tới dispatch dùng Consumer.accept. URL và ảnh có counter xuất bản riêng; outlinks không có counter tương ứng ở đây. Chính đường đồng bộ này cho phép outlink được gắn vào ContentStorage trước khi publishPage hoàn tất ở chế độ mặc định.",
+          "tourOrder": 3
+        },
+        {
+          "title": "Quan sát hệ thống",
+          "lineRange": [
+            157,
+            176
+          ],
+          "explanation": "Các getter đọc counters nguyên tử và pageHandlerCount trả số subscriber trang. publishFailures đếm số handler ném lỗi, không phải số trang tải HTTP thất bại. Muốn truy lỗi pipeline cần kết hợp nó với số liệu downloader và crawler thay vì gộp mọi loại thất bại.",
+          "tourOrder": 3
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/InvertedIndex.java": {
+      "overview": "InvertedIndex ánh xạ term sang List<Posting> cùng metadata, độ dài tài liệu và thân bài đã nén. Bất biến quan trọng nhất là addDocument theo docId tăng nghiêm ngặt, để posting list có thứ tự mà không cần sort từng term. Đây là chỉ mục trong RAM; posting được nén khi export và giải nén khi import.",
+      "sections": [
+        {
+          "title": "Các bản đồ của index",
+          "lineRange": [
+            47,
+            75
+          ],
+          "explanation": "index là Map<String,List<Posting>>, documents và docLength dùng khóa docId, còn bodyTexts giữ byte[] riêng. TermDictionary.intern dùng chung chuỗi term, totalTokens giữ tổng độ dài và lastDocId bảo vệ thứ tự thêm. Bộ nhớ phải tính cả số cặp term–doc, tổng vị trí, metadata và byte thân bài nén; không chỉ số posting.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Văn bản thực sự được index",
+          "lineRange": [
+            86,
+            103
+          ],
+          "explanation": "addDocument(doc) gọi tokenizer.tokenize(indexableText(doc)). indexableText nối title, metaDescription và bodyText bằng dấu cách, xử lý null thành rỗng. Vì cả ba trường nằm trong cùng luồng token, tf và vị trí không chỉ đo riêng thân bài.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Bảo vệ id và nén thân",
+          "lineRange": [
+            115,
+            131
+          ],
+          "explanation": "Overload có token sẵn kiểm tra docId lớn hơn lastDocId, sau đó nén bodyText và lưu doc.withoutBodyText. docLength là số token và totalTokens tăng theo cùng số đó để BM25 lấy avgdl nhanh. Chi phí còn có nén văn bản dài B nên không nên bỏ qua B khi nói addDocument chỉ O(T).",
+          "tourOrder": 4
+        },
+        {
+          "title": "Gom vị trí rồi append",
+          "lineRange": [
+            137,
+            158
+          ],
+          "explanation": "positionsByTerm gom tất cả token.position theo term trước khi tạo một Posting duy nhất cho mỗi cặp term–doc. Dạng không dấu được thêm làm khóa riêng khi khác term gốc, với cùng vị trí; tần suất posting bằng packed.length. Vòng append giữ docId tăng theo tiền điều kiện, còn chuyển vị trí sang int[] giảm boxing tồn tại lâu trong RAM.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Đọc DF TF và vị trí",
+          "lineRange": [
+            163,
+            215
+          ],
+          "explanation": "getPostings tra map; getDocumentFrequency lấy độ dài posting list chứ không cộng số lần xuất hiện. getTermFrequency và getPositions gọi binarySearchPosting để tìm đúng docId, tốn O(log df) với df số tài liệu chứa term. getPositions trả mảng nội bộ và getPostings trả danh sách hiện có: caller phải coi chúng là chỉ đọc dù kiểu trả về không khóa mọi sửa đổi.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Tìm posting nhị phân",
+          "lineRange": [
+            228,
+            243
+          ],
+          "explanation": "binarySearchPosting duy trì low/high trên posting list đã sắp theo docId. Mỗi bước so midDocId rồi bỏ một nửa khoảng; không tìm thấy thì trả -1. Nếu caller thêm tài liệu sai thứ tự, thuật toán này có thể sai âm thầm, vì vậy kiểm tra lastDocId là ràng buộc đúng đắn chứ không chỉ tối ưu.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Metadata và giải nén chọn lọc",
+          "lineRange": [
+            246,
+            322
+          ],
+          "explanation": "getBodyText gọi CompressedText.decompress mỗi lần, nên ResultRanker nên chỉ gọi cho tập kết quả được chọn để làm snippet. getAverageDocLength chia totalTokens cho số tài liệu trong O(1), còn getAllDocuments/getAllTerms trả unmodifiable view thay vì copy. View không sửa cấu trúc map không có nghĩa mỗi WebDocument bên trong là bất biến.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Đóng gói định dạng lưu",
+          "lineRange": [
+            334,
+            386
+          ],
+          "explanation": "FORMAT_VERSION=3 và IndexData mô tả dữ liệu lưu, không phải một thuật toán truy vấn mới. exportData nén từng posting list bằng CompressedPostings.of rồi gắn tên tokenizer, metadata, byte thân và độ dài. Việc export duyệt toàn bộ posting/vị trí, và tên tokenizer hỗ trợ kiểm tra cấu hình chứ không phải hash mật mã toàn từ điển.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Khôi phục trạng thái dẫn xuất",
+          "lineRange": [
+            388,
+            424
+          ],
+          "explanation": "importData gọi toPostings cho từng term và intern lại khóa, sau đó nạp các map. recomputeDerivedState cộng lại totalTokens và tìm lastDocId lớn nhất vì import không đi qua addDocument. Quên bước này làm avgdl sai, còn dữ liệu nén trên đĩa không đồng nghĩa query đang đọc posting lazy từ đĩa.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Thử với hai tài liệu",
+          "lineRange": [
+            427,
+            457
+          ],
+          "explanation": "main tạo hai WebDocument và minh họa getPostings, DF, TF, từ không dấu cùng số term intern. Nó cũng cố thêm docId không tăng để thấy IllegalArgumentException. Hãy tự tính term/position theo tokenizer đang dùng rồi đối chiếu, đừng lấy ví dụ mô tả làm bằng chứng kết quả nếu chưa chạy.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/model/WebDocument.java": {
+      "overview": "WebDocument là POJO mutable mang dữ liệu một trang đã crawl giữa parser, storage và index. Nó tách rõ URL, docId, nội dung, ngôn ngữ, thời điểm và outlink. docId có thể được cấp lại khi dựng index; URL mới là khóa mà ContentStorage dùng.",
+      "sections": [
+        {
+          "title": "Dữ liệu và khởi tạo",
+          "lineRange": [
+            13,
+            46
+          ],
+          "explanation": "Các trường chứa metadata và bodyText; outlinks mặc định là ArrayList và language mặc định rỗng. Constructor đầy đủ dùng trực tiếp danh sách outlinks nếu khác null, nên đối tượng không tự sao chép mọi dữ liệu đầu vào. Bộ nhớ nội dung phụ thuộc độ dài chuỗi và số liên kết, không phải chỉ số trường cố định.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Getter setter nội dung",
+          "lineRange": [
+            48,
+            86
+          ],
+          "explanation": "Các phương thức get/set đơn giản cho phép ContentParser điền nội dung và IndexBuilder gán lại docId. Không có ràng buộc docId duy nhất trong chính POJO; InvertedIndex kiểm tra thứ tự còn IndexBuilder sửa id trước khi nạp. Vì mutable, nhiều tham chiếu có thể quan sát cùng một thay đổi.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Outlink ngôn ngữ thời gian",
+          "lineRange": [
+            88,
+            110
+          ],
+          "explanation": "getOutlinks/setOutlinks chuyển tiếp tham chiếu danh sách, trong khi setLanguage chuẩn hóa null thành chuỗi rỗng. Outlink phục vụ đồ thị PageRank, còn crawledAt ghi thời gian crawl chứ không tự chứng minh thời gian bài báo xuất bản. Không được suy ra có lọc ngôn ngữ ở mọi query chỉ vì model có trường language.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Bản sao không giữ thân",
+          "lineRange": [
+            127,
+            132
+          ],
+          "explanation": "withoutBodyText tạo WebDocument mới với body null rồi giữ lại language. Điều này tránh xóa thân bài trên tài liệu của caller trong khi index giữ thân đã nén riêng. Đây là bản sao nông: outlinks và các tham chiếu khác vẫn được chia sẻ, nên chi phí không tuyến tính theo toàn bộ body.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Hiển thị ngắn để debug",
+          "lineRange": [
+            135,
+            138
+          ],
+          "explanation": "toString chỉ đưa docId, URL, title và số outlink vào chuỗi. Nó không serialize toàn bộ corpus và không in bodyText dài. Cách đọc này giúp phân biệt phương thức debug với đường ghi JSON thật trong ContentStorage.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/service/IndexBuilder.java": {
+      "overview": "IndexBuilder dựng một InvertedIndex mới từ danh sách WebDocument, tập trung việc sắp/cấp lại docId và nạp đúng thứ tự. Với corpus đủ lớn, chỉ bước tokenize được song song theo lô; addDocument vẫn tuần tự. Cách chia này giữ bất biến posting có thứ tự và giới hạn bộ nhớ token tạm.",
+      "sections": [
+        {
+          "title": "Tokenizer và ngưỡng lô",
+          "lineRange": [
+            59,
+            74
+          ],
+          "explanation": "BATCH_SIZE=512 chặn số tài liệu token hóa một lần, còn PARALLEL_THRESHOLD=2000 chọn đường tuần tự hay song song. Constructor nhận Tokenizer để builder dùng cùng quy tắc với các thành phần query. Hằng số là lựa chọn triển khai, không chứng minh luôn nhanh hơn trên mọi máy.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Index mới và id đặc",
+          "lineRange": [
+            93,
+            103
+          ],
+          "explanation": "build tạo index mới, sao chép danh sách rồi sort theo getDocId trước khi gán lại 0..N-1. Sao chép ArrayList không clone tài liệu, nên doc.setDocId cũng thay đổi các WebDocument của caller. Sort có chi phí O(N log N) và bản sao danh sách tốn O(N) tham chiếu.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Chọn đường xây dựng",
+          "lineRange": [
+            105,
+            116
+          ],
+          "explanation": "Dưới ngưỡng, build lặp và gọi index.addDocument(doc); từ ngưỡng trở lên nó gọi buildInBatches. Cả hai đường đều nạp theo thứ tự id vừa cấp, nên posting list không cần sort riêng. Log thời gian ở cuối là đo khi chạy thật, không phải cam kết thời gian của mọi corpus.",
+          "tourOrder": 4
+        },
+        {
+          "title": "Song song có giữ thứ tự",
+          "lineRange": [
+            119,
+            134
+          ],
+          "explanation": "Mỗi lô là subList; parallelStream map từng doc sang tokenize(indexableText(doc)) rồi toList giữ encounter order. Vòng for sau đó gọi addDocument(batch.get(i), tokensPerDoc.get(i)) tuần tự để ghép đúng token với tài liệu và giữ id tăng. Bộ nhớ tạm gồm token của một lô, còn tổng công việc vẫn là tổng tokenize/nén/nạp toàn corpus; tăng số lõi không làm các bước tuần tự biến mất.",
+          "tourOrder": 4
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java": {
+      "overview": "Lớp này quyết định cách ghép một dãy âm tiết thành các từ dựa trên tổng trọng số, trước khi tokenizer tạo token đưa vào chỉ mục. Hãy đọc segment từ đầu đến cuối rồi quay lại relax và traceBack: ba phương thức mô tả đầy đủ quy hoạch động, cập nhật và khôi phục lời giải. Nó sử dụng trie của từ điển, không dùng một thư viện NLP ngoài để phân đoạn.",
+      "sections": [
+        {
+          "title": "Nhận trie và trọng số",
+          "lineRange": [
+            69,
+            81
+          ],
+          "explanation": "Hai trường final giữ trie và điểm dành cho âm tiết chưa biết; constructor nhận VietnameseWordDictionary hoặc nhận trực tiếp trie để có thể kiểm tra bằng trọng số tự tạo. Những trường này không phải mảng làm việc dùng chung giữa các lần segment. Vì vậy mỗi lời gọi có thể giữ trạng thái tính toán riêng, miễn trie không bị sửa trong lúc đọc.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Khởi tạo lời giải tiền tố",
+          "lineRange": [
+            92,
+            102
+          ],
+          "explanation": "best[i] lưu tổng điểm lớn nhất cho i âm tiết đầu; trace[i] lưu vị trí tiền nhiệm của phương án đó. Mọi điểm ban đầu là âm vô cùng, riêng best[0]=0 biểu diễn tiền tố rỗng đã tới được. Hai mảng dài n+1 tạo chi phí bộ nhớ O(n); đầu vào rỗng trả ngay mốc {0}.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Duyệt các cạnh khả thi",
+          "lineRange": [
+            104,
+            130
+          ],
+          "explanation": "Với mỗi vị trí i đã tới được, mã luôn cho phép một cạnh âm tiết đơn với unknownSyllableWeight để tên riêng hoặc từ lạ không làm đứt đường đi. Sau đó trie.root, idOf và child được dùng để mở rộng tiền tố tới tối đa MAX_SYLLABLES; khi gặp NONE thì cắt nhánh, còn một nút là từ sẽ tạo cập nhật từ best[i]. Đây là tìm đường có tổng trọng số cao nhất trên đồ thị vị trí chỉ đi về phía trước. Có tối đa bốn bước trie mỗi i nên chi phí chuyển trạng thái kỳ vọng O(n), chưa kể xử lý độ dài chuỗi âm tiết.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Cập nhật có điều kiện",
+          "lineRange": [
+            132,
+            141
+          ],
+          "explanation": "segment giao kết quả cho traceBack sau khi đã duyệt các vị trí theo thứ tự tăng. relax chỉ thay best[to] và trace[to] khi score lớn hơn nghiêm ngặt giá trị hiện có, nên trường hợp bằng điểm giữ lựa chọn cũ. Bất biến cần tự chứng minh là mỗi trace[to] luôn trỏ tới một vị trí nhỏ hơn to của đường đi tương ứng.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Truy vết thành các mốc",
+          "lineRange": [
+            144,
+            156
+          ],
+          "explanation": "traceBack đi ngược từ n về 0 để đếm số token rồi cấp phát đúng một mảng boundaries. Lượt đi ngược thứ hai điền các mốc từ cuối về đầu, tạo dãy tăng dần dùng cho khoảng [boundaries[k], boundaries[k+1]). Hai lượt đều tuyến tính theo số token và không thay đổi trie hay các trường của segmenter.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java": {
+      "overview": "VietnameseTokenizer biến văn bản thành Token gồm term có dấu, term không dấu và vị trí trong chuỗi token được giữ lại. Nó nối pipeline chuẩn hóa ký tự, phân đoạn theo từ điển, lọc stopword và tạo alias cho inverted index. Khi đọc truy vấn và khi lập chỉ mục phải sử dụng cách tách từ tương thích; nếu ranh giới token khác nhau thì chỉ xóa dấu không đủ bảo đảm khớp.",
+      "sections": [
+        {
+          "title": "Token và từ điển chung",
+          "lineRange": [
+            86,
+            133
+          ],
+          "explanation": "Hai Pattern được biên dịch sẵn để dùng lại, còn record Token gom ba giá trị đầu ra của việc tách từ. DictionaryHolder khởi tạo một VietnameseWordDictionary khi được truy cập lần đầu; constructor mặc định gọi sharedDictionary thay vì nạp lại toàn bộ từ điển. Constructor có tham số nhận từ điển cụ thể, đọc stopword và tạo MaxWeightSegmenter; đây là điểm nối trực tiếp tới bài học quy hoạch động.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Đọc và chuẩn hóa âm tiết",
+          "lineRange": [
+            135,
+            170
+          ],
+          "explanation": "loadResourceLines đọc UTF-8, chuẩn hóa NFC/chữ thường, bỏ dòng trống hoặc dòng chú thích, rồi đưa stopword vào HashSet. splitIntoSyllables áp cùng chuẩn Unicode và locale, thay ký tự ngoài chữ/số/khoảng trắng bằng khoảng trắng và gom khoảng trắng trước khi split. Chi phí phụ thuộc số ký tự văn bản, không chỉ số token cuối cùng. Thiếu resource bị báo lỗi thay vì tự dùng một danh sách từ dừng tưởng tượng.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Sinh khóa không dấu",
+          "lineRange": [
+            177,
+            219
+          ],
+          "explanation": "stripDiacritics xử lý riêng đ/Đ vì đây không phải chỉ là một dấu kết hợp, sau đó dùng NFD và bỏ các combining mark. indexOfMark tìm dấu đầu tiên, còn isCombiningMark kiểm tra ba nhóm Unicode của dấu. Nếu không có dấu cần loại, phương thức trả chuỗi đã chuẩn hóa thay vì dựng thêm StringBuilder. Đây là phép quét theo số ký tự, được gọi cho mỗi token cần alias.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Tên mô tả tokenizer",
+          "lineRange": [
+            225,
+            232
+          ],
+          "explanation": "name trả chuỗi chứa tên MaxWeightDP, giới hạn âm tiết và số mục từ/stopword. IndexPersistence dùng chuỗi này để phát hiện một số trường hợp chỉ mục được tạo bởi tokenizer khác. Đây không phải hash nội dung từ điển: thay các mục mà vẫn giữ cùng số lượng có thể không đổi tên mô tả.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Tạo token và vị trí",
+          "lineRange": [
+            234,
+            267
+          ],
+          "explanation": "tokenize gọi splitIntoSyllables rồi segmenter.segment, đọc từng cặp mốc để tạo từ ghép có dấu gạch dưới hoặc âm tiết đơn. Chỉ âm tiết đơn bị kiểm tra stopword; một từ ghép không bị loại vì các thành phần của nó cũng là từ dừng. position chỉ tăng khi token được thêm vào danh sách, vì vậy phrase search dùng vị trí token đã chuẩn hóa và có thể bắc qua stopword đã bị bỏ. Bộ nhớ tạm cho âm tiết, mốc DP và token là tuyến tính theo đầu vào/đầu ra; dữ liệu từ điển chung là phần thường trực khác.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Ghép từ và chạy ví dụ",
+          "lineRange": [
+            270,
+            313
+          ],
+          "explanation": "joinWithUnderscore tính trước độ dài để nối các âm tiết của một token bằng StringBuilder, không tạo một chuỗi ứng viên mới cho mọi phép tra từ điển. main in tên tokenizer, token và các câu nhập nhằng để minh họa kết quả của resource hiện tại. Những dòng in ví dụ không phải số liệu đo mới trong bài phân tích; muốn kết luận đầu ra thực tế cần chạy đúng chương trình hoặc kiểm thử tương ứng.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java": {
+      "overview": "Lớp này nạp dữ liệu từ có tần suất và danh sách từ ghép bổ sung vào SyllableTrie để MaxWeightSegmenter có thể chấm điểm từng cạnh. Nó cung cấp quy tắc weightOf và các giới hạn mà tokenizer dựa vào, chứ không trực tiếp tách một câu. Phải đọc các hằng số, công thức và resource đang được nạp thay vì coi con số lịch sử trong chú thích là số mục hiện tại.",
+      "sections": [
+        {
+          "title": "Giới hạn và tham số",
+          "lineRange": [
+            64,
+            118
+          ],
+          "explanation": "MAX_SYLLABLES bằng 4 giới hạn số âm tiết của từ mà segmenter xét; PARAM lưu các cặp số mũ theo độ dài từ. UNKNOWN_SYLLABLE_WEIGHT dành cho cạnh một âm tiết lạ, còn CURATED_FREQUENCY gán tần suất cho từ ghép không có số liệu gốc. final trên tham chiếu mảng không khiến các phần tử bất biến, nên mã không công khai PARAM như một cấu hình có thể tùy ý ghi từ ngoài package.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Khởi tạo và hàm điểm",
+          "lineRange": [
+            124,
+            152
+          ],
+          "explanation": "Constructor sao chép param, tạo SyllableTrie rồi nạp cả vietnamese-words.txt lẫn vietnamese-bigrams.txt. weightOf dùng chỉ số theo syllables-1 để tính pow(log2(frequency+3),freqPower) nhân pow(syllables,lenPower). Vì từ điển lưu trọng số, segmenter so sánh được hai cách chia câu hợp lệ thay vì luôn lấy từ dài nhất. Chi phí nạp không nằm trong mỗi lần tokenize khi dùng dictionary chung.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Đọc từng nguồn từ điển",
+          "lineRange": [
+            159,
+            193
+          ],
+          "explanation": "load phân biệt resource có cột tần suất với resource thủ công: nguồn đầu tách bằng tab và gọi parsePositiveInt, nguồn sau dùng CURATED_FREQUENCY. Dòng trống, chú thích hoặc định dạng không hợp lệ bị bỏ; thiếu resource và lỗi đọc được báo thành ngoại lệ. Việc duyệt tuyến tính theo tổng ký tự của các dòng cộng chi phí thêm các âm tiết vào trie. Không có lời gọi API mạng trong đường nạp này.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Phân tích số và thêm từ",
+          "lineRange": [
+            203,
+            237
+          ],
+          "explanation": "parsePositiveInt quét trực tiếp ký tự để tránh cấp phát substring chỉ nhằm đọc số; ký tự không phải chữ số cho -1 và giá trị vượt int được chặn ở Integer.MAX_VALUE. addWord chuẩn hóa, tách âm tiết, bỏ từ vượt bốn âm tiết hoặc chứa âm tiết rỗng rồi gọi trie.insert với weightOf. wordCount và compoundCount đếm những dòng được chấp nhận qua đường này, nên không nên tự diễn giải chúng thành một phép băm kiểm chứng nội dung resource. Số chuyển trie cho một từ bị chặn bởi giới hạn âm tiết, còn xử lý chuỗi vẫn tính theo độ dài ký tự.",
+          "tourOrder": 5
+        },
+        {
+          "title": "Hợp đồng đọc của tokenizer",
+          "lineRange": [
+            247,
+            265
+          ],
+          "explanation": "normalize dùng NFC và chữ thường tiếng Việt, cùng hướng chuẩn hóa với phía tokenizer để các khóa tra cứu tương thích. trie trả cấu trúc dùng cho segmenter, còn wordCount và compoundCount cung cấp số đếm đã tích lũy. Đường sử dụng bình thường chỉ đọc trie sau khi constructor nạp xong; lớp không tự chứng minh an toàn nếu một bên khác tiếp tục sửa đối tượng trie nhận được.",
+          "tourOrder": 5
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/CompressedPostings.java": {
+      "overview": "CompressedPostings là biểu diễn ghi đĩa của một posting list, gồm số posting và ba mảng byte. Nó tận dụng các bất biến của InvertedIndex để bỏ tần suất dư thừa và nén số nguyên, rồi toPostings khôi phục lại các đối tượng Posting. Đừng nhầm lớp này với một posting list nén vẫn được duyệt trực tiếp trong đường truy vấn hiện tại: khi load, các posting được giải mã đầy đủ.",
+      "sections": [
+        {
+          "title": "Định dạng ba mảng",
+          "lineRange": [
+            76,
+            95
+          ],
+          "explanation": "Record giữ count, docIds, offsets và positions; EMPTY tái sử dụng biểu diễn rỗng. of cấp phát mảng docId dài count, offset dài count+1 và danh sách tham chiếu tới từng đoạn vị trí. Offset dư một phần tử là mốc cuối để cùng công thức hiệu hai phần tử áp dụng được cho cả posting cuối.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Kiểm tra rồi mã hóa",
+          "lineRange": [
+            97,
+            124
+          ],
+          "explanation": "Với mỗi posting, of buộc termFrequency bằng số vị trí; nếu khác thì ném ngoại lệ vì giải nén sẽ suy tần suất từ độ dài đoạn. running tạo offset tích lũy, còn các mảng vị trí gốc được tham chiếu trong danh sách segments thay vì sao chép ở bước gom. VByteCodec.encodeSorted mã hóa docId/offset theo delta, còn encodeSegments đặt lại mốc delta khi sang tài liệu khác. Với p posting và z vị trí, tổng công việc O(p+z) cùng các bộ đệm kết quả; không có bước sort trong hàm này.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Khôi phục posting gốc",
+          "lineRange": [
+            127,
+            146
+          ],
+          "explanation": "toPostings giải mã các docId và offset, tính sizes[i]=cumulative[i+1]-cumulative[i], rồi nhờ decodeSegments tái tạo vị trí từng tài liệu. Nó tạo một Posting mới với tf bằng độ dài đoạn vị trí. Ví dụ các tần suất [2,1,3] tương ứng offset [0,2,3,6], nên cả ba tần suất được khôi phục bằng phép trừ kề nhau. Kết quả trong bộ nhớ cần O(p+z), không chỉ O(p).",
+          "tourOrder": 6
+        },
+        {
+          "title": "Đếm byte đã mã hóa",
+          "lineRange": [
+            149,
+            151
+          ],
+          "explanation": "totalBytes cộng độ dài ba mảng byte, là phép O(1) do độ dài mảng được lưu sẵn. Giá trị này không bao gồm header đối tượng Java, các khóa term, metadata, base64/JSON trên đĩa hay toàn bộ heap của search engine.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/IndexPersistence.java": {
+      "overview": "IndexPersistence chịu trách nhiệm chuyển InvertedIndex thành dữ liệu JSON có phiên bản và nạp lại để bỏ qua việc lập chỉ mục từ đầu. Đường chạy thực tế là save/load với kiểm tra định dạng và tên tokenizer; phần saveRaw/main phía dưới là công cụ so sánh định dạng. Hãy tách lỗi đọc cache dẫn xuất khỏi corpus nguồn: hàm này ném lỗi có thông tin để bên điều phối quyết định dựng lại.",
+      "sections": [
+        {
+          "title": "Cấu hình JSON và lưu",
+          "lineRange": [
+            43,
+            58
+          ],
+          "explanation": "createMapper đăng ký JavaTimeModule và ghi thời gian không theo timestamp số, phù hợp trường thời điểm trong metadata. save tạo thư mục cha nếu cần rồi ghi index.exportData, nơi các posting đã được chuyển sang CompressedPostings. Chi phí phụ thuộc toàn bộ dữ liệu xuất ra và I/O; đây không phải thao tác O(1) chỉ vì thân hàm ngắn. Mã dùng writeValue trực tiếp tới tệp, không có một bước atomic rename tại đây.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Nạp và kiểm tra phiên bản",
+          "lineRange": [
+            74,
+            86
+          ],
+          "explanation": "load đọc InvertedIndex.IndexData và chuyển lỗi kiểu dữ liệu Jackson thành thông báo không tương thích định dạng. Sau đó nó so version với FORMAT_VERSION, kiểm tra tokenizer rồi gọi InvertedIndex.importData để khôi phục posting và trạng thái dẫn xuất. Đường này đọc/giải mã toàn bộ chỉ mục, nên bộ nhớ và thời gian tỷ lệ dữ liệu được nạp. Nó không chỉ giữ các byte posting nén và chờ từng truy vấn mới giải mã.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Nhận diện tokenizer khác",
+          "lineRange": [
+            104,
+            139
+          ],
+          "explanation": "checkTokenizerMatches chấp nhận dữ liệu cũ thiếu stored name nhưng in cảnh báo; nếu tên khác current.name thì ném IOException. Chuỗi name có mô tả thuật toán và số đếm tài nguyên, hữu ích nhưng không phải hash nội dung từ điển. formatMismatchMessage mô tả khác biệt phiên bản, còn load(path) tạo tokenizer mặc định rồi gọi overload có tokenizer. Trong luồng ứng dụng cần dùng đúng tokenizer chung để việc index và parse query tương thích.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Mốc so sánh không nén",
+          "lineRange": [
+            148,
+            164
+          ],
+          "explanation": "RawIndexData và saveRaw chỉ phục vụ phép so sánh định dạng: mã xuất biểu diễn nén hiện tại rồi giải mã posting trở lại thành Map<String,List<Posting>>. Tham số indent bật định dạng đẹp của Jackson. Không coi cấu trúc mốc đo này là định dạng được load mặc định của ứng dụng.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Chương trình đo minh họa",
+          "lineRange": [
+            175,
+            222
+          ],
+          "explanation": "main đọc corpus, xây chỉ mục, tạo thư mục tạm rồi ghi ba cách biểu diễn để in kích thước. Cuối cùng nó nạp lại bản nén và so sánh số term, số tài liệu, độ dài trung bình và một posting mẫu nếu có. Đây là một kiểm tra mẫu trong công cụ dòng lệnh, không phải chứng minh rằng mọi posting đều đã được so sánh ở đây. Các con số chỉ xuất hiện khi thực sự chạy chương trình; bài học này không tự tạo một kết quả benchmark.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/index/Posting.java": {
+      "overview": "Một Posting biểu diễn sự xuất hiện của một term trong một tài liệu bằng docId, termFrequency và các vị trí int[]. Kiểu dữ liệu này nối inverted index với cả scoring lẫn phrase search, nên tính đúng của vị trí và tần suất phải được giữ qua nén/giải nén. Record khóa các tham chiếu trường, nhưng mảng vị trí vẫn cần được người dùng coi là chỉ đọc.",
+      "sections": [
+        {
+          "title": "Dữ liệu và constructor thực",
+          "lineRange": [
+            43,
+            57
+          ],
+          "explanation": "Record khai báo ba thành phần; compact constructor có thật tại dòng 48–52 đổi positions null thành một mảng rỗng dùng chung. positionCount trả độ dài mảng trong O(1). Constructor này không kiểm tra tf bằng độ dài và cũng không sao chép mảng, vì vậy các bất biến mạnh hơn phải đến từ nơi tạo Posting hoặc CompressedPostings.of. Đây là constructor được viết rõ trong nguồn, khác với việc tự đặt tên một constructor không có thân trong mã.",
+          "tourOrder": 6
+        },
+        {
+          "title": "So sánh nội dung mảng",
+          "lineRange": [
+            59,
+            73
+          ],
+          "explanation": "equals so docId, tần suất và Arrays.equals trên vị trí; hashCode dùng Arrays.hashCode theo cùng nội dung. Record mặc định không cho đúng ngữ nghĩa mong muốn với trường mảng nếu chỉ so danh tính tham chiếu, nên hai phương thức này được viết lại. Chi phí equals/hashCode có thể tuyến tính theo số vị trí; chỉnh sửa mảng sau khi dùng đối tượng làm khóa hash sẽ phá tính ổn định của khóa.",
+          "tourOrder": 6
+        },
+        {
+          "title": "Biểu diễn để quan sát",
+          "lineRange": [
+            75,
+            79
+          ],
+          "explanation": "toString in cả docId, tf và Arrays.toString của positions để hỗ trợ đọc ví dụ và gỡ lỗi. Vì nó duyệt các vị trí để tạo chuỗi, chi phí tăng theo số vị trí được in. Không nhầm cách hiển thị này với định dạng nén dùng khi lưu chỉ mục.",
+          "tourOrder": 6
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/QueryParser.java": {
+      "overview": "QueryParser chuyển chuỗi người dùng thành ParsedQuery rồi thành cây QueryNode để bước truy xuất có cấu trúc rõ ràng. Nó nhận Tokenizer qua constructor, tách cú pháp trước rồi tokenize từng thành phần theo quy tắc của pipeline. Đây là bộ quét cho một tập cú pháp cụ thể, không phải một parser Boolean đầy đủ với mọi phép nhóm ngoặc.",
+      "sections": [
+        {
+          "title": "Hợp đồng truy vấn có cấu trúc",
+          "lineRange": [
+            40,
+            77
+          ],
+          "explanation": "Các hằng số quy định regex cụm có ngoặc kép, từ khóa OR phân biệt chữ hoa và tiền tố site:. ParsedQuery giữ mustTerms, phrases, excludedTerms, orGroups và siteFilter; constructor ngắn đặt OR rỗng/site null, còn isEmpty chỉ kiểm tra phần khẳng định. Một truy vấn chỉ có loại trừ không có tập nền để truy hồi. Constructor nhận tokenizer cho phép giữ cách phân đoạn query giống lúc tạo index.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Tách riêng cụm có ngoặc",
+          "lineRange": [
+            79,
+            99
+          ],
+          "explanation": "parse trả cấu trúc rỗng cho null hoặc chuỗi trắng, rồi Matcher tìm các cụm có ngoặc kép. Phần ngoài ngoặc được ghép vào remaining và cụm không trắng được lưu riêng. Nhờ vậy từ của cụm không bị đồng thời đưa vào must-term rồi đếm hai lần trong trọng số query. Hai phần này sẽ được tokenize theo các ranh giới khác nhau ở phía dưới.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Nhận toán tử theo từ thô",
+          "lineRange": [
+            101,
+            146
+          ],
+          "explanation": "Vòng lặp xét từng từ phân cách bởi khoảng trắng để nhận site:, OR và dấu trừ đầu từ. OR lấy từ thô cuối của mustRaw và các từ ngay sau OR để lập nhóm, nên không được tự suy ra rằng mọi cụm nhiều từ là một vế hoàn chỉnh như trong parser tổng quát. Site-filter hợp lệ sau cùng ghi đè site trước đó; dấu trừ đơn lẻ không trở thành must-term. Chi phí quét phụ thuộc độ dài chuỗi, còn ý nghĩa của cú pháp phải bám đúng cách tiêu thụ các phần tử words này.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Tokenize đúng ranh giới cú pháp",
+          "lineRange": [
+            148,
+            178
+          ],
+          "explanation": "Các mustRaw được nối lại rồi tokenize chung để ghép từ có ngữ cảnh; các cụm có ngoặc tokenize riêng từng cụm. Mỗi vế thô của nhóm OR được tokenize rồi tất cả term của các vế được gom thành alternatives; nếu chỉ còn một term thì chuyển nó về must-term. Chú thích nói Longest Matching là dấu vết cũ: lời gọi thực sự đi qua tokenizer được truyền vào, hiện dùng MaxWeightDP. Không đoán sẵn đầu ra tiếng Việt khi chưa xem resource và kết quả tokenizer.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Xây cây rồi giao hợp đồng",
+          "lineRange": [
+            194,
+            225
+          ],
+          "explanation": "buildAst tạo TermNode, PhraseNode và OrNode cho phần khẳng định, rồi bọc các term bị loại trong NotNode. Không có nhánh khẳng định thì trả null, còn trường hợp bình thường trả một AndNode chứa các con. tokenizeToTerms chỉ lấy token.term từ tokenizer; nó không tự xóa dấu riêng cho mọi term. Việc duyệt AST và tìm tài liệu nằm ở các lớp evaluate, không diễn ra trong buildAst.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Theo dõi ví dụ thật",
+          "lineRange": [
+            228,
+            247
+          ],
+          "explanation": "main liệt kê ba chuỗi query có cụm, OR hoặc site-filter và in các trường ParsedQuery cùng describe của cây. Hãy dùng ví dụ để đi từng chỉ số i của vòng words trước khi giải thích một OR group. Các lệnh in là công cụ quan sát; bài học không coi chúng là một bộ kiểm thử đã chạy hoặc một bảo đảm ngữ nghĩa khác với mã.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java": {
+      "overview": "QueryNode là giao diện gốc của cây truy vấn, nối parser với các phép truy xuất trên SearchIndex. Nó quy định ba thao tác: lấy docId, ước lượng số kết quả và mô tả cây. Thiết kế sealed làm tập kiểu con được phép triển khai trở nên rõ ràng trong mã.",
+      "sections": [
+        {
+          "title": "Giới hạn kiểu và truy xuất",
+          "lineRange": [
+            40,
+            49
+          ],
+          "explanation": "sealed interface cùng permits liệt kê TermNode, PhraseNode, AndNode, OrNode và NotNode là các kiểu triển khai được phép. evaluate nhận một SearchIndex rồi trả danh sách Integer docId; hợp đồng của hệ truy xuất dựa trên kết quả đã sắp tăng theo ID. Interface không tự chứng minh độ phức tạp: mỗi kiểu con có thuật toán và cấp phát khác nhau.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Ước lượng và mô tả cây",
+          "lineRange": [
+            51,
+            58
+          ],
+          "explanation": "estimatedSize cung cấp thông tin để AndNode chọn nhánh hẹp trước mà không cần đánh giá toàn bộ kết quả chỉ để biết nên bắt đầu ở đâu. describe trả chuỗi phục vụ giải thích/gỡ lỗi thay vì tham gia tính điểm. Với TermNode, ước lượng là df chính xác; với cây tổ hợp đó có thể chỉ là cận hoặc ước lượng thô. Không dùng số ước lượng như một điểm relevance.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/TermNode.java": {
+      "overview": "TermNode là lá đơn giản nhất của cây: giữ một term và truy xuất các tài liệu có term đó. Nó sử dụng SearchIndex thay vì phụ thuộc trực tiếp một implementation cụ thể. Đây là điểm nên đọc đầu tiên trước các nút AND hoặc phrase.",
+      "sections": [
+        {
+          "title": "Từ posting thành docId",
+          "lineRange": [
+            15,
+            20
+          ],
+          "explanation": "evaluate gọi index.getPostings(term) rồi PostingListMerger.docIdsOf để tạo danh sách ID mới. Lookup term có chi phí kỳ vọng O(1) trong InvertedIndex, nhưng bước sao chép duyệt df(t) posting nên cả thời gian lẫn đầu ra đều O(df(t)). Chính cấp phát List<Integer> này cho thấy đường AST hiện tại đã vật chất hóa ID, không duyệt hoàn toàn bằng PostingCursor.",
+          "tourOrder": 7
+        },
+        {
+          "title": "Ước lượng rẻ và nhãn",
+          "lineRange": [
+            22,
+            30
+          ],
+          "explanation": "estimatedSize trả index.getDocumentFrequency(term), là kích thước posting list và kỳ vọng O(1) với implementation hiện tại. AndNode sử dụng giá trị này để thử nhánh ít kết quả trước. describe chỉ trả term làm nhãn, không bổ sung một cú pháp hay một bước lọc khác.",
+          "tourOrder": 7
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/PostingListMerger.java": {
+      "overview": "Lớp tiện ích này chứa thuật toán trên posting/docId và phép kiểm tra vị trí cho cụm từ. Đọc intersect và union để nắm bất biến danh sách đã sắp xếp, rồi đọc matchesPhrase để thấy vì sao cần giữ int[] positions trong chỉ mục. Các helper cursor/galloping cũng được cài đặt nhưng cần kiểm tra call site trước khi mô tả chúng là đường chạy của truy vấn HTTP.",
+      "sections": [
+        {
+          "title": "Trích danh sách ID",
+          "lineRange": [
+            48,
+            60
+          ],
+          "explanation": "Constructor private ngăn tạo đối tượng tiện ích không cần thiết. docIdsOf duyệt một posting list và thêm docId vào ArrayList có sức chứa dự kiến bằng số posting. Nó giữ thứ tự nguồn nhưng không tự sort hoặc khử trùng, nên phụ thuộc bất biến posting của index. Với p posting, công việc và danh sách kết quả đều O(p), gồm chi phí boxing Integer nếu phải cấp phát.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Giao hai dãy đã sắp",
+          "lineRange": [
+            63,
+            83
+          ],
+          "explanation": "intersect giữ hai con trỏ i,j; hai ID bằng nhau thì thêm một ID và tiến cả hai, khác nhau thì bỏ qua phía nhỏ hơn. Do danh sách tăng dần, ID nhỏ hơn không thể xuất hiện trong phần còn lại của phía kia. Mỗi con trỏ chỉ tiến nên thời gian O(m+n) và bộ nhớ đầu ra O(min(m,n)) trong trường hợp xấu nhất. Ví dụ có thật trong main cho giao [3,5].",
+          "tourOrder": 8
+        },
+        {
+          "title": "Hợp và loại ID trùng",
+          "lineRange": [
+            86,
+            112
+          ],
+          "explanation": "union dùng cùng cách so sánh hai đầu nhưng giữ cả phần tử chỉ xuất hiện một phía. Khi hai ID bằng nhau nó thêm một lần rồi tiến cả hai, cuối cùng chép phần đuôi còn lại. Chi phí O(m+n) thời gian và O(m+n) đầu ra; nó không xây HashSet trung gian. Giả định đầu vào đã là dãy tăng và không chứa trùng trong từng danh sách vẫn quan trọng.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Các helper cursor hiện có",
+          "lineRange": [
+            123,
+            189
+          ],
+          "explanation": "intersectCursors dùng next khi gặp nhau và skipTo khi hai docId lệch, giúp nhảy qua khoảng lớn qua ArrayPostingCursor. intersectAll sắp posting list ngắn trước, dùng cursor ở giao đầu rồi kết hợp cursor với danh sách kết quả cho các giao sau. Đây là thuật toán có thật; tuy nhiên AndNode.evaluate hiện gọi intersect trên List<Integer>, và PhraseNode lọc thô qua AndNode. Vì vậy không tự gán lợi ích galloping cho mọi truy vấn chỉ từ sự tồn tại của helper. Chi phí một skipTo dựa trên khoảng nhảy log(gap+1), còn danh sách kết quả vẫn phải cấp phát.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Kiểm tra vị trí liên tiếp",
+          "lineRange": [
+            207,
+            239
+          ],
+          "explanation": "matchesPhrase lấy mỗi mảng vị trí một lần qua index.getPositions, rồi thử từng vị trí start của term đầu. Với term thứ i, Arrays.binarySearch phải tìm được start+i; chỉ cần một vị trí đầu thỏa mọi term là trả true. Chi phí một tài liệu gồm tìm posting theo từng term và tối đa f0 lần tìm kiếm nhị phân trên các mảng vị trí còn lại, cộng O(h) tham chiếu mảng tạm cho h term. Vị trí là token sau segmentation/lọc stopword của văn bản index, không phải offset ký tự hoặc yêu cầu giữ nguyên dấu câu; nó có thể bắc qua stopword đã bỏ và ranh giới title/description/body đã nối.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Đối chiếu ví dụ cụ thể",
+          "lineRange": [
+            242,
+            258
+          ],
+          "explanation": "main tạo hai posting list với ID và vị trí khai báo tường minh, rồi in intersect, union và intersectCursors. Ví dụ cho phép tính tay giao [3,5] và hợp [1,2,3,5,7,8] mà không bị ảnh hưởng bởi cách tách từ điển. Hãy so sánh kết quả các helper trên cùng đầu vào trước khi suy luận khác biệt hiệu năng; các lệnh in này không phải một phép đo latency mới.",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/AndNode.java": {
+      "overview": "AndNode là nút tổ hợp yêu cầu các nhánh khẳng định cùng khớp, sau đó loại tài liệu thuộc các nhánh NOT. Nó dùng ước lượng kích thước để làm hẹp kết quả trung gian sớm. Đường evaluate hiện tại thao tác trên List<Integer> đã lấy từ các nút con, là chi tiết quan trọng khi phân tích bộ nhớ hoặc so với các helper cursor.",
+      "sections": [
+        {
+          "title": "Tách phần khẳng định và NOT",
+          "lineRange": [
+            27,
+            48
+          ],
+          "explanation": "evaluate trả rỗng khi không có con và chia children thành positives với negatives bằng instanceof. Nếu chỉ có NOT, nó ném UnsupportedOperationException thay vì duyệt gần cả corpus để dựng tập bù. Tập nền cho phép trừ phải được tạo từ ít nhất một điều kiện khẳng định. Hai danh sách tạm cần O(k) tham chiếu với k nhánh con.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Giao nhánh nhỏ trước",
+          "lineRange": [
+            50,
+            58
+          ],
+          "explanation": "positives được sort theo estimatedSize; accumulator bắt đầu bằng kết quả nhánh nhỏ nhất rồi được giao với từng nhánh tiếp theo. Rỗng là phần tử hấp thụ của phép giao nên mã dừng ngay khi không còn ID. Sort thêm O(k log k) lần so sánh ước lượng, ngoài chi phí evaluate các con và các lượt intersect tuyến tính theo kích thước danh sách. Dòng 57 gọi PostingListMerger.intersect chứ không gọi intersectAll hoặc intersectCursors.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Trừ điều kiện loại trừ",
+          "lineRange": [
+            60,
+            67
+          ],
+          "explanation": "Sau các giao khẳng định, từng NotNode được áp qua evaluateAgainst trên accumulator hiện có. Nhờ giới hạn trên tập đã truy xuất, pipeline tránh tự tạo toàn bộ tập tài liệu phủ định. Nếu bộ kết quả đã rỗng thì không chạy các phép trừ tiếp. NOT vì vậy có vai trò phụ thuộc ngữ cảnh AND trong cách cài đặt này.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Ước lượng và diễn giải",
+          "lineRange": [
+            69,
+            88
+          ],
+          "explanation": "estimatedSize lấy giá trị nhỏ nhất của các con khẳng định và bỏ qua NOT, phản ánh cận trên của phép giao. describe gọi mô tả các con rồi nối bằng AND để người đọc nhìn cây. Ước lượng không phải kết quả đã được tính và không dùng để xếp hạng relevance. Với cây sâu, việc hỏi ước lượng cũng đi qua cấu trúc con chứ không mặc nhiên O(1).",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java": {
+      "overview": "PhraseNode xử lý một danh sách term cần xuất hiện liên tiếp theo thứ tự trong chuỗi token đã index. Nó dùng hai giai đoạn: tìm tài liệu có đủ term, rồi kiểm chứng vị trí chỉ trong tập nhỏ đó. Cụm có ngoặc trong truy vấn vì vậy không tương đương so khớp nguyên văn chuỗi HTML ban đầu.",
+      "sections": [
+        {
+          "title": "Lọc thô bằng cây AND",
+          "lineRange": [
+            20,
+            31
+          ],
+          "explanation": "evaluate tạo TermNode cho từng term rồi gọi new AndNode(asTerms).evaluate(index). Điều kiện cùng tồn tại là điều kiện cần của liên tiếp, nên bước này thu nhỏ tập cần kiểm tra vị trí. Nó dùng đúng đường giao List<Integer> của AndNode, không tự chuyển sang helper intersectCursors. Danh sách nút tạm cần O(h) với h term, ngoài các danh sách ID được truy xuất.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Xác nhận bằng vị trí token",
+          "lineRange": [
+            33,
+            40
+          ],
+          "explanation": "Mỗi ID trong rough được kiểm tra bằng PostingListMerger.matchesPhrase rồi thêm vào exact nếu thỏa. Không có lời gọi đọc/gỡ nén body hoặc so sánh lại toàn văn trong vòng này; dữ liệu quyết định là positions trong posting. Positions được tokenizer đánh số sau khi loại stopword, trên văn bản title+description+body do index nối lại. Vì vậy “liên tiếp” ở đây là liên tiếp trong biểu diễn đã chuẩn hóa, có thể vượt stopword hay ranh giới trường mà văn bản gốc phân biệt.",
+          "tourOrder": 8
+        },
+        {
+          "title": "Cận kích thước và hiển thị",
+          "lineRange": [
+            42,
+            54
+          ],
+          "explanation": "estimatedSize lấy df nhỏ nhất trong các term vì kết quả cụm không thể lớn hơn tập tài liệu có term hiếm nhất. Nó cần O(h) lượt hỏi document frequency; cụm rỗng cho ước lượng 0 và evaluate cũng trả rỗng. describe thêm ngoặc kép quanh các term để gỡ lỗi, không chạy lại tokenizer hoặc thay đổi ranh giới cụm.",
+          "tourOrder": 8
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/CandidateResolver.java": {
+      "overview": "CandidateResolver nối kết quả phân tích cú pháp với tập docId được phép chấm điểm. Lớp này thực thi AST, chạy bộ lọc rồi nới lỏng một số term AND ngầm định khi không còn ứng viên. Bản đồ tần suất gửi sang ranking luôn được tạo từ truy vấn gốc, kể cả khi tập điều kiện truy hồi đã thay đổi.",
+      "sections": [
+        {
+          "title": "Hợp đồng kết quả",
+          "lineRange": [
+            47,
+            88
+          ],
+          "explanation": "Danh sách FILTERS có thứ tự cố định: DomainFilter trước, MaxCandidatesFilter sau. ResolvedQuery mang candidateDocIds, queryTermFrequency và droppedTerms để bên gọi biết những term đã bị bỏ. wasRelaxed là phương thức viết tường minh; các accessor của record là cơ chế Java, không phải thuật toán truy hồi mới.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Thực thi truy vấn đầy đủ",
+          "lineRange": [
+            90,
+            126
+          ],
+          "explanation": "resolve tạo tần suất một lần, gọi AST_BUILDER.buildAst rồi ast.evaluate trước khi applyFilters. Không có cây thì kết quả rỗng; nếu lọc xong còn ứng viên thì trả ngay, chưa thử nới lỏng. applyFilters dừng khi tập rỗng và chỉ gọi apply của bộ lọc có isApplicable đúng, vì vậy điều kiện site vẫn được áp trên mỗi lần thử.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Bỏ điều kiện có kiểm soát",
+          "lineRange": [
+            156,
+            199
+          ],
+          "explanation": "relaxAndRetry chỉ xét mustTerms, không xóa cụm từ, nhóm OR, site hay term loại trừ. Đầu tiên nó bỏ toàn bộ term có df=0 cùng lúc; nếu vẫn không khớp, nó sắp xếp phần còn lại theo df giảm dần rồi bỏ term phổ biến nhất trước. Vòng lặp dừng khi còn một term, nên đây không phải phép chuyển toàn bộ truy vấn thành OR. Với k term, có O(k) lần đánh giá AST; ngoài chi phí mỗi lần đánh giá còn có O(k log k) sắp xếp và có thể O(k²) dịch/copy danh sách.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Thử lại và giữ ràng buộc",
+          "lineRange": [
+            206,
+            253
+          ],
+          "explanation": "attempt tạo ParsedQuery mới với danh sách must-term rút gọn nhưng giữ nguyên phrases, excludedTerms, orGroups và siteFilter. Nó dựng và đánh giá cây mới, chạy lại các bộ lọc rồi trả về tần suất truy vấn gốc cùng bản sao droppedTerms nếu thành công. isUnmatchable dừng sớm khi một phrase chứa term không tồn tại hoặc cả nhóm OR không có lựa chọn tồn tại; bỏ must-term sẽ không cứu được các ràng buộc đó.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Tần suất truy vấn gốc",
+          "lineRange": [
+            265,
+            281
+          ],
+          "explanation": "buildQueryTermFrequency cộng từng must-term, từng term trong phrase và từng lựa chọn trong nhóm OR vào HashMap. Các term loại trừ không được cộng vào điểm. Ví dụ minh họa: nếu truy hồi bỏ term x để có ứng viên, x vẫn có khóa/tần suất trong map này; scorer sẽ quyết định đóng góp theo posting và công thức của chính nó, chứ resolver không xóa trọng số x.",
+          "tourOrder": 9
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java": {
+      "overview": "DomainFilter giới hạn ứng viên theo hostname của tài liệu sau khi truy hồi Boolean. Nó đọc metadata URL qua SearchIndex và không có posting list host riêng. Việc đặt lớp này trước bộ cắt số ứng viên giúp kiểm tra domain trên toàn tập vừa truy hồi trước khi lấy tiền tố.",
+      "sections": [
+        {
+          "title": "Khi nào áp bộ lọc",
+          "lineRange": [
+            27,
+            32
+          ],
+          "explanation": "isApplicable chỉ kiểm tra parsed.siteFilter khác null. Điều này phân biệt truy vấn có toán tử site với truy vấn bình thường, không tự suy domain từ nội dung term. Việc tách điều kiện áp dụng ra khỏi apply cho phép CandidateResolver dùng cùng một vòng lặp filter.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Giữ host và subdomain",
+          "lineRange": [
+            34,
+            49
+          ],
+          "explanation": "apply duyệt từng docId, bỏ tài liệu không tồn tại và chỉ giữ host bằng wanted hoặc kết thúc bằng dấu chấm cộng wanted. Ví dụ site:example.com có thể giữ news.example.com nhưng không giữ notexample.com chỉ vì chuỗi đuôi giống nhau. Chi phí tỷ lệ với số ứng viên và tổng độ dài URL/host được phân tích; danh sách filtered có bộ nhớ O(C) theo số ứng viên ban đầu.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Chuẩn hóa hostname",
+          "lineRange": [
+            51,
+            70
+          ],
+          "explanation": "hostOf dùng URI.create(...).getHost, chuyển chữ thường với Locale.ROOT rồi bỏ tiền tố www. nếu có. URL rỗng, host không xác định hoặc ngoại lệ đều cho null và bị apply loại. name trả nhãn site để nhận diện bộ lọc; phương thức này không thay đổi hành vi khớp.",
+          "tourOrder": 9
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java": {
+      "overview": "MaxCandidatesFilter bảo vệ bước chấm điểm bằng cách giới hạn độ dài tập ứng viên. Ngưỡng mặc định là 10.000 và constructor khác cho phép truyền số dương. Nó giữ tiền tố theo thứ tự docId hiện có, vì vậy không phải WAND, MaxScore hay thuật toán bảo toàn top-K toàn corpus.",
+      "sections": [
+        {
+          "title": "Ngưỡng và kiểm tra đầu vào",
+          "lineRange": [
+            26,
+            42
+          ],
+          "explanation": "Constructor không tham số chuyển tiếp tới ngưỡng DEFAULT_MAX_CANDIDATES=10_000. Constructor nhận số kiểm tra maxCandidates phải lớn hơn 0 trước khi lưu vào trường final. Đây là giới hạn số tài liệu gửi đi chấm, không phải số kết quả mà người dùng yêu cầu trên một trang.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Cắt tiền tố docId",
+          "lineRange": [
+            44,
+            60
+          ],
+          "explanation": "isApplicable luôn đúng; apply trả nguyên danh sách nếu chưa vượt ngưỡng nên không cấp phát thêm trong nhánh này. Khi vượt, List.copyOf(candidates.subList(0,maxCandidates)) sao chép đúng K phần tử đầu với O(K) thời gian và bộ nhớ bổ sung. Vì danh sách được truy hồi theo docId chứ không theo score, một tài liệu điểm cao nằm sau tiền tố có thể bị loại trước ranking; totalResults của đường phục vụ vì thế không nhất thiết là tổng số khớp không giới hạn.",
+          "tourOrder": 9
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java": {
+      "overview": "RelevanceScorer là hợp đồng Strategy để thay TF-IDF, BM25 hoặc chuỗi decorator mà ResultRanker vẫn dùng cùng API. Có hai cấp gọi: score cho một tài liệu và prepare cho một truy vấn, trả về DocumentScorer chỉ nhận docId. Phân biệt hai cấp này giúp hiểu tối ưu thực tế mà không nhầm rằng toàn bộ ranking chỉ còn O(q).",
+      "sections": [
+        {
+          "title": "Hợp đồng chấm điểm",
+          "lineRange": [
+            30,
+            48
+          ],
+          "explanation": "score nhận bản đồ tần suất truy vấn, docId và SearchIndex; đây là khai báo interface, không chứa công thức mặc định. name cung cấp nhãn mô hình và decorator có thể ghép nhãn của mô hình bên trong. Các số chất lượng trong phần chú thích phía trên là ghi chép cũ trong source, không phải phép đo vừa được thực hiện bởi bài phân tích này.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Hàm gắn với truy vấn",
+          "lineRange": [
+            50,
+            59
+          ],
+          "explanation": "DocumentScorer là functional interface có duy nhất score(int docId). TF-IDF và BM25 có thể trả lambda giữ sẵn mảng term, IDF và các trọng số tính từ query. Lambda đó vẫn phải tra tần suất trong từng tài liệu; chuẩn bị truy vấn không làm mất chi phí phụ thuộc số ứng viên.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Chuẩn bị một lần",
+          "lineRange": [
+            61,
+            87
+          ],
+          "explanation": "prepare mặc định chỉ trả lambda chuyển tiếp về score(queryTermFrequency,docId,index), nên bản mặc định chưa tự tính trước gì. Các scorer chuyên biệt override prepare để chuẩn bị trọng số; decorator gọi prepare của inner và bọc DocumentScorer đã chuẩn bị. ResultRanker gọi prepare đúng một lần rồi dùng prepared.score cho mọi ứng viên, tránh lặp các phép logarit chỉ phụ thuộc truy vấn.",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java": {
+      "overview": "TfIdfScorer hiện thực điểm TF-IDF với log-TF và chuẩn hóa độ dài tài liệu bằng căn bậc hai số token. Tên trả về là TF-IDF cosine nhưng mẫu số phía tài liệu là xấp xỉ độ dài, không phải norm vector TF-IDF đầy đủ. prepare giữ các mảng song song cho truy vấn và score đơn lẻ chuyển tiếp về cùng công thức để tránh hai bản cài đặt lệch nhau.",
+      "sections": [
+        {
+          "title": "TF và IDF chính xác",
+          "lineRange": [
+            33,
+            51
+          ],
+          "explanation": "tf(f)=1+log10(f) khi f>0, ngược lại bằng 0; idf(N,df)=log10(N/df) khi cả N và df dương, ngược lại bằng 0. Ví dụ tính tay: tf(10)=2 và idf(100,10)=1. Một term xuất hiện ở toàn bộ tài liệu có IDF bằng 0, nên với riêng term đó mô hình này không tạo độ phân biệt.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Lối gọi điểm đơn lẻ",
+          "lineRange": [
+            53,
+            70
+          ],
+          "explanation": "score(queryTermFrequency,docId,index) gọi prepare(...).score(docId), không có công thức thứ hai. Nếu gọi score trực tiếp cho từng ứng viên thì sẽ chuẩn bị lại từng lần. Đường nóng ResultRanker dùng prepare một lần, vì vậy khi đánh giá hiệu năng phải phân biệt hai cách gọi này.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Chuẩn bị vector truy vấn",
+          "lineRange": [
+            90,
+            117
+          ],
+          "explanation": "Với mỗi term t, prepare tính wq(t)=tf(fq(t))*idf(t), bỏ IDF không dương rồi lưu terms, idfValues và queryWeights vào ba mảng. queryNorm bằng sqrt(sum(wq(t)²)); nếu không giữ term nào hoặc norm bằng 0 thì lambda trả điểm 0. Chuẩn bị tốn O(q) tra thống kê và O(q) bộ nhớ theo số term phân biệt, dưới giả định bảng băm của index tra cứu trung bình O(1).",
+          "tourOrder": 10
+        },
+        {
+          "title": "Tích vô hướng và norm",
+          "lineRange": [
+            119,
+            133
+          ],
+          "explanation": "Lambda tính dot=sum(wq(t)*tf(fd(t))*idf(t)) trên các term được giữ, rồi chia cho queryNorm*sqrt(max(docLength,1)). Mỗi getTermFrequency hiện dùng binary search trên posting list, nên một tài liệu tốn O(q log d) với d là độ dài posting lớn nhất. Không được thay sqrt(docLength) bằng norm vector đầy đủ khi giải thích source: đó sẽ là công thức khác với mã đang chạy.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Ví dụ có sẵn trong mã",
+          "lineRange": [
+            135,
+            155
+          ],
+          "explanation": "main dựng hai WebDocument về máy tính và nấu ăn, thêm theo docId 0 rồi 1 và chấm query Map.of(\"máy_tính\",1). Đây là demo thật có sẵn để đọc đường gọi và dự đoán tài liệu nào có term liên quan. Các dòng println không phải kết quả đã được ghi lại ở đây; muốn đối chiếu số chính xác phải chạy demo với từ điển/tokenizer hiện tại.",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java": {
+      "overview": "BM25Scorer là lựa chọn Strategy khác sử dụng bão hòa tần suất và chuẩn hóa độ dài theo avgdl. prepare tính IDF một lần cho mỗi khóa term có trong corpus, sau đó lambda tính điểm từng tài liệu. Mã này duyệt queryTermFrequency.keySet, vì vậy tần suất lặp của term trong query không được nhân thêm như biến thể TF-IDF bên cạnh.",
+      "sections": [
+        {
+          "title": "Tham số của BM25",
+          "lineRange": [
+            45,
+            69
+          ],
+          "explanation": "Mặc định k1=1.2 và b=0.75; constructor từ chối k1 âm và b ngoài [0,1]. k1 điều khiển bão hòa tần suất, còn b điều khiển mức chuẩn hóa độ dài. Đọc kiểm tra thực tế này thay vì giả định có thêm quy tắc kiểm tra số hữu hạn chưa được viết trong constructor.",
+          "tourOrder": 10
+        },
+        {
+          "title": "IDF và lời gọi score",
+          "lineRange": [
+            71,
+            83
+          ],
+          "explanation": "idf(N,df)=ln(1+(N-df+0.5)/(df+0.5)) với N,df dương; trường hợp N hoặc df không dương trả 0. Đây là log tự nhiên Math.log, khác log10 của TF-IDF. score đơn lẻ lại gọi prepare(...).score(docId), nên đường dùng nhiều ứng viên cần giữ DocumentScorer đã chuẩn bị.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Chuẩn bị theo khóa term",
+          "lineRange": [
+            95,
+            123
+          ],
+          "explanation": "prepare đọc N và avgdl từ SearchIndex, trả lambda 0 nếu corpus rỗng hoặc độ dài trung bình không dương. Nó duyệt các khóa term khác nhau, bỏ df=0 và lưu IDF trong mảng song song với terms. Do không đọc entry.getValue, query lặp một term không làm tăng hệ số term ấy trong BM25 này; đây là khác biệt triển khai cụ thể cần giữ khi so sánh mô hình.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Công thức theo tài liệu",
+          "lineRange": [
+            125,
+            144
+          ],
+          "explanation": "Với mỗi tài liệu, lengthNorm=k1*(1-b+b*docLength/avgdl) được tính một lần ngoài vòng term. Mỗi term có tần suất f>0 đóng góp idf(t)*f*(k1+1)/(f+lengthNorm), rồi các đóng góp được cộng. Mỗi tài liệu tốn O(q log d) do tra tần suất trên posting; mảng truy vấn tốn O(q), không quét toàn bộ từ vựng để chấm một ứng viên.",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/PageRankService.java": {
+      "overview": "PageRankService tính trước mức quan trọng của tài liệu từ đồ thị outlink trong corpus. Nó tạo ma trận thưa theo chiều đích–nguồn và chạy power iteration với damping 0.85. Điểm này độc lập truy vấn; việc kết hợp với mức liên quan được giao cho PageRankBoostScorer, không phải tự mở rộng tập ứng viên.",
+      "sections": [
+        {
+          "title": "Ánh xạ tài liệu sang chỉ số",
+          "lineRange": [
+            40,
+            71
+          ],
+          "explanation": "computePageRank sắp xếp docId rồi xây urlToIndex để chuyển URL đích thành chỉ số mảng. Corpus rỗng trả Map.of và 0 vòng lặp. Bước sắp xếp tốn O(N log N); phần ánh xạ dùng O(N) bộ nhớ, đồng thời cho phép docId thực tế không cần bằng vị trí trong vector.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Đồ thị nội bộ và dangling",
+          "lineRange": [
+            73,
+            104
+          ],
+          "explanation": "Hai lượt qua outlink đếm outDegree rồi ghi incoming.set(targetIdx,idx,1/outDegree[idx]), chỉ nhận đích nằm trong corpus và khác nguồn. Trang không còn cạnh đi hợp lệ được đánh dấu dangling; các URL ngoài corpus không được tính vào mẫu số outDegree ở đây. incoming.freeze đổi sang biểu diễn CSR trước khi lặp, vì ma trận được nhân lặp lại nhiều lần; đây là ma trận thưa, không cấp phát ma trận N×N đặc.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Power iteration thật sự",
+          "lineRange": [
+            106,
+            132
+          ],
+          "explanation": "Vector ban đầu có mọi phần tử bằng 1/N. Mỗi vòng tính newPR[j]=(1-0.85)/N+0.85*sum_i(incoming[j,i]*PR[i])+0.85*danglingSum/N, rồi cộng sai khác tuyệt đối để lấy chuẩn L1. Vòng dừng khi diff<1e-6 hoặc đạt 100 lần; mỗi vòng tốn O(nnz+N), bộ nhớ ma trận/vector O(nnz+N).",
+          "tourOrder": 11
+        },
+        {
+          "title": "Trả điểm và đọc demo",
+          "lineRange": [
+            134,
+            187
+          ],
+          "explanation": "Kết quả được đổi ngược từ chỉ số vector về docId và trả cùng số vòng thực tế. main có đồ thị sáu node A..F với các cạnh viết tường minh và node dangling để kiểm tra bằng tay. Các giá trị PageRank in ra phụ thuộc quá trình tính; bài học này mô tả source và không tự khẳng định một số vòng hội tụ chưa quan sát khi chạy.",
+          "tourOrder": 11
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java": {
+      "overview": "ScorerFactory chọn scorer cơ sở từ cấu hình và lắp chuỗi decorator cho các tín hiệu bổ sung. Mặc định trong trường cấu hình là tfidf, k1=1.2, b=0.75 cùng các trọng số PageRank, title và recency. Factory không chấm từng tài liệu; nó tạo đối tượng mà ResultRanker sẽ prepare và sử dụng.",
+      "sections": [
+        {
+          "title": "Cấu hình và constructor",
+          "lineRange": [
+            38,
+            76
+          ],
+          "explanation": "Các @Value đọc scorerType và trọng số; constructor tham số cho phép test hoặc chương trình ngoài Spring cấp giá trị trực tiếp. Constructor năm tham số chuyển tiếp sang bản sáu tham số với recencyWeight=0.20. Sự tồn tại của BM25 không có nghĩa nó luôn được chọn: phải đọc scorerType hiện hành.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Chọn mô hình cơ sở",
+          "lineRange": [
+            78,
+            87
+          ],
+          "explanation": "createBase chuẩn hóa chuỗi bằng trim và Locale.ROOT rồi switch giữa bm25, tfidf và tf-idf. Giá trị khác gây IllegalArgumentException thay vì tự chọn một thuật toán không được yêu cầu. Lớp này chỉ tạo BM25Scorer hoặc TfIdfScorer; các phép xếp top-K nằm trong ResultRanker/MinHeap.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Bọc các tín hiệu",
+          "lineRange": [
+            89,
+            112
+          ],
+          "explanation": "create gọi createBase rồi lần lượt bọc PageRankBoostScorer, TitleBoostScorer, RecencyBoostScorer nếu trọng số và dữ liệu tương ứng đủ điều kiện. Thứ tự đối tượng từ trong ra ngoài là base → PageRank → title → recency; prepare của lớp ngoài sẽ chuyển tiếp xuống inner. Overload chỉ có pageRankScores truyền Map.of cho thời điểm crawl, nên overload đó không bật recency dựa trên dữ liệu ngày giờ.",
+          "tourOrder": 11
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java": {
+      "overview": "PageRankBoostScorer bọc một RelevanceScorer và nhân điểm liên quan với hệ số suy ra từ PageRank tính sẵn. Nó chuẩn hóa bằng log của tỷ lệ so với PageRank dương nhỏ nhất. Điểm cơ sở 0 vẫn giữ 0, nên uy tín trang không thay thế được việc khớp truy vấn.",
+      "sections": [
+        {
+          "title": "Chuẩn hóa được tính trước",
+          "lineRange": [
+            57,
+            88
+          ],
+          "explanation": "Constructor yêu cầu inner khác null và weight không âm, sau đó giữ map điểm hoặc map rỗng. Nó quét giá trị để tìm min dương, max và logRange=max(log1p(max/min),1e-9); nhánh không có giá trị dùng min dự phòng 1e-9. Quét thống kê này tốn O(N) lúc tạo decorator, không phải O(N) cho mỗi ứng viên.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Chuẩn bị chuỗi và nhân điểm",
+          "lineRange": [
+            90,
+            110
+          ],
+          "explanation": "prepare gọi inner.prepare đúng một lần; nếu weight=0 thì trả thẳng DocumentScorer bên trong. Với điểm cơ sở khác 0, normalized=log1p(pageRank/minPageRank)/logRange và final=baseScore*(1+weight*normalized). Tra map là trung bình O(1) và phép log được thực hiện cho mỗi tài liệu có điểm cơ sở khác 0; không có phép cộng thô beta*PageRank như công thức cũ trong chú thích.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Giá trị thiếu và tên mô hình",
+          "lineRange": [
+            112,
+            116
+          ],
+          "explanation": "name nối tên inner với trọng số PageRank để bên gọi biết chuỗi đang dùng. Khi một docId thiếu trong map, phần chấm điểm phía trên dùng minPageRank làm dự phòng, vì vậy hệ số dự phòng không nhất thiết bằng 1. Các số MRR và ví dụ cũ trong chú thích là bối cảnh lịch sử, không phải số đo mới của corpus hiện tại.",
+          "tourOrder": 11
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java": {
+      "overview": "MinHeap<T> là heap nhị phân trên ArrayList, so sánh bằng Comparator do bên gọi cung cấp. Ranking dùng topK để giữ các ứng viên có score lớn nhất dù cấu trúc là min-heap: phần tử nhỏ nhất trong nhóm đang giữ là ngưỡng bị thay. Bộ nhớ O(K) của riêng topK không có nghĩa toàn bộ ResultRanker chỉ dùng O(K), vì ranker đã lưu danh sách điểm của mọi ứng viên.",
+      "sections": [
+        {
+          "title": "Mảng và dựng heap",
+          "lineRange": [
+            52,
+            86
+          ],
+          "explanation": "Các chỉ số con/cha được tính số học nên heap không cần node có con trỏ. Constructor nhận Collection sao chép phần tử rồi heapify từ node trong cuối về gốc bằng siftDown, có O(n) thời gian. size và isEmpty đọc trực tiếp ArrayList; lớp không tự đồng bộ giữa nhiều luồng.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Thao tác cơ bản",
+          "lineRange": [
+            88,
+            114
+          ],
+          "explanation": "peek trả phần tử ở chỉ số 0 trong O(1) và ném ngoại lệ khi rỗng. insert thêm ở cuối rồi siftUp; extractMin lấy gốc, chuyển phần tử cuối về gốc và siftDown nếu còn phần tử. Hai thao tác thay đổi heap có O(log n) bước so sánh/di chuyển, với chi phí tăng dung lượng mảng được xét theo nghĩa amortized.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Khôi phục bằng lỗ trống",
+          "lineRange": [
+            116,
+            162
+          ],
+          "explanation": "siftUp giữ item trong biến tạm và kéo cha xuống cho đến khi tìm đúng vị trí. siftDown chọn con nhỏ hơn trước khi kéo nó lên; chọn sai con sẽ phá tính chất min-heap. Kỹ thuật này giảm số phép gán so với đổi chỗ liên tục nhưng không đổi bậc O(log n).",
+          "tourOrder": 12
+        },
+        {
+          "title": "Chọn tiền tố tốt nhất",
+          "lineRange": [
+            164,
+            211
+          ],
+          "explanation": "topK gom k phần tử đầu vào seed và dựng heap một lần; với phần tử sau đó chỉ thay gốc khi cmp.compare(item,heap.peek())>0. Điểm bằng ngưỡng bị bỏ qua, nên không có quy tắc tie-break docId tường minh trong lời gọi ranking chỉ so sánh finalScore. Khi k lớn hơn số nguồn, seed chứa tất cả và được dựng heap ở cuối vòng duyệt.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Xuất kết quả đã có thứ tự",
+          "lineRange": [
+            213,
+            240
+          ],
+          "explanation": "topK extractMin liên tục để tạo thứ tự tăng rồi reverse thành giảm; bước xuất này cũng tốn O(h log h) với h=min(k,n). Một cách ghi đầy đủ là O(n log(h+1)+h log(h+1)) thời gian và O(h) bộ nhớ phụ, bao gồm chọn lẫn xuất. main minh họa tập [5,3,8,1,9,2,7] và lời gọi topK(...,3), là ví dụ nguồn thực để tự mô phỏng các thay thế ở gốc.",
+          "tourOrder": 12
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java": {
+      "overview": "ResultRanker nối ba việc trên đường phục vụ: dùng scorer chuẩn bị sẵn để tính điểm ứng viên, chọn topN bằng MinHeap rồi tạo snippet cho những tài liệu được chọn. Nó nhận ứng viên từ CandidateResolver chứ không tự quét toàn corpus. Điểm PageRank thô trong RankedResult dùng để báo cáo; tác động vào thứ hạng thuộc decorator trong scorer.",
+      "sections": [
+        {
+          "title": "Trạng thái trung gian và đầu ra",
+          "lineRange": [
+            42,
+            74
+          ],
+          "explanation": "Hai constructor cấp SnippetBuilder mặc định hoặc nhận bản được truyền vào. ScoredCandidate giữ document, finalScore và pageRankScore trước khi cần văn bản snippet; RankedResult thêm snippet vào đầu ra. Đây là hai record khai báo trong mã, không có các trường relevanceScore hay tfidfScore độc lập mà chú thích kể về phiên bản cũ.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Chuẩn bị rồi chấm mọi ứng viên",
+          "lineRange": [
+            88,
+            108
+          ],
+          "explanation": "rank gọi scorer.prepare một lần rồi tạo ArrayList scored có sức chứa candidateDocIds.size. Mỗi docId có metadata hợp lệ tạo một ScoredCandidate với prepared.score(docId); vì vậy danh sách này giữ O(C) đối tượng theo số ứng viên. Với TF-IDF/BM25 hiện tại, phần cơ sở tốn O(C*q*log d), cộng các chi phí của decorator theo metadata thực tế.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Heap chọn theo finalScore",
+          "lineRange": [
+            110,
+            116
+          ],
+          "explanation": "MinHeap.topK nhận toàn bộ scored và comparator chỉ so sánh finalScore. Hệ số PageRank báo cáo không được cộng thêm ở đây, tránh nhân/đếm tín hiệu hai lần. Heap chỉ cần O(min(topN,C)) bộ nhớ phụ, nhưng không giải phóng hay thay thế được danh sách scored O(C) đã tồn tại.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Snippet sau khi chọn topN",
+          "lineRange": [
+            117,
+            130
+          ],
+          "explanation": "Vòng cuối chỉ gọi index.getBodyText và SnippetBuilder.build cho top đã chọn, nên thân bài được giải nén sau chấm điểm. SearchEngineFacade ở bên gọi yêu cầu topN=max(page*size,size) rồi mới cắt trang; vì vậy trang 3 cỡ 10 có thể tạo snippet cho 30 kết quả đầu, không chỉ 10 dòng cuối được trả. Tổng chi phí snippet phụ thuộc tổng độ dài các thân bài trong tiền tố topN, ngoài chi phí top-K và chấm điểm.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Demo gọi chuỗi thật",
+          "lineRange": [
+            132,
+            168
+          ],
+          "explanation": "main dựng hai tài liệu, query máy_tính và điểm PageRank minh họa, rồi lắp TF-IDF → PageRank → title bằng constructor thật. rank được gọi với danh sách [0,1] và topN=5 để in các kết quả còn có. Đây là ví dụ đọc luồng đã có trong repository, không phải bằng chứng một số điểm cụ thể đã được đo trong lần phân tích này.",
+          "tourOrder": 12
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java": {
+      "overview": "SnippetBuilder tạo đoạn trích HTML từ bodyText và QuerySyllables, tách biệt với việc xếp hạng tài liệu. Nó chia theo khoảng trắng, đánh dấu vị trí có từ khớp rồi tìm cửa sổ chứa nhiều lần khớp nhất. Từ gốc được escape trước khi bọc mark, để nội dung văn bản không tự trở thành HTML chạy được.",
+      "sections": [
+        {
+          "title": "Cửa sổ và đầu vào hợp lệ",
+          "lineRange": [
+            21,
+            41
+          ],
+          "explanation": "Kích thước mặc định là 25 từ phân tách bởi khoảng trắng. Constructor từ chối windowSize không dương, còn Pattern cho khoảng trắng được biên dịch sẵn. Đơn vị cửa sổ ở đây là phần tử của chuỗi words sau split, không phải token đã ghép bằng dấu gạch dưới trong inverted index.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Đánh dấu rồi chọn đoạn",
+          "lineRange": [
+            43,
+            68
+          ],
+          "explanation": "build trả chuỗi rỗng cho thân bài null hoặc trắng; ngược lại split toàn bộ bodyText và tạo boolean[] isMatch có cùng độ dài. Mỗi từ được bỏ dấu câu qua QuerySyllables.stripPunctuation rồi đưa vào syllables.matches; lớp này không tự bỏ dấu tiếng Việt trước khi đối chiếu. Bộ nhớ tạm tỷ lệ với số từ và văn bản được tách, dù đầu ra cuối chỉ dài tối đa windowSize từ.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Bất biến cửa sổ trượt",
+          "lineRange": [
+            70,
+            94
+          ],
+          "explanation": "findBestWindow đếm cửa sổ đầu một lần; mỗi lần dịch chỉ trừ phần tử rời bên trái và cộng phần tử mới bên phải. currentMatches đếm số vị trí khớp, không phải số term khác nhau được phủ. Điều kiện > giữ cửa sổ sớm nhất khi đồng điểm; chi phí theo số từ là O(n) thay vì O(n*window).",
+          "tourOrder": 12
+        },
+        {
+          "title": "HTML đầu ra an toàn",
+          "lineRange": [
+            96,
+            133
+          ],
+          "explanation": "render nối từ trong cửa sổ, bọc mark cho vị trí khớp và thêm dấu ba chấm chỉ khi đoạn thực sự cắt bớt phần đầu hoặc cuối. escapeHtml thay &, <, > và dấu nháy kép trước khi ghép nội dung từ vào HTML; thẻ mark là phần do chương trình tự tạo. Tính theo ký tự phải cộng chi phí split, đối chiếu và escape chuỗi, không coi mọi từ có độ dài tùy ý đều là một thao tác O(1).",
+          "tourOrder": 12
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java": {
+      "overview": "Logs progress periodically and reports crawl completion and errors.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java": {
+      "overview": "Immutable crawl settings validated through the nested Builder.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/CrawlListener.java": {
+      "overview": "Observer contract for crawl progress, errors, duplicate content, and completion.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java": {
+      "overview": "Resolves hostnames with a bounded LRU cache and atomic hit/miss/failure counters.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java": {
+      "overview": "Extracts absolute HTTP(S) links, canonicalizes URLs, and preserves discovery order while deduplicating.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/SeedUrlValidator.java": {
+      "overview": "Validates HTTP crawl seeds and rejects blocked hostnames and nonpublic network addresses.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java": {
+      "overview": "Canonicalizes HTTP URLs while preserving query semantics.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java": {
+      "overview": "Applies depth, scheme, host, file-extension, and robots rules before URL downloading.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java": {
+      "overview": "Event publication contract decoupling crawler, discovery, image collection, and analytics.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java": {
+      "overview": "Validated discovery event carrying a filtered URL, crawl depth, source URL, and job identity.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java": {
+      "overview": "Complete outgoing-link event used to update stored documents before PageRank graph construction.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java": {
+      "overview": "Validated page event carrying HTML, extracted text, host, depth, fingerprint, timestamp, and crawl job identity.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java": {
+      "overview": "Contract for consumers of crawled page events.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java": {
+      "overview": "URL frontier work item containing URL, host, and depth.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java": {
+      "overview": "Consumes page/image events and accumulates Micrometer counters and per-host statistics.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java": {
+      "overview": "Parses image references and publishes metadata by default, with optional bounded guarded image downloads.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java": {
+      "overview": "Consumes HTML page events, publishes complete outlinks, filters new discoveries, and sends URLs back to the frontier.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java": {
+      "overview": "Synchronized generic cache combining a hash map and doubly linked recency list.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/service/CrawlJobManager.java": {
+      "overview": "Runs bounded background crawl jobs, tracks lifecycle/progress, routes return events, and releases completed crawler memory.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java": {
+      "overview": "Regression tests for CrawlerServiceBusWiring, including defaultConstructorBuildsAnInProcessBus, modularServicesAreNotWiredBeforeTheFirstCrawl, injectedBusMeansNoLocalServices, nullBusFallsBackToInProcess, jobIdCanBeSetButBlankValuesAreIgnored, ac.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java": {
+      "overview": "Regression tests for CrawlAnalyticsService, including setUp, page, countsPagesAndExposesThemAsGauge, languageBecomesAPrometheusLabel, blankLanguageBecomesUnd, hostIsNeverUsedAsAPrometheusLabel, tracksDistinctHostsAndTopHosts, topHostsRespectsTh.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java": {
+      "overview": "Regression tests for ImageDownloadService, including setUp, pageWith, extractsImageMetadataWithoutDownloading, prefersDataSrcOverPlaceholderSrc, fallsBackToDataOriginal, usesPlainSrcWhenThereIsNoLazyAttribute, resolvesRelativeImageUrls, accept.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java": {
+      "overview": "Regression tests for UrlExtractorService, including setUp, service, pageWith, extractsLinksAndPublishesThemBothWays, childDepthIsParentPlusOne, jobIdIsPropagatedToEveryDownstreamEvent, sourceUrlPointsBackToThePage, resolvesRelativeLinksAgains.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/App.tsx": {
+      "overview": "Mounts the browser UI, initializes stores, synchronizes overlays and panels with native views and selects internal content.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/AddressBar.tsx": {
+      "overview": "Separates address navigation from internal search and merges debounced index and local-history suggestions.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/AppTile.tsx": {
+      "overview": "Renders a site/application tile and dispatches its activation.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/AutocompleteDropdown.tsx": {
+      "overview": "Renders keyboard-highlighted suggestions and reports selection to the address bar.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/BookmarksBar.tsx": {
+      "overview": "Renders persisted bookmark-tree content and bookmark navigation controls.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/BrowserMenu.tsx": {
+      "overview": "Presents browser commands, settings and window actions.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/DownloadIndicator.tsx": {
+      "overview": "Displays active download status and opens the downloads panel.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/DownloadsPanel.tsx": {
+      "overview": "Renders download progress, state-specific commands, filtering and file actions.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/FindBar.tsx": {
+      "overview": "Provides in-page query input and match navigation through the find store.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/HistoryPage.tsx": {
+      "overview": "Renders locally stored browsing history with grouping, search and deletion controls.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/ImageResultGrid.tsx": {
+      "overview": "Fetches image batches, computes justified rows and manages image previews and scrolling.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/NavigationButtons.tsx": {
+      "overview": "Dispatches back, forward, reload and home actions.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/NewTabPage.tsx": {
+      "overview": "Renders internal new-tab content, search input and paginated feed cards.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/Popover.tsx": {
+      "overview": "Renders transient positioned UI while coordinating overlay visibility.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/SearchResultList.tsx": {
+      "overview": "Fetches paginated web results with stale-response protection and renders web/image modes and score diagnostics.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/SettingsPage.tsx": {
+      "overview": "Renders persisted user preferences and browsing-data controls.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/SidePanel.tsx": {
+      "overview": "Renders selected rail content and bookmark/download/app panels.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/SideRail.tsx": {
+      "overview": "Renders pinned application and website shortcuts and controls panel selection.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/TabBar.tsx": {
+      "overview": "Renders tab controls and forwards tab/window commands through stores and preload APIs.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/Toolbar.tsx": {
+      "overview": "Composes navigation, address bar and browser controls.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/components/icons.tsx": {
+      "overview": "Exports JSX icon primitives used by browser components.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/apps.tsx": {
+      "overview": "Defines rail application metadata and associated icons.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/format.test.ts": {
+      "overview": "Exercises format.ts behavior with concrete Vitest cases.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/format.ts": {
+      "overview": "Formats display dates and relative time.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/localData.ts": {
+      "overview": "Persists visit and search histories in localStorage with bounded lists and API-shaped asynchronous wrappers.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/newsApi.ts": {
+      "overview": "Fetches and normalizes paginated feed cards from the local backend.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/searchApi.test.ts": {
+      "overview": "Exercises searchApi.ts behavior with concrete Vitest cases.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/searchApi.ts": {
+      "overview": "Calls the local Spring search/suggest/image HTTP endpoints with an eight-second timeout and normalized response fields.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/seedSites.ts": {
+      "overview": "Defines initial website shortcut and bookmark data.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/site.test.ts": {
+      "overview": "Exercises site.ts behavior with concrete Vitest cases.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/site.ts": {
+      "overview": "Parses display hosts and derives deterministic website colors and initials.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts": {
+      "overview": "Maps DOM/native shortcut names to renderer store and window commands.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/main.tsx": {
+      "overview": "Mounts React App into the renderer DOM and loads application styles.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/bookmarkStore.ts": {
+      "overview": "Persists a bookmark tree and implements tree edits and per-request prefix-trie construction.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/browsingStore.ts": {
+      "overview": "Loads and modifies persistent visit history, filters private/internal navigation and groups visits by local day.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/downloadStore.ts": {
+      "overview": "Subscribes to native download snapshots and exposes download commands and display formatting.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/findStore.ts": {
+      "overview": "Stores in-page search visibility, text, and match counts while dispatching native search commands.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/historyStore.ts": {
+      "overview": "Maintains in-memory per-tab back/forward stacks, current URLs and replay suppression.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/overlayStore.ts": {
+      "overview": "Counts open overlays to control native content visibility.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/pagesStore.ts": {
+      "overview": "Controls internal history and settings page visibility.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/searchViewStore.ts": {
+      "overview": "Stores the shared internal search query and mode and conditionally records local query history.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/settingsStore.ts": {
+      "overview": "Merges persisted preferences with defaults and saves settings to localStorage.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/shortcutStore.ts": {
+      "overview": "Persists configurable start-page shortcut tiles.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/sidePanelStore.ts": {
+      "overview": "Persists rail entries and pinned state while managing open panel selection.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/tabStore.ts": {
+      "overview": "Synchronizes native tab snapshots, records navigation and forwards tab commands through the preload bridge.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/themeStore.ts": {
+      "overview": "Persists theme selection and applies the corresponding document theme.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/zoomStore.ts": {
+      "overview": "Stores tab zoom steps and dispatches clamped zoom changes to Electron.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/controller/HealthController.java": {
+      "overview": "Reports readiness from the number of indexed documents through the search facade.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/controller/SearchController.java": {
+      "overview": "Validates search pagination and delegates the REST search endpoint to SearchEngineFacade.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/controller/SuggestController.java": {
+      "overview": "Normalizes suggestion inputs and delegates prefix completion to the search facade.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/datastructure/Trie.java": {
+      "overview": "Stores character prefixes and word frequencies, protects access with a read/write lock, and ranks matching completions with MinHeap.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java": {
+      "overview": "Runs the same query parser, candidate resolver, and result ranker used by the service for evaluation experiments.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java": {
+      "overview": "Measures retained JVM memory across index construction and compressed representations in a standalone diagnostic runner.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/index/PostingCursor.java": {
+      "overview": "Defines traversal, current posting access, and forward skip operations for sorted posting lists.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/index/SearchIndex.java": {
+      "overview": "Defines retrieval and corpus-statistics contracts shared by query processing and scoring.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/index/Tokenizer.java": {
+      "overview": "Defines the shared text-to-token contract used by document indexing and query parsing.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/model/SearchResponse.java": {
+      "overview": "Carries query, pagination, timing, result records, and dropped-term metadata to REST clients.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/NotNode.java": {
+      "overview": "Subtracts its inner query from an existing sorted candidate list; independent evaluation is rejected.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/query/ast/OrNode.java": {
+      "overview": "Evaluates child queries and merges their sorted document-ID results into a deduplicated union.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java": {
+      "overview": "Accepts supported Vietnamese/English content using declared-language and text evidence while recording language counts.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java": {
+      "overview": "Builds sparse rows in adjacency-list form, freezes them to CSR primitive arrays, and multiplies vectors for PageRank.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java": {
+      "overview": "Interns syllables and stores trie transitions in primitive arrays and an open-addressed long-key hash table for segmentation.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java": {
+      "overview": "Compares relevance configurations on known-item queries, reports metrics and paired significance tests, and renders evaluation reports.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java": {
+      "overview": "Generates title-derived known-item queries and selects distinctive terms using document-frequency information.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/PoolBuilder.java": {
+      "overview": "Builds document pools from ranked results and loads externally judged relevance labels for evaluation.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java": {
+      "overview": "Runs pooled relevance evaluation configurations against a built index and graded qrels.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java": {
+      "overview": "Compares dynamic-programming segmentation against a local greedy baseline, including boundary differences and timing.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java": {
+      "overview": "Defines applicability and post-retrieval filtering using index and parsed-query context.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java": {
+      "overview": "Builds exact and accent-insensitive query syllable sets for title matching and snippet highlighting.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java": {
+      "overview": "Multiplies an inner score by normalized crawl-time recency derived from corpus timestamps.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java": {
+      "overview": "Prepares query syllables once and multiplies inner scores by a clamped title-match ratio boost.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/service/LanguageDetector.java": {
+      "overview": "Detects whether text contains Vietnamese-specific letter or diacritic evidence.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java": {
+      "overview": "Coordinates startup corpus fallback, index rebuilding, query caching, candidate resolution, ranking and derived-state refresh.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/service/SuggestionService.java": {
+      "overview": "Builds a frequency-weighted suggestion trie from document titles and learns successful user queries.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java": {
+      "overview": "Implements the document-source strategy by reading a configured corpus JSON file.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java": {
+      "overview": "Test fixtures and regression assertions for ScorerDecorator.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java": {
+      "overview": "Creates shared tokenizer, PageRank and image-store beans for the current Spring application.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/storage/DocumentStore.java": {
+      "overview": "Defines corpus availability, bulk loading and descriptive labels used by the facade fallback chain.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java": {
+      "overview": "Test fixtures and regression assertions for CorpusStats.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java": {
+      "overview": "Test fixtures and regression assertions for ContentParser.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java": {
+      "overview": "Test fixtures and regression assertions for LanguageFilter.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java": {
+      "overview": "Test fixtures and regression assertions for RankingQuality.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java": {
+      "overview": "Test fixtures and regression assertions for CompressedText.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java": {
+      "overview": "Test fixtures and regression assertions for IndexPersistence.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java": {
+      "overview": "Test fixtures and regression assertions for InvertedIndex.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java": {
+      "overview": "Test fixtures and regression assertions for MaxWeightSegmenter.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java": {
+      "overview": "Test fixtures and regression assertions for CandidateResolver.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java": {
+      "overview": "Test fixtures and regression assertions for PostingListMerger.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java": {
+      "overview": "Test fixtures and regression assertions for QueryAst.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java": {
+      "overview": "Test fixtures and regression assertions for BM25Scorer.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java": {
+      "overview": "Test fixtures and regression assertions for PageRankService.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java": {
+      "overview": "Test fixtures and regression assertions for ResultRanker.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java": {
+      "overview": "Test fixtures and regression assertions for TfIdfScorer.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java": {
+      "overview": "Loads persisted image metadata into the shared in-memory image store during backend startup.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/controller/FeedController.java": {
+      "overview": "Builds newest-crawled document cards with representative images and stable pagination.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java": {
+      "overview": "Searches text-ranked pages, retrieves representative images, demotes missing-alt images, and paginates results.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java": {
+      "overview": "Periodically persists crawl snapshots and optional image metadata while isolating checkpoint failures.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java": {
+      "overview": "Immutable image metadata event including source page, dimensions, alt text, and optional byte fingerprint.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java": {
+      "overview": "Deterministically compares representative image candidates using content clues, dimensions, and stable tie breaks.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java": {
+      "overview": "Reads and writes persisted image metadata snapshots through Jackson.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java": {
+      "overview": "Stores at most one best image per page with concurrent per-key updates and bounded page count.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/model/SearchResult.java": {
+      "overview": "Immutable response record carrying document URL, title, snippet, and score.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java": {
+      "overview": "Regression tests for ImageStorage, including image, derivesImagePathFromCorpusPath, writesAndReadsBackEveryField, keepsMetadataOnlyRecordsIntact, writesFileEvenWhenThereAreNoImages, createsMissingParentDirectories, leavesNoTempFileBehi.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java": {
+      "overview": "Regression tests for ImageStore, including setUp, image, sized, storesOneImagePerPage, unknownPageGivesEmptyListNotNull, aSecondImageNeverGrowsThePage, keepsTheWiderImage, resultDoesNotDependOnArrivalOrder, aLogoLosesToAnArticlePhoto.",
+      "sections": []
+    },
+    "desktop-app/src/main/downloadManager.ts": {
+      "overview": "Tracks Electron session downloads, speed samples, lifecycle states and commands, emitting sorted snapshots.",
+      "sections": []
+    },
+    "desktop-app/src/main/index.ts": {
+      "overview": "Starts the Electron application, constructs native windows and browser managers, and registers lifecycle callbacks.",
+      "sections": []
+    },
+    "desktop-app/src/main/ipcHandler.ts": {
+      "overview": "Registers explicit browser and download IPC handlers and replaces handlers when window ownership changes.",
+      "sections": []
+    },
+    "desktop-app/src/main/tabManager.ts": {
+      "overview": "Owns native tab WebContentsViews, tab snapshots, navigation, layout and browser event forwarding.",
+      "sections": []
+    },
+    "desktop-app/src/main/urlPolicy.test.ts": {
+      "overview": "Exercises urlPolicy.ts behavior with concrete Vitest cases.",
+      "sections": []
+    },
+    "desktop-app/src/main/urlPolicy.ts": {
+      "overview": "Validates navigation protocols and clamps zoom input at the privileged main-process boundary.",
+      "sections": []
+    },
+    "desktop-app/src/main/windowControls.ts": {
+      "overview": "Registers native window controls, cursor-relative dragging, maximize notifications and new-window dispatch.",
+      "sections": []
+    },
+    "desktop-app/src/preload/index.d.ts": {
+      "overview": "Defines typed, narrow browser/download/window IPC bridges exposed to the trusted renderer.",
+      "sections": []
+    },
+    "desktop-app/src/preload/index.ts": {
+      "overview": "Defines typed, narrow browser/download/window IPC bridges exposed to the trusted renderer.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java": {
+      "overview": "Computes corpus summary statistics including daily crawl counts and host distributions.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java": {
+      "overview": "Probabilistic string membership filter using packed long-array bits and double hashing.",
+      "sections": []
+    },
+    "backend/.dockerignore": {
+      "overview": "Container build and runtime instructions for backend.",
+      "sections": []
+    },
+    "backend/Dockerfile": {
+      "overview": "Container build and runtime instructions for backend.",
+      "sections": []
+    },
+    "desktop-app/.dockerignore": {
+      "overview": "Container build and runtime instructions for desktop-app.",
+      "sections": []
+    },
+    "desktop-app/Dockerfile": {
+      "overview": "Container build and runtime instructions for desktop-app.",
+      "sections": []
+    },
+    "README.md": {
+      "overview": "Project documentation or language-resource data in README.md.",
+      "sections": []
+    },
+    "crawl-stats.bat": {
+      "overview": "Provides crawl-stats application support and launch behavior.",
+      "sections": []
+    },
+    "crawl-stats.ps1": {
+      "overview": "Provides crawl-stats application support and launch behavior.",
+      "sections": []
+    },
+    "crawl.bat": {
+      "overview": "Provides crawl application support and launch behavior.",
+      "sections": []
+    },
+    "docker-compose.yml": {
+      "overview": "Container build and runtime instructions for docker-compose.yml.",
+      "sections": []
+    },
+    "start.bat": {
+      "overview": "Provides start application support and launch behavior.",
+      "sections": []
+    },
+    "stop.bat": {
+      "overview": "Provides stop application support and launch behavior.",
+      "sections": []
+    },
+    "backend/src/main/resources/application.properties": {
+      "overview": "Configuration or persisted data for backend/src/main/resources/application.properties; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    "backend/src/main/resources/vietnamese-bigrams.txt": {
+      "overview": "Project documentation or language-resource data in backend/src/main/resources/vietnamese-bigrams.txt.",
+      "sections": []
+    },
+    "backend/src/main/resources/vietnamese-stopwords.txt": {
+      "overview": "Project documentation or language-resource data in backend/src/main/resources/vietnamese-stopwords.txt.",
+      "sections": []
+    },
+    "backend/src/main/resources/vietnamese-words.txt": {
+      "overview": "Project documentation or language-resource data in backend/src/main/resources/vietnamese-words.txt.",
+      "sections": []
+    },
+    "desktop-app/.prettierrc.yaml": {
+      "overview": "Configuration or persisted data for desktop-app/.prettierrc.yaml; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    "desktop-app/README.md": {
+      "overview": "Project documentation or language-resource data in desktop-app/README.md.",
+      "sections": []
+    },
+    "desktop-app/docker-entrypoint.sh": {
+      "overview": "Provides docker-entrypoint application support and launch behavior.",
+      "sections": []
+    },
+    "desktop-app/electron-builder.yml": {
+      "overview": "Configuration or persisted data for desktop-app/electron-builder.yml; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    "desktop-app/package.json": {
+      "overview": "Configuration or persisted data for desktop-app/package.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    "desktop-app/tsconfig.json": {
+      "overview": "Configuration or persisted data for desktop-app/tsconfig.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    "desktop-app/tsconfig.node.json": {
+      "overview": "Configuration or persisted data for desktop-app/tsconfig.node.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    "desktop-app/tsconfig.web.json": {
+      "overview": "Configuration or persisted data for desktop-app/tsconfig.web.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    ".gitattributes": {
+      "overview": "Provides .gitattributes application support and launch behavior.",
+      "sections": []
+    },
+    ".github/pull_request_template.md": {
+      "overview": "Project documentation or language-resource data in .github/pull_request_template.md.",
+      "sections": []
+    },
+    "backend/.mvn/wrapper/maven-wrapper.properties": {
+      "overview": "Configuration or persisted data for backend/.mvn/wrapper/maven-wrapper.properties; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    "backend/data/seed-documents.json": {
+      "overview": "Configuration or persisted data for backend/data/seed-documents.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "sections": []
+    },
+    "backend/mvnw": {
+      "overview": "Provides mvnw application support and launch behavior.",
+      "sections": []
+    },
+    "backend/mvnw.cmd": {
+      "overview": "Provides mvnw application support and launch behavior.",
+      "sections": []
+    },
+    "backend/pom.xml": {
+      "overview": "Configuration or persisted data for backend/pom.xml; controls Java backend dependencies and build.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/SearchEngineApplication.java": {
+      "overview": "Spring Boot application entry point.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java": {
+      "overview": "Immutable usage-statistics response record.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/config/CorsConfig.java": {
+      "overview": "Configures permitted frontend origins and REST CORS behavior.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java": {
+      "overview": "Deduplicates normalized body text by storing SHA-256 fingerprints in a concurrent exact set.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java": {
+      "overview": "Renders throttled crawl progress and completion statistics in the terminal.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java": {
+      "overview": "Caches host robots rules and applies longest matching path-prefix rules for the configured user agent.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java": {
+      "overview": "Buffered append-only URL persistence with replay and a disabled no-op implementation.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java": {
+      "overview": "Maps crawl tasks to configured priority levels using URL/depth evidence.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java": {
+      "overview": "Defines selection of a nonempty priority queue for the crawl frontier.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java": {
+      "overview": "Stores per-priority FIFO crawl tasks and delegates nonempty-level selection to a selector strategy.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java": {
+      "overview": "Defines the number of priority levels and the priority assigned to a crawl task.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java": {
+      "overview": "Chooses the highest-priority nonempty front queue by scanning priority levels.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java": {
+      "overview": "Chooses nonempty priority queues probabilistically from configured level weights to reduce starvation.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java": {
+      "overview": "Computes precision, recall, AP/MAP, graded nDCG, reciprocal rank, success and F1 from ranked results and relevance labels.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java": {
+      "overview": "Computes paired ranking-quality significance with randomization and Student-t calculations plus confidence intervals.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java": {
+      "overview": "Traverses sorted in-memory postings and skips ahead with exponential search followed by binary search.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/index/CompressedText.java": {
+      "overview": "Compresses UTF-8 body text and decompresses it on demand for selected result snippets.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/index/TermDictionary.java": {
+      "overview": "Interns equal term strings in an index-local map to reuse stored vocabulary keys.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/index/VByteCodec.java": {
+      "overview": "Encodes nonnegative integer deltas with variable bytes and decodes sorted arrays or reset position segments.",
+      "sections": []
+    },
+    "backend/src/main/java/com/vnsearch/service/CrawlStatus.java": {
+      "overview": "Defines crawl-job lifecycle states and the allowed next-state/terminal checks.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java": {
+      "overview": "Test fixtures and regression assertions for CheckpointCrawlListener.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java": {
+      "overview": "Test fixtures and regression assertions for ContentSeenFilter.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java": {
+      "overview": "Test fixtures and regression assertions for CrawlConfig.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java": {
+      "overview": "Test fixtures and regression assertions for LinkExtractor.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java": {
+      "overview": "Test fixtures and regression assertions for RobotsTxtParser.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/SsrfProtectionTest.java": {
+      "overview": "Test fixtures and regression assertions for SsrfProtection.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java": {
+      "overview": "Test fixtures and regression assertions for UrlCanonicalizer.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java": {
+      "overview": "Test fixtures and regression assertions for UrlFilter.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java": {
+      "overview": "Test fixtures and regression assertions for UrlSeenFilter.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java": {
+      "overview": "Test fixtures and regression assertions for CrawlEvent.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java": {
+      "overview": "Test fixtures and regression assertions for InProcessCrawlEventBus.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java": {
+      "overview": "Test fixtures and regression assertions for BackQueues.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java": {
+      "overview": "Test fixtures and regression assertions for DefaultPrioritizer.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java": {
+      "overview": "Test fixtures and regression assertions for FrontQueues.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java": {
+      "overview": "Test fixtures and regression assertions for UrlFrontier.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java": {
+      "overview": "Test fixtures and regression assertions for BloomFilter.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java": {
+      "overview": "Test fixtures and regression assertions for HeapifyAndFreeze.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java": {
+      "overview": "Test fixtures and regression assertions for LRUCache.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java": {
+      "overview": "Test fixtures and regression assertions for MinHeap.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java": {
+      "overview": "Test fixtures and regression assertions for SparseMatrix.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java": {
+      "overview": "Test fixtures and regression assertions for SyllableTrie.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/datastructure/TrieTest.java": {
+      "overview": "Test fixtures and regression assertions for Trie.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java": {
+      "overview": "Test fixtures and regression assertions for EvaluationMetrics.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java": {
+      "overview": "Test fixtures and regression assertions for SignificanceTest.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java": {
+      "overview": "Test fixtures and regression assertions for CompressedPostings.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java": {
+      "overview": "Test fixtures and regression assertions for PostingCursor.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java": {
+      "overview": "Test fixtures and regression assertions for VByteCodec.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java": {
+      "overview": "Test fixtures and regression assertions for VietnameseTokenizer.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/query/QueryParserTest.java": {
+      "overview": "Test fixtures and regression assertions for QueryParser.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java": {
+      "overview": "Test fixtures and regression assertions for CrawlStatus.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java": {
+      "overview": "Test fixtures and regression assertions for EmptyCorpusFallback.",
+      "sections": []
+    },
+    "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java": {
+      "overview": "Test fixtures and regression assertions for SearchEngineFacadeApi.",
+      "sections": []
+    },
+    "backend/src/test/resources/fixtures/empty-corpus.json": {
+      "overview": "Test fixtures and regression assertions for empty-corpus.",
+      "sections": []
+    },
+    "backend/src/test/resources/fixtures/test-crawled-documents.json": {
+      "overview": "Test fixtures and regression assertions for test-crawled-documents.",
+      "sections": []
+    },
+    "backend/tools/build_dict.py": {
+      "overview": "Source-defined build_dict implementation and its declared operations.",
+      "sections": []
+    },
+    "desktop-app/.prettierignore": {
+      "overview": "Contains .prettierignore repository support content.",
+      "sections": []
+    },
+    "desktop-app/electron.vite.config.ts": {
+      "overview": "Contains electron.vite.config.ts repository support content.",
+      "sections": []
+    },
+    "desktop-app/eslint.config.mjs": {
+      "overview": "Contains eslint.config.mjs repository support content.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/index.html": {
+      "overview": "Contains index.html renderer layout/style definitions.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/env.d.ts": {
+      "overview": "Contains env.d.ts repository support content.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/index.css": {
+      "overview": "Contains index.css renderer layout/style definitions.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/BookmarkTrie.test.ts": {
+      "overview": "Exercises BookmarkTrie.ts behavior with concrete Vitest cases.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/BookmarkTrie.ts": {
+      "overview": "Indexes bookmark IDs at terminal character-trie nodes and collects IDs under a case-insensitive prefix.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/Stack.test.ts": {
+      "overview": "Exercises Stack.ts behavior with concrete Vitest cases.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/lib/Stack.ts": {
+      "overview": "Implements a generic array-backed stack for per-tab navigation history.",
+      "sections": []
+    },
+    "desktop-app/src/renderer/src/store/tabStore.test.ts": {
+      "overview": "Exercises tabStore.ts behavior with concrete Vitest cases.",
+      "sections": []
+    },
+    "desktop-app/vitest.config.ts": {
+      "overview": "Contains vitest.config.ts repository support content.",
+      "sections": []
+    },
+    "docs/HUONG_DAN_PIPELINE_TIM_KIEM.md": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    },
+    "docs/report/SplatEditor.pptx": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    },
+    "docs/report/coccoc_plus_vi.tex": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    },
+    "docs/report/main.tex": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    },
+    "docs/report/main_vi.tex": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    },
+    "docs/report/project3d_table.tex": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    },
+    "docs/report/scripts/patch_tex.py": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    },
+    "docs/report/search_engine_knowledge.tex": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    },
+    "docs/report/search_engine_knowledge_vi.tex": {
+      "overview": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "sections": []
+    }
+  }
+}

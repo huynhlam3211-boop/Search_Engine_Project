@@ -1,0 +1,1861 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "type": "file",
+      "name": "HealthController.java",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "summary": "Reports readiness from the number of indexed documents through the search facade.",
+      "tags": [
+        "controller",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController",
+      "type": "class",
+      "name": "HealthController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "lineRange": [
+        32,
+        55
+      ],
+      "summary": "Reports readiness from the number of indexed documents through the search facade.",
+      "tags": [
+        "controller",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.HealthController",
+      "type": "function",
+      "name": "HealthController.HealthController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Initializes HealthController from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "controller",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.health",
+      "type": "function",
+      "name": "HealthController.health",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "lineRange": [
+        42,
+        54
+      ],
+      "summary": "Implements HealthController.health; returns ready                 ? ResponseEntity.ok(body)                 : ResponseEntity.status(503).body(body).",
+      "tags": [
+        "method",
+        "controller",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "type": "file",
+      "name": "SearchController.java",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "summary": "Validates search pagination and delegates the REST search endpoint to SearchEngineFacade.",
+      "tags": [
+        "controller",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController",
+      "type": "class",
+      "name": "SearchController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "lineRange": [
+        11,
+        51
+      ],
+      "summary": "Validates search pagination and delegates the REST search endpoint to SearchEngineFacade.",
+      "tags": [
+        "controller",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.SearchController",
+      "type": "function",
+      "name": "SearchController.SearchController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "lineRange": [
+        39,
+        41
+      ],
+      "summary": "Initializes SearchController from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "controller",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.search",
+      "type": "function",
+      "name": "SearchController.search",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "lineRange": [
+        43,
+        50
+      ],
+      "summary": "Implements SearchController.search; returns facade.search(q, safePage, safeSize).",
+      "tags": [
+        "method",
+        "controller",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "type": "file",
+      "name": "SuggestController.java",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "summary": "Normalizes suggestion inputs and delegates prefix completion to the search facade.",
+      "tags": [
+        "controller",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController",
+      "type": "class",
+      "name": "SuggestController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "lineRange": [
+        25,
+        47
+      ],
+      "summary": "Normalizes suggestion inputs and delegates prefix completion to the search facade.",
+      "tags": [
+        "controller",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.SuggestController",
+      "type": "function",
+      "name": "SuggestController.SuggestController",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "lineRange": [
+        31,
+        33
+      ],
+      "summary": "Initializes SuggestController from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "controller",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.suggest",
+      "type": "function",
+      "name": "SuggestController.suggest",
+      "filePath": "backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "lineRange": [
+        35,
+        46
+      ],
+      "summary": "Implements SuggestController.suggest; returns Map.of(\"suggestions\", List.of()).",
+      "tags": [
+        "method",
+        "controller",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "type": "file",
+      "name": "Trie.java",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "summary": "Stores character prefixes and word frequencies, protects access with a read/write lock, and ranks matching completions with MinHeap.",
+      "tags": [
+        "datastructure",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "type": "class",
+      "name": "Trie",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        53,
+        253
+      ],
+      "summary": "Stores character prefixes and word frequencies, protects access with a read/write lock, and ranks matching completions with MinHeap.",
+      "tags": [
+        "datastructure",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.clear",
+      "type": "function",
+      "name": "Trie.clear",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        85,
+        92
+      ],
+      "summary": "O(1) - xoá sạch trie, dùng khi dựng lại gợi ý sau mỗi lần reindex. Chỉ cần bỏ tham chiếu tới gốc cũ là toàn bộ cây con trở thành rác và được bộ gom rác thu hồi — không cần duyệt để giải phóng từng node.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.normalize",
+      "type": "function",
+      "name": "Trie.normalize",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        94,
+        96
+      ],
+      "summary": "Implements Trie.normalize; returns Normalizer.normalize(s, Normalizer.Form.NFC).",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@99",
+      "type": "function",
+      "name": "Trie.insert",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        99,
+        101
+      ],
+      "summary": "O(L) - them mot tu vao trie, tang frequency neu da ton tai.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@119",
+      "type": "function",
+      "name": "Trie.insert",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        119,
+        138
+      ],
+      "summary": "O(L) - them mot muc voi KHOA TRA CUU tach roi khoi CHUOI HIEN THI. Vi sao can tach: nguoi Viet thuong go khong dau tren ban phim quoc te, nen prefix \"cong\" phai tim ra duoc goi y \"cong nghe\" co dau. Ma Trie khop tien to theo TUNG KY TU chinh xac, nen \"cong\" khong bao gio di toi duoc nhanh cua \"cong nghe\". Giai phap: chen cung mot muc hai lan - mot lan duoi khoa co dau, mot lan duoi khoa khong dau - nhung ca hai node deu ghi nho cung mot chuoi hie…",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.search",
+      "type": "function",
+      "name": "Trie.search",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        141,
+        153
+      ],
+      "summary": "O(L) - kiem tra tu co ton tai chinh xac trong trie khong.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.startsWith",
+      "type": "function",
+      "name": "Trie.startsWith",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        156,
+        166
+      ],
+      "summary": "O(L) - kiem tra co tu nao bat dau bang prefix nay khong.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.findNode",
+      "type": "function",
+      "name": "Trie.findNode",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        168,
+        177
+      ],
+      "summary": "Implements Trie.findNode; returns null.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.getSuggestions",
+      "type": "function",
+      "name": "Trie.getSuggestions",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        184,
+        227
+      ],
+      "summary": "Walks a prefix subtree, copies all candidate words, deduplicates display labels and selects the highest-frequency completions.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.collectWords",
+      "type": "function",
+      "name": "Trie.collectWords",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        229,
+        239
+      ],
+      "summary": "Implements Trie.collectWords; executes the source-defined collectWords operation.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.main",
+      "type": "function",
+      "name": "Trie.main",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "lineRange": [
+        242,
+        252
+      ],
+      "summary": "Runs the Trie standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "type": "file",
+      "name": "EvaluationHarness.java",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "summary": "Runs the same query parser, candidate resolver, and result ranker used by the service for evaluation experiments.",
+      "tags": [
+        "eval",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness",
+      "type": "class",
+      "name": "EvaluationHarness",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "lineRange": [
+        31,
+        111
+      ],
+      "summary": "Runs the same query parser, candidate resolver, and result ranker used by the service for evaluation experiments.",
+      "tags": [
+        "eval",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.EvaluationHarness@71",
+      "type": "function",
+      "name": "EvaluationHarness.EvaluationHarness",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "lineRange": [
+        71,
+        73
+      ],
+      "summary": "Initializes EvaluationHarness from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.EvaluationHarness@75",
+      "type": "function",
+      "name": "EvaluationHarness.EvaluationHarness",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "lineRange": [
+        75,
+        80
+      ],
+      "summary": "Initializes EvaluationHarness from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.search",
+      "type": "function",
+      "name": "EvaluationHarness.search",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "lineRange": [
+        88,
+        104
+      ],
+      "summary": "Chay truy van va tra ve danh sach URL da xep hang (dai toi da topN). Tra ve URL thay vi docId de khop voi cach qrels duoc luu — docId doi sau moi lan crawl lai, URL thi khong.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.candidateCount",
+      "type": "function",
+      "name": "EvaluationHarness.candidateCount",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "lineRange": [
+        107,
+        110
+      ],
+      "summary": "So ung vien khop truy van truoc khi cat top-N — dung de bao cao do bao phu.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "type": "file",
+      "name": "MemoryBreakdown.java",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "summary": "Measures retained JVM memory across index construction and compressed representations in a standalone diagnostic runner.",
+      "tags": [
+        "eval",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown",
+      "type": "class",
+      "name": "MemoryBreakdown",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "lineRange": [
+        35,
+        174
+      ],
+      "summary": "Measures retained JVM memory across index construction and compressed representations in a standalone diagnostic runner.",
+      "tags": [
+        "eval",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.MemoryBreakdown",
+      "type": "function",
+      "name": "MemoryBreakdown.MemoryBreakdown",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "lineRange": [
+        37,
+        38
+      ],
+      "summary": "Initializes MemoryBreakdown from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.usedBytes",
+      "type": "function",
+      "name": "MemoryBreakdown.usedBytes",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "lineRange": [
+        41,
+        44
+      ],
+      "summary": "Bo nho dang thuc su bi giu, tinh bang byte.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.settle",
+      "type": "function",
+      "name": "MemoryBreakdown.settle",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "lineRange": [
+        53,
+        63
+      ],
+      "summary": "Goi thu gom rac va cho no on dinh. Goi System.gc() MOT lan la khong du: bo thu gom co the chi don mot phan, va cac doi tuong co finalize/Cleaner can hai chu ky moi thuc su duoc giai phong. Lap vai lan cho tri so on dinh.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.mb",
+      "type": "function",
+      "name": "MemoryBreakdown.mb",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "lineRange": [
+        65,
+        67
+      ],
+      "summary": "Implements MemoryBreakdown.mb; returns String.format(\"%,10.1f MB\", bytes / 1048576.0).",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "type": "function",
+      "name": "MemoryBreakdown.main",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "lineRange": [
+        69,
+        173
+      ],
+      "summary": "Runs the MemoryBreakdown standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "type": "file",
+      "name": "IndexPersistence.java",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "summary": "Serializes versioned index data with Jackson and validates format and tokenizer identity when loading.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "type": "class",
+      "name": "IndexPersistence",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        43,
+        223
+      ],
+      "summary": "Serializes versioned index data with Jackson and validates format and tokenizer identity when loading.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.createMapper",
+      "type": "function",
+      "name": "IndexPersistence.createMapper",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        45,
+        49
+      ],
+      "summary": "Implements IndexPersistence.createMapper; returns new ObjectMapper()                 .registerModule(new JavaTimeModule())                 .disable(SerializationFeature.WRITE_DATES_AS_TIMESTAMPS).",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.save",
+      "type": "function",
+      "name": "IndexPersistence.save",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        51,
+        58
+      ],
+      "summary": "Implements IndexPersistence.save; executes the source-defined save operation.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.load@74",
+      "type": "function",
+      "name": "IndexPersistence.load",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        74,
+        86
+      ],
+      "summary": "Deserializes IndexData, validates version and tokenizer fingerprint, and imports the complete index.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.checkTokenizerMatches",
+      "type": "function",
+      "name": "IndexPersistence.checkTokenizerMatches",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        104,
+        126
+      ],
+      "summary": "Rejects a stored tokenizer-name mismatch so the facade can rebuild; a missing legacy fingerprint emits a warning.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.formatMismatchMessage",
+      "type": "function",
+      "name": "IndexPersistence.formatMismatchMessage",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        128,
+        135
+      ],
+      "summary": "Implements IndexPersistence.formatMismatchMessage; executes the source-defined formatMismatchMessage operation.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.load@137",
+      "type": "function",
+      "name": "IndexPersistence.load",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        137,
+        139
+      ],
+      "summary": "Deserializes IndexData, validates version and tokenizer fingerprint, and imports the complete index.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.saveRaw",
+      "type": "function",
+      "name": "IndexPersistence.saveRaw",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        152,
+        164
+      ],
+      "summary": "Implements IndexPersistence.saveRaw; executes the source-defined saveRaw operation.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.main",
+      "type": "function",
+      "name": "IndexPersistence.main",
+      "filePath": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "lineRange": [
+        175,
+        222
+      ],
+      "summary": "Runs the IndexPersistence standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "type": "file",
+      "name": "PostingCursor.java",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "summary": "Defines traversal, current posting access, and forward skip operations for sorted posting lists.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor",
+      "type": "class",
+      "name": "PostingCursor",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "lineRange": [
+        40,
+        72
+      ],
+      "summary": "Defines traversal, current posting access, and forward skip operations for sorted posting lists.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.docId",
+      "type": "function",
+      "name": "PostingCursor.docId",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "lineRange": [
+        46,
+        46
+      ],
+      "summary": "O(1) - docId hien tai, hoac #NO_MORE neu da het.",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.termFrequency",
+      "type": "function",
+      "name": "PostingCursor.termFrequency",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "lineRange": [
+        49,
+        49
+      ],
+      "summary": "O(1) - tan suat term trong tai lieu hien tai.",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.positions",
+      "type": "function",
+      "name": "PostingCursor.positions",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "lineRange": [
+        52,
+        52
+      ],
+      "summary": "O(1) - danh sach vi tri xuat hien trong tai lieu hien tai (CHI DOC).",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.next",
+      "type": "function",
+      "name": "PostingCursor.next",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "lineRange": [
+        55,
+        55
+      ],
+      "summary": "O(1) - tien mot buoc. Tra ve false neu da het.",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.skipTo",
+      "type": "function",
+      "name": "PostingCursor.skipTo",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "lineRange": [
+        63,
+        63
+      ],
+      "summary": "O(log d) - nhay toi posting dau tien co docId >= targetDocId bang galloping search. @return false neu khong con posting nao thoa man",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.size",
+      "type": "function",
+      "name": "PostingCursor.size",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "lineRange": [
+        66,
+        66
+      ],
+      "summary": "Tong so posting — dung de sap xep shortest-first.",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "file",
+      "name": "SearchIndex.java",
+      "filePath": "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "summary": "Defines retrieval and corpus-statistics contracts shared by query processing and scoring.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex",
+      "type": "class",
+      "name": "SearchIndex",
+      "filePath": "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "lineRange": [
+        42,
+        87
+      ],
+      "summary": "Defines retrieval and corpus-statistics contracts shared by query processing and scoring.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getPostings",
+      "type": "function",
+      "name": "SearchIndex.getPostings",
+      "filePath": "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "lineRange": [
+        45,
+        45
+      ],
+      "summary": "O(1) - posting list cua mot term, SAP XEP TANG DAN theo docId (rong neu khong co).",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getDocumentFrequency",
+      "type": "function",
+      "name": "SearchIndex.getDocumentFrequency",
+      "filePath": "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "lineRange": [
+        48,
+        48
+      ],
+      "summary": "O(1) - so tai lieu chua term nay (document frequency, dung cho IDF).",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getTermFrequency",
+      "type": "function",
+      "name": "SearchIndex.getTermFrequency",
+      "filePath": "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "lineRange": [
+        51,
+        51
+      ],
+      "summary": "O(log n) - tan suat cua term trong dung docId (0 neu khong co).",
+      "tags": [
+        "method",
+        "index",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.of",
+      "type": "function",
+      "name": "PostingCursor.of",
+      "filePath": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "lineRange": [
+        69,
+        71
+      ],
+      "summary": "Constructs an ArrayPostingCursor over an existing sorted posting list.",
+      "tags": [
+        "method",
+        "interface",
+        "java"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "target": "class:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.HealthController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.HealthController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.health",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.health",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.health",
+      "target": "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getIndexedDocumentCount",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "target": "class:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.SearchController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.SearchController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.search",
+      "target": "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.search",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "target": "class:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.SuggestController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.SuggestController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.suggest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController",
+      "target": "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.suggest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "target": "file:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.suggest",
+      "target": "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.suggest",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@99",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@99",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@119",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@119",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.startsWith",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.startsWith",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.findNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.findNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.getSuggestions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.getSuggestions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.collectWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.collectWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@119",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.normalize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.search",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.normalize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.search",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.findNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.startsWith",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.findNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.startsWith",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.normalize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.getSuggestions",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.normalize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.getSuggestions",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.findNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.getSuggestions",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.collectWords",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.search",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.getSuggestions",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "class:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.EvaluationHarness@71",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.EvaluationHarness@71",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.EvaluationHarness@75",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.EvaluationHarness@75",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.candidateCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.candidateCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "file:backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "file:backend/src/main/java/com/vnsearch/query/QueryParser.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.search",
+      "target": "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.resolve",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.candidateCount",
+      "target": "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.resolve",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.search",
+      "target": "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.parse",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.search",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.rank",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.candidateCount",
+      "target": "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.parse",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "class:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.MemoryBreakdown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.MemoryBreakdown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.usedBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.usedBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.settle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.settle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.mb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.mb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "file:backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "target": "file:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.settle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.usedBytes",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.mb",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java:JsonDocumentStore.isAvailable",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java:JsonDocumentStore.loadAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getTermCount",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getAverageDocLength",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getAllTerms",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getPostings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getTotalDocs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.createMapper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.createMapper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.load@74",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.load@74",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.checkTokenizerMatches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.checkTokenizerMatches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.formatMismatchMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.formatMismatchMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.load@137",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.load@137",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.saveRaw",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.saveRaw",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence",
+      "target": "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "file:backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "target": "file:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.of",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor",
+      "target": "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.of",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

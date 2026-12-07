@@ -1,0 +1,129 @@
+# .understandignore — patterns for files/dirs to exclude from analysis
+# Syntax: same as .gitignore (globs, # comments, ! negation, trailing / for dirs)
+# Commented patterns are optional suggestions; uncomment those to activate.
+# Use ! prefix to force-include something excluded by defaults.
+# Active project exclusions below filter analysis only; they do not alter Git.
+# Keep application source, test code, fixtures, documentation and authoring scripts.
+
+# Generated architecture/analysis exports (including helper scripts inside exports).
+.archify/
+floorplan/
+.ua/
+.understand-anything/
+
+# Dependency/compiler/package output.
+backend/**/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+desktop-app/node_modules/
+desktop-app/out/
+desktop-app/dist/
+*.class
+*.tsbuildinfo
+
+# Crawl corpora, image metadata, derived indexes and their backups.
+# The bundled seed is intentional input; test fixtures live under src/test/.
+backend/data/*.json
+backend/data/*.json.bak
+backend/data/*.jsonl
+backend/data/*.seen
+backend/data/*.seen-urls.txt
+backend/data/images/
+!backend/data/seed-documents.json
+
+# JVM crash reports and LaTeX compiler intermediates, not authoring source.
+backend/**/hs_err_pid*.log
+backend/**/replay_pid*.log
+docs/report/**/*.aux
+docs/report/**/*.fdb_latexmk
+docs/report/**/*.fls
+docs/report/**/*.log
+docs/report/**/*.out
+docs/report/**/*.synctex.gz
+docs/report/**/*.toc
+docs/report/**/*.nav
+docs/report/**/*.snm
+
+# Explicitly retain all tests and their fixtures.
+!backend/src/test/
+!backend/src/test/**
+!desktop-app/src/**/*.test.*
+!desktop-app/src/**/*.spec.*
+#
+# Built-in defaults (always excluded unless negated):
+#   node_modules/, .git/, dist/, build/, obj/, *.lock, *.min.js, etc.
+#
+
+# --- From .gitignore (uncomment to exclude) ---
+
+# backend/**/target/
+# backend/.mvn/wrapper/maven-wrapper.jar
+# *.class
+# desktop-app/node_modules/
+# desktop-app/out/
+# desktop-app/dist/
+# *.tsbuildinfo
+# backend/data/*.json
+# !backend/data/seed-documents.json
+# .claude/settings.local.json
+# *.iml
+# .DS_Store
+# Thumbs.db
+# backend/**/hs_err_pid*.log
+# backend/**/replay_pid*.log
+# /humanizer/
+# docs/report/
+
+# --- Detected directories (uncomment to exclude) ---
+
+# docs/
+
+# --- Test file patterns (uncomment to exclude) ---
+
+# JS / TS
+# *.test.*
+# *.spec.*
+# *.snap
+# C# / .NET
+# **/*Tests.cs
+# **/*Test.cs
+# **/*Fixture.cs
+# **/*.Tests.csproj
+# Java / Kotlin
+# **/src/test/**
+# **/*Test.java
+# **/*IT.java
+# **/*Spec.kt
+# Go
+# **/*_test.go
+# C++
+# **/*_test.cc
+# **/*_test.cpp
+# **/*_test.cxx
+# **/*Test.cc
+# **/*Test.cpp
+# **/*_unittest.cc
+# **/*_unittest.cpp
+# **/*_browsertest.cc
+# **/*_benchmark.cc
+# **/*Benchmark.cpp
+# Python
+# **/test_*.py
+# **/*_test.py
+# **/tests.py
+# **/conftest.py
+# Rust
+# **/tests.rs
+# **/test_*.rs
+# **/*_test.rs
+# **/bench_*.rs
+# **/*_bench.rs
+# Ruby
+# **/*_spec.rb
+# **/*_test.rb
+# **/test_*.rb
+# **/spec_helper.rb
+# **/test_helper.rb
+# **/rails_helper.rb
+# Swift
+# **/Tests/**/*.swift
+# **/Specs/**/*.swift

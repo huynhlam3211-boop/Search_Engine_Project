@@ -1,0 +1,2576 @@
+{
+  "name": "CocCoc-Plus",
+  "description": "Vietnamese search engine with a concurrent crawler, positional inverted index, query AST, ranking algorithms, and an Electron browser. Generated analysis, build and crawl outputs are excluded.",
+  "languages": [
+    "batch",
+    "css",
+    "dockerfile",
+    "html",
+    "java",
+    "javascript",
+    "json",
+    "markdown",
+    "powershell",
+    "pptx",
+    "properties",
+    "python",
+    "shell",
+    "tex",
+    "txt",
+    "typescript",
+    "unknown",
+    "xml",
+    "yaml"
+  ],
+  "frameworks": [
+    "Spring Boot",
+    "Spring Web",
+    "React",
+    "Electron",
+    "Vite",
+    "Vitest",
+    "Tailwind CSS",
+    "Zustand",
+    "Docker",
+    "Docker Compose"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "language": "unknown",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "language": "markdown",
+      "sizeLines": 34,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 180,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/.dockerignore",
+      "language": "unknown",
+      "sizeLines": 3,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "backend/.mvn/wrapper/maven-wrapper.properties",
+      "language": "properties",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/Dockerfile",
+      "language": "dockerfile",
+      "sizeLines": 15,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "backend/data/seed-documents.json",
+      "language": "json",
+      "sizeLines": 689,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/mvnw",
+      "language": "unknown",
+      "sizeLines": 295,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/mvnw.cmd",
+      "language": "batch",
+      "sizeLines": 189,
+      "fileCategory": "script"
+    },
+    {
+      "path": "backend/pom.xml",
+      "language": "xml",
+      "sizeLines": 81,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "language": "java",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "language": "java",
+      "sizeLines": 279,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "language": "java",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "language": "java",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "language": "java",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "language": "java",
+      "sizeLines": 176,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "language": "java",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "language": "java",
+      "sizeLines": 201,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "language": "java",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "language": "java",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "language": "java",
+      "sizeLines": 239,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java",
+      "language": "java",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "language": "java",
+      "sizeLines": 148,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "language": "java",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java",
+      "language": "java",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/CrawlListener.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+      "language": "java",
+      "sizeLines": 863,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java",
+      "language": "java",
+      "sizeLines": 151,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+      "language": "java",
+      "sizeLines": 257,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "language": "java",
+      "sizeLines": 370,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java",
+      "language": "java",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "language": "java",
+      "sizeLines": 389,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "language": "java",
+      "sizeLines": 245,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "language": "java",
+      "sizeLines": 170,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/SeedUrlValidator.java",
+      "language": "java",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java",
+      "language": "java",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java",
+      "language": "java",
+      "sizeLines": 326,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+      "language": "java",
+      "sizeLines": 158,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "language": "java",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "language": "java",
+      "sizeLines": 86,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "language": "java",
+      "sizeLines": 177,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "language": "java",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "language": "java",
+      "sizeLines": 161,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "language": "java",
+      "sizeLines": 277,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java",
+      "language": "java",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "language": "java",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java",
+      "language": "java",
+      "sizeLines": 321,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "language": "java",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java",
+      "language": "java",
+      "sizeLines": 286,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java",
+      "language": "java",
+      "sizeLines": 453,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "language": "java",
+      "sizeLines": 221,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "language": "java",
+      "sizeLines": 168,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "language": "java",
+      "sizeLines": 274,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java",
+      "language": "java",
+      "sizeLines": 226,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "language": "java",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java",
+      "language": "java",
+      "sizeLines": 158,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "language": "java",
+      "sizeLines": 241,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "language": "java",
+      "sizeLines": 246,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "language": "java",
+      "sizeLines": 302,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "language": "java",
+      "sizeLines": 253,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "language": "java",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "language": "java",
+      "sizeLines": 225,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java",
+      "language": "java",
+      "sizeLines": 675,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java",
+      "language": "java",
+      "sizeLines": 166,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "language": "java",
+      "sizeLines": 174,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/PoolBuilder.java",
+      "language": "java",
+      "sizeLines": 174,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java",
+      "language": "java",
+      "sizeLines": 170,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "language": "java",
+      "sizeLines": 367,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java",
+      "language": "java",
+      "sizeLines": 294,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "language": "java",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "language": "java",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "language": "java",
+      "sizeLines": 223,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "language": "java",
+      "sizeLines": 458,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java",
+      "language": "java",
+      "sizeLines": 157,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/Posting.java",
+      "language": "java",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "language": "java",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "language": "java",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "language": "java",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "language": "java",
+      "sizeLines": 241,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "language": "java",
+      "sizeLines": 314,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java",
+      "language": "java",
+      "sizeLines": 266,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "language": "java",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "language": "java",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "language": "java",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+      "language": "java",
+      "sizeLines": 282,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/PostingListMerger.java",
+      "language": "java",
+      "sizeLines": 259,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+      "language": "java",
+      "sizeLines": 248,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/AndNode.java",
+      "language": "java",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/NotNode.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/OrNode.java",
+      "language": "java",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "language": "java",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "language": "java",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "language": "java",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java",
+      "language": "java",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "language": "java",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "language": "java",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "language": "java",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "language": "java",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "language": "java",
+      "sizeLines": 169,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "language": "java",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "language": "java",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "language": "java",
+      "sizeLines": 116,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java",
+      "language": "java",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/CrawlJobManager.java",
+      "language": "java",
+      "sizeLines": 371,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "language": "java",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "language": "java",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+      "language": "java",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/LanguageDetector.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "language": "java",
+      "sizeLines": 493,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/SuggestionService.java",
+      "language": "java",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "language": "java",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java",
+      "language": "java",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/resources/application.properties",
+      "language": "properties",
+      "sizeLines": 26,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/src/main/resources/vietnamese-bigrams.txt",
+      "language": "txt",
+      "sizeLines": 158,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/src/main/resources/vietnamese-stopwords.txt",
+      "language": "txt",
+      "sizeLines": 99,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/src/main/resources/vietnamese-words.txt",
+      "language": "txt",
+      "sizeLines": 49644,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "language": "java",
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "language": "java",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "language": "java",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java",
+      "language": "java",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java",
+      "language": "java",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java",
+      "language": "java",
+      "sizeLines": 229,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "language": "java",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java",
+      "language": "java",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/SsrfProtectionTest.java",
+      "language": "java",
+      "sizeLines": 177,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "language": "java",
+      "sizeLines": 162,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "language": "java",
+      "sizeLines": 159,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java",
+      "language": "java",
+      "sizeLines": 335,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "language": "java",
+      "sizeLines": 193,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "language": "java",
+      "sizeLines": 150,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "language": "java",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "language": "java",
+      "sizeLines": 247,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java",
+      "language": "java",
+      "sizeLines": 206,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java",
+      "language": "java",
+      "sizeLines": 250,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "language": "java",
+      "sizeLines": 184,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "language": "java",
+      "sizeLines": 323,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java",
+      "language": "java",
+      "sizeLines": 229,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "language": "java",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "language": "java",
+      "sizeLines": 153,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "language": "java",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "language": "java",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/TrieTest.java",
+      "language": "java",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java",
+      "language": "java",
+      "sizeLines": 199,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "language": "java",
+      "sizeLines": 165,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "language": "java",
+      "sizeLines": 298,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "language": "java",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "language": "java",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "language": "java",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "language": "java",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "language": "java",
+      "sizeLines": 153,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "language": "java",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "language": "java",
+      "sizeLines": 169,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "language": "java",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "language": "java",
+      "sizeLines": 147,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "language": "java",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "language": "java",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java",
+      "language": "java",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java",
+      "language": "java",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "language": "java",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java",
+      "language": "java",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "language": "java",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/resources/fixtures/empty-corpus.json",
+      "language": "json",
+      "sizeLines": 1,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/src/test/resources/fixtures/test-crawled-documents.json",
+      "language": "json",
+      "sizeLines": 29,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/tools/build_dict.py",
+      "language": "python",
+      "sizeLines": 126,
+      "fileCategory": "code"
+    },
+    {
+      "path": "crawl-stats.bat",
+      "language": "batch",
+      "sizeLines": 52,
+      "fileCategory": "script"
+    },
+    {
+      "path": "crawl-stats.ps1",
+      "language": "powershell",
+      "sizeLines": 762,
+      "fileCategory": "script"
+    },
+    {
+      "path": "crawl.bat",
+      "language": "batch",
+      "sizeLines": 9,
+      "fileCategory": "script"
+    },
+    {
+      "path": "desktop-app/.dockerignore",
+      "language": "unknown",
+      "sizeLines": 4,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "desktop-app/.prettierignore",
+      "language": "unknown",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/.prettierrc.yaml",
+      "language": "yaml",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/Dockerfile",
+      "language": "dockerfile",
+      "sizeLines": 18,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "desktop-app/README.md",
+      "language": "markdown",
+      "sizeLines": 34,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "desktop-app/docker-entrypoint.sh",
+      "language": "shell",
+      "sizeLines": 9,
+      "fileCategory": "script"
+    },
+    {
+      "path": "desktop-app/electron-builder.yml",
+      "language": "yaml",
+      "sizeLines": 43,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/electron.vite.config.ts",
+      "language": "typescript",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/eslint.config.mjs",
+      "language": "javascript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/package.json",
+      "language": "json",
+      "sizeLines": 53,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/src/main/downloadManager.ts",
+      "language": "typescript",
+      "sizeLines": 257,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/index.ts",
+      "language": "typescript",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/ipcHandler.ts",
+      "language": "typescript",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/tabManager.ts",
+      "language": "typescript",
+      "sizeLines": 470,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/urlPolicy.test.ts",
+      "language": "typescript",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/urlPolicy.ts",
+      "language": "typescript",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/windowControls.ts",
+      "language": "typescript",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/preload/index.d.ts",
+      "language": "typescript",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/preload/index.ts",
+      "language": "typescript",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/index.html",
+      "language": "html",
+      "sizeLines": 43,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/App.tsx",
+      "language": "typescript",
+      "sizeLines": 92,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/AddressBar.tsx",
+      "language": "typescript",
+      "sizeLines": 230,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/AppTile.tsx",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/AutocompleteDropdown.tsx",
+      "language": "typescript",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/BookmarksBar.tsx",
+      "language": "typescript",
+      "sizeLines": 245,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/BrowserMenu.tsx",
+      "language": "typescript",
+      "sizeLines": 340,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/DownloadIndicator.tsx",
+      "language": "typescript",
+      "sizeLines": 95,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/DownloadsPanel.tsx",
+      "language": "typescript",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/FindBar.tsx",
+      "language": "typescript",
+      "sizeLines": 154,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/HistoryPage.tsx",
+      "language": "typescript",
+      "sizeLines": 310,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "language": "typescript",
+      "sizeLines": 960,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "language": "typescript",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "language": "typescript",
+      "sizeLines": 923,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/Popover.tsx",
+      "language": "typescript",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "language": "typescript",
+      "sizeLines": 457,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "language": "typescript",
+      "sizeLines": 270,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "language": "typescript",
+      "sizeLines": 312,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/SideRail.tsx",
+      "language": "typescript",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "language": "typescript",
+      "sizeLines": 252,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "language": "typescript",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/icons.tsx",
+      "language": "typescript",
+      "sizeLines": 670,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/env.d.ts",
+      "language": "typescript",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/index.css",
+      "language": "css",
+      "sizeLines": 611,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/BookmarkTrie.test.ts",
+      "language": "typescript",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "language": "typescript",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/Stack.test.ts",
+      "language": "typescript",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "language": "typescript",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/apps.tsx",
+      "language": "typescript",
+      "sizeLines": 245,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/format.test.ts",
+      "language": "typescript",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/format.ts",
+      "language": "typescript",
+      "sizeLines": 167,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/localData.ts",
+      "language": "typescript",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/newsApi.ts",
+      "language": "typescript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "language": "typescript",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "language": "typescript",
+      "sizeLines": 178,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/seedSites.ts",
+      "language": "typescript",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/site.test.ts",
+      "language": "typescript",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/site.ts",
+      "language": "typescript",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "language": "typescript",
+      "sizeLines": 169,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/main.tsx",
+      "language": "typescript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "language": "typescript",
+      "sizeLines": 126,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "language": "typescript",
+      "sizeLines": 186,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "language": "typescript",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/findStore.ts",
+      "language": "typescript",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "language": "typescript",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "language": "typescript",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "language": "typescript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "language": "typescript",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "language": "typescript",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "language": "typescript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "language": "typescript",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "language": "typescript",
+      "sizeLines": 115,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "language": "typescript",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "language": "typescript",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/tsconfig.json",
+      "language": "json",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/tsconfig.node.json",
+      "language": "json",
+      "sizeLines": 8,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/tsconfig.web.json",
+      "language": "json",
+      "sizeLines": 16,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/vitest.config.ts",
+      "language": "typescript",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docker-compose.yml",
+      "language": "yaml",
+      "sizeLines": 34,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "docs/HUONG_DAN_PIPELINE_TIM_KIEM.md",
+      "language": "markdown",
+      "sizeLines": 190,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/report/SplatEditor.pptx",
+      "language": "pptx",
+      "sizeLines": 22720,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/report/coccoc_plus_vi.tex",
+      "language": "tex",
+      "sizeLines": 1558,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/report/main.tex",
+      "language": "tex",
+      "sizeLines": 1468,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/report/main_vi.tex",
+      "language": "tex",
+      "sizeLines": 1476,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/report/project3d_table.tex",
+      "language": "tex",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/report/scripts/patch_tex.py",
+      "language": "python",
+      "sizeLines": 239,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/report/search_engine_knowledge.tex",
+      "language": "tex",
+      "sizeLines": 593,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/report/search_engine_knowledge_vi.tex",
+      "language": "tex",
+      "sizeLines": 980,
+      "fileCategory": "code"
+    },
+    {
+      "path": "start.bat",
+      "language": "batch",
+      "sizeLines": 38,
+      "fileCategory": "script"
+    },
+    {
+      "path": "stop.bat",
+      "language": "batch",
+      "sizeLines": 10,
+      "fileCategory": "script"
+    }
+  ],
+  "totalFiles": 280,
+  "filteredByIgnore": 113,
+  "estimatedComplexity": "large",
+  "importMap": {
+    ".gitattributes": [],
+    ".github/pull_request_template.md": [],
+    "README.md": [],
+    "backend/.dockerignore": [],
+    "backend/.mvn/wrapper/maven-wrapper.properties": [],
+    "backend/Dockerfile": [],
+    "backend/data/seed-documents.json": [],
+    "backend/mvnw": [],
+    "backend/mvnw.cmd": [],
+    "backend/pom.xml": [],
+    "backend/src/main/java/com/vnsearch/SearchEngineApplication.java": [],
+    "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java": [],
+    "backend/src/main/java/com/vnsearch/config/CorsConfig.java": [],
+    "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/FeedController.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/HealthController.java": [
+      "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/SearchController.java": [
+      "backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/SuggestController.java": [
+      "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/ContentParser.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/CrawlListener.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java",
+      "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/SeedUrlValidator.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java": [
+      "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java": [
+      "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java",
+      "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+      "backend/src/main/java/com/vnsearch/crawler/SeedUrlValidator.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlCanonicalizer.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java": [
+      "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEventHandler.java"
+    ],
+    "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java": [],
+    "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java": [],
+    "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java": [],
+    "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java": [],
+    "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java": [],
+    "backend/src/main/java/com/vnsearch/datastructure/Trie.java": [],
+    "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+      "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java": [],
+    "backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Posting.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+      "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/PoolBuilder.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java": [],
+    "backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java": [],
+    "backend/src/main/java/com/vnsearch/index/CompressedPostings.java": [],
+    "backend/src/main/java/com/vnsearch/index/CompressedText.java": [],
+    "backend/src/main/java/com/vnsearch/index/IndexPersistence.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+      "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java"
+    ],
+    "backend/src/main/java/com/vnsearch/index/InvertedIndex.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java"
+    ],
+    "backend/src/main/java/com/vnsearch/index/Posting.java": [],
+    "backend/src/main/java/com/vnsearch/index/PostingCursor.java": [],
+    "backend/src/main/java/com/vnsearch/index/SearchIndex.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/index/TermDictionary.java": [],
+    "backend/src/main/java/com/vnsearch/index/Tokenizer.java": [],
+    "backend/src/main/java/com/vnsearch/index/VByteCodec.java": [],
+    "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java": [],
+    "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java"
+    ],
+    "backend/src/main/java/com/vnsearch/model/SearchResponse.java": [],
+    "backend/src/main/java/com/vnsearch/model/SearchResult.java": [],
+    "backend/src/main/java/com/vnsearch/model/WebDocument.java": [],
+    "backend/src/main/java/com/vnsearch/query/CandidateResolver.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java",
+      "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/PostingListMerger.java": [
+      "backend/src/main/java/com/vnsearch/index/Posting.java",
+      "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/QueryParser.java": [
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/query/ast/AndNode.java",
+      "backend/src/main/java/com/vnsearch/query/ast/NotNode.java",
+      "backend/src/main/java/com/vnsearch/query/ast/OrNode.java",
+      "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "backend/src/main/java/com/vnsearch/query/ast/TermNode.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/AndNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/PostingListMerger.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/NotNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/OrNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/PostingListMerger.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/PostingListMerger.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/TermNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/PostingListMerger.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/QueryParser.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java": [],
+    "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/PageRankService.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java": [
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java": [
+      "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java": [],
+    "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/CrawlJobManager.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java",
+      "backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java",
+      "backend/src/main/java/com/vnsearch/crawler/CrawlListener.java",
+      "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/CrawlStatus.java": [],
+    "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java": [
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/IndexBuilder.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/LanguageDetector.java": [
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java": [
+      "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java",
+      "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+      "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/SuggestionService.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/storage/DocumentStore.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/resources/application.properties": [],
+    "backend/src/main/resources/vietnamese-bigrams.txt": [],
+    "backend/src/main/resources/vietnamese-stopwords.txt": [],
+    "backend/src/main/resources/vietnamese-words.txt": [],
+    "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/CrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/SsrfProtectionTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/DnsResolver.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/LinkExtractor.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/DiscoveredUrl.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java",
+      "backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java"
+    ],
+    "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/TrieTest.java": [],
+    "backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java": [],
+    "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java"
+    ],
+    "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java": [],
+    "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java": [],
+    "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java"
+    ],
+    "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java": [],
+    "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java": [],
+    "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java": [],
+    "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java": [
+      "backend/src/main/java/com/vnsearch/index/Posting.java"
+    ],
+    "backend/src/test/java/com/vnsearch/query/QueryParserTest.java": [],
+    "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/query/QueryParser.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java": [],
+    "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java": [],
+    "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java": [],
+    "backend/src/test/resources/fixtures/empty-corpus.json": [],
+    "backend/src/test/resources/fixtures/test-crawled-documents.json": [],
+    "backend/tools/build_dict.py": [],
+    "crawl-stats.bat": [],
+    "crawl-stats.ps1": [],
+    "crawl.bat": [],
+    "desktop-app/.dockerignore": [],
+    "desktop-app/.prettierignore": [],
+    "desktop-app/.prettierrc.yaml": [],
+    "desktop-app/Dockerfile": [],
+    "desktop-app/README.md": [],
+    "desktop-app/docker-entrypoint.sh": [],
+    "desktop-app/electron-builder.yml": [],
+    "desktop-app/electron.vite.config.ts": [],
+    "desktop-app/eslint.config.mjs": [],
+    "desktop-app/package.json": [],
+    "desktop-app/src/main/downloadManager.ts": [],
+    "desktop-app/src/main/index.ts": [
+      "desktop-app/src/main/downloadManager.ts",
+      "desktop-app/src/main/ipcHandler.ts",
+      "desktop-app/src/main/tabManager.ts",
+      "desktop-app/src/main/windowControls.ts"
+    ],
+    "desktop-app/src/main/ipcHandler.ts": [
+      "desktop-app/src/main/downloadManager.ts",
+      "desktop-app/src/main/tabManager.ts"
+    ],
+    "desktop-app/src/main/tabManager.ts": [
+      "desktop-app/src/main/urlPolicy.ts"
+    ],
+    "desktop-app/src/main/urlPolicy.test.ts": [
+      "desktop-app/src/main/urlPolicy.ts"
+    ],
+    "desktop-app/src/main/urlPolicy.ts": [],
+    "desktop-app/src/main/windowControls.ts": [],
+    "desktop-app/src/preload/index.d.ts": [
+      "desktop-app/src/preload/index.ts"
+    ],
+    "desktop-app/src/preload/index.ts": [
+      "desktop-app/src/main/downloadManager.ts",
+      "desktop-app/src/main/tabManager.ts"
+    ],
+    "desktop-app/src/renderer/index.html": [],
+    "desktop-app/src/renderer/src/App.tsx": [
+      "desktop-app/src/renderer/src/components/BookmarksBar.tsx",
+      "desktop-app/src/renderer/src/components/FindBar.tsx",
+      "desktop-app/src/renderer/src/components/HistoryPage.tsx",
+      "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "desktop-app/src/renderer/src/components/SideRail.tsx",
+      "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "desktop-app/src/renderer/src/store/findStore.ts",
+      "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/AddressBar.tsx": [
+      "desktop-app/src/renderer/src/components/AutocompleteDropdown.tsx",
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/localData.ts",
+      "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/AppTile.tsx": [
+      "desktop-app/src/renderer/src/lib/apps.tsx"
+    ],
+    "desktop-app/src/renderer/src/components/AutocompleteDropdown.tsx": [
+      "desktop-app/src/renderer/src/components/icons.tsx"
+    ],
+    "desktop-app/src/renderer/src/components/BookmarksBar.tsx": [
+      "desktop-app/src/renderer/src/components/Popover.tsx",
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/BrowserMenu.tsx": [
+      "desktop-app/src/renderer/src/components/Popover.tsx",
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/findStore.ts",
+      "desktop-app/src/renderer/src/store/historyStore.ts",
+      "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts",
+      "desktop-app/src/renderer/src/store/zoomStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/DownloadIndicator.tsx": [
+      "desktop-app/src/renderer/src/store/downloadStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/DownloadsPanel.tsx": [
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/downloadStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/FindBar.tsx": [
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/store/findStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/HistoryPage.tsx": [
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/ImageResultGrid.tsx": [
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/NavigationButtons.tsx": [
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/NewTabPage.tsx": [
+      "desktop-app/src/renderer/src/components/AutocompleteDropdown.tsx",
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/format.ts",
+      "desktop-app/src/renderer/src/lib/newsApi.ts",
+      "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/Popover.tsx": [
+      "desktop-app/src/renderer/src/store/overlayStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/SearchResultList.tsx": [
+      "desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/format.ts",
+      "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/SettingsPage.tsx": [
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "desktop-app/src/renderer/src/store/settingsStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/SidePanel.tsx": [
+      "desktop-app/src/renderer/src/components/AppTile.tsx",
+      "desktop-app/src/renderer/src/components/DownloadsPanel.tsx",
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/apps.tsx",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/SideRail.tsx": [
+      "desktop-app/src/renderer/src/components/AppTile.tsx",
+      "desktop-app/src/renderer/src/components/DownloadIndicator.tsx",
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/apps.tsx",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "desktop-app/src/renderer/src/store/themeStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/TabBar.tsx": [
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/lib/site.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/Toolbar.tsx": [
+      "desktop-app/src/renderer/src/components/AddressBar.tsx",
+      "desktop-app/src/renderer/src/components/BrowserMenu.tsx",
+      "desktop-app/src/renderer/src/components/DownloadIndicator.tsx",
+      "desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "desktop-app/src/renderer/src/components/Popover.tsx",
+      "desktop-app/src/renderer/src/components/icons.tsx",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/components/icons.tsx": [],
+    "desktop-app/src/renderer/src/env.d.ts": [],
+    "desktop-app/src/renderer/src/index.css": [],
+    "desktop-app/src/renderer/src/lib/BookmarkTrie.test.ts": [
+      "desktop-app/src/renderer/src/lib/BookmarkTrie.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/BookmarkTrie.ts": [],
+    "desktop-app/src/renderer/src/lib/Stack.test.ts": [
+      "desktop-app/src/renderer/src/lib/Stack.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/Stack.ts": [],
+    "desktop-app/src/renderer/src/lib/apps.tsx": [],
+    "desktop-app/src/renderer/src/lib/format.test.ts": [
+      "desktop-app/src/renderer/src/lib/format.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/format.ts": [],
+    "desktop-app/src/renderer/src/lib/localData.ts": [],
+    "desktop-app/src/renderer/src/lib/newsApi.ts": [
+      "desktop-app/src/renderer/src/lib/searchApi.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/searchApi.test.ts": [
+      "desktop-app/src/renderer/src/lib/searchApi.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/searchApi.ts": [],
+    "desktop-app/src/renderer/src/lib/seedSites.ts": [],
+    "desktop-app/src/renderer/src/lib/site.test.ts": [
+      "desktop-app/src/renderer/src/lib/site.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/site.ts": [],
+    "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts": [
+      "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "desktop-app/src/renderer/src/store/findStore.ts",
+      "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/main.tsx": [
+      "desktop-app/src/renderer/src/App.tsx",
+      "desktop-app/src/renderer/src/index.css"
+    ],
+    "desktop-app/src/renderer/src/store/bookmarkStore.ts": [
+      "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "desktop-app/src/renderer/src/lib/seedSites.ts"
+    ],
+    "desktop-app/src/renderer/src/store/browsingStore.ts": [
+      "desktop-app/src/renderer/src/lib/localData.ts"
+    ],
+    "desktop-app/src/renderer/src/store/downloadStore.ts": [
+      "desktop-app/src/main/downloadManager.ts"
+    ],
+    "desktop-app/src/renderer/src/store/findStore.ts": [],
+    "desktop-app/src/renderer/src/store/historyStore.ts": [
+      "desktop-app/src/renderer/src/lib/Stack.ts"
+    ],
+    "desktop-app/src/renderer/src/store/overlayStore.ts": [],
+    "desktop-app/src/renderer/src/store/pagesStore.ts": [],
+    "desktop-app/src/renderer/src/store/searchViewStore.ts": [
+      "desktop-app/src/renderer/src/lib/localData.ts",
+      "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/store/settingsStore.ts": [],
+    "desktop-app/src/renderer/src/store/shortcutStore.ts": [
+      "desktop-app/src/renderer/src/lib/seedSites.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts"
+    ],
+    "desktop-app/src/renderer/src/store/sidePanelStore.ts": [
+      "desktop-app/src/renderer/src/lib/apps.tsx"
+    ],
+    "desktop-app/src/renderer/src/store/tabStore.test.ts": [],
+    "desktop-app/src/renderer/src/store/tabStore.ts": [
+      "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "desktop-app/src/renderer/src/store/findStore.ts",
+      "desktop-app/src/renderer/src/store/historyStore.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/settingsStore.ts"
+    ],
+    "desktop-app/src/renderer/src/store/themeStore.ts": [],
+    "desktop-app/src/renderer/src/store/zoomStore.ts": [
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/tsconfig.json": [],
+    "desktop-app/tsconfig.node.json": [],
+    "desktop-app/tsconfig.web.json": [],
+    "desktop-app/vitest.config.ts": [],
+    "docker-compose.yml": [],
+    "docs/HUONG_DAN_PIPELINE_TIM_KIEM.md": [],
+    "docs/report/SplatEditor.pptx": [],
+    "docs/report/coccoc_plus_vi.tex": [],
+    "docs/report/main.tex": [],
+    "docs/report/main_vi.tex": [],
+    "docs/report/project3d_table.tex": [],
+    "docs/report/scripts/patch_tex.py": [],
+    "docs/report/search_engine_knowledge.tex": [],
+    "docs/report/search_engine_knowledge_vi.tex": [],
+    "start.bat": [],
+    "stop.bat": []
+  },
+  "scriptCompleted": true,
+  "contentDigest": "22ed37327896d53b8567dfa7860ff0fbce22ef35dc37ea212a1e66c8ef4e0c84",
+  "failures": [],
+  "stats": {
+    "filesScanned": 280,
+    "byCategory": {
+      "code": 247,
+      "docs": 7,
+      "infra": 5,
+      "config": 12,
+      "script": 7,
+      "markup": 2
+    },
+    "byLanguage": {
+      "unknown": 5,
+      "markdown": 4,
+      "properties": 2,
+      "dockerfile": 2,
+      "json": 7,
+      "batch": 5,
+      "xml": 1,
+      "java": 170,
+      "txt": 3,
+      "python": 2,
+      "powershell": 1,
+      "yaml": 3,
+      "shell": 1,
+      "typescript": 64,
+      "javascript": 1,
+      "html": 1,
+      "css": 1,
+      "pptx": 1,
+      "tex": 6
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "batchFiles": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "language": "java",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java",
+      "language": "java",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "language": "java",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "language": "java",
+      "sizeLines": 225,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "language": "java",
+      "sizeLines": 367,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "language": "java",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "language": "java",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "language": "java",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "language": "java",
+      "sizeLines": 241,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "language": "java",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "language": "java",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "language": "java",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java",
+      "language": "java",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java",
+      "language": "java",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java",
+      "language": "java",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java",
+      "language": "java",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/SsrfProtectionTest.java",
+      "language": "java",
+      "sizeLines": 177,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "language": "java",
+      "sizeLines": 162,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "language": "java",
+      "sizeLines": 159,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java",
+      "language": "java",
+      "sizeLines": 335,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java": [],
+    "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java": [],
+    "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java": [],
+    "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java": [],
+    "backend/src/main/java/com/vnsearch/index/CompressedPostings.java": [],
+    "backend/src/main/java/com/vnsearch/index/CompressedText.java": [],
+    "backend/src/main/java/com/vnsearch/index/TermDictionary.java": [],
+    "backend/src/main/java/com/vnsearch/index/VByteCodec.java": [],
+    "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java": [],
+    "backend/src/main/java/com/vnsearch/service/CrawlStatus.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/SsrfProtectionTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus"
+}

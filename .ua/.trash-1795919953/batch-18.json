@@ -1,0 +1,2298 @@
+{
+  "nodes": [
+    {
+      "id": "file:.archify/architecture-coccoc-plus-20261128-222941/author.py",
+      "type": "file",
+      "name": "author.py",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/author.py",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/visual-check/crawling/crawling.visual-check.json",
+      "type": "config",
+      "name": "crawling.visual-check.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/crawling/crawling.visual-check.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:.archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.html",
+      "type": "file",
+      "name": "indexing.visual-check.html",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.html",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.json",
+      "type": "config",
+      "name": "indexing.visual-check.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:.archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.html",
+      "type": "file",
+      "name": "query-processing.visual-check.html",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.html",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.json",
+      "type": "config",
+      "name": "query-processing.visual-check.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/visual-check/ranking/ranking.visual-check.json",
+      "type": "config",
+      "name": "ranking.visual-check.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/ranking/ranking.visual-check.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/visual-check/search-request-sequence/search-request-sequence.visual-check.json",
+      "type": "config",
+      "name": "search-request-sequence.visual-check.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/search-request-sequence/search-request-sequence.visual-check.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:.archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.html",
+      "type": "file",
+      "name": "system-architecture.visual-check.html",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.html",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.json",
+      "type": "config",
+      "name": "system-architecture.visual-check.json",
+      "filePath": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.json",
+      "summary": "Historical generated architecture artifact; preserved as documentation inventory, not used as evidence of implemented runtime behavior.",
+      "tags": [
+        "historical",
+        "generated",
+        "documentation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:.gitattributes",
+      "type": "file",
+      "name": ".gitattributes",
+      "filePath": ".gitattributes",
+      "summary": "Provides .gitattributes application support and launch behavior.",
+      "tags": [
+        "code",
+        "unknown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.github/pull_request_template.md",
+      "type": "document",
+      "name": "pull_request_template.md",
+      "filePath": ".github/pull_request_template.md",
+      "summary": "Project documentation or language-resource data in .github/pull_request_template.md.",
+      "tags": [
+        "docs",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:backend/.mvn/wrapper/maven-wrapper.properties",
+      "type": "config",
+      "name": "maven-wrapper.properties",
+      "filePath": "backend/.mvn/wrapper/maven-wrapper.properties",
+      "summary": "Configuration or persisted data for backend/.mvn/wrapper/maven-wrapper.properties; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "properties"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/data/index.json.bak",
+      "type": "file",
+      "name": "index.json.bak",
+      "filePath": "backend/data/index.json.bak",
+      "summary": "Provides index.json application support and launch behavior.",
+      "tags": [
+        "code",
+        "bak"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:backend/data/seed-documents.json",
+      "type": "config",
+      "name": "seed-documents.json",
+      "filePath": "backend/data/seed-documents.json",
+      "summary": "Configuration or persisted data for backend/data/seed-documents.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:backend/mvnw",
+      "type": "file",
+      "name": "mvnw",
+      "filePath": "backend/mvnw",
+      "summary": "Provides mvnw application support and launch behavior.",
+      "tags": [
+        "code",
+        "unknown"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:backend/mvnw.cmd",
+      "type": "file",
+      "name": "mvnw.cmd",
+      "filePath": "backend/mvnw.cmd",
+      "summary": "Provides mvnw application support and launch behavior.",
+      "tags": [
+        "script",
+        "batch"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/pom.xml",
+      "type": "config",
+      "name": "pom.xml",
+      "filePath": "backend/pom.xml",
+      "summary": "Configuration or persisted data for backend/pom.xml; controls Java backend dependencies and build.",
+      "tags": [
+        "config",
+        "xml"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "type": "file",
+      "name": "SearchEngineApplication.java",
+      "filePath": "backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "summary": "Spring Boot application entry point.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/SearchEngineApplication.java:SearchEngineApplication",
+      "type": "class",
+      "name": "SearchEngineApplication",
+      "filePath": "backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "lineRange": [
+        16,
+        21
+      ],
+      "summary": "Spring Boot application entry point.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/SearchEngineApplication.java:SearchEngineApplication.main",
+      "type": "function",
+      "name": "SearchEngineApplication.main",
+      "filePath": "backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "lineRange": [
+        18,
+        20
+      ],
+      "summary": "Implements main for SearchEngineApplication; source operations include run.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "type": "file",
+      "name": "UsageSnapshot.java",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "summary": "Immutable usage-statistics response record.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot",
+      "type": "class",
+      "name": "UsageSnapshot",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        53,
+        111
+      ],
+      "summary": "Immutable usage-statistics response record.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.Counted",
+      "type": "class",
+      "name": "UsageSnapshot.Counted",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        74,
+        75
+      ],
+      "summary": "Immutable usage-statistics response record.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LinkCount",
+      "type": "class",
+      "name": "UsageSnapshot.LinkCount",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        86,
+        87
+      ],
+      "summary": "Immutable usage-statistics response record.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.HourPoint",
+      "type": "class",
+      "name": "UsageSnapshot.HourPoint",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        95,
+        96
+      ],
+      "summary": "Immutable usage-statistics response record.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LatencyBucket",
+      "type": "class",
+      "name": "UsageSnapshot.LatencyBucket",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        109,
+        110
+      ],
+      "summary": "Immutable usage-statistics response record.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.Counted.Counted",
+      "type": "function",
+      "name": "UsageSnapshot.Counted.Counted",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        74,
+        75
+      ],
+      "summary": "Constructs UsageSnapshot.Counted and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LinkCount.LinkCount",
+      "type": "function",
+      "name": "UsageSnapshot.LinkCount.LinkCount",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        86,
+        87
+      ],
+      "summary": "Constructs UsageSnapshot.LinkCount and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.HourPoint.HourPoint",
+      "type": "function",
+      "name": "UsageSnapshot.HourPoint.HourPoint",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        95,
+        96
+      ],
+      "summary": "Constructs UsageSnapshot.HourPoint and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LatencyBucket.LatencyBucket",
+      "type": "function",
+      "name": "UsageSnapshot.LatencyBucket.LatencyBucket",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "lineRange": [
+        109,
+        110
+      ],
+      "summary": "Constructs UsageSnapshot.LatencyBucket and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "type": "file",
+      "name": "CorsConfig.java",
+      "filePath": "backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "summary": "Configures permitted frontend origins and REST CORS behavior.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig",
+      "type": "class",
+      "name": "CorsConfig",
+      "filePath": "backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "lineRange": [
+        10,
+        21
+      ],
+      "summary": "Configures permitted frontend origins and REST CORS behavior.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@15",
+      "type": "function",
+      "name": "CorsConfig.addCorsMappings",
+      "filePath": "backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "lineRange": [
+        15,
+        20
+      ],
+      "summary": "Implements add cors mappings for CorsConfig; source operations include addMapping, allowedOrigins, allowedMethods.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@16",
+      "type": "function",
+      "name": "CorsConfig.addCorsMappings",
+      "filePath": "backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "lineRange": [
+        16,
+        20
+      ],
+      "summary": "Implements add cors mappings for CorsConfig; source operations include addMapping, allowedOrigins, allowedMethods.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "type": "file",
+      "name": "ContentSeenFilter.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "summary": "Deduplicates normalized body text by storing SHA-256 fingerprints in a concurrent exact set.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "type": "class",
+      "name": "ContentSeenFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "lineRange": [
+        61,
+        148
+      ],
+      "summary": "Deduplicates normalized body text by storing SHA-256 fingerprints in a concurrent exact set.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.seenBefore",
+      "type": "function",
+      "name": "ContentSeenFilter.seenBefore",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "lineRange": [
+        83,
+        94
+      ],
+      "summary": "Atomically inserts a normalized body fingerprint into a concurrent set and reports whether it was already present; blank text is allowed through.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.fingerprint",
+      "type": "function",
+      "name": "ContentSeenFilter.fingerprint",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "lineRange": [
+        97,
+        112
+      ],
+      "summary": "Implements fingerprint for ContentSeenFilter; source operations include normalize, getInstance, digest, getBytes, StringBuilder, append, forDigit, toString, IllegalStateException.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.normalize",
+      "type": "function",
+      "name": "ContentSeenFilter.normalize",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "lineRange": [
+        115,
+        117
+      ],
+      "summary": "Implements normalize for ContentSeenFilter; source operations include toLowerCase, replaceAll, trim.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.size",
+      "type": "function",
+      "name": "ContentSeenFilter.size",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "lineRange": [
+        120,
+        122
+      ],
+      "summary": "Returns size from ContentSeenFilter state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.getDuplicateCount",
+      "type": "function",
+      "name": "ContentSeenFilter.getDuplicateCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "lineRange": [
+        125,
+        127
+      ],
+      "summary": "Returns duplicate count from ContentSeenFilter state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.getBlankSkippedCount",
+      "type": "function",
+      "name": "ContentSeenFilter.getBlankSkippedCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "lineRange": [
+        130,
+        132
+      ],
+      "summary": "Returns blank skipped count from ContentSeenFilter state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.main",
+      "type": "function",
+      "name": "ContentSeenFilter.main",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "lineRange": [
+        135,
+        147
+      ],
+      "summary": "Implements main for ContentSeenFilter; source operations include ContentSeenFilter, println, seenBefore, size, getDuplicateCount.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "type": "file",
+      "name": "ProgressBarCrawlListener.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "summary": "Renders throttled crawl progress and completion statistics in the terminal.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "type": "class",
+      "name": "ProgressBarCrawlListener",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        44,
+        245
+      ],
+      "summary": "Renders throttled crawl progress and completion statistics in the terminal.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.ProgressBarCrawlListener",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.ProgressBarCrawlListener",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        77,
+        88
+      ],
+      "summary": "Constructs ProgressBarCrawlListener and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.detectInteractive",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.detectInteractive",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        95,
+        101
+      ],
+      "summary": "Implements detect interactive for ProgressBarCrawlListener; source operations include getProperty, equalsIgnoreCase, console.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stdoutCharset",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.stdoutCharset",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        108,
+        121
+      ],
+      "summary": "Implements stdout charset for ProgressBarCrawlListener; source operations include getProperty, forName.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@123",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.onPageCrawled",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        123,
+        141
+      ],
+      "summary": "Implements on page crawled for ProgressBarCrawlListener; source operations include pageNumber, maxPages, println, plainLine, currentTimeMillis, paint.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@149",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.onError",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        149,
+        152
+      ],
+      "summary": "Implements on error for ProgressBarCrawlListener; source operations include incrementAndGet.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@154",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.onDuplicateContent",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        154,
+        157
+      ],
+      "summary": "Implements on duplicate content for ProgressBarCrawlListener; source operations include incrementAndGet.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@159",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.onFinished",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        159,
+        172
+      ],
+      "summary": "Implements on finished for ProgressBarCrawlListener; source operations include clearLine, printf, formatDuration, get.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.paint",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.paint",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        175,
+        186
+      ],
+      "summary": "Implements paint for ProgressBarCrawlListener; source operations include plainLine, colorLine, max, length, print, repeat, flush.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.clearLine",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.clearLine",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        188,
+        192
+      ],
+      "summary": "Implements clear line for ProgressBarCrawlListener; source operations include print, repeat, flush.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.plainLine",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.plainLine",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        194,
+        196
+      ],
+      "summary": "Implements plain line for ProgressBarCrawlListener; source operations include bar, stats.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.colorLine",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.colorLine",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        198,
+        200
+      ],
+      "summary": "Implements color line for ProgressBarCrawlListener; source operations include bar, stats.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.bar",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.bar",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        202,
+        209
+      ],
+      "summary": "Implements bar for ProgressBarCrawlListener; source operations include maxPages, min, pageNumber, round, repeat, format.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stats",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.stats",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        211,
+        226
+      ],
+      "summary": "Implements stats for ProgressBarCrawlListener; source operations include pageNumber, max, maxPages, formatDuration, format, compact, frontierSize, domainCount, get.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.compact",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.compact",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        229,
+        234
+      ],
+      "summary": "Implements compact for ProgressBarCrawlListener; source operations include toString, format.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.formatDuration",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.formatDuration",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        236,
+        244
+      ],
+      "summary": "Implements format duration for ProgressBarCrawlListener; source operations include max, format.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@124",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.onPageCrawled",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        124,
+        141
+      ],
+      "summary": "Implements on page crawled for ProgressBarCrawlListener; source operations include pageNumber, maxPages, println, plainLine, currentTimeMillis, paint.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@150",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.onError",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        150,
+        152
+      ],
+      "summary": "Implements on error for ProgressBarCrawlListener; source operations include incrementAndGet.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@155",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.onDuplicateContent",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        155,
+        157
+      ],
+      "summary": "Implements on duplicate content for ProgressBarCrawlListener; source operations include incrementAndGet.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@160",
+      "type": "function",
+      "name": "ProgressBarCrawlListener.onFinished",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "lineRange": [
+        160,
+        172
+      ],
+      "summary": "Implements on finished for ProgressBarCrawlListener; source operations include clearLine, printf, formatDuration, get.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "type": "file",
+      "name": "RobotsTxtParser.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "summary": "Caches host robots rules and applies longest matching path-prefix rules for the configured user agent.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "type": "class",
+      "name": "RobotsTxtParser",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        32,
+        170
+      ],
+      "summary": "Caches host robots rules and applies longest matching path-prefix rules for the configured user agent.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.Rule",
+      "type": "class",
+      "name": "RobotsTxtParser.Rule",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        34,
+        35
+      ],
+      "summary": "Caches host robots rules and applies longest matching path-prefix rules for the configured user agent.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isAllowed",
+      "type": "function",
+      "name": "RobotsTxtParser.isAllowed",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        43,
+        57
+      ],
+      "summary": "Implements is allowed for RobotsTxtParser; source operations include create, getScheme, getHost, getPort, computeIfAbsent, fetchAndParse, getRawPath, isEmpty, isPathAllowed.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isPathAllowed",
+      "type": "function",
+      "name": "RobotsTxtParser.isPathAllowed",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        60,
+        70
+      ],
+      "summary": "Scans rules and applies the longest matching path prefix, allowing the path when no rule matches.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseForTest",
+      "type": "function",
+      "name": "RobotsTxtParser.parseForTest",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        73,
+        77
+      ],
+      "summary": "Exercises the source behavior named parseForTest in a regression test.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.fetchAndParse",
+      "type": "function",
+      "name": "RobotsTxtParser.fetchAndParse",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        79,
+        98
+      ],
+      "summary": "Implements fetch and parse for RobotsTxtParser; source operations include newBuilder, uri, create, timeout, ofSeconds, GET, build, send, ofString, statusCode, parseInto, body, currentThread, interrupt.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseInto",
+      "type": "function",
+      "name": "RobotsTxtParser.parseInto",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        105,
+        155
+      ],
+      "summary": "Implements parse into for RobotsTxtParser; source operations include split, trim, isEmpty, indexOf, substring, toLowerCase, equals, equalsIgnoreCase, add, Rule, addAll.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.main",
+      "type": "function",
+      "name": "RobotsTxtParser.main",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        158,
+        169
+      ],
+      "summary": "Implements main for RobotsTxtParser; source operations include RobotsTxtParser, println, isAllowed.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.Rule.Rule",
+      "type": "function",
+      "name": "RobotsTxtParser.Rule.Rule",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "lineRange": [
+        34,
+        35
+      ],
+      "summary": "Constructs RobotsTxtParser.Rule and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "type": "file",
+      "name": "UrlStorage.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "summary": "Buffered append-only URL persistence with replay and a disabled no-op implementation.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "type": "class",
+      "name": "UrlStorage",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        47,
+        156
+      ],
+      "summary": "Buffered append-only URL persistence with replay and a disabled no-op implementation.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.UrlStorage",
+      "type": "function",
+      "name": "UrlStorage.UrlStorage",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        58,
+        60
+      ],
+      "summary": "Constructs UrlStorage and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.disabled",
+      "type": "function",
+      "name": "UrlStorage.disabled",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        63,
+        65
+      ],
+      "summary": "Implements disabled for UrlStorage; source operations include UrlStorage.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.file",
+      "type": "function",
+      "name": "UrlStorage.file",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        68,
+        73
+      ],
+      "summary": "Implements file for UrlStorage; source operations include IllegalArgumentException, UrlStorage.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.isEnabled",
+      "type": "function",
+      "name": "UrlStorage.isEnabled",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        75,
+        77
+      ],
+      "summary": "Implements is enabled for UrlStorage.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.getPath",
+      "type": "function",
+      "name": "UrlStorage.getPath",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        79,
+        81
+      ],
+      "summary": "Returns path from UrlStorage state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.getWrittenCount",
+      "type": "function",
+      "name": "UrlStorage.getWrittenCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        83,
+        87
+      ],
+      "summary": "Returns written count from UrlStorage state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.append",
+      "type": "function",
+      "name": "UrlStorage.append",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        94,
+        115
+      ],
+      "summary": "Implements append for UrlStorage; source operations include isBlank, getParent, createDirectories, newBufferedWriter, write, newLine, warn, getMessage.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.replay",
+      "type": "function",
+      "name": "UrlStorage.replay",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        123,
+        139
+      ],
+      "summary": "Implements replay for UrlStorage; source operations include exists, readAllLines, isBlank, accept, trim, warn, getMessage.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@141",
+      "type": "function",
+      "name": "UrlStorage.close",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        141,
+        155
+      ],
+      "summary": "Implements close for UrlStorage; source operations include flush, warn, getMessage.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@142",
+      "type": "function",
+      "name": "UrlStorage.close",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "lineRange": [
+        142,
+        155
+      ],
+      "summary": "Implements close for UrlStorage; source operations include flush, warn, getMessage.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "target": "class:backend/src/main/java/com/vnsearch/SearchEngineApplication.java:SearchEngineApplication",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "target": "function:backend/src/main/java/com/vnsearch/SearchEngineApplication.java:SearchEngineApplication.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/SearchEngineApplication.java:SearchEngineApplication",
+      "target": "function:backend/src/main/java/com/vnsearch/SearchEngineApplication.java:SearchEngineApplication.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.Counted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.Counted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LinkCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LinkCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.HourPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.HourPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LatencyBucket",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LatencyBucket",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.Counted.Counted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.Counted",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.Counted.Counted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LinkCount.LinkCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LinkCount",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LinkCount.LinkCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.HourPoint.HourPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.HourPoint",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.HourPoint.HourPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LatencyBucket.LatencyBucket",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LatencyBucket",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LatencyBucket.LatencyBucket",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "target": "class:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "target": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig",
+      "target": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@15",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "target": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig",
+      "target": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@16",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.seenBefore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.seenBefore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.fingerprint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.fingerprint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.getDuplicateCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.getDuplicateCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.getBlankSkippedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.getBlankSkippedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.seenBefore",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.fingerprint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 88
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.fingerprint",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java:ContentSeenFilter.normalize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 98
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.ProgressBarCrawlListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.ProgressBarCrawlListener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.detectInteractive",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.detectInteractive",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stdoutCharset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stdoutCharset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@123",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@123",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@149",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@149",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@154",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@154",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@159",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@159",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.paint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.paint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.clearLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.clearLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.plainLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.plainLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.colorLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.colorLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.bar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.bar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.compact",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.compact",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.formatDuration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.formatDuration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@124",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@124",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@150",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@150",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@155",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@155",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@160",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@160",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.detectInteractive",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 79
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.ProgressBarCrawlListener",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stdoutCharset",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 80
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@123",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.plainLine",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 128
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@123",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.paint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 139
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@159",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.clearLine",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 163
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@159",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.formatDuration",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 168
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.paint",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.plainLine",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 176
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.paint",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.colorLine",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 177
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.plainLine",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.bar",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 195
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.plainLine",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stats",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 195
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.colorLine",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.bar",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 199
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.colorLine",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stats",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 199
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stats",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.formatDuration",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 220
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.stats",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.compact",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 225
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.Rule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.Rule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isAllowed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isAllowed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isPathAllowed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isPathAllowed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseForTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseForTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.fetchAndParse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.fetchAndParse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseInto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseInto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.Rule.Rule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.Rule",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.Rule.Rule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isAllowed",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.fetchAndParse",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 47
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isAllowed",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.isPathAllowed",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 50
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseForTest",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseInto",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 75
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.fetchAndParse",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.parseInto",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 89
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.UrlStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.UrlStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.disabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.disabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.isEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.isEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.getPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.getPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.getWrittenCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.getWrittenCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.append",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.append",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.replay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.replay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@141",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@141",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@142",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@142",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

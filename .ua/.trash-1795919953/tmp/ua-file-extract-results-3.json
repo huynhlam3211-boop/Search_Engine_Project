@@ -1,0 +1,1773 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 23,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 23,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 23,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "desktop-app/src/renderer/src/lib/localData.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 133,
+      "nonEmptyLines": 118,
+      "functions": [
+        {
+          "name": "load",
+          "startLine": 37,
+          "endLine": 44,
+          "params": [
+            "key",
+            "fallback"
+          ]
+        },
+        {
+          "name": "save",
+          "startLine": 46,
+          "endLine": 52,
+          "params": [
+            "key",
+            "value"
+          ]
+        },
+        {
+          "name": "hostOf",
+          "startLine": 54,
+          "endLine": 60,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "newId",
+          "startLine": 62,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "page",
+          "startLine": 66,
+          "endLine": 73,
+          "params": [
+            "items",
+            "pageNo",
+            "size"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "historyApi",
+          "line": 75,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "load",
+          "callee": "window.localStorage.getItem",
+          "lineNumber": 39
+        },
+        {
+          "caller": "load",
+          "callee": "JSON.parse",
+          "lineNumber": 40
+        },
+        {
+          "caller": "save",
+          "callee": "window.localStorage.setItem",
+          "lineNumber": 48
+        },
+        {
+          "caller": "save",
+          "callee": "JSON.stringify",
+          "lineNumber": 48
+        },
+        {
+          "caller": "newId",
+          "callee": "crypto.randomUUID",
+          "lineNumber": 63
+        },
+        {
+          "caller": "page",
+          "callee": "items.slice",
+          "lineNumber": 68
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/newsApi.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 82,
+      "nonEmptyLines": 76,
+      "functions": [
+        {
+          "name": "fetchFeed",
+          "startLine": 61,
+          "endLine": 82,
+          "params": [
+            "page",
+            "size"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "fetchFeed",
+          "line": 61,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "fetchFeed",
+          "callee": "await getJson",
+          "lineNumber": 62
+        },
+        {
+          "caller": "fetchFeed",
+          "callee": "(raw.results ?? [])\n    .filter((card): card is FeedCard => Boolean(card?.url) && Boolean(card?.imageUrl))\n    .map",
+          "lineNumber": 70
+        },
+        {
+          "caller": "fetchFeed",
+          "callee": "(raw.results ?? [])\n    .filter",
+          "lineNumber": 70
+        },
+        {
+          "caller": "fetchFeed",
+          "callee": "Boolean",
+          "lineNumber": 71
+        },
+        {
+          "caller": "fetchFeed",
+          "callee": "Boolean",
+          "lineNumber": 71
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 144,
+      "nonEmptyLines": 122,
+      "functions": [
+        {
+          "name": "mockFetchJson",
+          "startLine": 14,
+          "endLine": 26,
+          "params": [
+            "payload",
+            "ok",
+            "status"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "mockFetchJson",
+          "callee": "vi.stubGlobal",
+          "lineNumber": 15
+        },
+        {
+          "caller": "mockFetchJson",
+          "callee": "vi.fn",
+          "lineNumber": 17
+        },
+        {
+          "caller": "mockFetchJson",
+          "callee": "Promise.resolve",
+          "lineNumber": 18
+        },
+        {
+          "caller": "mockFetchJson",
+          "callee": "Promise.resolve",
+          "lineNumber": 22
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 178,
+      "nonEmptyLines": 162,
+      "functions": [
+        {
+          "name": "getJson",
+          "startLine": 26,
+          "endLine": 44,
+          "params": [
+            "path",
+            "params"
+          ]
+        },
+        {
+          "name": "normalizeResult",
+          "startLine": 46,
+          "endLine": 55,
+          "params": [
+            "raw"
+          ]
+        },
+        {
+          "name": "search",
+          "startLine": 57,
+          "endLine": 79,
+          "params": [
+            "query",
+            "page",
+            "pageSize"
+          ]
+        },
+        {
+          "name": "normalizeImage",
+          "startLine": 127,
+          "endLine": 138,
+          "params": [
+            "raw"
+          ]
+        },
+        {
+          "name": "searchImages",
+          "startLine": 140,
+          "endLine": 161,
+          "params": [
+            "query",
+            "page",
+            "size"
+          ]
+        },
+        {
+          "name": "suggest",
+          "startLine": 163,
+          "endLine": 178,
+          "params": [
+            "query",
+            "limit"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "API_BASE",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "getJson",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "search",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "searchImages",
+          "line": 140,
+          "isDefault": false
+        },
+        {
+          "name": "suggest",
+          "line": 163,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getJson",
+          "callee": "Object.entries",
+          "lineNumber": 31
+        },
+        {
+          "caller": "getJson",
+          "callee": "url.searchParams.set",
+          "lineNumber": 32
+        },
+        {
+          "caller": "getJson",
+          "callee": "String",
+          "lineNumber": 32
+        },
+        {
+          "caller": "getJson",
+          "callee": "fetch",
+          "lineNumber": 35
+        },
+        {
+          "caller": "getJson",
+          "callee": "AbortSignal.timeout",
+          "lineNumber": 37
+        },
+        {
+          "caller": "getJson",
+          "callee": "response.json",
+          "lineNumber": 43
+        },
+        {
+          "caller": "search",
+          "callee": "await getJson",
+          "lineNumber": 58
+        },
+        {
+          "caller": "search",
+          "callee": "(raw.results ?? []).map",
+          "lineNumber": 64
+        },
+        {
+          "caller": "searchImages",
+          "callee": "await getJson",
+          "lineNumber": 141
+        },
+        {
+          "caller": "searchImages",
+          "callee": "(raw.results ?? [])\n    .map(normalizeImage)\n    // Bỏ mục không có địa chỉ ảnh: chúng chỉ tạo ra một ô vỡ trong lưới.\n    .filter",
+          "lineNumber": 146
+        },
+        {
+          "caller": "searchImages",
+          "callee": "(raw.results ?? [])\n    .map",
+          "lineNumber": 146
+        },
+        {
+          "caller": "suggest",
+          "callee": "query.trim",
+          "lineNumber": 164
+        },
+        {
+          "caller": "suggest",
+          "callee": "await getJson",
+          "lineNumber": 170
+        },
+        {
+          "caller": "suggest",
+          "callee": "Array.isArray",
+          "lineNumber": 171
+        },
+        {
+          "caller": "suggest",
+          "callee": "Array.isArray",
+          "lineNumber": 172
+        },
+        {
+          "caller": "suggest",
+          "callee": "list.filter",
+          "lineNumber": 173
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/seedSites.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 13,
+      "nonEmptyLines": 12,
+      "exports": [
+        {
+          "name": "SEED_SITES",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/site.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 68,
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/site.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 49,
+      "functions": [
+        {
+          "name": "hostOf",
+          "startLine": 1,
+          "endLine": 7,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "prettyUrl",
+          "startLine": 9,
+          "endLine": 17,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "hash32",
+          "startLine": 19,
+          "endLine": 26,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "siteGradient",
+          "startLine": 44,
+          "endLine": 47,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "siteInitial",
+          "startLine": 49,
+          "endLine": 54,
+          "params": [
+            "url"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "hostOf",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "prettyUrl",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "siteGradient",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "siteInitial",
+          "line": 49,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "hostOf",
+          "callee": "new URL(url).hostname.replace",
+          "lineNumber": 3
+        },
+        {
+          "caller": "prettyUrl",
+          "callee": "parsed.pathname.split('/').filter(Boolean).slice",
+          "lineNumber": 12
+        },
+        {
+          "caller": "prettyUrl",
+          "callee": "parsed.pathname.split('/').filter",
+          "lineNumber": 12
+        },
+        {
+          "caller": "prettyUrl",
+          "callee": "parsed.pathname.split",
+          "lineNumber": 12
+        },
+        {
+          "caller": "prettyUrl",
+          "callee": "[parsed.hostname.replace(/^www\\./, ''), ...segments].join",
+          "lineNumber": 13
+        },
+        {
+          "caller": "prettyUrl",
+          "callee": "parsed.hostname.replace",
+          "lineNumber": 13
+        },
+        {
+          "caller": "hash32",
+          "callee": "text.charCodeAt",
+          "lineNumber": 22
+        },
+        {
+          "caller": "hash32",
+          "callee": "Math.imul",
+          "lineNumber": 23
+        },
+        {
+          "caller": "siteGradient",
+          "callee": "hash32",
+          "lineNumber": 45
+        },
+        {
+          "caller": "siteGradient",
+          "callee": "hostOf",
+          "lineNumber": 45
+        },
+        {
+          "caller": "siteInitial",
+          "callee": "hostOf(url)\n    .replace(/[^a-z0-9]/gi, '')\n    .charAt",
+          "lineNumber": 50
+        },
+        {
+          "caller": "siteInitial",
+          "callee": "hostOf(url)\n    .replace",
+          "lineNumber": 50
+        },
+        {
+          "caller": "siteInitial",
+          "callee": "hostOf",
+          "lineNumber": 50
+        },
+        {
+          "caller": "siteInitial",
+          "callee": "(letter || '?').toUpperCase",
+          "lineNumber": 53
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 169,
+      "nonEmptyLines": 161,
+      "functions": [
+        {
+          "name": "shortcutFromEvent",
+          "startLine": 26,
+          "endLine": 67,
+          "params": [
+            "event"
+          ]
+        },
+        {
+          "name": "runShortcut",
+          "startLine": 69,
+          "endLine": 149,
+          "params": [
+            "name"
+          ]
+        },
+        {
+          "name": "useBrowserShortcuts",
+          "startLine": 151,
+          "endLine": 169,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "shortcutFromEvent",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "useBrowserShortcuts",
+          "line": 151,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "shortcutFromEvent",
+          "callee": "event.key.toLowerCase",
+          "lineNumber": 32
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useTabStore.getState",
+          "lineNumber": 70
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "tabStore.tabs.find",
+          "lineNumber": 71
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "tabStore.newTab",
+          "lineNumber": 75
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "tabStore.newTab",
+          "lineNumber": 78
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "window.win.newWindow",
+          "lineNumber": 81
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "tabStore.closeTab",
+          "lineNumber": 85
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "document.getElementById",
+          "lineNumber": 89
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "omnibox.focus",
+          "lineNumber": 91
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "omnibox.select",
+          "lineNumber": 92
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "tabStore.reload",
+          "lineNumber": 97
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "tabStore.goBack",
+          "lineNumber": 100
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "tabStore.goForward",
+          "lineNumber": 103
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useSearchViewStore.getState().clear",
+          "lineNumber": 106
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useSearchViewStore.getState",
+          "lineNumber": 106
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "tabStore.navigate",
+          "lineNumber": 107
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useBookmarkStore.getState().toggleBookmark",
+          "lineNumber": 111
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useBookmarkStore.getState",
+          "lineNumber": 111
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useFindStore.getState().moO",
+          "lineNumber": 119
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useFindStore.getState",
+          "lineNumber": 119
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState().dong",
+          "lineNumber": 123
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState",
+          "lineNumber": 123
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useSidePanelStore.getState().openPanel",
+          "lineNumber": 124
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useSidePanelStore.getState",
+          "lineNumber": 124
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useSidePanelStore.getState().closePanel",
+          "lineNumber": 127
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useSidePanelStore.getState",
+          "lineNumber": 127
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState().mo",
+          "lineNumber": 128
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState",
+          "lineNumber": 128
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useSidePanelStore.getState().closePanel",
+          "lineNumber": 134
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useSidePanelStore.getState",
+          "lineNumber": 134
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState().mo",
+          "lineNumber": 135
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState",
+          "lineNumber": 135
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "useFindStore.getState",
+          "lineNumber": 140
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "findStore.dongO",
+          "lineNumber": 142
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState",
+          "lineNumber": 143
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState().dong",
+          "lineNumber": 144
+        },
+        {
+          "caller": "runShortcut",
+          "callee": "usePagesStore.getState",
+          "lineNumber": 144
+        },
+        {
+          "caller": "useBrowserShortcuts",
+          "callee": "useEffect",
+          "lineNumber": 152
+        },
+        {
+          "caller": "onKeyDown",
+          "callee": "shortcutFromEvent",
+          "lineNumber": 154
+        },
+        {
+          "caller": "onKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 156
+        },
+        {
+          "caller": "onKeyDown",
+          "callee": "runShortcut",
+          "lineNumber": 157
+        },
+        {
+          "caller": "useBrowserShortcuts",
+          "callee": "window.addEventListener",
+          "lineNumber": 161
+        },
+        {
+          "caller": "useBrowserShortcuts",
+          "callee": "window.browser.onShortcut",
+          "lineNumber": 162
+        },
+        {
+          "caller": "useBrowserShortcuts",
+          "callee": "runShortcut",
+          "lineNumber": 162
+        },
+        {
+          "caller": "useBrowserShortcuts",
+          "callee": "window.removeEventListener",
+          "lineNumber": 165
+        },
+        {
+          "caller": "useBrowserShortcuts",
+          "callee": "unsubscribe",
+          "lineNumber": 166
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/main.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 13,
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 126,
+      "nonEmptyLines": 114,
+      "functions": [
+        {
+          "name": "createId",
+          "startLine": 22,
+          "endLine": 24,
+          "params": []
+        },
+        {
+          "name": "findNode",
+          "startLine": 26,
+          "endLine": 37,
+          "params": [
+            "node",
+            "id"
+          ]
+        },
+        {
+          "name": "removeNodeById",
+          "startLine": 39,
+          "endLine": 49,
+          "params": [
+            "node",
+            "id"
+          ]
+        },
+        {
+          "name": "collectBookmarks",
+          "startLine": 51,
+          "endLine": 63,
+          "params": [
+            "node"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "collectBookmarks",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "useBookmarkStore",
+          "line": 65,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createId",
+          "callee": "Date.now",
+          "lineNumber": 23
+        },
+        {
+          "caller": "createId",
+          "callee": "Math.random().toString(36).slice",
+          "lineNumber": 23
+        },
+        {
+          "caller": "createId",
+          "callee": "Math.random().toString",
+          "lineNumber": 23
+        },
+        {
+          "caller": "createId",
+          "callee": "Math.random",
+          "lineNumber": 23
+        },
+        {
+          "caller": "findNode",
+          "callee": "findNode",
+          "lineNumber": 31
+        },
+        {
+          "caller": "removeNodeById",
+          "callee": "node.children.findIndex",
+          "lineNumber": 43
+        },
+        {
+          "caller": "removeNodeById",
+          "callee": "node.children.splice",
+          "lineNumber": 45
+        },
+        {
+          "caller": "removeNodeById",
+          "callee": "node.children.some",
+          "lineNumber": 48
+        },
+        {
+          "caller": "removeNodeById",
+          "callee": "removeNodeById",
+          "lineNumber": 48
+        },
+        {
+          "caller": "walk",
+          "callee": "leaves.push",
+          "lineNumber": 55
+        },
+        {
+          "caller": "walk",
+          "callee": "walk",
+          "lineNumber": 58
+        },
+        {
+          "caller": "collectBookmarks",
+          "callee": "walk",
+          "lineNumber": 61
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 186,
+      "nonEmptyLines": 169,
+      "functions": [
+        {
+          "name": "shouldSkip",
+          "startLine": 46,
+          "endLine": 48,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "rangeStart",
+          "startLine": 51,
+          "endLine": 66,
+          "params": [
+            "khoang"
+          ]
+        },
+        {
+          "name": "groupByDay",
+          "startLine": 150,
+          "endLine": 162,
+          "params": [
+            "items"
+          ]
+        },
+        {
+          "name": "dayLabel",
+          "startLine": 164,
+          "endLine": 181,
+          "params": [
+            "ngay"
+          ]
+        },
+        {
+          "name": "timeOfDay",
+          "startLine": 184,
+          "endLine": 186,
+          "params": [
+            "iso"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "useBrowsingStore",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "groupByDay",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "timeOfDay",
+          "line": 184,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "shouldSkip",
+          "callee": "KHONG_GHI.some",
+          "lineNumber": 47
+        },
+        {
+          "caller": "shouldSkip",
+          "callee": "url.startsWith",
+          "lineNumber": 47
+        },
+        {
+          "caller": "rangeStart",
+          "callee": "new Date(bayGio.getTime() - 3600_000).toISOString",
+          "lineNumber": 55
+        },
+        {
+          "caller": "rangeStart",
+          "callee": "bayGio.getTime",
+          "lineNumber": 55
+        },
+        {
+          "caller": "rangeStart",
+          "callee": "dauNgay.setHours",
+          "lineNumber": 58
+        },
+        {
+          "caller": "rangeStart",
+          "callee": "dauNgay.toISOString",
+          "lineNumber": 59
+        },
+        {
+          "caller": "rangeStart",
+          "callee": "new Date(bayGio.getTime() - 7 * 86_400_000).toISOString",
+          "lineNumber": 62
+        },
+        {
+          "caller": "rangeStart",
+          "callee": "bayGio.getTime",
+          "lineNumber": 62
+        },
+        {
+          "caller": "groupByDay",
+          "callee": "dayLabel",
+          "lineNumber": 153
+        },
+        {
+          "caller": "groupByDay",
+          "callee": "nhom.get",
+          "lineNumber": 154
+        },
+        {
+          "caller": "groupByDay",
+          "callee": "list.push",
+          "lineNumber": 156
+        },
+        {
+          "caller": "groupByDay",
+          "callee": "nhom.set",
+          "lineNumber": 158
+        },
+        {
+          "caller": "groupByDay",
+          "callee": "nhom.entries",
+          "lineNumber": 161
+        },
+        {
+          "caller": "dayLabel",
+          "callee": "homNay.setHours",
+          "lineNumber": 166
+        },
+        {
+          "caller": "dayLabel",
+          "callee": "homNay.getTime",
+          "lineNumber": 167
+        },
+        {
+          "caller": "dayLabel",
+          "callee": "ngay.toLocaleDateString",
+          "lineNumber": 175
+        },
+        {
+          "caller": "timeOfDay",
+          "callee": "new Date(iso).toLocaleTimeString",
+          "lineNumber": 185
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 122,
+      "nonEmptyLines": 107,
+      "functions": [
+        {
+          "name": "fromLocal",
+          "startLine": 35,
+          "endLine": 37,
+          "params": [
+            "info"
+          ]
+        },
+        {
+          "name": "formatBytes",
+          "startLine": 93,
+          "endLine": 107,
+          "params": [
+            "bytes"
+          ]
+        },
+        {
+          "name": "timeRemaining",
+          "startLine": 110,
+          "endLine": 122,
+          "params": [
+            "item"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "useDownloadStore",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "formatBytes",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "timeRemaining",
+          "line": 110,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "apply",
+          "callee": "infos.map(fromLocal).sort",
+          "lineNumber": 52
+        },
+        {
+          "caller": "apply",
+          "callee": "infos.map",
+          "lineNumber": 52
+        },
+        {
+          "caller": "apply",
+          "callee": "set",
+          "lineNumber": 53
+        },
+        {
+          "caller": "apply",
+          "callee": "items.filter",
+          "lineNumber": 55
+        },
+        {
+          "caller": "formatBytes",
+          "callee": "Number.isFinite",
+          "lineNumber": 94
+        },
+        {
+          "caller": "formatBytes",
+          "callee": "value.toFixed",
+          "lineNumber": 106
+        },
+        {
+          "caller": "timeRemaining",
+          "callee": "Math.round",
+          "lineNumber": 114
+        },
+        {
+          "caller": "timeRemaining",
+          "callee": "Math.round",
+          "lineNumber": 119
+        },
+        {
+          "caller": "timeRemaining",
+          "callee": "(giay / 3600).toFixed",
+          "lineNumber": 121
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/findStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 75,
+      "exports": [
+        {
+          "name": "useFindStore",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 139,
+      "nonEmptyLines": 122,
+      "functions": [
+        {
+          "name": "newTabHistory",
+          "startLine": 25,
+          "endLine": 32,
+          "params": [
+            "initialUrl"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "useHistoryStore",
+          "line": 34,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 13,
+      "nonEmptyLines": 11,
+      "exports": [
+        {
+          "name": "useOverlayStore",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 29,
+      "exports": [
+        {
+          "name": "usePagesStore",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 62,
+      "nonEmptyLines": 54,
+      "exports": [
+        {
+          "name": "useSearchViewStore",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 67,
+      "functions": [
+        {
+          "name": "readLocal",
+          "startLine": 38,
+          "endLine": 51,
+          "params": []
+        },
+        {
+          "name": "writeLocal",
+          "startLine": 53,
+          "endLine": 59,
+          "params": [
+            "tuyChon"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MAC_DINH",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "useSettingsStore",
+          "line": 61,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "readLocal",
+          "callee": "window.localStorage.getItem",
+          "lineNumber": 40
+        },
+        {
+          "caller": "readLocal",
+          "callee": "JSON.parse",
+          "lineNumber": 47
+        },
+        {
+          "caller": "writeLocal",
+          "callee": "window.localStorage.setItem",
+          "lineNumber": 55
+        },
+        {
+          "caller": "writeLocal",
+          "callee": "JSON.stringify",
+          "lineNumber": 55
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 42,
+      "exports": [
+        {
+          "name": "useShortcutStore",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 101,
+      "nonEmptyLines": 84,
+      "functions": [
+        {
+          "name": "normalizeUrl",
+          "startLine": 34,
+          "endLine": 46,
+          "params": [
+            "raw"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PANEL_WIDTH",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "SIDE_RAIL_WIDTH",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "normalizeUrl",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "useSidePanelStore",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "normalizeUrl",
+          "callee": "raw.trim",
+          "lineNumber": 35
+        },
+        {
+          "caller": "normalizeUrl",
+          "callee": "/^https?:\\/\\//i.test",
+          "lineNumber": 39
+        },
+        {
+          "caller": "normalizeUrl",
+          "callee": "parsed.hostname.includes",
+          "lineNumber": 42
+        },
+        {
+          "caller": "normalizeUrl",
+          "callee": "parsed.toString",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 175,
+      "nonEmptyLines": 154,
+      "exports": [
+        {
+          "name": "HOME_URL",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "useTabStore",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "applySnapshot",
+          "callee": "useHistoryStore.getState",
+          "lineNumber": 75
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "tabs.map",
+          "lineNumber": 76
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "history.ensureTab",
+          "lineNumber": 79
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "history.recordNavigation",
+          "lineNumber": 80
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "daGhi.get",
+          "lineNumber": 90
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "daGhi.set",
+          "lineNumber": 91
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "useSettingsStore.getState",
+          "lineNumber": 92
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "useBrowsingStore.getState().ghi",
+          "lineNumber": 93
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "useBrowsingStore.getState",
+          "lineNumber": 93
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "history.trackedTabIds",
+          "lineNumber": 96
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "liveIds.has",
+          "lineNumber": 97
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "history.removeTab",
+          "lineNumber": 98
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "daGhi.keys",
+          "lineNumber": 101
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "liveIds.has",
+          "lineNumber": 102
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "daGhi.delete",
+          "lineNumber": 103
+        },
+        {
+          "caller": "applySnapshot",
+          "callee": "set",
+          "lineNumber": 107
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 28,
+      "functions": [
+        {
+          "name": "initialTheme",
+          "startLine": 7,
+          "endLine": 9,
+          "params": []
+        },
+        {
+          "name": "applyTheme",
+          "startLine": 11,
+          "endLine": 14,
+          "params": [
+            "theme"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "useThemeStore",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "initialTheme",
+          "callee": "localStorage.getItem",
+          "lineNumber": 8
+        },
+        {
+          "caller": "applyTheme",
+          "callee": "document.documentElement.classList.toggle",
+          "lineNumber": 12
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 35,
+      "functions": [
+        {
+          "name": "stepIndex",
+          "startLine": 14,
+          "endLine": 17,
+          "params": [
+            "factor"
+          ]
+        },
+        {
+          "name": "zoomFactorOf",
+          "startLine": 19,
+          "endLine": 21,
+          "params": [
+            "factors",
+            "tabId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "zoomFactorOf",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "useZoomStore",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "stepIndex",
+          "callee": "STEPS.indexOf",
+          "lineNumber": 15
+        },
+        {
+          "caller": "stepIndex",
+          "callee": "STEPS.indexOf",
+          "lineNumber": 16
+        },
+        {
+          "caller": "applyStep",
+          "callee": "useTabStore.getState",
+          "lineNumber": 25
+        },
+        {
+          "caller": "applyStep",
+          "callee": "zoomFactorOf",
+          "lineNumber": 29
+        },
+        {
+          "caller": "applyStep",
+          "callee": "get",
+          "lineNumber": 29
+        },
+        {
+          "caller": "applyStep",
+          "callee": "Math.min",
+          "lineNumber": 30
+        },
+        {
+          "caller": "applyStep",
+          "callee": "Math.max",
+          "lineNumber": 30
+        },
+        {
+          "caller": "applyStep",
+          "callee": "move",
+          "lineNumber": 30
+        },
+        {
+          "caller": "applyStep",
+          "callee": "stepIndex",
+          "lineNumber": 30
+        },
+        {
+          "caller": "applyStep",
+          "callee": "window.browser.setZoom",
+          "lineNumber": 31
+        },
+        {
+          "caller": "applyStep",
+          "callee": "set",
+          "lineNumber": 32
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    }
+  ]
+}

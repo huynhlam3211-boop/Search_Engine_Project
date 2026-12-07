@@ -1,0 +1,1842 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "type": "file",
+      "name": "IndexPersistenceTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "summary": "Test fixtures and regression assertions for IndexPersistence.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest",
+      "type": "class",
+      "name": "IndexPersistenceTest",
+      "filePath": "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "lineRange": [
+        16,
+        90
+      ],
+      "summary": "Test fixtures and regression assertions for IndexPersistence.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "type": "function",
+      "name": "IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "filePath": "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "lineRange": [
+        18,
+        39
+      ],
+      "summary": "Tests save and load round trip preserves index state using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer",
+      "type": "function",
+      "name": "IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer",
+      "filePath": "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "lineRange": [
+        49,
+        71
+      ],
+      "summary": "Tests load rejects index built by a different tokenizer using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "type": "file",
+      "name": "InvertedIndexTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "summary": "Test fixtures and regression assertions for InvertedIndex.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "type": "class",
+      "name": "InvertedIndexTest",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "lineRange": [
+        11,
+        82
+      ],
+      "summary": "Test fixtures and regression assertions for InvertedIndex.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "type": "function",
+      "name": "InvertedIndexTest.doc",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "lineRange": [
+        13,
+        19
+      ],
+      "summary": "Tests doc using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.emptyIndexReturnsEmptyPostings",
+      "type": "function",
+      "name": "InvertedIndexTest.emptyIndexReturnsEmptyPostings",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "lineRange": [
+        21,
+        27
+      ],
+      "summary": "Tests empty index returns empty postings using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.singleDocumentIndexing",
+      "type": "function",
+      "name": "InvertedIndexTest.singleDocumentIndexing",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "lineRange": [
+        29,
+        38
+      ],
+      "summary": "Tests single document indexing using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.postingListsStayOrderedByDocId",
+      "type": "function",
+      "name": "InvertedIndexTest.postingListsStayOrderedByDocId",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "lineRange": [
+        40,
+        52
+      ],
+      "summary": "Tests posting lists stay ordered by doc id using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.diacriticAndNoDiacriticFormsShareThePosting",
+      "type": "function",
+      "name": "InvertedIndexTest.diacriticAndNoDiacriticFormsShareThePosting",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "lineRange": [
+        54,
+        65
+      ],
+      "summary": "Tests diacritic and no diacritic forms share the posting using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.documentFrequencyCountsDistinctDocuments",
+      "type": "function",
+      "name": "InvertedIndexTest.documentFrequencyCountsDistinctDocuments",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "lineRange": [
+        67,
+        74
+      ],
+      "summary": "Tests document frequency counts distinct documents using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.docLengthTracksTokenCountAfterStopwordRemoval",
+      "type": "function",
+      "name": "InvertedIndexTest.docLengthTracksTokenCountAfterStopwordRemoval",
+      "filePath": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "lineRange": [
+        76,
+        81
+      ],
+      "summary": "Tests doc length tracks token count after stopword removal using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "type": "file",
+      "name": "MaxWeightSegmenterTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "summary": "Test fixtures and regression assertions for MaxWeightSegmenter.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "type": "class",
+      "name": "MaxWeightSegmenterTest",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        20,
+        136
+      ],
+      "summary": "Test fixtures and regression assertions for MaxWeightSegmenter.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.segment",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        25,
+        34
+      ],
+      "summary": "Tests segment using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.segmenterOf",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        36,
+        42
+      ],
+      "summary": "Tests segmenter of using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.emptyInputGivesNoTokens",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.emptyInputGivesNoTokens",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        44,
+        49
+      ],
+      "summary": "Tests empty input gives no tokens using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllablesEachBecomeTheirOwnToken",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.unknownSyllablesEachBecomeTheirOwnToken",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        51,
+        56
+      ],
+      "summary": "Tests unknown syllables each become their own token using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.resolvesAmbiguityThatGreedyLongestMatchingGetsWrong",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.resolvesAmbiguityThatGreedyLongestMatchingGetsWrong",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        63,
+        74
+      ],
+      "summary": "Tests resolves ambiguity that greedy longest matching gets wrong using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.stillPrefersLongWordWhenItScoresHigher",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.stillPrefersLongWordWhenItScoresHigher",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        77,
+        85
+      ],
+      "summary": "Tests still prefers long word when it scores higher using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.mergesUpToFourSyllables",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.mergesUpToFourSyllables",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        87,
+        91
+      ],
+      "summary": "Tests merges up to four syllables using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.neverMergesBeyondMaxSyllables",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.neverMergesBeyondMaxSyllables",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        97,
+        103
+      ],
+      "summary": "Tests never merges beyond max syllables using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllableInTheMiddleDoesNotBreakThePath",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.unknownSyllableInTheMiddleDoesNotBreakThePath",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        109,
+        113
+      ],
+      "summary": "Tests unknown syllable in the middle does not break the path using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.boundariesCoverEveryInputSyllableExactlyOnce",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.boundariesCoverEveryInputSyllableExactlyOnce",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        115,
+        126
+      ],
+      "summary": "Tests boundaries cover every input syllable exactly once using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.realDictionaryResolvesNhaHangXom",
+      "type": "function",
+      "name": "MaxWeightSegmenterTest.realDictionaryResolvesNhaHangXom",
+      "filePath": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "lineRange": [
+        129,
+        135
+      ],
+      "summary": "Tests real dictionary resolves nha hang xom using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "type": "file",
+      "name": "CandidateResolverTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "summary": "Test fixtures and regression assertions for CandidateResolver.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest",
+      "type": "class",
+      "name": "CandidateResolverTest",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        26,
+        169
+      ],
+      "summary": "Test fixtures and regression assertions for CandidateResolver.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.document",
+      "type": "function",
+      "name": "CandidateResolverTest.document",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        31,
+        38
+      ],
+      "summary": "Tests document using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.setUp",
+      "type": "function",
+      "name": "CandidateResolverTest.setUp",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        40,
+        47
+      ],
+      "summary": "Tests set up using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.resolve",
+      "type": "function",
+      "name": "CandidateResolverTest.resolve",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        49,
+        51
+      ],
+      "summary": "Tests resolve using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.corpusAssumptions",
+      "type": "function",
+      "name": "CandidateResolverTest.corpusAssumptions",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        53,
+        60
+      ],
+      "summary": "Tests corpus assumptions using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.fullMatchIsNotRelaxed",
+      "type": "function",
+      "name": "CandidateResolverTest.fullMatchIsNotRelaxed",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        62,
+        70
+      ],
+      "summary": "Tests full match is not relaxed using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.unknownTermIsDropped",
+      "type": "function",
+      "name": "CandidateResolverTest.unknownTermIsDropped",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        72,
+        80
+      ],
+      "summary": "Tests unknown term is dropped using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.allUnknownTermsDroppedAtOnce",
+      "type": "function",
+      "name": "CandidateResolverTest.allUnknownTermsDroppedAtOnce",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        82,
+        89
+      ],
+      "summary": "Tests all unknown terms dropped at once using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.dropsMostCommonTermFirst",
+      "type": "function",
+      "name": "CandidateResolverTest.dropsMostCommonTermFirst",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        91,
+        100
+      ],
+      "summary": "Tests drops most common term first using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.scoringKeepsOriginalQueryTerms",
+      "type": "function",
+      "name": "CandidateResolverTest.scoringKeepsOriginalQueryTerms",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        102,
+        111
+      ],
+      "summary": "Tests scoring keeps original query terms using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.singleUnmatchedTermStaysEmpty",
+      "type": "function",
+      "name": "CandidateResolverTest.singleUnmatchedTermStaysEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        113,
+        120
+      ],
+      "summary": "Tests single unmatched term stays empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.quotedPhraseIsNeverDropped",
+      "type": "function",
+      "name": "CandidateResolverTest.quotedPhraseIsNeverDropped",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        122,
+        131
+      ],
+      "summary": "Tests quoted phrase is never dropped using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.exclusionSurvivesRelaxation",
+      "type": "function",
+      "name": "CandidateResolverTest.exclusionSurvivesRelaxation",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        133,
+        141
+      ],
+      "summary": "Tests exclusion survives relaxation using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.unmatchableOrGroupBailsOut",
+      "type": "function",
+      "name": "CandidateResolverTest.unmatchableOrGroupBailsOut",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        143,
+        150
+      ],
+      "summary": "Tests unmatchable or group bails out using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.relaxedCandidatesStaySorted",
+      "type": "function",
+      "name": "CandidateResolverTest.relaxedCandidatesStaySorted",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        152,
+        161
+      ],
+      "summary": "Tests relaxed candidates stay sorted using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.emptyQuery",
+      "type": "function",
+      "name": "CandidateResolverTest.emptyQuery",
+      "filePath": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "lineRange": [
+        163,
+        168
+      ],
+      "summary": "Tests empty query using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "type": "file",
+      "name": "PostingListMergerTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "summary": "Test fixtures and regression assertions for PostingListMerger.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest",
+      "type": "class",
+      "name": "PostingListMergerTest",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        11,
+        79
+      ],
+      "summary": "Test fixtures and regression assertions for PostingListMerger.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.p",
+      "type": "function",
+      "name": "PostingListMergerTest.p",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        13,
+        15
+      ],
+      "summary": "Tests p using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectWithEmptyListsIsEmpty",
+      "type": "function",
+      "name": "PostingListMergerTest.intersectWithEmptyListsIsEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        17,
+        21
+      ],
+      "summary": "Tests intersect with empty lists is empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectFindsCommonDocIds",
+      "type": "function",
+      "name": "PostingListMergerTest.intersectFindsCommonDocIds",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        23,
+        28
+      ],
+      "summary": "Tests intersect finds common doc ids using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectWithNoOverlapIsEmpty",
+      "type": "function",
+      "name": "PostingListMergerTest.intersectWithNoOverlapIsEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        30,
+        35
+      ],
+      "summary": "Tests intersect with no overlap is empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.unionCombinesAndDeduplicates",
+      "type": "function",
+      "name": "PostingListMergerTest.unionCombinesAndDeduplicates",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        37,
+        42
+      ],
+      "summary": "Tests union combines and deduplicates using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.unionWithEmptyListReturnsTheOther",
+      "type": "function",
+      "name": "PostingListMergerTest.unionWithEmptyListReturnsTheOther",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        44,
+        49
+      ],
+      "summary": "Tests union with empty list returns the other using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.docIdsOfExtractsInOrder",
+      "type": "function",
+      "name": "PostingListMergerTest.docIdsOfExtractsInOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        51,
+        55
+      ],
+      "summary": "Tests doc ids of extracts in order using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectAllOfThreeTermsFindsCommonDocs",
+      "type": "function",
+      "name": "PostingListMergerTest.intersectAllOfThreeTermsFindsCommonDocs",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        57,
+        66
+      ],
+      "summary": "Tests intersect all of three terms finds common docs using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectAllWithEmptyInputReturnsEmpty",
+      "type": "function",
+      "name": "PostingListMergerTest.intersectAllWithEmptyInputReturnsEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        68,
+        71
+      ],
+      "summary": "Tests intersect all with empty input returns empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectAllShortCircuitsWhenOneListIsEmpty",
+      "type": "function",
+      "name": "PostingListMergerTest.intersectAllShortCircuitsWhenOneListIsEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "lineRange": [
+        73,
+        78
+      ],
+      "summary": "Tests intersect all short circuits when one list is empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java",
+      "type": "file",
+      "name": "QueryAstTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java",
+      "summary": "Test fixtures and regression assertions for QueryAst.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest",
+      "type": "class",
+      "name": "QueryAstTest",
+      "filePath": "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java",
+      "lineRange": [
+        16,
+        145
+      ],
+      "summary": "Test fixtures and regression assertions for QueryAst.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.doc",
+      "type": "function",
+      "name": "QueryAstTest.doc",
+      "filePath": "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java",
+      "lineRange": [
+        20,
+        27
+      ],
+      "summary": "Tests doc using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.setUp",
+      "type": "function",
+      "name": "QueryAstTest.setUp",
+      "filePath": "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java",
+      "lineRange": [
+        29,
+        36
+      ],
+      "summary": "Tests set up using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.termNodeReturnsPostingList",
+      "type": "function",
+      "name": "QueryAstTest.termNodeReturnsPostingList",
+      "filePath": "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java",
+      "lineRange": [
+        38,
+        41
+      ],
+      "summary": "Tests term node returns posting list using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getLanguage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.rankingQualityStaysAboveThreshold",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.rankingQualityStaysAboveThreshold",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.buildIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.buildIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "target": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "target": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.rankingQualityStaysAboveThreshold",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.loadFromJson",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.rankingQualityStaysAboveThreshold",
+      "target": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.buildIndex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.rankingQualityStaysAboveThreshold",
+      "target": "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getAllDocuments",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.roundTripPreservesVietnameseText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.roundTripPreservesVietnameseText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.handlesEmptyAndNull",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.handlesEmptyAndNull",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.actuallyCompresses",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.actuallyCompresses",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setOutlinks",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setCrawledAt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.emptyIndexReturnsEmptyPostings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.emptyIndexReturnsEmptyPostings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.singleDocumentIndexing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.singleDocumentIndexing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.postingListsStayOrderedByDocId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.postingListsStayOrderedByDocId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.diacriticAndNoDiacriticFormsShareThePosting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.diacriticAndNoDiacriticFormsShareThePosting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.documentFrequencyCountsDistinctDocuments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.documentFrequencyCountsDistinctDocuments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.docLengthTracksTokenCountAfterStopwordRemoval",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.docLengthTracksTokenCountAfterStopwordRemoval",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.singleDocumentIndexing",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.postingListsStayOrderedByDocId",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.diacriticAndNoDiacriticFormsShareThePosting",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.documentFrequencyCountsDistinctDocuments",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.docLengthTracksTokenCountAfterStopwordRemoval",
+      "target": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.emptyInputGivesNoTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.emptyInputGivesNoTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllablesEachBecomeTheirOwnToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllablesEachBecomeTheirOwnToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.resolvesAmbiguityThatGreedyLongestMatchingGetsWrong",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.resolvesAmbiguityThatGreedyLongestMatchingGetsWrong",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.stillPrefersLongWordWhenItScoresHigher",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.stillPrefersLongWordWhenItScoresHigher",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.mergesUpToFourSyllables",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.mergesUpToFourSyllables",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.neverMergesBeyondMaxSyllables",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.neverMergesBeyondMaxSyllables",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllableInTheMiddleDoesNotBreakThePath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllableInTheMiddleDoesNotBreakThePath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.boundariesCoverEveryInputSyllableExactlyOnce",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.boundariesCoverEveryInputSyllableExactlyOnce",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.realDictionaryResolvesNhaHangXom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.realDictionaryResolvesNhaHangXom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "target": "file:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.emptyInputGivesNoTokens",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllablesEachBecomeTheirOwnToken",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllablesEachBecomeTheirOwnToken",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.resolvesAmbiguityThatGreedyLongestMatchingGetsWrong",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.resolvesAmbiguityThatGreedyLongestMatchingGetsWrong",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.stillPrefersLongWordWhenItScoresHigher",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.stillPrefersLongWordWhenItScoresHigher",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.mergesUpToFourSyllables",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.mergesUpToFourSyllables",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.neverMergesBeyondMaxSyllables",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.neverMergesBeyondMaxSyllables",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllableInTheMiddleDoesNotBreakThePath",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllableInTheMiddleDoesNotBreakThePath",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.boundariesCoverEveryInputSyllableExactlyOnce",
+      "target": "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

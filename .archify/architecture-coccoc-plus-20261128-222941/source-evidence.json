@@ -1,0 +1,800 @@
+{
+  "repository": "https://github.com/KietAnhCS/CocCoc-Plus.git",
+  "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2",
+  "diagrams": [
+    {
+      "file": "system-architecture.html",
+      "title": "CocCoc-Plus | System Architecture",
+      "sha256": "bff3915dec537a79eb265cfb90a4773593ad70bf6d586189987f393d3be2cf38",
+      "verified_source_reference_count": 22,
+      "elements": [
+        {
+          "id": "desktop",
+          "label": "Desktop client",
+          "sources": [
+            {
+              "path": "desktop-app/src/renderer/src/lib/searchApi.ts",
+              "line": 26,
+              "end_line": 78
+            },
+            {
+              "path": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+              "line": 100,
+              "end_line": 140
+            }
+          ]
+        },
+        {
+          "id": "api",
+          "label": "Search API & cache",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+              "line": 43,
+              "end_line": 49
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 264,
+              "end_line": 320
+            }
+          ]
+        },
+        {
+          "id": "retrieval",
+          "label": "Query retrieval",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+              "line": 79,
+              "end_line": 177
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+              "line": 90,
+              "end_line": 125
+            }
+          ]
+        },
+        {
+          "id": "ranking",
+          "label": "Result ranking",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+              "line": 88,
+              "end_line": 129
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+              "line": 79,
+              "end_line": 111
+            }
+          ]
+        },
+        {
+          "id": "index",
+          "label": "Search index",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+              "line": 115,
+              "end_line": 158
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+              "line": 161,
+              "end_line": 206
+            }
+          ]
+        },
+        {
+          "id": "builder",
+          "label": "Index builder",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+              "line": 93,
+              "end_line": 132
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 137,
+              "end_line": 181
+            }
+          ]
+        },
+        {
+          "id": "corpus",
+          "label": "Corpus files",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 164,
+              "end_line": 181
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 221,
+              "end_line": 226
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+              "line": 191,
+              "end_line": 208
+            }
+          ]
+        },
+        {
+          "id": "snapshot",
+          "label": "Index snapshot",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+              "line": 51,
+              "end_line": 85
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 206,
+              "end_line": 217
+            }
+          ]
+        },
+        {
+          "id": "crawler",
+          "label": "Crawl subsystem",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 296,
+              "end_line": 327
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 563,
+              "end_line": 666
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+              "line": 191,
+              "end_line": 208
+            }
+          ]
+        },
+        {
+          "id": "web",
+          "label": "Public websites",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+              "line": 93,
+              "end_line": 122
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 584,
+              "end_line": 615
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "crawling.html",
+      "title": "CocCoc-Plus | Crawling Pipeline",
+      "sha256": "c350a44a11c9ca0f8988b7bbf4455e0ba7e3582d97000c4751e3c818bba26d68",
+      "verified_source_reference_count": 18,
+      "elements": [
+        {
+          "id": "seed",
+          "label": "Seed intake",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 505,
+              "end_line": 514
+            }
+          ]
+        },
+        {
+          "id": "frontier",
+          "label": "URL frontier",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/frontier/UrlFrontier.java",
+              "line": 92,
+              "end_line": 141
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 563,
+              "end_line": 588
+            }
+          ]
+        },
+        {
+          "id": "fetch",
+          "label": "Robots & download",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 584,
+              "end_line": 615
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+              "line": 93,
+              "end_line": 122
+            }
+          ]
+        },
+        {
+          "id": "parse",
+          "label": "Parse & validate",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 615,
+              "end_line": 638
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+              "line": 79,
+              "end_line": 93
+            }
+          ]
+        },
+        {
+          "id": "store",
+          "label": "Store accepted page",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+              "line": 41,
+              "end_line": 48
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 631,
+              "end_line": 638
+            }
+          ]
+        },
+        {
+          "id": "bus",
+          "label": "Publish PageEvent",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 296,
+              "end_line": 327
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 660,
+              "end_line": 666
+            }
+          ]
+        },
+        {
+          "id": "extract",
+          "label": "Extract outlinks",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java",
+              "line": 120,
+              "end_line": 142
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 343,
+              "end_line": 359
+            }
+          ]
+        },
+        {
+          "id": "filter",
+          "label": "Filter child URLs",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java",
+              "line": 144,
+              "end_line": 158
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/UrlSeenFilter.java",
+              "line": 97,
+              "end_line": 108
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "label": "Save crawl corpus",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+              "line": 191,
+              "end_line": 208
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+              "line": 109,
+              "end_line": 129
+            }
+          ]
+        },
+        {
+          "id": "side",
+          "label": "Images & analytics",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+              "line": 302,
+              "end_line": 322
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "indexing.html",
+      "title": "CocCoc-Plus | Indexing Pipeline",
+      "sha256": "8b90c0f378d26226f06612b217354df6bf4090de9aabf9416760ae4d94019ed1",
+      "verified_source_reference_count": 10,
+      "elements": [
+        {
+          "id": "load",
+          "label": "Load corpus",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 137,
+              "end_line": 181
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 221,
+              "end_line": 226
+            }
+          ]
+        },
+        {
+          "id": "ids",
+          "label": "Normalize docIds",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+              "line": 93,
+              "end_line": 103
+            }
+          ]
+        },
+        {
+          "id": "text",
+          "label": "Compose index text",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+              "line": 89,
+              "end_line": 102
+            }
+          ]
+        },
+        {
+          "id": "tokenize",
+          "label": "Vietnamese tokenizer",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+              "line": 157,
+              "end_line": 169
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+              "line": 234,
+              "end_line": 266
+            }
+          ]
+        },
+        {
+          "id": "postings",
+          "label": "Append postings",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+              "line": 115,
+              "end_line": 158
+            }
+          ]
+        },
+        {
+          "id": "persist",
+          "label": "Persist index snapshot",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+              "line": 377,
+              "end_line": 385
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+              "line": 51,
+              "end_line": 57
+            }
+          ]
+        },
+        {
+          "id": "derive",
+          "label": "Refresh derived state",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 229,
+              "end_line": 249
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "query-processing.html",
+      "title": "CocCoc-Plus | Query Processing Pipeline",
+      "sha256": "29760bff1ec7518f3f5ff5f7348e61665b521acbd015ea7e076c2ce347703fcc",
+      "verified_source_reference_count": 14,
+      "elements": [
+        {
+          "id": "request",
+          "label": "Validate request",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+              "line": 43,
+              "end_line": 49
+            }
+          ]
+        },
+        {
+          "id": "cache",
+          "label": "Trim & lookup cache",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 264,
+              "end_line": 285
+            }
+          ]
+        },
+        {
+          "id": "parse",
+          "label": "Parse query syntax",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+              "line": 79,
+              "end_line": 177
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+              "line": 194,
+              "end_line": 224
+            }
+          ]
+        },
+        {
+          "id": "ast",
+          "label": "Build & evaluate AST",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+              "line": 90,
+              "end_line": 125
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+              "line": 194,
+              "end_line": 216
+            }
+          ]
+        },
+        {
+          "id": "filters",
+          "label": "Filter candidates",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+              "line": 113,
+              "end_line": 125
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java",
+              "line": 29,
+              "end_line": 48
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+              "line": 29,
+              "end_line": 54
+            }
+          ]
+        },
+        {
+          "id": "relax",
+          "label": "Relax empty retrieval",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+              "line": 156,
+              "end_line": 222
+            }
+          ]
+        },
+        {
+          "id": "rank",
+          "label": "Rank resolved candidates",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+              "line": 88,
+              "end_line": 129
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+              "line": 206,
+              "end_line": 222
+            }
+          ]
+        },
+        {
+          "id": "response",
+          "label": "Page & cache response",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 293,
+              "end_line": 320
+            }
+          ]
+        },
+        {
+          "id": "hit",
+          "label": "Return cached response",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 279,
+              "end_line": 284
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "ranking.html",
+      "title": "CocCoc-Plus | Ranking Pipeline",
+      "sha256": "2d9b78dc8106ef1d622e326f5209e376fa0f4ea4e0fb53454fd2dac78ad5a78b",
+      "verified_source_reference_count": 14,
+      "elements": [
+        {
+          "id": "input",
+          "label": "Ranking inputs",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 264,
+              "end_line": 320
+            }
+          ]
+        },
+        {
+          "id": "prepare",
+          "label": "Prepare scorer once",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+              "line": 88,
+              "end_line": 129
+            }
+          ]
+        },
+        {
+          "id": "base",
+          "label": "Base relevance",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+              "line": 79,
+              "end_line": 85
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+              "line": 90,
+              "end_line": 132
+            }
+          ]
+        },
+        {
+          "id": "pr",
+          "label": "PageRank boost",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+              "line": 95,
+              "end_line": 109
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+              "line": 99,
+              "end_line": 104
+            }
+          ]
+        },
+        {
+          "id": "title",
+          "label": "Title match boost",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java",
+              "line": 68,
+              "end_line": 89
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+              "line": 105,
+              "end_line": 107
+            }
+          ]
+        },
+        {
+          "id": "recent",
+          "label": "Crawl recency boost",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+              "line": 65,
+              "end_line": 87
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+              "line": 108,
+              "end_line": 111
+            }
+          ]
+        },
+        {
+          "id": "heap",
+          "label": "Select top K",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+              "line": 99,
+              "end_line": 112
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 293,
+              "end_line": 296
+            }
+          ]
+        },
+        {
+          "id": "snippet",
+          "label": "Build top-K snippets",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+              "line": 114,
+              "end_line": 129
+            }
+          ]
+        },
+        {
+          "id": "page",
+          "label": "Slice requested page",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 298,
+              "end_line": 313
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "search-request-sequence.html",
+      "title": "CocCoc-Plus | Search Request Sequence",
+      "sha256": "34e41e5bd95651465c3bad1b1af948e55722a3bb8f249938712c6197cda5531d",
+      "verified_source_reference_count": 10,
+      "elements": [
+        {
+          "id": "client",
+          "label": "Desktop UI",
+          "sources": [
+            {
+              "path": "desktop-app/src/renderer/src/lib/searchApi.ts",
+              "line": 26,
+              "end_line": 78
+            },
+            {
+              "path": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+              "line": 100,
+              "end_line": 140
+            }
+          ]
+        },
+        {
+          "id": "controller",
+          "label": "REST API",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+              "line": 43,
+              "end_line": 49
+            }
+          ]
+        },
+        {
+          "id": "facade",
+          "label": "Facade",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+              "line": 264,
+              "end_line": 320
+            }
+          ]
+        },
+        {
+          "id": "retrieval",
+          "label": "Retrieval",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+              "line": 79,
+              "end_line": 177
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+              "line": 90,
+              "end_line": 125
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+              "line": 156,
+              "end_line": 222
+            }
+          ]
+        },
+        {
+          "id": "ranker",
+          "label": "Ranker",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+              "line": 88,
+              "end_line": 129
+            }
+          ]
+        },
+        {
+          "id": "index",
+          "label": "Index",
+          "sources": [
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+              "line": 115,
+              "end_line": 158
+            },
+            {
+              "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+              "line": 161,
+              "end_line": 206
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

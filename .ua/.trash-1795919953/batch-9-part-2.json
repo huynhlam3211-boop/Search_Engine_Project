@@ -1,0 +1,1338 @@
+{
+  "nodes": [
+    {
+      "id": "file:desktop-app/src/main/windowControls.ts",
+      "type": "file",
+      "name": "windowControls.ts",
+      "filePath": "desktop-app/src/main/windowControls.ts",
+      "summary": "Registers native window controls, cursor-relative dragging, maximize notifications and new-window dispatch.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/windowControls.ts:registerWindowControls",
+      "type": "function",
+      "name": "registerWindowControls",
+      "filePath": "desktop-app/src/main/windowControls.ts",
+      "lineRange": [
+        5,
+        94
+      ],
+      "summary": "Implements registerWindowControls within windowControls.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.stopDrag",
+      "type": "function",
+      "name": "registerWindowControls.stopDrag",
+      "filePath": "desktop-app/src/main/windowControls.ts",
+      "lineRange": [
+        8,
+        13
+      ],
+      "summary": "Implements registerWindowControls.stopDrag within windowControls.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.restoreUnderCursor",
+      "type": "function",
+      "name": "registerWindowControls.restoreUnderCursor",
+      "filePath": "desktop-app/src/main/windowControls.ts",
+      "lineRange": [
+        15,
+        21
+      ],
+      "summary": "Implements registerWindowControls.restoreUnderCursor within windowControls.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.startDrag",
+      "type": "function",
+      "name": "registerWindowControls.startDrag",
+      "filePath": "desktop-app/src/main/windowControls.ts",
+      "lineRange": [
+        23,
+        42
+      ],
+      "summary": "Implements registerWindowControls.startDrag within windowControls.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.notifyMaximizeChanged",
+      "type": "function",
+      "name": "registerWindowControls.notifyMaximizeChanged",
+      "filePath": "desktop-app/src/main/windowControls.ts",
+      "lineRange": [
+        44,
+        48
+      ],
+      "summary": "Implements registerWindowControls.notifyMaximizeChanged within windowControls.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/preload/index.d.ts",
+      "type": "file",
+      "name": "index.d.ts",
+      "filePath": "desktop-app/src/preload/index.d.ts",
+      "summary": "Defines typed, narrow browser/download/window IPC bridges exposed to the trusted renderer.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/preload/index.d.ts:Window",
+      "type": "class",
+      "name": "Window",
+      "filePath": "desktop-app/src/preload/index.d.ts",
+      "lineRange": [
+        5,
+        10
+      ],
+      "summary": "Declares the shape of Window used in index.d.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/preload/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "summary": "Defines typed, narrow browser/download/window IPC bridges exposed to the trusted renderer.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/preload/index.ts:FindResult",
+      "type": "class",
+      "name": "FindResult",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        7,
+        11
+      ],
+      "summary": "Declares the shape of FindResult used in index.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.listTabs",
+      "type": "function",
+      "name": "browserApi.listTabs",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        14,
+        14
+      ],
+      "summary": "Implements browserApi.listTabs within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.newTab",
+      "type": "function",
+      "name": "browserApi.newTab",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        16,
+        17
+      ],
+      "summary": "Implements browserApi.newTab within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.closeTab",
+      "type": "function",
+      "name": "browserApi.closeTab",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        18,
+        18
+      ],
+      "summary": "Destroys a native view, removes its tab and chooses a surviving tab or creates home.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.switchTab",
+      "type": "function",
+      "name": "browserApi.switchTab",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        19,
+        19
+      ],
+      "summary": "Implements browserApi.switchTab within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.navigate",
+      "type": "function",
+      "name": "browserApi.navigate",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        20,
+        21
+      ],
+      "summary": "Handles internal home or validates a URL before loading it into a native content view.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.reload",
+      "type": "function",
+      "name": "browserApi.reload",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        22,
+        22
+      ],
+      "summary": "Implements browserApi.reload within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.print",
+      "type": "function",
+      "name": "browserApi.print",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "Implements browserApi.print within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.setZoom",
+      "type": "function",
+      "name": "browserApi.setZoom",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        24,
+        25
+      ],
+      "summary": "Implements browserApi.setZoom within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.findInPage",
+      "type": "function",
+      "name": "browserApi.findInPage",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        32,
+        33
+      ],
+      "summary": "Implements browserApi.findInPage within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.stopFindInPage",
+      "type": "function",
+      "name": "browserApi.stopFindInPage",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        34,
+        34
+      ],
+      "summary": "Implements browserApi.stopFindInPage within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.setPanelWidth",
+      "type": "function",
+      "name": "browserApi.setPanelWidth",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        36,
+        36
+      ],
+      "summary": "Implements browserApi.setPanelWidth within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.setOverlay",
+      "type": "function",
+      "name": "browserApi.setOverlay",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        37,
+        37
+      ],
+      "summary": "Implements browserApi.setOverlay within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.onTabsChanged",
+      "type": "function",
+      "name": "browserApi.onTabsChanged",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        39,
+        43
+      ],
+      "summary": "Implements browserApi.onTabsChanged within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.listener",
+      "type": "function",
+      "name": "browserApi.listener",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        40,
+        40
+      ],
+      "summary": "Implements browserApi.listener within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.onShortcut",
+      "type": "function",
+      "name": "browserApi.onShortcut",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        44,
+        48
+      ],
+      "summary": "Implements browserApi.onShortcut within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.listener@45",
+      "type": "function",
+      "name": "browserApi.listener",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        45,
+        45
+      ],
+      "summary": "Implements browserApi.listener within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.onFoundInPage",
+      "type": "function",
+      "name": "browserApi.onFoundInPage",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        49,
+        53
+      ],
+      "summary": "Implements browserApi.onFoundInPage within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:browserApi.listener@50",
+      "type": "function",
+      "name": "browserApi.listener",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        50,
+        50
+      ],
+      "summary": "Implements browserApi.listener within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.list",
+      "type": "function",
+      "name": "downloadsApi.list",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        66,
+        66
+      ],
+      "summary": "Copies tracked download information and sorts it newest first.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.pause",
+      "type": "function",
+      "name": "downloadsApi.pause",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        67,
+        67
+      ],
+      "summary": "Implements downloadsApi.pause within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.resume",
+      "type": "function",
+      "name": "downloadsApi.resume",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        68,
+        68
+      ],
+      "summary": "Implements downloadsApi.resume within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.cancel",
+      "type": "function",
+      "name": "downloadsApi.cancel",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        69,
+        69
+      ],
+      "summary": "Implements downloadsApi.cancel within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.open",
+      "type": "function",
+      "name": "downloadsApi.open",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        71,
+        71
+      ],
+      "summary": "Implements downloadsApi.open within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.showInFolder",
+      "type": "function",
+      "name": "downloadsApi.showInFolder",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        72,
+        72
+      ],
+      "summary": "Implements downloadsApi.showInFolder within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.remove",
+      "type": "function",
+      "name": "downloadsApi.remove",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        74,
+        74
+      ],
+      "summary": "Implements downloadsApi.remove within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.clearFinished",
+      "type": "function",
+      "name": "downloadsApi.clearFinished",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        75,
+        75
+      ],
+      "summary": "Implements downloadsApi.clearFinished within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.defaultDirectory",
+      "type": "function",
+      "name": "downloadsApi.defaultDirectory",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        76,
+        76
+      ],
+      "summary": "Implements downloadsApi.defaultDirectory within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.onChanged",
+      "type": "function",
+      "name": "downloadsApi.onChanged",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        78,
+        82
+      ],
+      "summary": "Implements downloadsApi.onChanged within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:downloadsApi.listener",
+      "type": "function",
+      "name": "downloadsApi.listener",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        79,
+        79
+      ],
+      "summary": "Implements downloadsApi.listener within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.minimize",
+      "type": "function",
+      "name": "windowApi.minimize",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        86,
+        86
+      ],
+      "summary": "Implements windowApi.minimize within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.close",
+      "type": "function",
+      "name": "windowApi.close",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        87,
+        87
+      ],
+      "summary": "Implements windowApi.close within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.toggleFullScreen",
+      "type": "function",
+      "name": "windowApi.toggleFullScreen",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        88,
+        88
+      ],
+      "summary": "Implements windowApi.toggleFullScreen within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.dragStart",
+      "type": "function",
+      "name": "windowApi.dragStart",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        89,
+        89
+      ],
+      "summary": "Implements windowApi.dragStart within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.dragEnd",
+      "type": "function",
+      "name": "windowApi.dragEnd",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        90,
+        90
+      ],
+      "summary": "Implements windowApi.dragEnd within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.newWindow",
+      "type": "function",
+      "name": "windowApi.newWindow",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        91,
+        91
+      ],
+      "summary": "Implements windowApi.newWindow within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.isMaximized",
+      "type": "function",
+      "name": "windowApi.isMaximized",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        92,
+        92
+      ],
+      "summary": "Implements windowApi.isMaximized within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.toggleMaximize",
+      "type": "function",
+      "name": "windowApi.toggleMaximize",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        93,
+        93
+      ],
+      "summary": "Implements windowApi.toggleMaximize within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.onMaximizeChanged",
+      "type": "function",
+      "name": "windowApi.onMaximizeChanged",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        94,
+        98
+      ],
+      "summary": "Implements windowApi.onMaximizeChanged within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/preload/index.ts:windowApi.listener",
+      "type": "function",
+      "name": "windowApi.listener",
+      "filePath": "desktop-app/src/preload/index.ts",
+      "lineRange": [
+        95,
+        95
+      ],
+      "summary": "Implements windowApi.listener within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.destroyView",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "target": "function:desktop-app/src/main/urlPolicy.ts:resolveNavigable",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.createView",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.setZoom",
+      "target": "function:desktop-app/src/main/urlPolicy.ts:clampZoomFactor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.setPanelWidth",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.setOverlay",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutChrome",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutTabView",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.createView",
+      "target": "function:desktop-app/src/main/tabManager.ts:incognitoSession",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.createView",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutTabView",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.createView",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.bindViewEvents",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.createView",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.forwardShortcuts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.bindViewEvents",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.sync",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.bindViewEvents",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.sync",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.forwardShortcuts",
+      "target": "function:desktop-app/src/main/tabManager.ts:shortcutName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.snapshot",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/main/urlPolicy.test.ts",
+      "target": "file:desktop-app/src/main/urlPolicy.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/main/urlPolicy.ts",
+      "target": "function:desktop-app/src/main/urlPolicy.ts:resolveNavigable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/urlPolicy.ts",
+      "target": "function:desktop-app/src/main/urlPolicy.ts:clampZoomFactor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/windowControls.ts",
+      "target": "function:desktop-app/src/main/windowControls.ts:registerWindowControls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/windowControls.ts",
+      "target": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.stopDrag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/windowControls.ts",
+      "target": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.restoreUnderCursor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/windowControls.ts",
+      "target": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.startDrag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/windowControls.ts",
+      "target": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.notifyMaximizeChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.startDrag",
+      "target": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.stopDrag",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.startDrag",
+      "target": "function:desktop-app/src/main/windowControls.ts:registerWindowControls.restoreUnderCursor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.d.ts",
+      "target": "file:desktop-app/src/preload/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.d.ts",
+      "target": "class:desktop-app/src/preload/index.d.ts:Window",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "file:desktop-app/src/main/downloadManager.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "file:desktop-app/src/main/tabManager.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "class:desktop-app/src/preload/index.ts:FindResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.listTabs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.newTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.closeTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.switchTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.navigate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.reload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.print",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.setZoom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.findInPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.stopFindInPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.setPanelWidth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.setOverlay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.onTabsChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.listener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.onShortcut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.listener@45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.onFoundInPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:browserApi.listener@50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.list",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.pause",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.resume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.cancel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.open",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.showInFolder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.remove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.clearFinished",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.defaultDirectory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.onChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:downloadsApi.listener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.minimize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.close",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.toggleFullScreen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.dragStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.dragEnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.newWindow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.isMaximized",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.toggleMaximize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.onMaximizeChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/preload/index.ts",
+      "target": "function:desktop-app/src/preload/index.ts:windowApi.listener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

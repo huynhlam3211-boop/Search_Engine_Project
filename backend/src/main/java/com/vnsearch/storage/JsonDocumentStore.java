@@ -49,4 +49,15 @@ public final class JsonDocumentStore implements DocumentStore {
     public String describe() {
         return label + " @ " + path;
     }
+
+    public String path() { return path; }
+
+    /** Inspect only the array header, so empty sources do not invalidate a fallback index on every boot. */
+    public boolean hasDocuments() throws IOException {
+        if (!isAvailable()) return false;
+        try (var parser = new com.fasterxml.jackson.core.JsonFactory().createParser(Path.of(path).toFile())) {
+            return parser.nextToken() == com.fasterxml.jackson.core.JsonToken.START_ARRAY
+                    && parser.nextToken() == com.fasterxml.jackson.core.JsonToken.START_OBJECT;
+        }
+    }
 }

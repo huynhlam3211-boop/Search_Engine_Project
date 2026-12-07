@@ -1,0 +1,87 @@
+{
+  "batchImportData": {
+    "desktop-app/src/main/downloadManager.ts": [],
+    "desktop-app/src/main/index.ts": [
+      "desktop-app/src/main/downloadManager.ts",
+      "desktop-app/src/main/ipcHandler.ts",
+      "desktop-app/src/main/tabManager.ts",
+      "desktop-app/src/main/windowControls.ts"
+    ],
+    "desktop-app/src/main/ipcHandler.ts": [
+      "desktop-app/src/main/downloadManager.ts",
+      "desktop-app/src/main/tabManager.ts"
+    ],
+    "desktop-app/src/main/tabManager.ts": [
+      "desktop-app/src/main/urlPolicy.ts"
+    ],
+    "desktop-app/src/main/urlPolicy.test.ts": [
+      "desktop-app/src/main/urlPolicy.ts"
+    ],
+    "desktop-app/src/main/urlPolicy.ts": [],
+    "desktop-app/src/main/windowControls.ts": [],
+    "desktop-app/src/preload/index.d.ts": [
+      "desktop-app/src/preload/index.ts"
+    ],
+    "desktop-app/src/preload/index.ts": [
+      "desktop-app/src/main/downloadManager.ts",
+      "desktop-app/src/main/tabManager.ts"
+    ]
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": "desktop-app/src/main/downloadManager.ts",
+      "language": "typescript",
+      "sizeLines": 257,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/index.ts",
+      "language": "typescript",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/ipcHandler.ts",
+      "language": "typescript",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/tabManager.ts",
+      "language": "typescript",
+      "sizeLines": 470,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/urlPolicy.test.ts",
+      "language": "typescript",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/urlPolicy.ts",
+      "language": "typescript",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/main/windowControls.ts",
+      "language": "typescript",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/preload/index.d.ts",
+      "language": "typescript",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/preload/index.ts",
+      "language": "typescript",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    }
+  ]
+}

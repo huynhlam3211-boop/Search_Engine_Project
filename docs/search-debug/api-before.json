@@ -1,0 +1,322 @@
+{
+  "capturedAt": "2026-12-07T15:24:22.089Z",
+  "health": {
+    "status": "UP",
+    "indexedDocuments": 40
+  },
+  "results": [
+    {
+      "url": "http://localhost:8080/api/search?q=b%C3%B3ng+%C4%91%C3%A1&page=1&size=10",
+      "response": {
+        "query": "bóng đá",
+        "totalResults": 4,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 113,
+        "results": [
+          {
+            "title": "Hành động lạ của thủ môn Lào khi thua Malaysia - Báo VnExpress Thể thao",
+            "url": "https://vnexpress.net/hanh-dong-la-cua-thu-mon-lao-khi-thua-malaysia-5103013.html",
+            "snippet": "... Kuala Lumpur tối 28/7. Phút 84, từ quả <mark>đá</mark> phạt ngay trước cấm địa, chếch bên trái, Wan Kuzain sút bằng chân phải đưa <mark>bóng</mark> ...",
+            "score": 0.11907845828374895,
+            "pageRankScore": 0.015569691265579215,
+            "crawledAt": "2026-07-29T15:19:52.201174100Z"
+          },
+          {
+            "title": "Thể thao - Tin thể thao 24h, lịch thi đấu, video clip - VnExpress Thể Thao",
+            "url": "https://vnexpress.net/the-thao",
+            "snippet": "... Philippines 4-1 ở lượt thứ hai bảng B ASEAN Cup 2026, chiều 28/7. Rudi Voller: <mark>'Bóng</mark> <mark>đá</mark> Argentina là gương xấu' Huyền thoại <mark>bóng</mark> <mark>đá</mark> ...",
+            "score": 0.10396533122040362,
+            "pageRankScore": 0.045454361126063825,
+            "crawledAt": "2026-07-29T15:20:03.190302300Z"
+          },
+          {
+            "title": "Tin tức 24h tại Việt Nam & Thế giới mới nhất [HÔM NAY]",
+            "url": "https://vnexpress.net/tin-tuc-24h",
+            "snippet": "... Hành động lạ của thủ môn Lào khi thua Malaysia Thủ môn Lào Keo Souvannasangso gây tranh luận khi rụt tay lại ở quả <mark>đá</mark> ...",
+            "score": 0.05642750081096339,
+            "pageRankScore": 0.03980150972867037,
+            "crawledAt": "2026-07-29T15:19:49.129849800Z"
+          },
+          {
+            "title": "Việt Nam lần đầu ghép bộ phận sinh dục nam từ người hiến chết não - Báo VnExpress Sức khỏe",
+            "url": "https://vnexpress.net/viet-nam-lan-dau-ghep-bo-phan-sinh-duc-nam-tu-nguoi-hien-chet-nao-5102822.html",
+            "snippet": "Trở lại Sức khỏe Sức khỏe Tin tức Thứ tư, 29/7/2026, 11:27 (GMT+7) Việt Nam lần đầu ghép bộ phận sinh dục nam từ người ...",
+            "score": 0.03178587775948982,
+            "pageRankScore": 0.01009459432706208,
+            "crawledAt": "2026-07-29T15:20:02.111229800Z"
+          }
+        ],
+        "droppedTerms": []
+      }
+    },
+    {
+      "url": "http://localhost:8080/api/search?q=c%C3%B4ng+ngh%E1%BB%87&page=1&size=10",
+      "response": {
+        "query": "công nghệ",
+        "totalResults": 14,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 25,
+        "results": [
+          {
+            "title": "Báo VnExpress - Báo tiếng Việt nhiều người xem nhất",
+            "url": "https://vnexpress.net/",
+            "snippet": "... Enterprise, tàu sân bay hạt nhân bị loại biên từ 14 năm trước. Tình bạn của sáu <mark>nghệ</mark> sĩ Nhà hát Tuổi trẻ Các <mark>nghệ</mark> ...",
+            "score": 0.10441503512934579,
+            "pageRankScore": 0.1343560932726042,
+            "crawledAt": "2026-07-29T15:19:47.204237900Z"
+          },
+          {
+            "title": "Tin tức 24h tại Việt Nam & Thế giới mới nhất [HÔM NAY]",
+            "url": "https://vnexpress.net/tin-tuc-24h",
+            "snippet": "... trở thành quốc gia thử nghiệm <mark>công</mark> <mark>nghệ'</mark> Các chuyên gia đề xuất, Việt Nam cần trở thành một &quot;quốc gia thử nghiệm <mark>công</mark> <mark>nghệ&quot;</mark> ...",
+            "score": 0.10018596754829283,
+            "pageRankScore": 0.03980150972867037,
+            "crawledAt": "2026-07-29T15:19:49.129849800Z"
+          },
+          {
+            "title": "Ba xe container liên tiếp tông gãy khung bảo vệ cầu đường sắt Bắc Nam",
+            "url": "https://vnexpress.net/ba-xe-container-lien-tiep-tong-gay-khung-bao-ve-cau-duong-sat-bac-nam-5102939.html",
+            "snippet": "VnExpress Tìm kiếm Discover Shorts Chuyên mục Mới nhất Trong nước Quốc tế <mark>Công</mark> <mark>nghệ</mark> Đời sống Giải trí Thể thao Giải thích Podcasts Tìm ...",
+            "score": 0.08238629783787872,
+            "pageRankScore": 0.01009459432706208,
+            "crawledAt": "2026-07-29T15:19:51.149298400Z"
+          },
+          {
+            "title": "Pháp luật - Tin tức pháp luật, an ninh 24h mới nhất - VnExpress",
+            "url": "https://vnexpress.net/phap-luat",
+            "snippet": "... đường dây buôn lậu gần 1.000 tỷ đồng cùng hành vi &quot;bảo kê&quot;. Đăng tin sai sáp nhập xã, thách bạn báo <mark>công</mark> an <mark>Nghệ</mark> ...",
+            "score": 0.0802456225287558,
+            "pageRankScore": 0.03904018764594292,
+            "crawledAt": "2026-07-29T15:20:01.090155600Z"
+          },
+          {
+            "title": "Du lịch - Tin tức, cẩm nang khám phá văn hóa và ẩm thực - VnExpress Du Lịch",
+            "url": "https://vnexpress.net/du-lich",
+            "snippet": "... lập kỷ lục Việt Nam TP HuếHàng trăm người dân, du khách đổ về <mark>công</mark> viên Thương Bạc theo dõi hơn 30 đầu bếp, <mark>nghệ</mark> ...",
+            "score": 0.07473744367762693,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:20:05.407416200Z"
+          },
+          {
+            "title": "Tin nóng - Báo VnExpress",
+            "url": "https://vnexpress.net/topic/tin-nong-28223",
+            "snippet": "VnExpress Tìm kiếm Discover Shorts Chuyên mục Mới nhất Trong nước Quốc tế <mark>Công</mark> <mark>nghệ</mark> Đời sống Giải trí Thể thao Giải thích Podcasts Tìm ...",
+            "score": 0.07287925501470603,
+            "pageRankScore": 0.008040203302983707,
+            "crawledAt": "2026-07-29T15:19:58.910548900Z"
+          },
+          {
+            "title": "My News - Báo VnExpress",
+            "url": "https://vnexpress.net/myvne",
+            "snippet": "là gì? tự động hiển thị tin tức thuộc chủ đề mà bạn quan tâm, giúp bạn tiết kiệm thời gian tìm kiếm. Bạn cũng ...",
+            "score": 0.07126831288854142,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:20:07.315979100Z"
+          },
+          {
+            "title": "Diễn đàn chia sẻ kinh nghiệm, quan điểm xã hội, dân sinh - VnExpress",
+            "url": "https://vnexpress.net/y-kien",
+            "snippet": "... vợ chồng tôi nghĩ con có năng khiếu hội họa, thấy con dùng thiết bị điện tử thành thạo thì nghĩ là giỏi <mark>công</mark> <mark>nghệ.</mark> ...",
+            "score": 0.06835409635993792,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:19:58.992940700Z"
+          },
+          {
+            "title": "Danh sách vân động viên - VnExpress Marathon Hue 2026",
+            "url": "https://vm.vnexpress.net/hue-2026/danh-sach-van-dong-vien",
+            "snippet": "... Hải Phòng 2025 Hà Nội 2025 Cần Thơ 2025 Nha Trang 2025 Long Châu 2025 Đà Nẵng 2025 Quy Nhơn 2025 Hạ Long 2025 <mark>Nghệ</mark> ...",
+            "score": 0.06398185380795636,
+            "pageRankScore": 0.00750308078564684,
+            "crawledAt": "2026-07-29T15:20:04.684416400Z"
+          },
+          {
+            "title": "Nghiêm cấm lợi dụng sắp xếp bộ máy để 'cài cắm người thân tín' - Báo VnExpress",
+            "url": "https://vnexpress.net/nghiem-cam-loi-dung-sap-xep-bo-may-de-cai-cam-nguoi-than-tin-5102842.html",
+            "snippet": "... lực, gây cạnh tranh bất bình đẳng. Nội dung này nhằm kiểm soát tiêu cực, bảo đảm nguồn lực Nhà nước được phân bổ <mark>công</mark> ...",
+            "score": 0.060730488229346284,
+            "pageRankScore": 0.01009459432706208,
+            "crawledAt": "2026-07-29T15:19:53.226492800Z"
+          }
+        ],
+        "droppedTerms": []
+      }
+    },
+    {
+      "url": "http://localhost:8080/api/search?q=tr%C3%AD+tu%E1%BB%87+nh%C3%A2n+t%E1%BA%A1o&page=1&size=10",
+      "response": {
+        "query": "trí tuệ nhân tạo",
+        "totalResults": 1,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 3,
+        "results": [
+          {
+            "title": "Nghiêm cấm lợi dụng sắp xếp bộ máy để 'cài cắm người thân tín' - Báo VnExpress",
+            "url": "https://vnexpress.net/nghiem-cam-loi-dung-sap-xep-bo-may-de-cai-cam-nguoi-than-tin-5102842.html",
+            "snippet": "... nhằm kịp thời điều chỉnh hành vi trên internet, mạng xã hội, nền tảng số và việc sử dụng <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> để <mark>tạo</mark> ...",
+            "score": 0.07699647163392982,
+            "pageRankScore": 0.01009459432706208,
+            "crawledAt": "2026-07-29T15:19:53.226492800Z"
+          }
+        ],
+        "droppedTerms": []
+      }
+    },
+    {
+      "url": "http://localhost:8080/api/search?q=kinh+t%E1%BA%BF+Vi%E1%BB%87t+Nam&page=1&size=10",
+      "response": {
+        "query": "kinh tế Việt Nam",
+        "totalResults": 9,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 46,
+        "results": [
+          {
+            "title": "Báo VnExpress - Báo tiếng Việt nhiều người xem nhất",
+            "url": "https://vnexpress.net/",
+            "snippet": "... giúp người dùng dễ tiếp cận hơn trong bối cảnh tăng giá. <mark>Việt</mark> <mark>Nam</mark> xác định đối thủ ở FIFA ASEAN Cup 2026 <mark>Việt</mark> <mark>Nam</mark> ...",
+            "score": 2.2389350187094803,
+            "pageRankScore": 0.1343560932726042,
+            "crawledAt": "2026-07-29T15:19:47.204237900Z"
+          },
+          {
+            "title": "Việt Nam lần đầu ghép bộ phận sinh dục nam từ người hiến chết não - Báo VnExpress Sức khỏe",
+            "url": "https://vnexpress.net/viet-nam-lan-dau-ghep-bo-phan-sinh-duc-nam-tu-nguoi-hien-chet-nao-5102822.html",
+            "snippet": "... <mark>Việt</mark> <mark>Nam</mark> lần đầu ghép bộ phận sinh dục <mark>nam</mark> từ người hiến chết não <mark>Việt</mark> <mark>Nam</mark> lần đầu ghép bộ phận sinh dục <mark>nam</mark> ...",
+            "score": 2.2005447867681305,
+            "pageRankScore": 0.01009459432706208,
+            "crawledAt": "2026-07-29T15:20:02.111229800Z"
+          },
+          {
+            "title": "Diễn đàn chia sẻ kinh nghiệm, quan điểm xã hội, dân sinh - VnExpress",
+            "url": "https://vnexpress.net/y-kien",
+            "snippet": "... làn? V Vũ Thị Minh Huyền Lý do cử nhân <mark>Kinh</mark> <mark>tế</mark> 40 tuổi bỏ việc lương cao Ban tôi tốt nghiệp ngành <mark>Kinh</mark> <mark>tế,</mark> ...",
+            "score": 2.1714941875324727,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:19:58.992940700Z"
+          },
+          {
+            "title": "Du lịch - Tin tức, cẩm nang khám phá văn hóa và ẩm thực - VnExpress Du Lịch",
+            "url": "https://vnexpress.net/du-lich",
+            "snippet": "... <mark>Việt</mark> <mark>Nam</mark> Nhiều món ăn từ Trung Quốc như trà chanh giã tay, lạp xưởng nướng đá từng tạo cơn sốt khi vào <mark>Việt</mark> <mark>Nam</mark> ...",
+            "score": 0.13073835504056197,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:20:05.407416200Z"
+          },
+          {
+            "title": "Tin tức TP HCM 24h mới nhất, báo Sài Gòn mới hàng ngày",
+            "url": "https://vnexpress.net/chu-de/thanh-pho-ho-chi-minh-2091",
+            "snippet": "... có quy mô hơn 4.170 ha, được kỳ vọng trở thành động lực tăng trưởng mới của trung tâm <mark>kinh</mark> <mark>tế</mark> biển vùng Đông <mark>Nam</mark> ...",
+            "score": 0.0801046109750723,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:19:48.155224700Z"
+          },
+          {
+            "title": "Thể thao - Tin thể thao 24h, lịch thi đấu, video clip - VnExpress Thể Thao",
+            "url": "https://vnexpress.net/the-thao",
+            "snippet": "... thành bàn thắng Malaysia, tại lượt hai bảng B ASEAN Cup 2026. <mark>Việt</mark> <mark>Nam</mark> xác định đối thủ ở FIFA ASEAN Cup 2026 <mark>Việt</mark> <mark>Nam</mark> ...",
+            "score": 0.06144608239229481,
+            "pageRankScore": 0.045454361126063825,
+            "crawledAt": "2026-07-29T15:20:03.190302300Z"
+          },
+          {
+            "title": "Cách thống kê thương vong chiến sự Iran khiến chính quyền Mỹ hứng chỉ trích - Báo VnExpress",
+            "url": "https://vnexpress.net/cach-thong-ke-thuong-vong-chien-su-iran-khien-chinh-quyen-my-hung-chi-trich-5102775.html",
+            "snippet": "... <mark>tế.</mark> &quot;Lầu <mark>Năm</mark> Góc đang giả định có hai cuộc chiến với Iran, được ngăn cách bởi một lệnh ngừng bắn ngắn ngủi. Thực <mark>tế</mark> ...",
+            "score": 0.05692060725130298,
+            "pageRankScore": 0.01235001072488489,
+            "crawledAt": "2026-07-29T15:19:56.340261800Z"
+          },
+          {
+            "title": "Tâm sự - Diễn đàn tư vấn tình yêu, gia đình, cuộc sống - VnExpress",
+            "url": "https://vnexpress.net/tam-su",
+            "snippet": "... đều rạng rỡ và xinh đẹp. Tôi sinh <mark>năm</mark> 1992, học phổ thông khóa 2007-2010. Ba <mark>năm</mark> nữa thôi là tôi cũng tròn 20 <mark>năm</mark> ...",
+            "score": 0.048829845120596904,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:20:04.219243500Z"
+          },
+          {
+            "title": "Pháp luật - Tin tức pháp luật, an ninh 24h mới nhất - VnExpress",
+            "url": "https://vnexpress.net/phap-luat",
+            "snippet": "... đến chính tiệm đó để bán lại. Lời khai gian dối khiến hai thiếu niên gánh tội oan gần 40 <mark>năm</mark> MỹSau gần 40 <mark>năm</mark> ...",
+            "score": 0.04658053347782654,
+            "pageRankScore": 0.03904018764594292,
+            "crawledAt": "2026-07-29T15:20:01.090155600Z"
+          }
+        ],
+        "droppedTerms": []
+      }
+    },
+    {
+      "url": "http://localhost:8080/api/search?q=th%E1%BB%9Di+ti%E1%BA%BFt&page=1&size=10",
+      "response": {
+        "query": "thời tiết",
+        "totalResults": 7,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 22,
+        "results": [
+          {
+            "title": "My News - Báo VnExpress",
+            "url": "https://vnexpress.net/myvne",
+            "snippet": "là gì? tự động hiển thị tin tức thuộc chủ đề mà bạn quan tâm, giúp bạn <mark>tiết</mark> kiệm <mark>thời</mark> gian tìm kiếm. Bạn cũng ...",
+            "score": 0.09306344361562842,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:20:07.315979100Z"
+          },
+          {
+            "title": "Diễn đàn chia sẻ kinh nghiệm, quan điểm xã hội, dân sinh - VnExpress",
+            "url": "https://vnexpress.net/y-kien",
+            "snippet": "... livestream, săn sale nhưng chỉ rẻ hơn 12 K Hóa ra, để <mark>tiết</mark> kiệm số tiền 12.000 đồng, tôi đã phải tốn bao nhiêu <mark>thời</mark> ...",
+            "score": 0.07017123441101741,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:19:58.992940700Z"
+          },
+          {
+            "title": "VnExpress Marathon Ha Long 2024",
+            "url": "https://vm.vnexpress.net/ha-long-2024",
+            "snippet": "... thêm Tin tức Xem thêm » Quy tắc điều lệ Xem chi <mark>tiết</mark> Địa điểm tổ chức Xem chi <mark>tiết</mark> Lịch trình Xem chi <mark>tiết</mark> ...",
+            "score": 0.06876608104404018,
+            "pageRankScore": 0.00750308078564684,
+            "crawledAt": "2026-07-29T15:20:05.516791100Z"
+          },
+          {
+            "title": "VnExpress Marathon Quy Nhon 2026",
+            "url": "https://vm.vnexpress.net/",
+            "snippet": "... chức Tin tức Xem thêm » Quy tắc điều lệ Xem chi <mark>tiết</mark> Địa điểm tổ chức Xem chi <mark>tiết</mark> Lịch trình Xem chi <mark>tiết</mark> ...",
+            "score": 0.06750211329575505,
+            "pageRankScore": 0.01015848811994869,
+            "crawledAt": "2026-07-29T15:20:03.465088500Z"
+          },
+          {
+            "title": "Tâm sự - Diễn đàn tư vấn tình yêu, gia đình, cuộc sống - VnExpress",
+            "url": "https://vnexpress.net/tam-su",
+            "snippet": "... sống và làm việc tại Australia, còn tôi làm kế toán cho một doanh nghiệp ở Bình Dương. Điều đặc biệt là suốt quãng <mark>thời</mark> ...",
+            "score": 0.062256174663670685,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:20:04.219243500Z"
+          },
+          {
+            "title": "Thể thao - Tin thể thao 24h, lịch thi đấu, video clip - VnExpress Thể Thao",
+            "url": "https://vnexpress.net/the-thao",
+            "snippet": "Lịch thi đấu ASEAN Cup 2026 Xem chi <mark>tiết</mark> Hành động lạ của thủ môn Lào khi thua Malaysia Thủ môn Lào Keo Souvannasangso gây ...",
+            "score": 0.05946789442889177,
+            "pageRankScore": 0.045454361126063825,
+            "crawledAt": "2026-07-29T15:20:03.190302300Z"
+          },
+          {
+            "title": "Du lịch - Tin tức, cẩm nang khám phá văn hóa và ẩm thực - VnExpress Du Lịch",
+            "url": "https://vnexpress.net/du-lich",
+            "snippet": "... dấu nhỏ. 8 lưu ý du lịch Tây Bắc mùa mưa Đến Tây Bắc mùa mưa, du khách cần theo dõi dự báo <mark>thời</mark> <mark>tiết,</mark> ...",
+            "score": 0.05273330990676036,
+            "pageRankScore": 0.03876214719684743,
+            "crawledAt": "2026-07-29T15:20:05.407416200Z"
+          }
+        ],
+        "droppedTerms": []
+      }
+    }
+  ]
+}

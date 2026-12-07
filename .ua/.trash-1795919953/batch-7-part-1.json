@@ -1,0 +1,1865 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "type": "file",
+      "name": "TfIdfScorer.java",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "summary": "Computes log-TF/IDF relevance with query vector normalization and an approximate square-root document-length norm.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "type": "class",
+      "name": "TfIdfScorer",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "lineRange": [
+        33,
+        156
+      ],
+      "summary": "Computes log-TF/IDF relevance with query vector normalization and an approximate square-root document-length norm.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.name",
+      "type": "function",
+      "name": "TfIdfScorer.name",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "lineRange": [
+        35,
+        38
+      ],
+      "summary": "Implements TfIdfScorer.name; returns \"TF-IDF cosine\".",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.tf",
+      "type": "function",
+      "name": "TfIdfScorer.tf",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Log-normalized term frequency. Tra 0 cho f=0 de tranh log10(0) = -inf.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.idf",
+      "type": "function",
+      "name": "TfIdfScorer.idf",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "lineRange": [
+        46,
+        51
+      ],
+      "summary": "Inverse document frequency — luong thong tin cua term.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.score",
+      "type": "function",
+      "name": "TfIdfScorer.score",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "lineRange": [
+        64,
+        70
+      ],
+      "summary": "Tinh diem TF-IDF cosine cua docId doi voi truy van. Chi duyet qua term cua TRUY VAN chu khong phai 136.768 chieu cua khong gian vector: voi term khong thuoc truy van, w(t,q) = 0 nen so hang w(t,q)*w(t,d) = 0. Bo qua chung la CHINH XAC, khong phai xap xi — day la toan bo ly do vector thua lam viec duoc. @param queryTermFrequency so lan moi term xuat hien trong truy van (thuong la 1, nhung cho phep lap tu de nhan manh)",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.prepare",
+      "type": "function",
+      "name": "TfIdfScorer.prepare",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "lineRange": [
+        89,
+        133
+      ],
+      "summary": "Caches positive IDF/query weights and query norm once, returning a document function that binary-searches term frequencies.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.main",
+      "type": "function",
+      "name": "TfIdfScorer.main",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "lineRange": [
+        136,
+        155
+      ],
+      "summary": "Runs the TfIdfScorer standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "type": "file",
+      "name": "EngineBeansConfig.java",
+      "filePath": "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "summary": "Creates shared tokenizer, PageRank and image-store beans for the current Spring application.",
+      "tags": [
+        "service",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig",
+      "type": "class",
+      "name": "EngineBeansConfig",
+      "filePath": "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "lineRange": [
+        40,
+        77
+      ],
+      "summary": "Creates shared tokenizer, PageRank and image-store beans for the current Spring application.",
+      "tags": [
+        "service",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.tokenizer",
+      "type": "function",
+      "name": "EngineBeansConfig.tokenizer",
+      "filePath": "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "lineRange": [
+        49,
+        52
+      ],
+      "summary": "Tokenizer dung chung cho CA tang chi muc lan tang truy van. Nap tu dien tu ghep va danh sach tu dung tu classpath mot lan duy nhat (truoc day moi new VietnameseTokenizer() deu doc lai hai file).",
+      "tags": [
+        "method",
+        "service",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.pageRankService",
+      "type": "function",
+      "name": "EngineBeansConfig.pageRankService",
+      "filePath": "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "lineRange": [
+        54,
+        57
+      ],
+      "summary": "Implements EngineBeansConfig.pageRankService; returns new PageRankService().",
+      "tags": [
+        "method",
+        "service",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.imageStore",
+      "type": "function",
+      "name": "EngineBeansConfig.imageStore",
+      "filePath": "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "lineRange": [
+        73,
+        76
+      ],
+      "summary": "Kho anh dung chung — nguon du lieu cho GET /api/images. Khai o day, KHONG danh @Component tren chinh lop do: cac lop trong package crawler deu la POJO thuan, khong biet gi ve Spring. Nho vay chung chay duoc tu cong cu dong lenh (MultiDomainCrawlRunner) va test duoc bang JUnit thuan. Viec noi day thuoc ve tang cau hinh — cung nguyen tac ma CrawlEventBus da theo. MOT ban duy nhat cho ca ung dung, va do la dieu bat buoc: o che do in-process thi Craw…",
+      "tags": [
+        "method",
+        "service",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "type": "file",
+      "name": "DocumentStore.java",
+      "filePath": "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "summary": "Defines corpus availability, bulk loading and descriptive labels used by the facade fallback chain.",
+      "tags": [
+        "storage",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore",
+      "type": "class",
+      "name": "DocumentStore",
+      "filePath": "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "lineRange": [
+        28,
+        42
+      ],
+      "summary": "Defines corpus availability, bulk loading and descriptive labels used by the facade fallback chain.",
+      "tags": [
+        "storage",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.isAvailable",
+      "type": "function",
+      "name": "DocumentStore.isAvailable",
+      "filePath": "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "lineRange": [
+        31,
+        31
+      ],
+      "summary": "Nguon nay co san du lieu khong (co file? ket noi duoc CSDL? co ban ghi?).",
+      "tags": [
+        "method",
+        "storage",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.loadAll",
+      "type": "function",
+      "name": "DocumentStore.loadAll",
+      "filePath": "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "lineRange": [
+        34,
+        34
+      ],
+      "summary": "Nap toan bo corpus. Chi goi khi #isAvailable() tra ve true.",
+      "tags": [
+        "method",
+        "storage",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.describe",
+      "type": "function",
+      "name": "DocumentStore.describe",
+      "filePath": "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "lineRange": [
+        37,
+        37
+      ],
+      "summary": "Mo ta nguon, dung cho log — thay cho cac dong System.out.println rai rac.",
+      "tags": [
+        "method",
+        "storage",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "type": "file",
+      "name": "CorpusStatsTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "summary": "Test fixtures and regression assertions for CorpusStats.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "type": "class",
+      "name": "CorpusStatsTest",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        15,
+        142
+      ],
+      "summary": "Test fixtures and regression assertions for CorpusStats.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "function",
+      "name": "CorpusStatsTest.doc",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        30,
+        36
+      ],
+      "summary": "Tests doc using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.emptyCorpusReturnsZeroNotNaN",
+      "type": "function",
+      "name": "CorpusStatsTest.emptyCorpusReturnsZeroNotNaN",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        38,
+        48
+      ],
+      "summary": "Tests empty corpus returns zero not na n using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.treatsNullListAsEmptyCorpus",
+      "type": "function",
+      "name": "CorpusStatsTest.treatsNullListAsEmptyCorpus",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        50,
+        53
+      ],
+      "summary": "Tests treats null list as empty corpus using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.countsPagesHostsAndLinks",
+      "type": "function",
+      "name": "CorpusStatsTest.countsPagesHostsAndLinks",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        55,
+        76
+      ],
+      "summary": "Tests counts pages hosts and links using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.languageDistributionIsSortedDescending",
+      "type": "function",
+      "name": "CorpusStatsTest.languageDistributionIsSortedDescending",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        78,
+        92
+      ],
+      "summary": "Tests language distribution is sorted descending using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.reportsAverageAndMedianBodyLength",
+      "type": "function",
+      "name": "CorpusStatsTest.reportsAverageAndMedianBodyLength",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        98,
+        107
+      ],
+      "summary": "Tests reports average and median body length using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.tracksOldestAndNewestTimestamps",
+      "type": "function",
+      "name": "CorpusStatsTest.tracksOldestAndNewestTimestamps",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        109,
+        120
+      ],
+      "summary": "Tests tracks oldest and newest timestamps using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.dailySeriesIsContiguousAndFullLength",
+      "type": "function",
+      "name": "CorpusStatsTest.dailySeriesIsContiguousAndFullLength",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        122,
+        132
+      ],
+      "summary": "Tests daily series is contiguous and full length using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.pageWithoutTimestampBreaksNothing",
+      "type": "function",
+      "name": "CorpusStatsTest.pageWithoutTimestampBreaksNothing",
+      "filePath": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "lineRange": [
+        134,
+        141
+      ],
+      "summary": "Tests page without timestamp breaks nothing using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "type": "file",
+      "name": "ContentParserTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "summary": "Test fixtures and regression assertions for ContentParser.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest",
+      "type": "class",
+      "name": "ContentParserTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "lineRange": [
+        13,
+        74
+      ],
+      "summary": "Test fixtures and regression assertions for ContentParser.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "type": "function",
+      "name": "ContentParserTest.extractsTitleDescriptionAndBody",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "lineRange": [
+        17,
+        44
+      ],
+      "summary": "Tests extracts title description and body using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.missingMetaDescriptionFallsBackToEmptyString",
+      "type": "function",
+      "name": "ContentParserTest.missingMetaDescriptionFallsBackToEmptyString",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "lineRange": [
+        46,
+        51
+      ],
+      "summary": "Tests missing meta description falls back to empty string using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.ogDescriptionUsedWhenNoStandardMetaDescription",
+      "type": "function",
+      "name": "ContentParserTest.ogDescriptionUsedWhenNoStandardMetaDescription",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "lineRange": [
+        53,
+        60
+      ],
+      "summary": "Tests og description used when no standard meta description using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.parserDoesNotExtractLinks",
+      "type": "function",
+      "name": "ContentParserTest.parserDoesNotExtractLinks",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "lineRange": [
+        67,
+        73
+      ],
+      "summary": "Tests parser does not extract links using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "type": "file",
+      "name": "LanguageFilterTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "summary": "Test fixtures and regression assertions for LanguageFilter.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "type": "class",
+      "name": "LanguageFilterTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        18,
+        188
+      ],
+      "summary": "Test fixtures and regression assertions for LanguageFilter.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.keepsVietnamese",
+      "type": "function",
+      "name": "LanguageFilterTest.keepsVietnamese",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        43,
+        47
+      ],
+      "summary": "Tests keeps vietnamese using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.keepsEnglish",
+      "type": "function",
+      "name": "LanguageFilterTest.keepsEnglish",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        49,
+        53
+      ],
+      "summary": "Tests keeps english using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.rejectsChineseByScript",
+      "type": "function",
+      "name": "LanguageFilterTest.rejectsChineseByScript",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        56,
+        60
+      ],
+      "summary": "Tests rejects chinese by script using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.rejectsFrenchEvenThoughItIsLatinWithDiacritics",
+      "type": "function",
+      "name": "LanguageFilterTest.rejectsFrenchEvenThoughItIsLatinWithDiacritics",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        69,
+        73
+      ],
+      "summary": "Tests rejects french even though it is latin with diacritics using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.toleratesAFewForeignCharactersInsideAVietnamesePage",
+      "type": "function",
+      "name": "LanguageFilterTest.toleratesAFewForeignCharactersInsideAVietnamesePage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        79,
+        84
+      ],
+      "summary": "Tests tolerates a few foreign characters inside a vietnamese page using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.shortPagesFallBackToDeclaredLanguageAndAreKeptWhenUnknown",
+      "type": "function",
+      "name": "LanguageFilterTest.shortPagesFallBackToDeclaredLanguageAndAreKeptWhenUnknown",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        93,
+        100
+      ],
+      "summary": "Tests short pages fall back to declared language and are kept when unknown using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.vietnameseDiacriticsDecideEvenInVeryShortText",
+      "type": "function",
+      "name": "LanguageFilterTest.vietnameseDiacriticsDecideEvenInVeryShortText",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        110,
+        115
+      ],
+      "summary": "Tests vietnamese diacritics decide even in very short text using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.contentBeatsAWrongHtmlLangAttribute",
+      "type": "function",
+      "name": "LanguageFilterTest.contentBeatsAWrongHtmlLangAttribute",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        124,
+        130
+      ],
+      "summary": "Tests content beats a wrong html lang attribute using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptTagsTheDocumentAndCountsPerLanguage",
+      "type": "function",
+      "name": "LanguageFilterTest.acceptTagsTheDocumentAndCountsPerLanguage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        132,
+        146
+      ],
+      "summary": "Tests accept tags the document and counts per language using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptWritesDetectedLanguageBackIntoTheDocument",
+      "type": "function",
+      "name": "LanguageFilterTest.acceptWritesDetectedLanguageBackIntoTheDocument",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        149,
+        157
+      ],
+      "summary": "Tests accept writes detected language back into the document using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "type": "function",
+      "name": "LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        160,
+        170
+      ],
+      "summary": "Tests title counts as evidence when the body is empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.normalizeLanguageTagKeepsOnlyThePrimarySubtag",
+      "type": "function",
+      "name": "LanguageFilterTest.normalizeLanguageTagKeepsOnlyThePrimarySubtag",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        172,
+        179
+      ],
+      "summary": "Tests normalize language tag keeps only the primary subtag using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith",
+      "type": "function",
+      "name": "LanguageFilterTest.docWith",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "lineRange": [
+        181,
+        187
+      ],
+      "summary": "Tests doc with using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "type": "file",
+      "name": "RankingQualityTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "summary": "Test fixtures and regression assertions for RankingQuality.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest",
+      "type": "class",
+      "name": "RankingQualityTest",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "lineRange": [
+        66,
+        165
+      ],
+      "summary": "Test fixtures and regression assertions for RankingQuality.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.rankingQualityStaysAboveThreshold",
+      "type": "function",
+      "name": "RankingQualityTest.rankingQualityStaysAboveThreshold",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "lineRange": [
+        101,
+        153
+      ],
+      "summary": "Tests ranking quality stays above threshold using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.buildIndex",
+      "type": "function",
+      "name": "RankingQualityTest.buildIndex",
+      "filePath": "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "lineRange": [
+        156,
+        164
+      ],
+      "summary": "Tests build index using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "type": "file",
+      "name": "CompressedTextTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "summary": "Test fixtures and regression assertions for CompressedText.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest",
+      "type": "class",
+      "name": "CompressedTextTest",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "lineRange": [
+        11,
+        69
+      ],
+      "summary": "Test fixtures and regression assertions for CompressedText.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.roundTripPreservesVietnameseText",
+      "type": "function",
+      "name": "CompressedTextTest.roundTripPreservesVietnameseText",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "lineRange": [
+        13,
+        19
+      ],
+      "summary": "Tests round trip preserves vietnamese text using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.handlesEmptyAndNull",
+      "type": "function",
+      "name": "CompressedTextTest.handlesEmptyAndNull",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "lineRange": [
+        21,
+        27
+      ],
+      "summary": "Tests handles empty and null using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.actuallyCompresses",
+      "type": "function",
+      "name": "CompressedTextTest.actuallyCompresses",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "lineRange": [
+        29,
+        42
+      ],
+      "summary": "Tests actually compresses using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "type": "function",
+      "name": "CompressedTextTest.indexKeepsBodyTextOutOfTheDocument",
+      "filePath": "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "lineRange": [
+        44,
+        68
+      ],
+      "summary": "Tests index keeps body text out of the document using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.close",
+      "type": "function",
+      "name": "DocumentStore.close",
+      "filePath": "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "lineRange": [
+        40,
+        42
+      ],
+      "summary": "Default no-op close hook for a document source without held resources.",
+      "tags": [
+        "method",
+        "interface",
+        "java"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.name",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.tf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.tf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.idf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.idf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.score",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.score",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.score",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.prepare",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.prepare",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.idf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.prepare",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.tf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.main",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.score",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "target": "class:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "target": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.tokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig",
+      "target": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.tokenizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "target": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.pageRankService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig",
+      "target": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.pageRankService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "target": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.imageStore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig",
+      "target": "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.imageStore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "target": "file:backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "target": "file:backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "target": "class:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.isAvailable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.isAvailable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.loadAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.loadAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.describe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.describe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.emptyCorpusReturnsZeroNotNaN",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.emptyCorpusReturnsZeroNotNaN",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.treatsNullListAsEmptyCorpus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.treatsNullListAsEmptyCorpus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.countsPagesHostsAndLinks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.countsPagesHostsAndLinks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.languageDistributionIsSortedDescending",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.languageDistributionIsSortedDescending",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.reportsAverageAndMedianBodyLength",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.reportsAverageAndMedianBodyLength",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.tracksOldestAndNewestTimestamps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.tracksOldestAndNewestTimestamps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.dailySeriesIsContiguousAndFullLength",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.dailySeriesIsContiguousAndFullLength",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.pageWithoutTimestampBreaksNothing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.pageWithoutTimestampBreaksNothing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.countsPagesHostsAndLinks",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.languageDistributionIsSortedDescending",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.reportsAverageAndMedianBodyLength",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.tracksOldestAndNewestTimestamps",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.dailySeriesIsContiguousAndFullLength",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.pageWithoutTimestampBreaksNothing",
+      "target": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setLanguage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.missingMetaDescriptionFallsBackToEmptyString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.missingMetaDescriptionFallsBackToEmptyString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.ogDescriptionUsedWhenNoStandardMetaDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.ogDescriptionUsedWhenNoStandardMetaDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.parserDoesNotExtractLinks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.parserDoesNotExtractLinks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getMetaDescription",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getCrawledAt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.missingMetaDescriptionFallsBackToEmptyString",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getMetaDescription",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.ogDescriptionUsedWhenNoStandardMetaDescription",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getMetaDescription",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.parserDoesNotExtractLinks",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getOutlinks",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.keepsVietnamese",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.keepsVietnamese",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.keepsEnglish",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.keepsEnglish",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.rejectsChineseByScript",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.rejectsChineseByScript",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.rejectsFrenchEvenThoughItIsLatinWithDiacritics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.rejectsFrenchEvenThoughItIsLatinWithDiacritics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.toleratesAFewForeignCharactersInsideAVietnamesePage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.toleratesAFewForeignCharactersInsideAVietnamesePage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.shortPagesFallBackToDeclaredLanguageAndAreKeptWhenUnknown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.shortPagesFallBackToDeclaredLanguageAndAreKeptWhenUnknown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.vietnameseDiacriticsDecideEvenInVeryShortText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.vietnameseDiacriticsDecideEvenInVeryShortText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.contentBeatsAWrongHtmlLangAttribute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.contentBeatsAWrongHtmlLangAttribute",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptTagsTheDocumentAndCountsPerLanguage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptTagsTheDocumentAndCountsPerLanguage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptWritesDetectedLanguageBackIntoTheDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptWritesDetectedLanguageBackIntoTheDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.normalizeLanguageTagKeepsOnlyThePrimarySubtag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.normalizeLanguageTagKeepsOnlyThePrimarySubtag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptTagsTheDocumentAndCountsPerLanguage",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptWritesDetectedLanguageBackIntoTheDocument",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptWritesDetectedLanguageBackIntoTheDocument",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setLanguage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptWritesDetectedLanguageBackIntoTheDocument",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getLanguage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.close",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore",
+      "target": "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.close",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

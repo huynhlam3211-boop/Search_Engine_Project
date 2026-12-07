@@ -1,0 +1,604 @@
+{
+  "nodes": [
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.subdomainOfAllowedDomainIsAccepted",
+      "type": "function",
+      "name": "UrlFilterTest.subdomainOfAllowedDomainIsAccepted",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        50,
+        56
+      ],
+      "summary": "Tests subdomain of allowed domain is accepted using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.rejectsNonHtmlFileExtensions",
+      "type": "function",
+      "name": "UrlFilterTest.rejectsNonHtmlFileExtensions",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        58,
+        67
+      ],
+      "summary": "Tests rejects non html file extensions using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.acceptsHtmlAndExtensionlessPaths",
+      "type": "function",
+      "name": "UrlFilterTest.acceptsHtmlAndExtensionlessPaths",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        69,
+        76
+      ],
+      "summary": "Tests accepts html and extensionless paths using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.dotInHostIsNotTreatedAsFileExtension",
+      "type": "function",
+      "name": "UrlFilterTest.dotInHostIsNotTreatedAsFileExtension",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        79,
+        84
+      ],
+      "summary": "Tests dot in host is not treated as file extension using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.rejectsNonHttpSchemes",
+      "type": "function",
+      "name": "UrlFilterTest.rejectsNonHttpSchemes",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        86,
+        95
+      ],
+      "summary": "Tests rejects non http schemes using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.totalRejectedSumsEveryReason",
+      "type": "function",
+      "name": "UrlFilterTest.totalRejectedSumsEveryReason",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        97,
+        107
+      ],
+      "summary": "Tests total rejected sums every reason using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.foreignLanguageSubdomainsAreRejectedButEnglishIsKept",
+      "type": "function",
+      "name": "UrlFilterTest.foreignLanguageSubdomainsAreRejectedButEnglishIsKept",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        118,
+        138
+      ],
+      "summary": "Tests foreign language subdomains are rejected but english is kept using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.hostPrefixMatchRequiresADotAndDoesNotCatchSimilarNames",
+      "type": "function",
+      "name": "UrlFilterTest.hostPrefixMatchRequiresADotAndDoesNotCatchSimilarNames",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        144,
+        153
+      ],
+      "summary": "Tests host prefix match requires a dot and does not catch similar names using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.emptyPrefixSetRejectsNothingExtra",
+      "type": "function",
+      "name": "UrlFilterTest.emptyPrefixSetRejectsNothingExtra",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java",
+      "lineRange": [
+        156,
+        161
+      ],
+      "summary": "Tests empty prefix set rejects nothing extra using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "type": "file",
+      "name": "UrlSeenFilterTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "summary": "Test fixtures and regression assertions for UrlSeenFilter.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest",
+      "type": "class",
+      "name": "UrlSeenFilterTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        20,
+        159
+      ],
+      "summary": "Test fixtures and regression assertions for UrlSeenFilter.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.firstSightOfUrlIsNew",
+      "type": "function",
+      "name": "UrlSeenFilterTest.firstSightOfUrlIsNew",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        22,
+        29
+      ],
+      "summary": "Tests first sight of url is new using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.seenBeforeDoesNotRecord",
+      "type": "function",
+      "name": "UrlSeenFilterTest.seenBeforeDoesNotRecord",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        31,
+        39
+      ],
+      "summary": "Tests seen before does not record using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.blankUrlIsNeverAccepted",
+      "type": "function",
+      "name": "UrlSeenFilterTest.blankUrlIsNeverAccepted",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        41,
+        47
+      ],
+      "summary": "Tests blank url is never accepted using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.filterIsSizedForUrlsSeenNotPagesStored",
+      "type": "function",
+      "name": "UrlSeenFilterTest.filterIsSizedForUrlsSeenNotPagesStored",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        54,
+        62
+      ],
+      "summary": "Tests filter is sized for urls seen not pages stored using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.smallCrawlStillGetsMinimumFilterSize",
+      "type": "function",
+      "name": "UrlSeenFilterTest.smallCrawlStillGetsMinimumFilterSize",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        64,
+        68
+      ],
+      "summary": "Tests small crawl still gets minimum filter size using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.concurrentMarkOfSameUrlLetsExactlyOneThrough",
+      "type": "function",
+      "name": "UrlSeenFilterTest.concurrentMarkOfSameUrlLetsExactlyOneThrough",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        75,
+        103
+      ],
+      "summary": "Tests concurrent mark of same url lets exactly one through using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.withoutStorageNothingIsWritten",
+      "type": "function",
+      "name": "UrlSeenFilterTest.withoutStorageNothingIsWritten",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        105,
+        113
+      ],
+      "summary": "Tests without storage nothing is written using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.storageRecordsEverySeenUrl",
+      "type": "function",
+      "name": "UrlSeenFilterTest.storageRecordsEverySeenUrl",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        115,
+        129
+      ],
+      "summary": "Tests storage records every seen url using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.replayRebuildsFilterFromStorage",
+      "type": "function",
+      "name": "UrlSeenFilterTest.replayRebuildsFilterFromStorage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        132,
+        151
+      ],
+      "summary": "Tests replay rebuilds filter from storage using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.replayOnMissingFileReturnsZero",
+      "type": "function",
+      "name": "UrlSeenFilterTest.replayOnMissingFileReturnsZero",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "lineRange": [
+        153,
+        158
+      ],
+      "summary": "Tests replay on missing file returns zero using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java",
+      "type": "file",
+      "name": "CrawlEventTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java",
+      "summary": "Test fixtures and regression assertions for CrawlEvent.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java:CrawlEventTest",
+      "type": "class",
+      "name": "CrawlEventTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java",
+      "lineRange": [
+        31,
+        335
+      ],
+      "summary": "Test fixtures and regression assertions for CrawlEvent.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java:CrawlEventTest.page",
+      "type": "function",
+      "name": "CrawlEventTest.page",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java",
+      "lineRange": [
+        33,
+        36
+      ],
+      "summary": "Tests page using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result",
+      "type": "class",
+      "name": "Result",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        76,
+        99
+      ],
+      "summary": "Nested source-declared Result data or strategy type used by SignificanceTest.",
+      "tags": [
+        "nested-type",
+        "java",
+        "data-model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result.isSignificant",
+      "type": "function",
+      "name": "Result.isSignificant",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        85,
+        87
+      ],
+      "summary": "Requires both paired tests to have p-values below ALPHA.",
+      "tags": [
+        "method",
+        "nested-type",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result.testsDisagree",
+      "type": "function",
+      "name": "Result.testsDisagree",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        96,
+        98
+      ],
+      "summary": "Reports disagreement between paired-test significance conclusions.",
+      "tags": [
+        "method",
+        "nested-type",
+        "java"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.filterIsSizedForUrlsSeenNotPagesStored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.smallCrawlStillGetsMinimumFilterSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.smallCrawlStillGetsMinimumFilterSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.concurrentMarkOfSameUrlLetsExactlyOneThrough",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.concurrentMarkOfSameUrlLetsExactlyOneThrough",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.withoutStorageNothingIsWritten",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.withoutStorageNothingIsWritten",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.storageRecordsEverySeenUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.storageRecordsEverySeenUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.replayRebuildsFilterFromStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.replayRebuildsFilterFromStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.replayOnMissingFileReturnsZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.replayOnMissingFileReturnsZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java:CrawlEventTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java:CrawlEventTest.page",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java:CrawlEventTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java:CrawlEventTest.page",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result.isSignificant",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result.isSignificant",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result.testsDisagree",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:Result.testsDisagree",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "CocCoc-Plus | Query Processing Pipeline",
+    "locale": "en",
+    "output": ".archify/architecture-coccoc-plus-20261128-222941/query-processing.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/KietAnhCS/CocCoc-Plus.git",
+      "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2"
+    },
+    "parentHref": "system-architecture.html",
+    "legend": {
+      "entries": {
+        "backend": {
+          "label": "Processing"
+        },
+        "database": {
+          "label": "Data / cache"
+        },
+        "messagebus": {
+          "label": "Local events"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "intake",
+      "label": "Request & cache"
+    },
+    {
+      "id": "retrieve",
+      "label": "Parse & retrieve"
+    },
+    {
+      "id": "fallback",
+      "label": "Conditional relaxation"
+    },
+    {
+      "id": "respond",
+      "label": "Rank & respond"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "request",
+      "type": "backend",
+      "label": "Validate request",
+      "sublabel": "Clamp page; validate size",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+          "line": 43,
+          "end_line": 49
+        }
+      ],
+      "lane": "intake",
+      "col": 0
+    },
+    {
+      "id": "cache",
+      "type": "database",
+      "label": "Trim & lookup cache",
+      "sublabel": "lowercase(query) + page + size",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 264,
+          "end_line": 285
+        }
+      ],
+      "lane": "intake",
+      "col": 1
+    },
+    {
+      "id": "parse",
+      "type": "backend",
+      "label": "Parse query syntax",
+      "sublabel": "Phrases / OR / -term / site:",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+          "line": 79,
+          "end_line": 177
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+          "line": 194,
+          "end_line": 224
+        }
+      ],
+      "lane": "retrieve",
+      "col": 1
+    },
+    {
+      "id": "ast",
+      "type": "backend",
+      "label": "Build & evaluate AST",
+      "sublabel": "AND, OR, NOT, positional phrase",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+          "line": 90,
+          "end_line": 125
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+          "line": 194,
+          "end_line": 216
+        }
+      ],
+      "lane": "retrieve",
+      "col": 2
+    },
+    {
+      "id": "filters",
+      "type": "backend",
+      "label": "Filter candidates",
+      "sublabel": "Domain + cap at 10,000",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+          "line": 113,
+          "end_line": 125
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java",
+          "line": 29,
+          "end_line": 48
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+          "line": 29,
+          "end_line": 54
+        }
+      ],
+      "lane": "retrieve",
+      "col": 3
+    },
+    {
+      "id": "relax",
+      "type": "backend",
+      "label": "Relax empty retrieval",
+      "sublabel": "Drop absent, then common terms",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+          "line": 156,
+          "end_line": 222
+        }
+      ],
+      "lane": "fallback",
+      "col": 3
+    },
+    {
+      "id": "rank",
+      "type": "backend",
+      "label": "Rank resolved candidates",
+      "sublabel": "Original query frequencies",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+          "line": 88,
+          "end_line": 129
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+          "line": 206,
+          "end_line": 222
+        }
+      ],
+      "lane": "respond",
+      "col": 3,
+      "href": "ranking.html"
+    },
+    {
+      "id": "response",
+      "type": "backend",
+      "label": "Page & cache response",
+      "sublabel": "Learn query if candidates exist",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 293,
+          "end_line": 320
+        }
+      ],
+      "lane": "respond",
+      "col": 2
+    },
+    {
+      "id": "hit",
+      "type": "backend",
+      "label": "Return cached response",
+      "sublabel": "Skip parse / retrieval / rank",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 279,
+          "end_line": 284
+        }
+      ],
+      "lane": "intake",
+      "col": 2
+    }
+  ],
+  "edges": [
+    {
+      "id": "request-to-cache",
+      "from": "request",
+      "to": "cache"
+    },
+    {
+      "id": "cache-to-parse",
+      "from": "cache",
+      "to": "parse",
+      "label": "miss"
+    },
+    {
+      "id": "cache-to-hit",
+      "from": "cache",
+      "to": "hit",
+      "label": "hit"
+    },
+    {
+      "id": "parse-to-ast",
+      "from": "parse",
+      "to": "ast"
+    },
+    {
+      "id": "ast-to-filters",
+      "from": "ast",
+      "to": "filters",
+      "label": "positive AST"
+    },
+    {
+      "id": "ast-to-rank",
+      "from": "ast",
+      "to": "rank",
+      "label": "no positive AST"
+    },
+    {
+      "id": "filters-to-rank",
+      "from": "filters",
+      "to": "rank",
+      "label": "nonempty"
+    },
+    {
+      "id": "filters-to-relax",
+      "from": "filters",
+      "to": "relax",
+      "label": "empty"
+    },
+    {
+      "id": "relax-to-rank",
+      "from": "relax",
+      "to": "rank",
+      "label": "resolved or empty"
+    },
+    {
+      "id": "rank-to-response",
+      "from": "rank",
+      "to": "response"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Boolean semantics",
+      "items": [
+        "A query with no positive AST yields no candidates. Phrases require consecutive indexed token positions.",
+        "The optional site filter matches a host or its subdomains; a 10,000-candidate cap applies before scoring."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Relaxation constraints",
+      "items": [
+        "Relaxation needs at least one required term. Missing phrase terms or an entirely absent OR group prevent retries.",
+        "Phrases, exclusions, OR groups and site filters remain fixed. Retry removes absent required terms together, then the most frequent remaining term first.",
+        "Retries stop at the first nonempty filtered result, or return empty; ranking retains original query term frequencies."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Interpretation",
+      "items": [
+        "The candidate cap keeps the first docIds, not the highest-scoring documents, so exact global top-K is not guaranteed when the cap applies.",
+        "Response totalResults counts resolved candidates after filtering/capping. droppedTerms reports successful query relaxation."
+      ]
+    }
+  ]
+}

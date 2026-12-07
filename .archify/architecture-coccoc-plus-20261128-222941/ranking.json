@@ -1,0 +1,279 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "CocCoc-Plus | Ranking Pipeline",
+    "locale": "en",
+    "output": ".archify/architecture-coccoc-plus-20261128-222941/ranking.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/KietAnhCS/CocCoc-Plus.git",
+      "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2"
+    },
+    "parentHref": "system-architecture.html",
+    "legend": {
+      "entries": {
+        "backend": {
+          "label": "Processing"
+        },
+        "database": {
+          "label": "Data / cache"
+        },
+        "messagebus": {
+          "label": "Local events"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "base",
+      "label": "Prepare relevance"
+    },
+    {
+      "id": "boost",
+      "label": "Apply enabled score boosts"
+    },
+    {
+      "id": "select",
+      "label": "Select & present"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "input",
+      "type": "backend",
+      "label": "Ranking inputs",
+      "sublabel": "Candidates + original query TF",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 264,
+          "end_line": 320
+        }
+      ],
+      "lane": "base",
+      "col": 0
+    },
+    {
+      "id": "prepare",
+      "type": "backend",
+      "label": "Prepare scorer once",
+      "sublabel": "Precompute query-dependent data",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+          "line": 88,
+          "end_line": 129
+        }
+      ],
+      "lane": "base",
+      "col": 1
+    },
+    {
+      "id": "base",
+      "type": "backend",
+      "label": "Base relevance",
+      "sublabel": "TF-IDF default / BM25 option",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+          "line": 79,
+          "end_line": 85
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+          "line": 90,
+          "end_line": 132
+        }
+      ],
+      "lane": "base",
+      "col": 2
+    },
+    {
+      "id": "pr",
+      "type": "backend",
+      "label": "PageRank boost",
+      "sublabel": "Multiply by 1 + beta * PRnorm",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+          "line": 95,
+          "end_line": 109
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+          "line": 99,
+          "end_line": 104
+        }
+      ],
+      "lane": "boost",
+      "col": 2
+    },
+    {
+      "id": "title",
+      "type": "backend",
+      "label": "Title match boost",
+      "sublabel": "Multiply by 1 + gamma * match",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java",
+          "line": 68,
+          "end_line": 89
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+          "line": 105,
+          "end_line": 107
+        }
+      ],
+      "lane": "boost",
+      "col": 1
+    },
+    {
+      "id": "recent",
+      "type": "backend",
+      "label": "Crawl recency boost",
+      "sublabel": "Multiply by 1 + delta * timeNorm",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+          "line": 65,
+          "end_line": 87
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+          "line": 108,
+          "end_line": 111
+        }
+      ],
+      "lane": "boost",
+      "col": 0
+    },
+    {
+      "id": "heap",
+      "type": "backend",
+      "label": "Select top K",
+      "sublabel": "MinHeap; K = page * size",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+          "line": 99,
+          "end_line": 112
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 293,
+          "end_line": 296
+        }
+      ],
+      "lane": "select",
+      "col": 0
+    },
+    {
+      "id": "snippet",
+      "type": "backend",
+      "label": "Build top-K snippets",
+      "sublabel": "Decompress bodies after selection",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+          "line": 114,
+          "end_line": 129
+        }
+      ],
+      "lane": "select",
+      "col": 1
+    },
+    {
+      "id": "page",
+      "type": "backend",
+      "label": "Slice requested page",
+      "sublabel": "Return score + PageRank metadata",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 298,
+          "end_line": 313
+        }
+      ],
+      "lane": "select",
+      "col": 2
+    }
+  ],
+  "edges": [
+    {
+      "id": "input-to-prepare",
+      "from": "input",
+      "to": "prepare"
+    },
+    {
+      "id": "prepare-to-base",
+      "from": "prepare",
+      "to": "base"
+    },
+    {
+      "id": "base-to-pr",
+      "from": "base",
+      "to": "pr",
+      "label": "if enabled; else identity"
+    },
+    {
+      "id": "pr-to-title",
+      "from": "pr",
+      "to": "title",
+      "label": "if enabled; else identity"
+    },
+    {
+      "id": "title-to-recent",
+      "from": "title",
+      "to": "recent",
+      "label": "if enabled; else identity"
+    },
+    {
+      "id": "recent-to-heap",
+      "from": "recent",
+      "to": "heap",
+      "label": "all scored candidates"
+    },
+    {
+      "id": "heap-to-snippet",
+      "from": "heap",
+      "to": "snippet"
+    },
+    {
+      "id": "snippet-to-page",
+      "from": "snippet",
+      "to": "page"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Score contract",
+      "items": [
+        "Final = base * (1 + beta * PRnorm) * (1 + gamma * titleMatch) * (1 + delta * crawlRecency).",
+        "Disabled or unavailable boosts contribute identity factors. Zero base relevance remains zero.",
+        "Defaults: beta=0.30, gamma=0.10, delta=0.20. BM25 is selected through APP_RANKING_SCORER."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Precomputed evidence",
+      "items": [
+        "PageRank is computed when the index refreshes, using the corpus outlink graph and a sparse matrix; it is not recomputed per search.",
+        "PRnorm uses a log ratio over corpus PageRank values. Crawl recency scales crawledAt within the corpus timestamp range, not article publication time."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Selection cost",
+      "items": [
+        "The ranker scores all resolved candidates, then uses MinHeap.topK. Selection costs O(C log K).",
+        "Snippets are built for the retained top K before the facade slices the requested page.",
+        "The PageRank field returned by the API is reporting metadata; the decorator already includes its ranking effect."
+      ]
+    }
+  ]
+}

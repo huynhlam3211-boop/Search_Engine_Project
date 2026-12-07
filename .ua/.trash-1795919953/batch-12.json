@@ -1,0 +1,37 @@
+{
+  "nodes": [
+    {
+      "id": "service:desktop-app/.dockerignore",
+      "type": "service",
+      "name": ".dockerignore",
+      "filePath": "desktop-app/.dockerignore",
+      "summary": "Container build and runtime instructions for desktop-app.",
+      "tags": [
+        "infra",
+        "unknown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:desktop-app/Dockerfile",
+      "type": "service",
+      "name": "Dockerfile",
+      "filePath": "desktop-app/Dockerfile",
+      "summary": "Container build and runtime instructions for desktop-app.",
+      "tags": [
+        "infra",
+        "dockerfile"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "service:desktop-app/Dockerfile",
+      "target": "file:desktop-app/src/main/index.ts",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

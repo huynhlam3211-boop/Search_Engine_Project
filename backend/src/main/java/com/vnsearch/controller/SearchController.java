@@ -43,9 +43,10 @@ public class SearchController {
     @GetMapping("/search")
     public SearchResponse search(@RequestParam("q") String q,
                                   @RequestParam(value = "page", defaultValue = "1") int page,
-                                  @RequestParam(value = "size", defaultValue = "20") int size) {
+                                  @RequestParam(value = "size", defaultValue = "20") int size,
+                                  @RequestParam(value = "debug", defaultValue = "false") boolean debug) {
         int safePage = Math.min(Math.max(page, 1), MAX_PAGE);
         int safeSize = size < 1 || size > MAX_SIZE ? DEFAULT_SIZE : size;
-        return facade.search(q, safePage, safeSize);
+        return facade.search(q, safePage, safeSize, debug);
     }
 }

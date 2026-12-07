@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "8a6f5707-9a91-4b80-a536-467fbe161db1",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\query-processing.json",
+  "output": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\query-processing.html",
+  "specification": {
+    "sha256": "d96403a0861fec507b2cec884abf329b4663c7af0dd7e519ac70326af831a8c1",
+    "bytes": 7803
+  },
+  "artifact": {
+    "sha256": "29760bff1ec7518f3f5ff5f7348e61665b521acbd015ea7e076c2ce347703fcc",
+    "bytes": 943743
+  }
+}

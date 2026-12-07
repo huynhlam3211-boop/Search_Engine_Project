@@ -1,0 +1,2697 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 16,
+  "filesSkipped": [
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.html",
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.html",
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.html",
+    ".gitattributes",
+    "backend/.mvn/wrapper/maven-wrapper.properties",
+    "backend/data/index.json.bak",
+    "backend/mvnw",
+    "backend/mvnw.cmd",
+    "backend/pom.xml"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 16,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 8,
+      "failed": 0,
+      "skipped": 8
+    }
+  },
+  "results": [
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/author.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 162,
+      "nonEmptyLines": 146,
+      "functions": [
+        {
+          "name": "src",
+          "startLine": 10,
+          "endLine": 11,
+          "params": [
+            "path",
+            "start",
+            "end"
+          ]
+        },
+        {
+          "name": "rawsrc",
+          "startLine": 13,
+          "endLine": 14,
+          "params": [
+            "path",
+            "start",
+            "end"
+          ]
+        },
+        {
+          "name": "meta",
+          "startLine": 16,
+          "endLine": 21,
+          "params": [
+            "title",
+            "slug",
+            "parent"
+          ]
+        },
+        {
+          "name": "card",
+          "startLine": 23,
+          "endLine": 24,
+          "params": [
+            "title",
+            "*items",
+            "dot"
+          ]
+        },
+        {
+          "name": "node",
+          "startLine": 26,
+          "endLine": 27,
+          "params": [
+            "id",
+            "label",
+            "sub",
+            "sources",
+            "typ",
+            "**kw"
+          ]
+        },
+        {
+          "name": "edge",
+          "startLine": 29,
+          "endLine": 32,
+          "params": [
+            "a",
+            "b",
+            "label",
+            "**kw"
+          ]
+        },
+        {
+          "name": "save",
+          "startLine": 34,
+          "endLine": 35,
+          "params": [
+            "slug",
+            "data"
+          ]
+        },
+        {
+          "name": "flow",
+          "startLine": 37,
+          "endLine": 59,
+          "params": [
+            "slug",
+            "title",
+            "steps",
+            "edges",
+            "cards",
+            "lanes"
+          ]
+        },
+        {
+          "name": "msg",
+          "startLine": 139,
+          "endLine": 142,
+          "params": [
+            "a",
+            "b",
+            "label",
+            "variant",
+            "note"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "src",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "rawsrc",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "meta",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "card",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "node",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "edge",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "save",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "flow",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "msg",
+          "line": 139,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "src",
+          "callee": "dict",
+          "lineNumber": 11
+        },
+        {
+          "caller": "rawsrc",
+          "callee": "dict",
+          "lineNumber": 14
+        },
+        {
+          "caller": "meta",
+          "callee": "dict",
+          "lineNumber": 17
+        },
+        {
+          "caller": "meta",
+          "callee": "dict",
+          "lineNumber": 19
+        },
+        {
+          "caller": "card",
+          "callee": "dict",
+          "lineNumber": 24
+        },
+        {
+          "caller": "card",
+          "callee": "list",
+          "lineNumber": 24
+        },
+        {
+          "caller": "node",
+          "callee": "dict",
+          "lineNumber": 27
+        },
+        {
+          "caller": "edge",
+          "callee": "dict",
+          "lineNumber": 30
+        },
+        {
+          "caller": "save",
+          "callee": "(OUT/(slug+'.json')).write_text",
+          "lineNumber": 35
+        },
+        {
+          "caller": "save",
+          "callee": "json.dumps",
+          "lineNumber": 35
+        },
+        {
+          "caller": "flow",
+          "callee": "ns.append",
+          "lineNumber": 43
+        },
+        {
+          "caller": "flow",
+          "callee": "node",
+          "lineNumber": 43
+        },
+        {
+          "caller": "flow",
+          "callee": "kw.pop",
+          "lineNumber": 43
+        },
+        {
+          "caller": "flow",
+          "callee": "kw.pop",
+          "lineNumber": 43
+        },
+        {
+          "caller": "flow",
+          "callee": "meta",
+          "lineNumber": 56
+        },
+        {
+          "caller": "flow",
+          "callee": "save",
+          "lineNumber": 58
+        },
+        {
+          "caller": "flow",
+          "callee": "dict",
+          "lineNumber": 58
+        },
+        {
+          "caller": "flow",
+          "callee": "dict",
+          "lineNumber": 59
+        },
+        {
+          "caller": "msg",
+          "callee": "dict",
+          "lineNumber": 140
+        },
+        {
+          "caller": "msg",
+          "callee": "str",
+          "lineNumber": 140
+        },
+        {
+          "caller": "msg",
+          "callee": "len",
+          "lineNumber": 140
+        },
+        {
+          "caller": "msg",
+          "callee": "len",
+          "lineNumber": 140
+        },
+        {
+          "caller": "msg",
+          "callee": "msgs.append",
+          "lineNumber": 142
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 0
+      }
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/crawling/crawling.visual-check.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 70,
+      "nonEmptyLines": 70,
+      "sections": [
+        {
+          "heading": "schemaVersion",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "ok",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "command",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "evidenceKind",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "status",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "visualReview",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "provenance",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "deliveryReceiptId",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "artifact",
+          "level": 1,
+          "line": 10
+        },
+        {
+          "heading": "state",
+          "level": 1,
+          "line": 15
+        },
+        {
+          "heading": "chrome",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "diagnostics",
+          "level": 1,
+          "line": 23
+        },
+        {
+          "heading": "containment",
+          "level": 1,
+          "line": 40
+        },
+        {
+          "heading": "themeStates",
+          "level": 1,
+          "line": 45
+        },
+        {
+          "heading": "readability",
+          "level": 1,
+          "line": 49
+        },
+        {
+          "heading": "viewerChrome",
+          "level": 1,
+          "line": 54
+        },
+        {
+          "heading": "captures",
+          "level": 1,
+          "line": 58
+        },
+        {
+          "heading": "sidecars",
+          "level": 1,
+          "line": 63
+        },
+        {
+          "heading": "error",
+          "level": 1,
+          "line": 69
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 19
+      }
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 1234,
+      "nonEmptyLines": 1234,
+      "sections": [
+        {
+          "heading": "schemaVersion",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "ok",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "command",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "evidenceKind",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "status",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "visualReview",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "provenance",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "deliveryReceiptId",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "artifact",
+          "level": 1,
+          "line": 10
+        },
+        {
+          "heading": "state",
+          "level": 1,
+          "line": 15
+        },
+        {
+          "heading": "chrome",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "diagnostics",
+          "level": 1,
+          "line": 23
+        },
+        {
+          "heading": "containment",
+          "level": 1,
+          "line": 24
+        },
+        {
+          "heading": "themeStates",
+          "level": 1,
+          "line": 306
+        },
+        {
+          "heading": "readability",
+          "level": 1,
+          "line": 353
+        },
+        {
+          "heading": "viewerChrome",
+          "level": 1,
+          "line": 635
+        },
+        {
+          "heading": "captures",
+          "level": 1,
+          "line": 916
+        },
+        {
+          "heading": "sidecars",
+          "level": 1,
+          "line": 1202
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 18
+      }
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 1266,
+      "nonEmptyLines": 1266,
+      "sections": [
+        {
+          "heading": "schemaVersion",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "ok",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "command",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "evidenceKind",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "status",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "visualReview",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "provenance",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "deliveryReceiptId",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "artifact",
+          "level": 1,
+          "line": 10
+        },
+        {
+          "heading": "state",
+          "level": 1,
+          "line": 15
+        },
+        {
+          "heading": "chrome",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "diagnostics",
+          "level": 1,
+          "line": 23
+        },
+        {
+          "heading": "containment",
+          "level": 1,
+          "line": 24
+        },
+        {
+          "heading": "themeStates",
+          "level": 1,
+          "line": 314
+        },
+        {
+          "heading": "readability",
+          "level": 1,
+          "line": 361
+        },
+        {
+          "heading": "viewerChrome",
+          "level": 1,
+          "line": 651
+        },
+        {
+          "heading": "captures",
+          "level": 1,
+          "line": 940
+        },
+        {
+          "heading": "sidecars",
+          "level": 1,
+          "line": 1234
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 18
+      }
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/ranking/ranking.visual-check.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 70,
+      "nonEmptyLines": 70,
+      "sections": [
+        {
+          "heading": "schemaVersion",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "ok",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "command",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "evidenceKind",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "status",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "visualReview",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "provenance",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "deliveryReceiptId",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "artifact",
+          "level": 1,
+          "line": 10
+        },
+        {
+          "heading": "state",
+          "level": 1,
+          "line": 15
+        },
+        {
+          "heading": "chrome",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "diagnostics",
+          "level": 1,
+          "line": 23
+        },
+        {
+          "heading": "containment",
+          "level": 1,
+          "line": 40
+        },
+        {
+          "heading": "themeStates",
+          "level": 1,
+          "line": 45
+        },
+        {
+          "heading": "readability",
+          "level": 1,
+          "line": 49
+        },
+        {
+          "heading": "viewerChrome",
+          "level": 1,
+          "line": 54
+        },
+        {
+          "heading": "captures",
+          "level": 1,
+          "line": 58
+        },
+        {
+          "heading": "sidecars",
+          "level": 1,
+          "line": 63
+        },
+        {
+          "heading": "error",
+          "level": 1,
+          "line": 69
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 19
+      }
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/search-request-sequence/search-request-sequence.visual-check.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 70,
+      "nonEmptyLines": 70,
+      "sections": [
+        {
+          "heading": "schemaVersion",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "ok",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "command",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "evidenceKind",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "status",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "visualReview",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "provenance",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "deliveryReceiptId",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "artifact",
+          "level": 1,
+          "line": 10
+        },
+        {
+          "heading": "state",
+          "level": 1,
+          "line": 15
+        },
+        {
+          "heading": "chrome",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "diagnostics",
+          "level": 1,
+          "line": 23
+        },
+        {
+          "heading": "containment",
+          "level": 1,
+          "line": 40
+        },
+        {
+          "heading": "themeStates",
+          "level": 1,
+          "line": 45
+        },
+        {
+          "heading": "readability",
+          "level": 1,
+          "line": 49
+        },
+        {
+          "heading": "viewerChrome",
+          "level": 1,
+          "line": 54
+        },
+        {
+          "heading": "captures",
+          "level": 1,
+          "line": 58
+        },
+        {
+          "heading": "sidecars",
+          "level": 1,
+          "line": 63
+        },
+        {
+          "heading": "error",
+          "level": 1,
+          "line": 69
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 19
+      }
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 962,
+      "nonEmptyLines": 962,
+      "sections": [
+        {
+          "heading": "schemaVersion",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "ok",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "command",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "evidenceKind",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "status",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "visualReview",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "provenance",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "deliveryReceiptId",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "artifact",
+          "level": 1,
+          "line": 10
+        },
+        {
+          "heading": "state",
+          "level": 1,
+          "line": 15
+        },
+        {
+          "heading": "chrome",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "diagnostics",
+          "level": 1,
+          "line": 23
+        },
+        {
+          "heading": "containment",
+          "level": 1,
+          "line": 24
+        },
+        {
+          "heading": "themeStates",
+          "level": 1,
+          "line": 238
+        },
+        {
+          "heading": "readability",
+          "level": 1,
+          "line": 285
+        },
+        {
+          "heading": "viewerChrome",
+          "level": 1,
+          "line": 499
+        },
+        {
+          "heading": "captures",
+          "level": 1,
+          "line": 712
+        },
+        {
+          "heading": "sidecars",
+          "level": 1,
+          "line": 930
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 18
+      }
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 34,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "Thay đổi gì",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "Vì sao",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "Đã kiểm chứng thế nào",
+          "level": 2,
+          "line": 20
+        },
+        {
+          "heading": "Tự rà trước khi nhờ người khác đọc",
+          "level": 2,
+          "line": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "backend/data/seed-documents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 690,
+      "nonEmptyLines": 690,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 18,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 18,
+          "endLine": 20,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SearchEngineApplication",
+          "startLine": 15,
+          "endLine": 21,
+          "methods": [
+            "main"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "SearchEngineApplication",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "SpringApplication.run",
+          "lineNumber": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 111,
+      "nonEmptyLines": 105,
+      "classes": [
+        {
+          "name": "UsageSnapshot",
+          "startLine": 53,
+          "endLine": 111,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UsageSnapshot",
+          "line": 53,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 17,
+      "functions": [
+        {
+          "name": "addCorsMappings",
+          "startLine": 15,
+          "endLine": 20,
+          "params": [
+            "registry"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CorsConfig",
+          "startLine": 9,
+          "endLine": 21,
+          "methods": [
+            "addCorsMappings"
+          ],
+          "properties": [
+            "allowedOrigins"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "addCorsMappings",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "CorsConfig",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "addCorsMappings",
+          "callee": "registry.addMapping(\"/api/**\")\n                .allowedOrigins(allowedOrigins).allowedMethods",
+          "lineNumber": 17
+        },
+        {
+          "caller": "addCorsMappings",
+          "callee": "registry.addMapping(\"/api/**\").allowedOrigins",
+          "lineNumber": 17
+        },
+        {
+          "caller": "addCorsMappings",
+          "callee": "registry.addMapping",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 148,
+      "nonEmptyLines": 135,
+      "functions": [
+        {
+          "name": "seenBefore",
+          "startLine": 83,
+          "endLine": 94,
+          "params": [
+            "bodyText"
+          ]
+        },
+        {
+          "name": "fingerprint",
+          "startLine": 97,
+          "endLine": 112,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "normalize",
+          "startLine": 115,
+          "endLine": 117,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "size",
+          "startLine": 120,
+          "endLine": 122,
+          "params": []
+        },
+        {
+          "name": "getDuplicateCount",
+          "startLine": 125,
+          "endLine": 127,
+          "params": []
+        },
+        {
+          "name": "getBlankSkippedCount",
+          "startLine": 130,
+          "endLine": 132,
+          "params": []
+        },
+        {
+          "name": "main",
+          "startLine": 135,
+          "endLine": 147,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ContentSeenFilter",
+          "startLine": 61,
+          "endLine": 148,
+          "methods": [
+            "seenBefore",
+            "fingerprint",
+            "normalize",
+            "size",
+            "getDuplicateCount",
+            "getBlankSkippedCount",
+            "main"
+          ],
+          "properties": [
+            "fingerprints",
+            "duplicates",
+            "blankSkipped"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "seenBefore",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "fingerprint",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "size",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "getDuplicateCount",
+          "line": 125,
+          "isDefault": false
+        },
+        {
+          "name": "getBlankSkippedCount",
+          "line": 130,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 135,
+          "isDefault": false
+        },
+        {
+          "name": "ContentSeenFilter",
+          "line": 61,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "seenBefore",
+          "callee": "bodyText.isBlank",
+          "lineNumber": 84
+        },
+        {
+          "caller": "seenBefore",
+          "callee": "blankSkipped.incrementAndGet",
+          "lineNumber": 85
+        },
+        {
+          "caller": "seenBefore",
+          "callee": "fingerprint",
+          "lineNumber": 88
+        },
+        {
+          "caller": "seenBefore",
+          "callee": "fingerprints.add",
+          "lineNumber": 89
+        },
+        {
+          "caller": "seenBefore",
+          "callee": "duplicates.incrementAndGet",
+          "lineNumber": 91
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "normalize",
+          "lineNumber": 98
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "MessageDigest.getInstance",
+          "lineNumber": 100
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "digest.digest",
+          "lineNumber": 101
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "normalized.getBytes",
+          "lineNumber": 101
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "new StringBuilder",
+          "lineNumber": 102
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "hex.append",
+          "lineNumber": 104
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "Character.forDigit",
+          "lineNumber": 104
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "hex.append",
+          "lineNumber": 105
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "Character.forDigit",
+          "lineNumber": 105
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "hex.toString",
+          "lineNumber": 107
+        },
+        {
+          "caller": "fingerprint",
+          "callee": "new IllegalStateException",
+          "lineNumber": 110
+        },
+        {
+          "caller": "normalize",
+          "callee": "text.toLowerCase(Locale.ROOT).replaceAll(\"\\\\s+\", \" \").trim",
+          "lineNumber": 116
+        },
+        {
+          "caller": "normalize",
+          "callee": "text.toLowerCase(Locale.ROOT).replaceAll",
+          "lineNumber": 116
+        },
+        {
+          "caller": "normalize",
+          "callee": "text.toLowerCase",
+          "lineNumber": 116
+        },
+        {
+          "caller": "size",
+          "callee": "fingerprints.size",
+          "lineNumber": 121
+        },
+        {
+          "caller": "getDuplicateCount",
+          "callee": "duplicates.get",
+          "lineNumber": 126
+        },
+        {
+          "caller": "getBlankSkippedCount",
+          "callee": "blankSkipped.get",
+          "lineNumber": 131
+        },
+        {
+          "caller": "main",
+          "callee": "new ContentSeenFilter",
+          "lineNumber": 136
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 142
+        },
+        {
+          "caller": "main",
+          "callee": "filter.seenBefore",
+          "lineNumber": 142
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 143
+        },
+        {
+          "caller": "main",
+          "callee": "filter.seenBefore",
+          "lineNumber": 143
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 144
+        },
+        {
+          "caller": "main",
+          "callee": "filter.seenBefore",
+          "lineNumber": 144
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "filter.size",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 146
+        },
+        {
+          "caller": "main",
+          "callee": "filter.getDuplicateCount",
+          "lineNumber": 146
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 245,
+      "nonEmptyLines": 220,
+      "functions": [
+        {
+          "name": "ProgressBarCrawlListener",
+          "startLine": 77,
+          "endLine": 88,
+          "params": [
+            "everyN"
+          ]
+        },
+        {
+          "name": "detectInteractive",
+          "startLine": 95,
+          "endLine": 101,
+          "params": []
+        },
+        {
+          "name": "stdoutCharset",
+          "startLine": 108,
+          "endLine": 121,
+          "params": []
+        },
+        {
+          "name": "onPageCrawled",
+          "startLine": 123,
+          "endLine": 141,
+          "params": [
+            "e"
+          ]
+        },
+        {
+          "name": "onError",
+          "startLine": 149,
+          "endLine": 152,
+          "params": [
+            "url",
+            "error"
+          ]
+        },
+        {
+          "name": "onDuplicateContent",
+          "startLine": 154,
+          "endLine": 157,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "onFinished",
+          "startLine": 159,
+          "endLine": 172,
+          "params": [
+            "totalPages",
+            "elapsedMs"
+          ]
+        },
+        {
+          "name": "paint",
+          "startLine": 175,
+          "endLine": 186,
+          "params": [
+            "e",
+            "now"
+          ]
+        },
+        {
+          "name": "clearLine",
+          "startLine": 188,
+          "endLine": 192,
+          "params": []
+        },
+        {
+          "name": "plainLine",
+          "startLine": 194,
+          "endLine": 196,
+          "params": [
+            "e",
+            "now"
+          ]
+        },
+        {
+          "name": "colorLine",
+          "startLine": 198,
+          "endLine": 200,
+          "params": [
+            "e",
+            "now"
+          ]
+        },
+        {
+          "name": "bar",
+          "startLine": 202,
+          "endLine": 209,
+          "params": [
+            "e"
+          ]
+        },
+        {
+          "name": "stats",
+          "startLine": 211,
+          "endLine": 226,
+          "params": [
+            "e",
+            "now"
+          ]
+        },
+        {
+          "name": "compact",
+          "startLine": 229,
+          "endLine": 234,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "formatDuration",
+          "startLine": 236,
+          "endLine": 244,
+          "params": [
+            "ms"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ProgressBarCrawlListener",
+          "startLine": 44,
+          "endLine": 245,
+          "methods": [
+            "ProgressBarCrawlListener",
+            "detectInteractive",
+            "stdoutCharset",
+            "onPageCrawled",
+            "onError",
+            "onDuplicateContent",
+            "onFinished",
+            "paint",
+            "clearLine",
+            "plainLine",
+            "colorLine",
+            "bar",
+            "stats",
+            "compact",
+            "formatDuration"
+          ],
+          "properties": [
+            "BAR_WIDTH",
+            "MIN_REPAINT_MS",
+            "ESC_RESET",
+            "ESC_BOLD",
+            "ESC_GREEN",
+            "lock",
+            "errors",
+            "duplicates",
+            "interactive",
+            "unicode",
+            "color",
+            "everyN",
+            "startMs",
+            "lastLineLength",
+            "lastRepaintMs"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ProgressBarCrawlListener",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "onPageCrawled",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "onError",
+          "line": 149,
+          "isDefault": false
+        },
+        {
+          "name": "onDuplicateContent",
+          "line": 154,
+          "isDefault": false
+        },
+        {
+          "name": "onFinished",
+          "line": 159,
+          "isDefault": false
+        },
+        {
+          "name": "ProgressBarCrawlListener",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ProgressBarCrawlListener",
+          "callee": "Math.max",
+          "lineNumber": 78
+        },
+        {
+          "caller": "ProgressBarCrawlListener",
+          "callee": "detectInteractive",
+          "lineNumber": 79
+        },
+        {
+          "caller": "ProgressBarCrawlListener",
+          "callee": "stdoutCharset().newEncoder().canEncode",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ProgressBarCrawlListener",
+          "callee": "stdoutCharset().newEncoder",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ProgressBarCrawlListener",
+          "callee": "stdoutCharset",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ProgressBarCrawlListener",
+          "callee": "System.getenv",
+          "lineNumber": 83
+        },
+        {
+          "caller": "ProgressBarCrawlListener",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 87
+        },
+        {
+          "caller": "detectInteractive",
+          "callee": "System.getProperty",
+          "lineNumber": 96
+        },
+        {
+          "caller": "detectInteractive",
+          "callee": "forced.equalsIgnoreCase",
+          "lineNumber": 98
+        },
+        {
+          "caller": "detectInteractive",
+          "callee": "System.console",
+          "lineNumber": 100
+        },
+        {
+          "caller": "stdoutCharset",
+          "callee": "System.getProperty",
+          "lineNumber": 110
+        },
+        {
+          "caller": "stdoutCharset",
+          "callee": "Charset.forName",
+          "lineNumber": 115
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "e.pageNumber",
+          "lineNumber": 127
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "e.pageNumber",
+          "lineNumber": 127
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "e.maxPages",
+          "lineNumber": 127
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "System.out.println",
+          "lineNumber": 128
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "plainLine",
+          "lineNumber": 128
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 128
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 132
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "e.pageNumber",
+          "lineNumber": 135
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "e.maxPages",
+          "lineNumber": 135
+        },
+        {
+          "caller": "onPageCrawled",
+          "callee": "paint",
+          "lineNumber": 139
+        },
+        {
+          "caller": "onError",
+          "callee": "errors.incrementAndGet",
+          "lineNumber": 151
+        },
+        {
+          "caller": "onDuplicateContent",
+          "callee": "duplicates.incrementAndGet",
+          "lineNumber": 156
+        },
+        {
+          "caller": "onFinished",
+          "callee": "clearLine",
+          "lineNumber": 163
+        },
+        {
+          "caller": "onFinished",
+          "callee": "System.out.printf",
+          "lineNumber": 166
+        },
+        {
+          "caller": "onFinished",
+          "callee": "formatDuration",
+          "lineNumber": 168
+        },
+        {
+          "caller": "onFinished",
+          "callee": "errors.get",
+          "lineNumber": 170
+        },
+        {
+          "caller": "onFinished",
+          "callee": "duplicates.get",
+          "lineNumber": 170
+        },
+        {
+          "caller": "paint",
+          "callee": "plainLine",
+          "lineNumber": 176
+        },
+        {
+          "caller": "paint",
+          "callee": "colorLine",
+          "lineNumber": 177
+        },
+        {
+          "caller": "paint",
+          "callee": "Math.max",
+          "lineNumber": 182
+        },
+        {
+          "caller": "paint",
+          "callee": "plain.length",
+          "lineNumber": 182
+        },
+        {
+          "caller": "paint",
+          "callee": "System.out.print",
+          "lineNumber": 183
+        },
+        {
+          "caller": "paint",
+          "callee": "\" \".repeat",
+          "lineNumber": 183
+        },
+        {
+          "caller": "paint",
+          "callee": "System.out.flush",
+          "lineNumber": 184
+        },
+        {
+          "caller": "paint",
+          "callee": "plain.length",
+          "lineNumber": 185
+        },
+        {
+          "caller": "clearLine",
+          "callee": "System.out.print",
+          "lineNumber": 189
+        },
+        {
+          "caller": "clearLine",
+          "callee": "\" \".repeat",
+          "lineNumber": 189
+        },
+        {
+          "caller": "clearLine",
+          "callee": "System.out.flush",
+          "lineNumber": 190
+        },
+        {
+          "caller": "plainLine",
+          "callee": "bar",
+          "lineNumber": 195
+        },
+        {
+          "caller": "plainLine",
+          "callee": "stats",
+          "lineNumber": 195
+        },
+        {
+          "caller": "colorLine",
+          "callee": "bar",
+          "lineNumber": 199
+        },
+        {
+          "caller": "colorLine",
+          "callee": "stats",
+          "lineNumber": 199
+        },
+        {
+          "caller": "bar",
+          "callee": "e.maxPages",
+          "lineNumber": 203
+        },
+        {
+          "caller": "bar",
+          "callee": "Math.min",
+          "lineNumber": 203
+        },
+        {
+          "caller": "bar",
+          "callee": "e.pageNumber",
+          "lineNumber": 203
+        },
+        {
+          "caller": "bar",
+          "callee": "e.maxPages",
+          "lineNumber": 203
+        },
+        {
+          "caller": "bar",
+          "callee": "Math.round",
+          "lineNumber": 204
+        },
+        {
+          "caller": "bar",
+          "callee": "full.repeat",
+          "lineNumber": 207
+        },
+        {
+          "caller": "bar",
+          "callee": "empty.repeat",
+          "lineNumber": 207
+        },
+        {
+          "caller": "bar",
+          "callee": "String.format",
+          "lineNumber": 208
+        },
+        {
+          "caller": "stats",
+          "callee": "e.pageNumber",
+          "lineNumber": 213
+        },
+        {
+          "caller": "stats",
+          "callee": "Math.max",
+          "lineNumber": 219
+        },
+        {
+          "caller": "stats",
+          "callee": "e.maxPages",
+          "lineNumber": 219
+        },
+        {
+          "caller": "stats",
+          "callee": "e.pageNumber",
+          "lineNumber": 219
+        },
+        {
+          "caller": "stats",
+          "callee": "formatDuration",
+          "lineNumber": 220
+        },
+        {
+          "caller": "stats",
+          "callee": "String.format",
+          "lineNumber": 222
+        },
+        {
+          "caller": "stats",
+          "callee": "e.pageNumber",
+          "lineNumber": 224
+        },
+        {
+          "caller": "stats",
+          "callee": "e.maxPages",
+          "lineNumber": 224
+        },
+        {
+          "caller": "stats",
+          "callee": "compact",
+          "lineNumber": 225
+        },
+        {
+          "caller": "stats",
+          "callee": "e.frontierSize",
+          "lineNumber": 225
+        },
+        {
+          "caller": "stats",
+          "callee": "e.domainCount",
+          "lineNumber": 225
+        },
+        {
+          "caller": "stats",
+          "callee": "errors.get",
+          "lineNumber": 225
+        },
+        {
+          "caller": "stats",
+          "callee": "duplicates.get",
+          "lineNumber": 225
+        },
+        {
+          "caller": "compact",
+          "callee": "Integer.toString",
+          "lineNumber": 231
+        },
+        {
+          "caller": "compact",
+          "callee": "String.format",
+          "lineNumber": 233
+        },
+        {
+          "caller": "formatDuration",
+          "callee": "Math.max",
+          "lineNumber": 237
+        },
+        {
+          "caller": "formatDuration",
+          "callee": "String.format",
+          "lineNumber": 241
+        },
+        {
+          "caller": "formatDuration",
+          "callee": "String.format",
+          "lineNumber": 243
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 15,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 170,
+      "nonEmptyLines": 156,
+      "functions": [
+        {
+          "name": "isAllowed",
+          "startLine": 43,
+          "endLine": 57,
+          "params": [
+            "userAgent",
+            "url"
+          ]
+        },
+        {
+          "name": "isPathAllowed",
+          "startLine": 60,
+          "endLine": 70,
+          "params": [
+            "rules",
+            "path"
+          ]
+        },
+        {
+          "name": "parseForTest",
+          "startLine": 73,
+          "endLine": 77,
+          "params": [
+            "content",
+            "userAgent"
+          ]
+        },
+        {
+          "name": "fetchAndParse",
+          "startLine": 79,
+          "endLine": 98,
+          "params": [
+            "domainKey",
+            "userAgent"
+          ]
+        },
+        {
+          "name": "parseInto",
+          "startLine": 105,
+          "endLine": 155,
+          "params": [
+            "content",
+            "userAgent",
+            "out"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 158,
+          "endLine": 169,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RobotsTxtParser",
+          "startLine": 32,
+          "endLine": 170,
+          "methods": [
+            "isAllowed",
+            "isPathAllowed",
+            "parseForTest",
+            "fetchAndParse",
+            "parseInto",
+            "main"
+          ],
+          "properties": [
+            "cache",
+            "httpClient"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "isAllowed",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 158,
+          "isDefault": false
+        },
+        {
+          "name": "RobotsTxtParser",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isAllowed",
+          "callee": "URI.create",
+          "lineNumber": 45
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "uri.getScheme",
+          "lineNumber": 46
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "uri.getHost",
+          "lineNumber": 46
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "uri.getPort",
+          "lineNumber": 46
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "uri.getPort",
+          "lineNumber": 46
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "cache.computeIfAbsent",
+          "lineNumber": 47
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "fetchAndParse",
+          "lineNumber": 47
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "uri.getRawPath",
+          "lineNumber": 49
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "uri.getRawPath().isEmpty",
+          "lineNumber": 49
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "uri.getRawPath",
+          "lineNumber": 49
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "uri.getRawPath",
+          "lineNumber": 49
+        },
+        {
+          "caller": "isAllowed",
+          "callee": "isPathAllowed",
+          "lineNumber": 50
+        },
+        {
+          "caller": "isPathAllowed",
+          "callee": "path.startsWith",
+          "lineNumber": 63
+        },
+        {
+          "caller": "isPathAllowed",
+          "callee": "rule.path",
+          "lineNumber": 63
+        },
+        {
+          "caller": "isPathAllowed",
+          "callee": "rule.path().length",
+          "lineNumber": 64
+        },
+        {
+          "caller": "isPathAllowed",
+          "callee": "rule.path",
+          "lineNumber": 64
+        },
+        {
+          "caller": "isPathAllowed",
+          "callee": "best.path().length",
+          "lineNumber": 64
+        },
+        {
+          "caller": "isPathAllowed",
+          "callee": "best.path",
+          "lineNumber": 64
+        },
+        {
+          "caller": "isPathAllowed",
+          "callee": "best.isAllow",
+          "lineNumber": 69
+        },
+        {
+          "caller": "parseForTest",
+          "callee": "new ArrayList<>",
+          "lineNumber": 74
+        },
+        {
+          "caller": "parseForTest",
+          "callee": "parseInto",
+          "lineNumber": 75
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 80
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "HttpRequest.newBuilder()\n                    .uri(URI.create(domainKey + \"/robots.txt\"))\n                    .timeout(Duration.ofSeconds(5))\n                    .GET().build",
+          "lineNumber": 82
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "HttpRequest.newBuilder()\n                    .uri(URI.create(domainKey + \"/robots.txt\"))\n                    .timeout(Duration.ofSeconds(5)).GET",
+          "lineNumber": 82
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "HttpRequest.newBuilder()\n                    .uri(URI.create(domainKey + \"/robots.txt\")).timeout",
+          "lineNumber": 82
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "HttpRequest.newBuilder().uri",
+          "lineNumber": 82
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "HttpRequest.newBuilder",
+          "lineNumber": 82
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "URI.create",
+          "lineNumber": 83
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "Duration.ofSeconds",
+          "lineNumber": 84
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "httpClient.send",
+          "lineNumber": 87
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "HttpResponse.BodyHandlers.ofString",
+          "lineNumber": 87
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "response.statusCode",
+          "lineNumber": 88
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "parseInto",
+          "lineNumber": 89
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "response.body",
+          "lineNumber": 89
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "Thread.currentThread().interrupt",
+          "lineNumber": 93
+        },
+        {
+          "caller": "fetchAndParse",
+          "callee": "Thread.currentThread",
+          "lineNumber": 93
+        },
+        {
+          "caller": "parseInto",
+          "callee": "content.split",
+          "lineNumber": 106
+        },
+        {
+          "caller": "parseInto",
+          "callee": "new ArrayList<>",
+          "lineNumber": 107
+        },
+        {
+          "caller": "parseInto",
+          "callee": "new ArrayList<>",
+          "lineNumber": 108
+        },
+        {
+          "caller": "parseInto",
+          "callee": "rawLine.split(\"#\", 2)[0].trim",
+          "lineNumber": 113
+        },
+        {
+          "caller": "parseInto",
+          "callee": "rawLine.split",
+          "lineNumber": 113
+        },
+        {
+          "caller": "parseInto",
+          "callee": "line.isEmpty",
+          "lineNumber": 114
+        },
+        {
+          "caller": "parseInto",
+          "callee": "line.indexOf",
+          "lineNumber": 117
+        },
+        {
+          "caller": "parseInto",
+          "callee": "line.substring(0, colon).trim().toLowerCase",
+          "lineNumber": 121
+        },
+        {
+          "caller": "parseInto",
+          "callee": "line.substring(0, colon).trim",
+          "lineNumber": 121
+        },
+        {
+          "caller": "parseInto",
+          "callee": "line.substring",
+          "lineNumber": 121
+        },
+        {
+          "caller": "parseInto",
+          "callee": "line.substring(colon + 1).trim",
+          "lineNumber": 122
+        },
+        {
+          "caller": "parseInto",
+          "callee": "line.substring",
+          "lineNumber": 122
+        },
+        {
+          "caller": "parseInto",
+          "callee": "value.equals",
+          "lineNumber": 126
+        },
+        {
+          "caller": "parseInto",
+          "callee": "value.equalsIgnoreCase",
+          "lineNumber": 127
+        },
+        {
+          "caller": "parseInto",
+          "callee": "value.isEmpty",
+          "lineNumber": 130
+        },
+        {
+          "caller": "parseInto",
+          "callee": "specificRules.add",
+          "lineNumber": 132
+        },
+        {
+          "caller": "parseInto",
+          "callee": "new Rule",
+          "lineNumber": 132
+        },
+        {
+          "caller": "parseInto",
+          "callee": "wildcardRules.add",
+          "lineNumber": 134
+        },
+        {
+          "caller": "parseInto",
+          "callee": "new Rule",
+          "lineNumber": 134
+        },
+        {
+          "caller": "parseInto",
+          "callee": "value.isEmpty",
+          "lineNumber": 139
+        },
+        {
+          "caller": "parseInto",
+          "callee": "specificRules.add",
+          "lineNumber": 141
+        },
+        {
+          "caller": "parseInto",
+          "callee": "new Rule",
+          "lineNumber": 141
+        },
+        {
+          "caller": "parseInto",
+          "callee": "wildcardRules.add",
+          "lineNumber": 143
+        },
+        {
+          "caller": "parseInto",
+          "callee": "new Rule",
+          "lineNumber": 143
+        },
+        {
+          "caller": "parseInto",
+          "callee": "out.addAll",
+          "lineNumber": 154
+        },
+        {
+          "caller": "parseInto",
+          "callee": "specificRules.isEmpty",
+          "lineNumber": 154
+        },
+        {
+          "caller": "main",
+          "callee": "new RobotsTxtParser",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 167
+        },
+        {
+          "caller": "main",
+          "callee": "parser.isAllowed",
+          "lineNumber": 167
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 156,
+      "nonEmptyLines": 141,
+      "functions": [
+        {
+          "name": "UrlStorage",
+          "startLine": 58,
+          "endLine": 60,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "disabled",
+          "startLine": 63,
+          "endLine": 65,
+          "params": []
+        },
+        {
+          "name": "file",
+          "startLine": 68,
+          "endLine": 73,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "isEnabled",
+          "startLine": 75,
+          "endLine": 77,
+          "params": []
+        },
+        {
+          "name": "getPath",
+          "startLine": 79,
+          "endLine": 81,
+          "params": []
+        },
+        {
+          "name": "getWrittenCount",
+          "startLine": 83,
+          "endLine": 87,
+          "params": []
+        },
+        {
+          "name": "append",
+          "startLine": 94,
+          "endLine": 115,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "replay",
+          "startLine": 123,
+          "endLine": 139,
+          "params": [
+            "consumer"
+          ]
+        },
+        {
+          "name": "close",
+          "startLine": 141,
+          "endLine": 155,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "UrlStorage",
+          "startLine": 47,
+          "endLine": 156,
+          "methods": [
+            "UrlStorage",
+            "disabled",
+            "file",
+            "isEnabled",
+            "getPath",
+            "getWrittenCount",
+            "append",
+            "replay",
+            "close"
+          ],
+          "properties": [
+            "log",
+            "path",
+            "lock",
+            "writer",
+            "written"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "disabled",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "file",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "isEnabled",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "getPath",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "getWrittenCount",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "append",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "replay",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "close",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "UrlStorage",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "disabled",
+          "callee": "new UrlStorage",
+          "lineNumber": 64
+        },
+        {
+          "caller": "file",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 70
+        },
+        {
+          "caller": "file",
+          "callee": "new UrlStorage",
+          "lineNumber": 72
+        },
+        {
+          "caller": "append",
+          "callee": "url.isBlank",
+          "lineNumber": 95
+        },
+        {
+          "caller": "append",
+          "callee": "path.getParent",
+          "lineNumber": 101
+        },
+        {
+          "caller": "append",
+          "callee": "Files.createDirectories",
+          "lineNumber": 103
+        },
+        {
+          "caller": "append",
+          "callee": "Files.newBufferedWriter",
+          "lineNumber": 105
+        },
+        {
+          "caller": "append",
+          "callee": "writer.write",
+          "lineNumber": 108
+        },
+        {
+          "caller": "append",
+          "callee": "writer.newLine",
+          "lineNumber": 109
+        },
+        {
+          "caller": "append",
+          "callee": "log.warn",
+          "lineNumber": 112
+        },
+        {
+          "caller": "append",
+          "callee": "e.getMessage",
+          "lineNumber": 112
+        },
+        {
+          "caller": "replay",
+          "callee": "Files.exists",
+          "lineNumber": 124
+        },
+        {
+          "caller": "replay",
+          "callee": "Files.readAllLines",
+          "lineNumber": 129
+        },
+        {
+          "caller": "replay",
+          "callee": "line.isBlank",
+          "lineNumber": 130
+        },
+        {
+          "caller": "replay",
+          "callee": "consumer.accept",
+          "lineNumber": 131
+        },
+        {
+          "caller": "replay",
+          "callee": "line.trim",
+          "lineNumber": 131
+        },
+        {
+          "caller": "replay",
+          "callee": "log.warn",
+          "lineNumber": 136
+        },
+        {
+          "caller": "replay",
+          "callee": "e.getMessage",
+          "lineNumber": 136
+        },
+        {
+          "caller": "close",
+          "callee": "writer.flush",
+          "lineNumber": 146
+        },
+        {
+          "caller": "close",
+          "callee": "writer.close",
+          "lineNumber": 147
+        },
+        {
+          "caller": "close",
+          "callee": "log.warn",
+          "lineNumber": 149
+        },
+        {
+          "caller": "close",
+          "callee": "e.getMessage",
+          "lineNumber": 149
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    }
+  ]
+}

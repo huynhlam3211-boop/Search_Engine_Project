@@ -1,0 +1,1782 @@
+{
+  "nodes": [
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.searchByPrefix",
+      "type": "function",
+      "name": "useBookmarkStore.searchByPrefix",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        112,
+        122
+      ],
+      "summary": "Collects IDs reachable below the normalized trie prefix or rebuilds the bookmark trie in the store wrapper.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "type": "file",
+      "name": "browsingStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "summary": "Loads and modifies persistent visit history, filters private/internal navigation and groups visits by local day.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/browsingStore.ts:BrowsingState",
+      "type": "class",
+      "name": "BrowsingState",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        22,
+        35
+      ],
+      "summary": "Declares the shape of BrowsingState used in browsingStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:shouldSkip",
+      "type": "function",
+      "name": "shouldSkip",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        46,
+        48
+      ],
+      "summary": "Implements shouldSkip within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:rangeStart",
+      "type": "function",
+      "name": "rangeStart",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        51,
+        66
+      ],
+      "summary": "Implements rangeStart within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.nap",
+      "type": "function",
+      "name": "useBrowsingStore.nap",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        88,
+        101
+      ],
+      "summary": "Implements useBrowsingStore.nap within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.ghi",
+      "type": "function",
+      "name": "useBrowsingStore.ghi",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        103,
+        117
+      ],
+      "summary": "Implements useBrowsingStore.ghi within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.deleteVisit",
+      "type": "function",
+      "name": "useBrowsingStore.deleteVisit",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        119,
+        133
+      ],
+      "summary": "Implements useBrowsingStore.deleteVisit within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.deleteVisitRange",
+      "type": "function",
+      "name": "useBrowsingStore.deleteVisitRange",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        135,
+        139
+      ],
+      "summary": "Implements useBrowsingStore.deleteVisitRange within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:groupByDay",
+      "type": "function",
+      "name": "groupByDay",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        150,
+        162
+      ],
+      "summary": "Implements groupByDay within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:dayLabel",
+      "type": "function",
+      "name": "dayLabel",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        164,
+        181
+      ],
+      "summary": "Implements dayLabel within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/browsingStore.ts:timeOfDay",
+      "type": "function",
+      "name": "timeOfDay",
+      "filePath": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "lineRange": [
+        184,
+        186
+      ],
+      "summary": "Implements timeOfDay within browsingStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "type": "file",
+      "name": "downloadStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "summary": "Subscribes to native download snapshots and exposes download commands and display formatting.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/downloadStore.ts:MucTaiXuong",
+      "type": "class",
+      "name": "MucTaiXuong",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        5,
+        17
+      ],
+      "summary": "Declares the shape of MucTaiXuong used in downloadStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/downloadStore.ts:DownloadStoreState",
+      "type": "class",
+      "name": "DownloadStoreState",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        19,
+        33
+      ],
+      "summary": "Declares the shape of DownloadStoreState used in downloadStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:fromLocal",
+      "type": "function",
+      "name": "fromLocal",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        35,
+        37
+      ],
+      "summary": "Implements fromLocal within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.init",
+      "type": "function",
+      "name": "useDownloadStore.init",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        45,
+        62
+      ],
+      "summary": "Implements useDownloadStore.init within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.apply",
+      "type": "function",
+      "name": "useDownloadStore.apply",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        51,
+        58
+      ],
+      "summary": "Implements useDownloadStore.apply within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.tamDung",
+      "type": "function",
+      "name": "useDownloadStore.tamDung",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        64,
+        64
+      ],
+      "summary": "Implements useDownloadStore.tamDung within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.tiepTuc",
+      "type": "function",
+      "name": "useDownloadStore.tiepTuc",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        65,
+        65
+      ],
+      "summary": "Implements useDownloadStore.tiepTuc within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.huy",
+      "type": "function",
+      "name": "useDownloadStore.huy",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        66,
+        66
+      ],
+      "summary": "Implements useDownloadStore.huy within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.moTep",
+      "type": "function",
+      "name": "useDownloadStore.moTep",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        68,
+        75
+      ],
+      "summary": "Implements useDownloadStore.moTep within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.moThuMuc",
+      "type": "function",
+      "name": "useDownloadStore.moThuMuc",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        77,
+        77
+      ],
+      "summary": "Implements useDownloadStore.moThuMuc within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.deleteVisit",
+      "type": "function",
+      "name": "useDownloadStore.deleteVisit",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        79,
+        82
+      ],
+      "summary": "Implements useDownloadStore.deleteVisit within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.xoaDaXong",
+      "type": "function",
+      "name": "useDownloadStore.xoaDaXong",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        84,
+        89
+      ],
+      "summary": "Implements useDownloadStore.xoaDaXong within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:formatBytes",
+      "type": "function",
+      "name": "formatBytes",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        93,
+        107
+      ],
+      "summary": "Implements formatBytes within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/downloadStore.ts:timeRemaining",
+      "type": "function",
+      "name": "timeRemaining",
+      "filePath": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "lineRange": [
+        110,
+        122
+      ],
+      "summary": "Implements timeRemaining within downloadStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "type": "file",
+      "name": "findStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "summary": "Stores in-page search visibility, text, and match counts while dispatching native search commands.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/findStore.ts:FindState",
+      "type": "class",
+      "name": "FindState",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "lineRange": [
+        12,
+        30
+      ],
+      "summary": "Declares the shape of FindState used in findStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.moO",
+      "type": "function",
+      "name": "useFindStore.moO",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "lineRange": [
+        38,
+        38
+      ],
+      "summary": "Implements useFindStore.moO within findStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.dongO",
+      "type": "function",
+      "name": "useFindStore.dongO",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "lineRange": [
+        40,
+        45
+      ],
+      "summary": "Implements useFindStore.dongO within findStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.datTuKhoa",
+      "type": "function",
+      "name": "useFindStore.datTuKhoa",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "lineRange": [
+        55,
+        66
+      ],
+      "summary": "Implements useFindStore.datTuKhoa within findStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.ketQuaTiepTheo",
+      "type": "function",
+      "name": "useFindStore.ketQuaTiepTheo",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "lineRange": [
+        68,
+        73
+      ],
+      "summary": "Implements useFindStore.ketQuaTiepTheo within findStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.ketQuaTruocDo",
+      "type": "function",
+      "name": "useFindStore.ketQuaTruocDo",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "lineRange": [
+        75,
+        80
+      ],
+      "summary": "Implements useFindStore.ketQuaTruocDo within findStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.nhanKetQua",
+      "type": "function",
+      "name": "useFindStore.nhanKetQua",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "lineRange": [
+        82,
+        82
+      ],
+      "summary": "Implements useFindStore.nhanKetQua within findStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.datLai",
+      "type": "function",
+      "name": "useFindStore.datLai",
+      "filePath": "desktop-app/src/renderer/src/store/findStore.ts",
+      "lineRange": [
+        84,
+        84
+      ],
+      "summary": "Implements useFindStore.datLai within findStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "type": "file",
+      "name": "historyStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "summary": "Maintains in-memory per-tab back/forward stacks, current URLs and replay suppression.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/historyStore.ts:TabHistory",
+      "type": "class",
+      "name": "TabHistory",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        4,
+        9
+      ],
+      "summary": "Declares the shape of TabHistory used in historyStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/historyStore.ts:HistoryState",
+      "type": "class",
+      "name": "HistoryState",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        11,
+        23
+      ],
+      "summary": "Declares the shape of HistoryState used in historyStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:newTabHistory",
+      "type": "function",
+      "name": "newTabHistory",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        25,
+        32
+      ],
+      "summary": "Implements newTabHistory within historyStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.ensureTab",
+      "type": "function",
+      "name": "useHistoryStore.ensureTab",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        37,
+        44
+      ],
+      "summary": "Implements useHistoryStore.ensureTab within historyStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.recordNavigation",
+      "type": "function",
+      "name": "useHistoryStore.recordNavigation",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        46,
+        67
+      ],
+      "summary": "Records changed tab URLs, respecting replay suppression and clearing the forward branch.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.goBack",
+      "type": "function",
+      "name": "useHistoryStore.goBack",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        69,
+        80
+      ],
+      "summary": "Pops the back stack, pushes the current URL forward and suppresses the replay record.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.goForward",
+      "type": "function",
+      "name": "useHistoryStore.goForward",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        82,
+        93
+      ],
+      "summary": "Pops the forward stack, pushes the current URL back and suppresses the replay record.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.canGoBack",
+      "type": "function",
+      "name": "useHistoryStore.canGoBack",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        95,
+        98
+      ],
+      "summary": "Implements useHistoryStore.canGoBack within historyStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.canGoForward",
+      "type": "function",
+      "name": "useHistoryStore.canGoForward",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        100,
+        103
+      ],
+      "summary": "Implements useHistoryStore.canGoForward within historyStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.removeTab",
+      "type": "function",
+      "name": "useHistoryStore.removeTab",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        105,
+        111
+      ],
+      "summary": "Implements useHistoryStore.removeTab within historyStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.trackedTabIds",
+      "type": "function",
+      "name": "useHistoryStore.trackedTabIds",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        113,
+        113
+      ],
+      "summary": "Implements useHistoryStore.trackedTabIds within historyStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.recentUrls",
+      "type": "function",
+      "name": "useHistoryStore.recentUrls",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        115,
+        128
+      ],
+      "summary": "Implements useHistoryStore.recentUrls within historyStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.clearAll",
+      "type": "function",
+      "name": "useHistoryStore.clearAll",
+      "filePath": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "lineRange": [
+        130,
+        138
+      ],
+      "summary": "Implements useHistoryStore.clearAll within historyStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/overlayStore.ts",
+      "type": "file",
+      "name": "overlayStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "summary": "Counts open overlays to control native content visibility.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/overlayStore.ts:OverlayState",
+      "type": "class",
+      "name": "OverlayState",
+      "filePath": "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "lineRange": [
+        3,
+        7
+      ],
+      "summary": "Declares the shape of OverlayState used in overlayStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/overlayStore.ts:useOverlayStore.acquire",
+      "type": "function",
+      "name": "useOverlayStore.acquire",
+      "filePath": "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "lineRange": [
+        11,
+        11
+      ],
+      "summary": "Implements useOverlayStore.acquire within overlayStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/overlayStore.ts:useOverlayStore.release",
+      "type": "function",
+      "name": "useOverlayStore.release",
+      "filePath": "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "lineRange": [
+        12,
+        12
+      ],
+      "summary": "Implements useOverlayStore.release within overlayStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/pagesStore.ts",
+      "type": "file",
+      "name": "pagesStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "summary": "Controls internal history and settings page visibility.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/pagesStore.ts:PagesState",
+      "type": "class",
+      "name": "PagesState",
+      "filePath": "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "lineRange": [
+        22,
+        26
+      ],
+      "summary": "Declares the shape of PagesState used in pagesStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/pagesStore.ts:usePagesStore.mo",
+      "type": "function",
+      "name": "usePagesStore.mo",
+      "filePath": "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "lineRange": [
+        30,
+        30
+      ],
+      "summary": "Implements usePagesStore.mo within pagesStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/pagesStore.ts:usePagesStore.dong",
+      "type": "function",
+      "name": "usePagesStore.dong",
+      "filePath": "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "lineRange": [
+        31,
+        31
+      ],
+      "summary": "Implements usePagesStore.dong within pagesStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "type": "file",
+      "name": "searchViewStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "summary": "Stores the shared internal search query and mode and conditionally records local query history.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/searchViewStore.ts:SearchViewState",
+      "type": "class",
+      "name": "SearchViewState",
+      "filePath": "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "lineRange": [
+        14,
+        20
+      ],
+      "summary": "Declares the shape of SearchViewState used in searchViewStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.moThuMuc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.deleteVisit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.xoaDaXong",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:formatBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:timeRemaining",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/findStore.ts:FindState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.moO",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.dongO",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.datTuKhoa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.ketQuaTiepTheo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.ketQuaTruocDo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.nhanKetQua",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/findStore.ts:useFindStore.datLai",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/historyStore.ts:TabHistory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/historyStore.ts:HistoryState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:newTabHistory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.ensureTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.recordNavigation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.goBack",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.goForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.canGoBack",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.canGoForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.removeTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.trackedTabIds",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.recentUrls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.clearAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.ensureTab",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:newTabHistory",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/historyStore.ts:useHistoryStore.clearAll",
+      "target": "function:desktop-app/src/renderer/src/store/historyStore.ts:newTabHistory",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/overlayStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/overlayStore.ts:OverlayState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/overlayStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/overlayStore.ts:useOverlayStore.acquire",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/overlayStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/overlayStore.ts:useOverlayStore.release",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/pagesStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/pagesStore.ts:PagesState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/pagesStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/pagesStore.ts:usePagesStore.mo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/pagesStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/pagesStore.ts:usePagesStore.dong",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/searchViewStore.ts:SearchViewState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/searchViewStore.ts:useSearchViewStore.runSearch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/searchViewStore.ts:useSearchViewStore.setMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/searchViewStore.ts:useSearchViewStore.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/settingsStore.ts:TuyChon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/settingsStore.ts:SettingsState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/settingsStore.ts:readLocal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/settingsStore.ts:writeLocal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.nap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.dat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.resetToDefaults",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.nap",
+      "target": "function:desktop-app/src/renderer/src/store/settingsStore.ts:readLocal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.dat",
+      "target": "function:desktop-app/src/renderer/src/store/settingsStore.ts:writeLocal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/settingsStore.ts:useSettingsStore.resetToDefaults",
+      "target": "function:desktop-app/src/renderer/src/store/settingsStore.ts:writeLocal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/seedSites.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/shortcutStore.ts:Shortcut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/shortcutStore.ts:ShortcutState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/shortcutStore.ts:useShortcutStore.add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/shortcutStore.ts:useShortcutStore.remove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/shortcutStore.ts:useShortcutStore.add",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:normalizeUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/apps.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/sidePanelStore.ts:RailItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/sidePanelStore.ts:SidePanelState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:normalizeUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.openPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.openApp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.closePanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.togglePanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.setPinned",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.addApp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.addSite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.removeItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.partialize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:useSidePanelStore.addSite",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:normalizeUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/historyStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/tabStore.ts:TabInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/tabStore.ts:TabsSnapshot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/tabStore.ts:TabStoreState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.applySnapshot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.newTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.closeTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.switchTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.navigate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.goBack",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.goForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.reload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.canGoBack",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.ts:useTabStore.canGoForward",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/themeStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/themeStore.ts:initialTheme",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/themeStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/themeStore.ts:applyTheme",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/themeStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/themeStore.ts:ThemeState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/themeStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/themeStore.ts:useThemeStore.setTheme",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/themeStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/themeStore.ts:useThemeStore.toggleTheme",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/themeStore.ts:useThemeStore.setTheme",
+      "target": "function:desktop-app/src/renderer/src/store/themeStore.ts:applyTheme",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/zoomStore.ts:ZoomState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:stepIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:zoomFactorOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.applyStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.zoomIn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.zoomOut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/zoomStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.reset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.applyStep",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:zoomFactorOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.applyStep",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:stepIndex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.zoomIn",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.applyStep",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.zoomOut",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.applyStep",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.reset",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.applyStep",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/zoomStore.ts:useZoomStore.reset",
+      "target": "function:desktop-app/src/renderer/src/store/zoomStore.ts:stepIndex",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

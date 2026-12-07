@@ -1,0 +1,1017 @@
+{
+  "nodes": [
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "type": "class",
+      "name": "QueryParserTest",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        8,
+        72
+      ],
+      "summary": "Test fixtures and regression assertions for QueryParser.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.emptyQueryReturnsAllEmpty",
+      "type": "function",
+      "name": "QueryParserTest.emptyQueryReturnsAllEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        12,
+        18
+      ],
+      "summary": "Tests empty query returns all empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.simpleQueryProducesMustTermsOnly",
+      "type": "function",
+      "name": "QueryParserTest.simpleQueryProducesMustTermsOnly",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        20,
+        27
+      ],
+      "summary": "Tests simple query produces must terms only using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.quotedPhraseIsExtractedSeparately",
+      "type": "function",
+      "name": "QueryParserTest.quotedPhraseIsExtractedSeparately",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        29,
+        35
+      ],
+      "summary": "Tests quoted phrase is extracted separately using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.dashExcludesSingleWord",
+      "type": "function",
+      "name": "QueryParserTest.dashExcludesSingleWord",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        37,
+        42
+      ],
+      "summary": "Tests dash excludes single word using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.combinedQueryWithPhraseMustAndExclusion",
+      "type": "function",
+      "name": "QueryParserTest.combinedQueryWithPhraseMustAndExclusion",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        44,
+        51
+      ],
+      "summary": "Tests combined query with phrase must and exclusion using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.dashOnlyExcludesTheSingleFollowingSyllable",
+      "type": "function",
+      "name": "QueryParserTest.dashOnlyExcludesTheSingleFollowingSyllable",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        53,
+        59
+      ],
+      "summary": "Tests dash only excludes the single following syllable using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.multipleQuotedPhrasesAreAllExtracted",
+      "type": "function",
+      "name": "QueryParserTest.multipleQuotedPhrasesAreAllExtracted",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        61,
+        65
+      ],
+      "summary": "Tests multiple quoted phrases are all extracted using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.blankPhraseIsIgnored",
+      "type": "function",
+      "name": "QueryParserTest.blankPhraseIsIgnored",
+      "filePath": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "lineRange": [
+        67,
+        71
+      ],
+      "summary": "Tests blank phrase is ignored using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "type": "file",
+      "name": "CrawlStatusTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "summary": "Test fixtures and regression assertions for CrawlStatus.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "type": "class",
+      "name": "CrawlStatusTest",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "lineRange": [
+        9,
+        56
+      ],
+      "summary": "Test fixtures and regression assertions for CrawlStatus.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.startedCanGoToRunningOrFailed",
+      "type": "function",
+      "name": "CrawlStatusTest.startedCanGoToRunningOrFailed",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "lineRange": [
+        11,
+        15
+      ],
+      "summary": "Tests started can go to running or failed using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.startedCannotJumpStraightToDone",
+      "type": "function",
+      "name": "CrawlStatusTest.startedCannotJumpStraightToDone",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "lineRange": [
+        17,
+        21
+      ],
+      "summary": "Tests started cannot jump straight to done using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.runningCanGoToDoneOrFailed",
+      "type": "function",
+      "name": "CrawlStatusTest.runningCanGoToDoneOrFailed",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "lineRange": [
+        23,
+        27
+      ],
+      "summary": "Tests running can go to done or failed using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.runningCannotGoBackToStarted",
+      "type": "function",
+      "name": "CrawlStatusTest.runningCannotGoBackToStarted",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "lineRange": [
+        29,
+        32
+      ],
+      "summary": "Tests running cannot go back to started using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.terminalStatesAcceptNoTransition",
+      "type": "function",
+      "name": "CrawlStatusTest.terminalStatesAcceptNoTransition",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "lineRange": [
+        34,
+        40
+      ],
+      "summary": "Tests terminal states accept no transition using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.isTerminalIdentifiesEndStates",
+      "type": "function",
+      "name": "CrawlStatusTest.isTerminalIdentifiesEndStates",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "lineRange": [
+        42,
+        48
+      ],
+      "summary": "Tests is terminal identifies end states using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.noStateCanTransitionToItself",
+      "type": "function",
+      "name": "CrawlStatusTest.noStateCanTransitionToItself",
+      "filePath": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "lineRange": [
+        50,
+        55
+      ],
+      "summary": "Tests no state can transition to itself using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java",
+      "type": "file",
+      "name": "EmptyCorpusFallbackTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java",
+      "summary": "Test fixtures and regression assertions for EmptyCorpusFallback.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java:EmptyCorpusFallbackTest",
+      "type": "class",
+      "name": "EmptyCorpusFallbackTest",
+      "filePath": "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java",
+      "lineRange": [
+        28,
+        49
+      ],
+      "summary": "Test fixtures and regression assertions for EmptyCorpusFallback.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java:EmptyCorpusFallbackTest.emptySourceDoesNotShadowTheSeedCorpus",
+      "type": "function",
+      "name": "EmptyCorpusFallbackTest.emptySourceDoesNotShadowTheSeedCorpus",
+      "filePath": "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java",
+      "lineRange": [
+        43,
+        48
+      ],
+      "summary": "Tests empty source does not shadow the seed corpus using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "type": "file",
+      "name": "SearchEngineFacadeApiTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "summary": "Test fixtures and regression assertions for SearchEngineFacadeApi.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "type": "class",
+      "name": "SearchEngineFacadeApiTest",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "lineRange": [
+        36,
+        103
+      ],
+      "summary": "Test fixtures and regression assertions for SearchEngineFacadeApi.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.ensureNoStaleIndexFile",
+      "type": "function",
+      "name": "SearchEngineFacadeApiTest.ensureNoStaleIndexFile",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "lineRange": [
+        49,
+        53
+      ],
+      "summary": "Tests ensure no stale index file using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "type": "function",
+      "name": "SearchEngineFacadeApiTest.url",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "lineRange": [
+        55,
+        57
+      ],
+      "summary": "Tests url using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchReturnsMatchingDocumentWithSnippetAndScores",
+      "type": "function",
+      "name": "SearchEngineFacadeApiTest.searchReturnsMatchingDocumentWithSnippetAndScores",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "lineRange": [
+        59,
+        72
+      ],
+      "summary": "Tests search returns matching document with snippet and scores using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchWithNoMatchesReturnsEmptyResults",
+      "type": "function",
+      "name": "SearchEngineFacadeApiTest.searchWithNoMatchesReturnsEmptyResults",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "lineRange": [
+        74,
+        80
+      ],
+      "summary": "Tests search with no matches returns empty results using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.missingQueryParamReturns400",
+      "type": "function",
+      "name": "SearchEngineFacadeApiTest.missingQueryParamReturns400",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "lineRange": [
+        82,
+        86
+      ],
+      "summary": "Tests missing query param returns400 using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.suggestReturnsSuggestionsForKnownPrefix",
+      "type": "function",
+      "name": "SearchEngineFacadeApiTest.suggestReturnsSuggestionsForKnownPrefix",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "lineRange": [
+        88,
+        94
+      ],
+      "summary": "Tests suggest returns suggestions for known prefix using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.publicEndpointsAreOpen",
+      "type": "function",
+      "name": "SearchEngineFacadeApiTest.publicEndpointsAreOpen",
+      "filePath": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "lineRange": [
+        96,
+        102
+      ],
+      "summary": "Tests public endpoints are open using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:backend/src/test/resources/fixtures/empty-corpus.json",
+      "type": "config",
+      "name": "empty-corpus.json",
+      "filePath": "backend/src/test/resources/fixtures/empty-corpus.json",
+      "summary": "Test fixtures and regression assertions for empty-corpus.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:backend/src/test/resources/fixtures/test-crawled-documents.json",
+      "type": "config",
+      "name": "test-crawled-documents.json",
+      "filePath": "backend/src/test/resources/fixtures/test-crawled-documents.json",
+      "summary": "Test fixtures and regression assertions for test-crawled-documents.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/tools/build_dict.py",
+      "type": "file",
+      "name": "build_dict.py",
+      "filePath": "backend/tools/build_dict.py",
+      "summary": "Source-defined build_dict implementation and its declared operations.",
+      "tags": [
+        "backend",
+        "source-code",
+        "python"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/tools/build_dict.py:build_dict.has_vietnamese_char",
+      "type": "function",
+      "name": "build_dict.has_vietnamese_char",
+      "filePath": "backend/tools/build_dict.py",
+      "lineRange": [
+        42,
+        43
+      ],
+      "summary": "Implements build_dict.has_vietnamese_char; executes the source-defined has_vietnamese_char operation.",
+      "tags": [
+        "method",
+        "backend",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tools/build_dict.py:build_dict.is_clean",
+      "type": "function",
+      "name": "build_dict.is_clean",
+      "filePath": "backend/tools/build_dict.py",
+      "lineRange": [
+        46,
+        48
+      ],
+      "summary": "Implements build_dict.is_clean; executes the source-defined is_clean operation.",
+      "tags": [
+        "method",
+        "backend",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tools/build_dict.py:build_dict.parse",
+      "type": "function",
+      "name": "build_dict.parse",
+      "filePath": "backend/tools/build_dict.py",
+      "lineRange": [
+        51,
+        63
+      ],
+      "summary": "Implements build_dict.parse; executes the source-defined parse operation.",
+      "tags": [
+        "method",
+        "backend",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tools/build_dict.py:build_dict.feed",
+      "type": "function",
+      "name": "build_dict.feed",
+      "filePath": "backend/tools/build_dict.py",
+      "lineRange": [
+        71,
+        95
+      ],
+      "summary": "Implements build_dict.feed; executes the source-defined feed operation.",
+      "tags": [
+        "method",
+        "backend",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.simpleQueryProducesMustTermsOnly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.simpleQueryProducesMustTermsOnly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.quotedPhraseIsExtractedSeparately",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.quotedPhraseIsExtractedSeparately",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.dashExcludesSingleWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.dashExcludesSingleWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.combinedQueryWithPhraseMustAndExclusion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.combinedQueryWithPhraseMustAndExclusion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.dashOnlyExcludesTheSingleFollowingSyllable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.dashOnlyExcludesTheSingleFollowingSyllable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.multipleQuotedPhrasesAreAllExtracted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.multipleQuotedPhrasesAreAllExtracted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.blankPhraseIsIgnored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest",
+      "target": "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.blankPhraseIsIgnored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.startedCanGoToRunningOrFailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.startedCanGoToRunningOrFailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.startedCannotJumpStraightToDone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.startedCannotJumpStraightToDone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.runningCanGoToDoneOrFailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.runningCanGoToDoneOrFailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.runningCannotGoBackToStarted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.runningCannotGoBackToStarted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.terminalStatesAcceptNoTransition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.terminalStatesAcceptNoTransition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.isTerminalIdentifiesEndStates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.isTerminalIdentifiesEndStates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.noStateCanTransitionToItself",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.noStateCanTransitionToItself",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java:EmptyCorpusFallbackTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java:EmptyCorpusFallbackTest.emptySourceDoesNotShadowTheSeedCorpus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java:EmptyCorpusFallbackTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java:EmptyCorpusFallbackTest.emptySourceDoesNotShadowTheSeedCorpus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.ensureNoStaleIndexFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.ensureNoStaleIndexFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchReturnsMatchingDocumentWithSnippetAndScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchReturnsMatchingDocumentWithSnippetAndScores",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchWithNoMatchesReturnsEmptyResults",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchWithNoMatchesReturnsEmptyResults",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.missingQueryParamReturns400",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.missingQueryParamReturns400",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.suggestReturnsSuggestionsForKnownPrefix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.suggestReturnsSuggestionsForKnownPrefix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.publicEndpointsAreOpen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.publicEndpointsAreOpen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchReturnsMatchingDocumentWithSnippetAndScores",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchWithNoMatchesReturnsEmptyResults",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.missingQueryParamReturns400",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.suggestReturnsSuggestionsForKnownPrefix",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.publicEndpointsAreOpen",
+      "target": "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/tools/build_dict.py",
+      "target": "function:backend/tools/build_dict.py:build_dict.has_vietnamese_char",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/tools/build_dict.py",
+      "target": "function:backend/tools/build_dict.py:build_dict.is_clean",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/tools/build_dict.py",
+      "target": "function:backend/tools/build_dict.py:build_dict.parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/tools/build_dict.py",
+      "target": "function:backend/tools/build_dict.py:build_dict.feed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/tools/build_dict.py:build_dict.feed",
+      "target": "function:backend/tools/build_dict.py:build_dict.parse",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/tools/build_dict.py:build_dict.feed",
+      "target": "function:backend/tools/build_dict.py:build_dict.is_clean",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

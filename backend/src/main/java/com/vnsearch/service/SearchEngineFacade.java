@@ -18,6 +18,7 @@ import com.vnsearch.ranking.ResultRanker;
 import com.vnsearch.ranking.ScorerFactory;
 import com.vnsearch.storage.DocumentStore;
 import com.vnsearch.storage.JsonDocumentStore;
+import com.vnsearch.storage.IndexSource;
 import jakarta.annotation.PostConstruct;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -75,8 +76,17 @@ public class SearchEngineFacade {
     @Value("${app.seed.data-path:data/seed-documents.json}")
     private String seedDataPath;
 
+    @Value("${app.crawler.fallback-data-path:data/crawled-multi.json}")
+    private String fallbackDataPath;
+
+    private String loadedCorpusPath;
+    private String loadedCorpusFingerprint;
+
     @Value("${app.search.cache-size:200}")
     private int cacheSize;
+
+    @Value("${app.ranking.debug:false}")
+    private boolean rankingDebug;
 
     // --- Phu thuoc, tiem qua CONSTRUCTOR (khong phai field injection) ---
     private final Tokenizer tokenizer;
@@ -135,9 +145,22 @@ public class SearchEngineFacade {
      * khong sua ham nay.
      */
     private void loadCorpus() throws IOException {
+        // Select the authoritative source BEFORE accepting a cached index.
+        // The multi-domain CLI historically wrote a different filename from the server default.
+        loadedCorpusPath = null;
+        for (DocumentStore store : buildStoreChain()) {
+            if (store instanceof JsonDocumentStore json && json.hasDocuments()) {
+                loadedCorpusPath = json.path();
+                break;
+            }
+        }
+        loadedCorpusFingerprint = loadedCorpusPath == null ? null : IndexSource.fingerprint(loadedCorpusPath);
         // Chi muc da dung san la duong nhanh nhat: khong phai index lai.
         if (Files.exists(Path.of(indexDataPath))) {
             try {
+                if (loadedCorpusPath != null && !IndexSource.matches(indexDataPath, loadedCorpusPath)) {
+                    throw new IOException("Index source is missing or stale; selected corpus=" + loadedCorpusPath);
+                }
                 SearchIndex prebuilt = IndexPersistence.load(indexDataPath, tokenizer);
                 // Mot chi muc RONG khong phai la chi muc dung duoc. Truong hop
                 // that da gap: mot lan crawl thu that bai de lai index.json 159
@@ -165,6 +188,7 @@ public class SearchEngineFacade {
             if (!store.isAvailable()) {
                 continue;
             }
+            String sourceFingerprint = IndexSource.fingerprint(((JsonDocumentStore) store).path());
             List<WebDocument> docs = store.loadAll();
             // Nguon RONG khong phai la nguon. `isAvailable()` cua
             // JsonDocumentStore chi hoi "tep co ton tai khong", nen mot tep
@@ -176,6 +200,8 @@ public class SearchEngineFacade {
                 continue;
             }
             index = indexBuilder.build(docs);
+            loadedCorpusPath = store instanceof JsonDocumentStore json ? json.path() : loadedCorpusPath;
+            loadedCorpusFingerprint = sourceFingerprint;
             log.info("Da nap corpus tu {} ({} tai lieu)", store.describe(), docs.size());
             persistIndex();
             return;
@@ -210,6 +236,7 @@ public class SearchEngineFacade {
         try {
             long start = System.currentTimeMillis();
             IndexPersistence.save(invertedIndex, indexDataPath);
+            if (loadedCorpusFingerprint != null) IndexSource.save(indexDataPath, loadedCorpusFingerprint);
             log.info("Da ghi chi muc ra {} ({} ms) — lan khoi dong sau se nap thang tu day.",
                     indexDataPath, System.currentTimeMillis() - start);
         } catch (IOException | RuntimeException e) {
@@ -221,6 +248,7 @@ public class SearchEngineFacade {
     private List<DocumentStore> buildStoreChain() {
         List<DocumentStore> chain = new ArrayList<>();
         chain.add(new JsonDocumentStore(crawledDataPath, "corpus da crawl"));
+        chain.add(new JsonDocumentStore(fallbackDataPath, "multi-domain CLI corpus"));
         // Tang cuoi: mau seed di kem repo, de nguoi vua clone ve chay duoc NGAY.
         chain.add(new JsonDocumentStore(seedDataPath, "seed mau"));
         return chain;
@@ -262,6 +290,11 @@ public class SearchEngineFacade {
     }
 
     public SearchResponse search(String rawQuery, int page, int size) {
+        return search(rawQuery, page, size, false);
+    }
+
+    public SearchResponse search(String rawQuery, int page, int size, boolean debug) {
+        debug = debug || rankingDebug;
         long start = System.currentTimeMillis();
         String normalizedQuery = rawQuery == null ? "" : rawQuery.trim();
 
@@ -277,7 +310,7 @@ public class SearchEngineFacade {
         Map<Integer, Double> currentPageRank = pageRankScores;
 
         String cacheKey = normalizedQuery.toLowerCase(Locale.ROOT) + "|p" + page + "|s" + size;
-        SearchResponse cached = cache.get(cacheKey);
+        SearchResponse cached = debug ? null : cache.get(cacheKey);
         if (cached != null) {
             cacheHits.incrementAndGet();
             return cached;
@@ -287,13 +320,13 @@ public class SearchEngineFacade {
         QueryParser.ParsedQuery parsed = queryParser.parse(normalizedQuery);
         // Dung CHUNG bo phan giai ung vien voi bo danh gia chat luong, de nhung
         // gi duoc DO dung bang nhung gi duoc PHUC VU.
-        CandidateResolver.ResolvedQuery resolved = CandidateResolver.resolve(currentIndex, parsed);
+        CandidateResolver.ResolvedQuery resolved = CandidateResolver.resolve(currentIndex, parsed, scorerFactory.accentInsensitive());
         List<Integer> candidates = resolved.candidateDocIds();
 
         int topN = Math.max(page * size, size);
         List<ResultRanker.RankedResult> ranked = resultRanker.rank(
                 candidates, resolved.queryTermFrequency(), currentIndex,
-                currentScorer, currentPageRank, topN);
+                currentScorer, currentPageRank, topN, parsed.normalizedText());
 
         int fromIndex = Math.min((Math.max(page, 1) - 1) * size, ranked.size());
         int toIndex = Math.min(fromIndex + size, ranked.size());
@@ -309,8 +342,16 @@ public class SearchEngineFacade {
         // Javadoc cua SearchResponse.
         SearchResponse response = new SearchResponse(
                 normalizedQuery, candidates.size(), page, size, elapsed, pageResults,
-                resolved.droppedTerms());
-        cache.put(cacheKey, response);
+                resolved.droppedTerms(), debug ? SearchDiagnostics.explain(rawQuery, parsed, resolved,
+                        currentIndex, currentScorer, scorerFactory.accentInsensitive(),
+                        ranked.subList(fromIndex, toIndex).stream().map(r -> r.document().getDocId()).toList(), page, size) : null);
+        if (debug) {
+            response.diagnostics().put("indexPath", Path.of(indexDataPath).toAbsolutePath().normalize().toString());
+            response.diagnostics().put("corpusPath", loadedCorpusPath);
+            response.diagnostics().put("indexFormat", InvertedIndex.FORMAT_VERSION);
+            response.diagnostics().put("processId", ProcessHandle.current().pid());
+            response.diagnostics().put("cacheBypassed", true);
+        } else cache.put(cacheKey, response);
 
         // Truy van THAT cua nguoi dung la nguon goi y tot nhat. Chi hoc tu truy
         // van CO ket qua, de khong hoc phai loi chinh ta.
@@ -330,6 +371,8 @@ public class SearchEngineFacade {
                 // Ghi ra dia TRUOC khi dung chi muc: tu day tro di, tep moi la
                 // nguon su that cua corpus — khong con ban nao trong bo nho.
                 ContentStorage.saveToJson(docs, crawledDataPath);
+                loadedCorpusPath = crawledDataPath;
+                loadedCorpusFingerprint = IndexSource.fingerprint(crawledDataPath);
                 index = indexBuilder.build(docs);
                 // Dung persistIndex() chu khong ep kieu `(InvertedIndex) index`.
                 // Ngoai viec bo mot phep ep kieu co the nem ClassCastException,
@@ -369,19 +412,16 @@ public class SearchEngineFacade {
      */
     public void reindex() throws IOException {
         List<WebDocument> docs = List.of();
-        if (Files.exists(Path.of(crawledDataPath))) {
-            docs = ContentStorage.loadFromJson(crawledDataPath);
-        }
-        if (docs.isEmpty()) {
-            // Khong co corpus da crawl thi lui ve chuoi nguon nhu luc khoi dong,
-            // de reindex tren ban demo (chi co seed) khong xoa sach chi muc.
-            for (DocumentStore store : buildStoreChain()) {
-                if (store.isAvailable()) {
-                    List<WebDocument> candidate = store.loadAll();
-                    if (!candidate.isEmpty()) {
-                        docs = candidate;
-                        break;
-                    }
+        // Use the same source precedence as startup, including the CLI corpus.
+        for (DocumentStore store : buildStoreChain()) {
+            if (store.isAvailable()) {
+                String sourceFingerprint = IndexSource.fingerprint(((JsonDocumentStore) store).path());
+                List<WebDocument> candidate = store.loadAll();
+                if (!candidate.isEmpty()) {
+                    docs = candidate;
+                    loadedCorpusPath = ((JsonDocumentStore) store).path();
+                    loadedCorpusFingerprint = sourceFingerprint;
+                    break;
                 }
             }
         }
@@ -488,6 +528,9 @@ public class SearchEngineFacade {
         stats.put("cacheHitRate", getCacheHitRate());
         stats.put("bloomFilterBits", getBloomFilterBits());
         stats.put("scorer", getScorerName());
+        stats.put("indexPath", Path.of(indexDataPath).toAbsolutePath().normalize().toString());
+        stats.put("corpusPath", loadedCorpusPath);
+        stats.put("indexFormat", InvertedIndex.FORMAT_VERSION);
         return stats;
     }
 }

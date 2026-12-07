@@ -1,0 +1,116 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 1,
+  "filesSkipped": [
+    "backend/.dockerignore"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 1,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 1
+    }
+  },
+  "results": [
+    {
+      "path": "backend/Dockerfile",
+      "language": "dockerfile",
+      "fileCategory": "infra",
+      "totalLines": 15,
+      "nonEmptyLines": 14,
+      "services": [
+        {
+          "name": "build",
+          "image": "maven:3.9-eclipse-temurin-17",
+          "ports": [],
+          "startLine": 2,
+          "endLine": 8
+        },
+        {
+          "name": "eclipse-temurin",
+          "image": "eclipse-temurin:17-jre",
+          "ports": [
+            8080
+          ],
+          "startLine": 9,
+          "endLine": 16
+        }
+      ],
+      "steps": [
+        {
+          "name": "FROM maven:3.9-eclipse-temurin-17 AS build",
+          "startLine": 2,
+          "endLine": 2
+        },
+        {
+          "name": "WORKDIR /src",
+          "startLine": 3,
+          "endLine": 3
+        },
+        {
+          "name": "COPY pom.xml .",
+          "startLine": 4,
+          "endLine": 4
+        },
+        {
+          "name": "RUN --mount=type=cache,target=/root/.m2 mvn -B -q dependency:go-",
+          "startLine": 5,
+          "endLine": 5
+        },
+        {
+          "name": "COPY src ./src",
+          "startLine": 6,
+          "endLine": 6
+        },
+        {
+          "name": "RUN --mount=type=cache,target=/root/.m2 mvn -B -q clean package ",
+          "startLine": 7,
+          "endLine": 7
+        },
+        {
+          "name": "FROM eclipse-temurin:17-jre",
+          "startLine": 9,
+          "endLine": 9
+        },
+        {
+          "name": "WORKDIR /app",
+          "startLine": 10,
+          "endLine": 10
+        },
+        {
+          "name": "COPY --from=build /src/target/vnsearch-0.0.1-SNAPSHOT.jar app.jar",
+          "startLine": 11,
+          "endLine": 11
+        },
+        {
+          "name": "ENV JAVA_OPTS=\"-XX:MaxRAMPercentage=60 -Dfile.encoding=UTF-8\"",
+          "startLine": 13,
+          "endLine": 13
+        },
+        {
+          "name": "EXPOSE 8080",
+          "startLine": 14,
+          "endLine": 14
+        },
+        {
+          "name": "ENTRYPOINT [\"sh\", \"-c\", \"exec java $JAVA_OPTS -jar app.jar\"]",
+          "startLine": 15,
+          "endLine": 15
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "serviceCount": 2,
+        "stepCount": 12
+      }
+    }
+  ]
+}

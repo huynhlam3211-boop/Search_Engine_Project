@@ -53,6 +53,7 @@ beforeEach(async () => {
   Object.defineProperty(globalThis, 'window', {
     value: {
       browser: {
+        reload: vi.fn(),
         onTabsChanged: (fn: typeof phatSuKien) => {
           phatSuKien = fn
         },
@@ -64,7 +65,31 @@ beforeEach(async () => {
   })
 
   const { useTabStore } = await import('./tabStore')
+  const { useSearchViewStore } = await import('./searchViewStore')
+  useSearchViewStore.setState({ query: null, mode: 'web', requestId: 0 })
   useTabStore.getState().init()
+})
+
+describe('reload current content', () => {
+  it('refreshes internal search results instead of the hidden web view', async () => {
+    const { useTabStore, HOME_URL } = await import('./tabStore')
+    const { useSearchViewStore } = await import('./searchViewStore')
+    phatSuKien({ tabs: [the(HOME_URL, false)], activeTabId: 't1' })
+    useSearchViewStore.setState({ query: 'bóng đá', requestId: 1 })
+    useTabStore.getState().reload()
+    expect(useSearchViewStore.getState().requestId).toBe(2)
+    expect(window.browser.reload).not.toHaveBeenCalled()
+  })
+
+  it('keeps normal web-page reload behavior', async () => {
+    const { useTabStore } = await import('./tabStore')
+    const { useSearchViewStore } = await import('./searchViewStore')
+    phatSuKien({ tabs: [the('https://test.local/article', false)], activeTabId: 't1' })
+    useSearchViewStore.setState({ query: 'bóng đá', requestId: 1 })
+    useTabStore.getState().reload()
+    expect(window.browser.reload).toHaveBeenCalledWith('t1')
+    expect(useSearchViewStore.getState().requestId).toBe(1)
+  })
 })
 
 describe('ghi lượt ghé khi điều hướng', () => {

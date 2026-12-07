@@ -1,0 +1,207 @@
+{
+  "batchFiles": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "language": "java",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "language": "java",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "language": "java",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "language": "java",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "language": "java",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "language": "java",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "language": "java",
+      "sizeLines": 169,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "language": "java",
+      "sizeLines": 113,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "language": "java",
+      "sizeLines": 116,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java",
+      "language": "java",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+      "language": "java",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/LanguageDetector.java",
+      "language": "java",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "language": "java",
+      "sizeLines": 493,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/SuggestionService.java",
+      "language": "java",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java",
+      "language": "java",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java",
+      "language": "java",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/PostingListMerger.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/TermNode.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/PostingListMerger.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/query/QueryParser.java"
+    ],
+    "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java": [],
+    "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java": [
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java": [
+      "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/IndexBuilder.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/LanguageDetector.java": [
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java": [
+      "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/datastructure/LRUCache.java",
+      "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+      "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/SuggestionService.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java"
+    ]
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus"
+}

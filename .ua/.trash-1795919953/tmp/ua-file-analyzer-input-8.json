@@ -1,0 +1,125 @@
+{
+  "batchImportData": {
+    "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/FeedController.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/main/java/com/vnsearch/model/SearchResult.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java"
+    ]
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java",
+      "language": "java",
+      "sizeLines": 98,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/FeedController.java",
+      "language": "java",
+      "sizeLines": 176,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/ImageSearchController.java",
+      "language": "java",
+      "sizeLines": 201,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java",
+      "language": "java",
+      "sizeLines": 239,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+      "language": "java",
+      "sizeLines": 389,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java",
+      "language": "java",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/ImageQuality.java",
+      "language": "java",
+      "sizeLines": 221,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStorage.java",
+      "language": "java",
+      "sizeLines": 168,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "language": "java",
+      "sizeLines": 274,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/model/SearchResult.java",
+      "language": "java",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java",
+      "language": "java",
+      "sizeLines": 184,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java",
+      "language": "java",
+      "sizeLines": 323,
+      "fileCategory": "code"
+    }
+  ]
+}

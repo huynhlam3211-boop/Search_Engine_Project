@@ -1,0 +1,1826 @@
+{
+  "nodes": [
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "type": "file",
+      "name": "localData.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "summary": "Persists visit and search histories in localStorage with bounded lists and API-shaped asynchronous wrappers.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/localData.ts:VisitDto",
+      "type": "class",
+      "name": "VisitDto",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        9,
+        16
+      ],
+      "summary": "Declares the shape of VisitDto used in localData.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/localData.ts:SearchQueryDto",
+      "type": "class",
+      "name": "SearchQueryDto",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        18,
+        23
+      ],
+      "summary": "Declares the shape of SearchQueryDto used in localData.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/localData.ts:PageDto",
+      "type": "class",
+      "name": "PageDto",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        25,
+        30
+      ],
+      "summary": "Declares the shape of PageDto used in localData.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:load",
+      "type": "function",
+      "name": "load",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        37,
+        44
+      ],
+      "summary": "Implements load within localData.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:save",
+      "type": "function",
+      "name": "save",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        46,
+        52
+      ],
+      "summary": "Implements save within localData.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:hostOf",
+      "type": "function",
+      "name": "hostOf",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        54,
+        60
+      ],
+      "summary": "Implements hostOf within localData.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:newId",
+      "type": "function",
+      "name": "newId",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        62,
+        64
+      ],
+      "summary": "Implements newId within localData.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:page",
+      "type": "function",
+      "name": "page",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        66,
+        73
+      ],
+      "summary": "Implements page within localData.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordVisit",
+      "type": "function",
+      "name": "historyApi.recordVisit",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        76,
+        92
+      ],
+      "summary": "Moves or inserts a visit at the head of a bounded persisted local history list.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordSearch",
+      "type": "function",
+      "name": "historyApi.recordSearch",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        94,
+        98
+      ],
+      "summary": "Deduplicates a query then prepends it to the bounded persisted local search history.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.visitHistory",
+      "type": "function",
+      "name": "historyApi.visitHistory",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        100,
+        110
+      ],
+      "summary": "Implements historyApi.visitHistory within localData.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.suggest",
+      "type": "function",
+      "name": "historyApi.suggest",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        112,
+        117
+      ],
+      "summary": "Requests suggestions for a nonempty prefix, returning an empty list on failures.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.deleteVisit",
+      "type": "function",
+      "name": "historyApi.deleteVisit",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        119,
+        124
+      ],
+      "summary": "Implements historyApi.deleteVisit within localData.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.deleteVisitRange",
+      "type": "function",
+      "name": "historyApi.deleteVisitRange",
+      "filePath": "desktop-app/src/renderer/src/lib/localData.ts",
+      "lineRange": [
+        127,
+        132
+      ],
+      "summary": "Implements historyApi.deleteVisitRange within localData.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/newsApi.ts",
+      "type": "file",
+      "name": "newsApi.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/newsApi.ts",
+      "summary": "Fetches and normalizes paginated feed cards from the local backend.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/newsApi.ts:FeedCard",
+      "type": "class",
+      "name": "FeedCard",
+      "filePath": "desktop-app/src/renderer/src/lib/newsApi.ts",
+      "lineRange": [
+        23,
+        32
+      ],
+      "summary": "Declares the shape of FeedCard used in newsApi.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/newsApi.ts:FeedResponse",
+      "type": "class",
+      "name": "FeedResponse",
+      "filePath": "desktop-app/src/renderer/src/lib/newsApi.ts",
+      "lineRange": [
+        34,
+        54
+      ],
+      "summary": "Declares the shape of FeedResponse used in newsApi.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/newsApi.ts:fetchFeed",
+      "type": "function",
+      "name": "fetchFeed",
+      "filePath": "desktop-app/src/renderer/src/lib/newsApi.ts",
+      "lineRange": [
+        61,
+        82
+      ],
+      "summary": "Implements fetchFeed within newsApi.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "type": "file",
+      "name": "searchApi.test.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "summary": "Exercises searchApi.ts behavior with concrete Vitest cases.",
+      "tags": [
+        "test",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/searchApi.test.ts:mockFetchJson",
+      "type": "function",
+      "name": "mockFetchJson",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "lineRange": [
+        14,
+        26
+      ],
+      "summary": "Implements mockFetchJson within searchApi.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/searchApi.test.ts:mockFetchJson.json",
+      "type": "function",
+      "name": "mockFetchJson.json",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "lineRange": [
+        22,
+        22
+      ],
+      "summary": "Implements mockFetchJson.json within searchApi.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "type": "file",
+      "name": "searchApi.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "summary": "Calls the local Spring search/suggest/image HTTP endpoints with an eight-second timeout and normalized response fields.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/searchApi.ts:SearchResultDto",
+      "type": "class",
+      "name": "SearchResultDto",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        7,
+        14
+      ],
+      "summary": "Declares the shape of SearchResultDto used in searchApi.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/searchApi.ts:SearchResponseDto",
+      "type": "class",
+      "name": "SearchResponseDto",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        16,
+        24
+      ],
+      "summary": "Declares the shape of SearchResponseDto used in searchApi.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/searchApi.ts:getJson",
+      "type": "function",
+      "name": "getJson",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        26,
+        44
+      ],
+      "summary": "Builds a local API URL, appends query parameters and fetches JSON with a deadline.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/searchApi.ts:normalizeResult",
+      "type": "function",
+      "name": "normalizeResult",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        46,
+        55
+      ],
+      "summary": "Implements normalizeResult within searchApi.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/searchApi.ts:search",
+      "type": "function",
+      "name": "search",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        57,
+        79
+      ],
+      "summary": "Requests /api/search and normalizes result fields and server-applied pagination.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/searchApi.ts:ImageResultDto",
+      "type": "class",
+      "name": "ImageResultDto",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        81,
+        91
+      ],
+      "summary": "Declares the shape of ImageResultDto used in searchApi.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/searchApi.ts:ImageResponseDto",
+      "type": "class",
+      "name": "ImageResponseDto",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        93,
+        125
+      ],
+      "summary": "Declares the shape of ImageResponseDto used in searchApi.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/searchApi.ts:normalizeImage",
+      "type": "function",
+      "name": "normalizeImage",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        127,
+        138
+      ],
+      "summary": "Implements normalizeImage within searchApi.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/searchApi.ts:searchImages",
+      "type": "function",
+      "name": "searchImages",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        140,
+        161
+      ],
+      "summary": "Requests /api/images and filters normalized entries with missing image URLs.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/searchApi.ts:suggest",
+      "type": "function",
+      "name": "suggest",
+      "filePath": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "lineRange": [
+        163,
+        178
+      ],
+      "summary": "Requests suggestions for a nonempty prefix, returning an empty list on failures.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/seedSites.ts",
+      "type": "file",
+      "name": "seedSites.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/seedSites.ts",
+      "summary": "Defines initial website shortcut and bookmark data.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/seedSites.ts:SeedSite",
+      "type": "class",
+      "name": "SeedSite",
+      "filePath": "desktop-app/src/renderer/src/lib/seedSites.ts",
+      "lineRange": [
+        1,
+        4
+      ],
+      "summary": "Declares the shape of SeedSite used in seedSites.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/site.test.ts",
+      "type": "file",
+      "name": "site.test.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/site.test.ts",
+      "summary": "Exercises site.ts behavior with concrete Vitest cases.",
+      "tags": [
+        "test",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "type": "file",
+      "name": "site.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/site.ts",
+      "summary": "Parses display hosts and derives deterministic website colors and initials.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "function",
+      "name": "hostOf",
+      "filePath": "desktop-app/src/renderer/src/lib/site.ts",
+      "lineRange": [
+        1,
+        7
+      ],
+      "summary": "Implements hostOf within site.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/site.ts:prettyUrl",
+      "type": "function",
+      "name": "prettyUrl",
+      "filePath": "desktop-app/src/renderer/src/lib/site.ts",
+      "lineRange": [
+        9,
+        17
+      ],
+      "summary": "Implements prettyUrl within site.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/site.ts:hash32",
+      "type": "function",
+      "name": "hash32",
+      "filePath": "desktop-app/src/renderer/src/lib/site.ts",
+      "lineRange": [
+        19,
+        26
+      ],
+      "summary": "Implements hash32 within site.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "function",
+      "name": "siteGradient",
+      "filePath": "desktop-app/src/renderer/src/lib/site.ts",
+      "lineRange": [
+        44,
+        47
+      ],
+      "summary": "Implements siteGradient within site.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "function",
+      "name": "siteInitial",
+      "filePath": "desktop-app/src/renderer/src/lib/site.ts",
+      "lineRange": [
+        49,
+        54
+      ],
+      "summary": "Implements siteInitial within site.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "type": "file",
+      "name": "useBrowserShortcuts.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "summary": "Maps DOM/native shortcut names to renderer store and window commands.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:shortcutFromEvent",
+      "type": "function",
+      "name": "shortcutFromEvent",
+      "filePath": "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "lineRange": [
+        26,
+        67
+      ],
+      "summary": "Implements shortcutFromEvent within useBrowserShortcuts.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:runShortcut",
+      "type": "function",
+      "name": "runShortcut",
+      "filePath": "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "lineRange": [
+        69,
+        149
+      ],
+      "summary": "Implements runShortcut within useBrowserShortcuts.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:useBrowserShortcuts",
+      "type": "function",
+      "name": "useBrowserShortcuts",
+      "filePath": "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "lineRange": [
+        151,
+        169
+      ],
+      "summary": "Implements useBrowserShortcuts within useBrowserShortcuts.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:useBrowserShortcuts.onKeyDown",
+      "type": "function",
+      "name": "useBrowserShortcuts.onKeyDown",
+      "filePath": "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "lineRange": [
+        153,
+        159
+      ],
+      "summary": "Implements useBrowserShortcuts.onKeyDown within useBrowserShortcuts.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/main.tsx",
+      "type": "file",
+      "name": "main.tsx",
+      "filePath": "desktop-app/src/renderer/src/main.tsx",
+      "summary": "Mounts React App into the renderer DOM and loads application styles.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "type": "file",
+      "name": "bookmarkStore.ts",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "summary": "Persists a bookmark tree and implements tree edits and per-request prefix-trie construction.",
+      "tags": [
+        "state-management",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/bookmarkStore.ts:BookmarkNode",
+      "type": "class",
+      "name": "BookmarkNode",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        6,
+        11
+      ],
+      "summary": "Declares the shape of BookmarkNode used in bookmarkStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/bookmarkStore.ts:BookmarkState",
+      "type": "class",
+      "name": "BookmarkState",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        13,
+        20
+      ],
+      "summary": "Declares the shape of BookmarkState used in bookmarkStore.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:createId",
+      "type": "function",
+      "name": "createId",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        22,
+        24
+      ],
+      "summary": "Implements createId within bookmarkStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:findNode",
+      "type": "function",
+      "name": "findNode",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        26,
+        37
+      ],
+      "summary": "Implements findNode within bookmarkStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:removeNodeById",
+      "type": "function",
+      "name": "removeNodeById",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        39,
+        49
+      ],
+      "summary": "Implements removeNodeById within bookmarkStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:collectBookmarks",
+      "type": "function",
+      "name": "collectBookmarks",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        51,
+        63
+      ],
+      "summary": "Depth-first traverses the bookmark tree and returns nodes with URLs.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:collectBookmarks.walk",
+      "type": "function",
+      "name": "collectBookmarks.walk",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        53,
+        60
+      ],
+      "summary": "Implements collectBookmarks.walk within bookmarkStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.addFolder",
+      "type": "function",
+      "name": "useBookmarkStore.addFolder",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        78,
+        86
+      ],
+      "summary": "Implements useBookmarkStore.addFolder within bookmarkStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.removeNode",
+      "type": "function",
+      "name": "useBookmarkStore.removeNode",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        88,
+        94
+      ],
+      "summary": "Implements useBookmarkStore.removeNode within bookmarkStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.toggleBookmark",
+      "type": "function",
+      "name": "useBookmarkStore.toggleBookmark",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        96,
+        108
+      ],
+      "summary": "Implements useBookmarkStore.toggleBookmark within bookmarkStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.isBookmarked",
+      "type": "function",
+      "name": "useBookmarkStore.isBookmarked",
+      "filePath": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "lineRange": [
+        110,
+        110
+      ],
+      "summary": "Implements useBookmarkStore.isBookmarked within bookmarkStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/localData.ts:VisitDto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/localData.ts:SearchQueryDto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/localData.ts:PageDto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:load",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:hostOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:newId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:page",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordVisit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordSearch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.visitHistory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.suggest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.deleteVisit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.deleteVisitRange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordVisit",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:load",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordVisit",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:newId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordVisit",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordVisit",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:save",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordSearch",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:load",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordSearch",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:newId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.recordSearch",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:save",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.visitHistory",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:load",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.visitHistory",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:page",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.suggest",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:load",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.deleteVisit",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:save",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.deleteVisit",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:load",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.deleteVisitRange",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:load",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/localData.ts:historyApi.deleteVisitRange",
+      "target": "function:desktop-app/src/renderer/src/lib/localData.ts:save",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/newsApi.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/newsApi.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/newsApi.ts:FeedCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/newsApi.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/newsApi.ts:FeedResponse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/newsApi.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/newsApi.ts:fetchFeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/newsApi.ts:fetchFeed",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:getJson",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.test.ts:mockFetchJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.test.ts:mockFetchJson.json",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/searchApi.ts:SearchResultDto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/searchApi.ts:SearchResponseDto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:getJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:normalizeResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/searchApi.ts:ImageResultDto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/searchApi.ts:ImageResponseDto",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:normalizeImage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:searchImages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:suggest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/searchApi.ts:search",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:getJson",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/searchApi.ts:searchImages",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:getJson",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/searchApi.ts:suggest",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:getJson",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/seedSites.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/seedSites.ts:SeedSite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/site.test.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:prettyUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hash32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hash32",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "file:desktop-app/src/renderer/src/store/findStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "file:desktop-app/src/renderer/src/store/pagesStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:shortcutFromEvent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:runShortcut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:useBrowserShortcuts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:useBrowserShortcuts.onKeyDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:useBrowserShortcuts",
+      "target": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:runShortcut",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:useBrowserShortcuts.onKeyDown",
+      "target": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:shortcutFromEvent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:useBrowserShortcuts.onKeyDown",
+      "target": "function:desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts:runShortcut",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/main.tsx",
+      "target": "file:desktop-app/src/renderer/src/App.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/main.tsx",
+      "target": "file:desktop-app/src/renderer/src/index.css",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/seedSites.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/bookmarkStore.ts:BookmarkNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/bookmarkStore.ts:BookmarkState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:createId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:findNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:removeNodeById",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:collectBookmarks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:collectBookmarks.walk",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.addFolder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.removeNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.toggleBookmark",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.isBookmarked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.searchByPrefix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.addFolder",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:findNode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.addFolder",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:createId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.removeNode",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:removeNodeById",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.toggleBookmark",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:collectBookmarks",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.toggleBookmark",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:removeNodeById",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.toggleBookmark",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:createId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.isBookmarked",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:collectBookmarks",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:useBookmarkStore.searchByPrefix",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:collectBookmarks",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/localData.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/browsingStore.ts:BrowsingState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:shouldSkip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:rangeStart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.nap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.ghi",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.deleteVisit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.deleteVisitRange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:groupByDay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:dayLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/browsingStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:timeOfDay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.ghi",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:shouldSkip",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/browsingStore.ts:useBrowsingStore.deleteVisitRange",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:rangeStart",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/store/browsingStore.ts:groupByDay",
+      "target": "function:desktop-app/src/renderer/src/store/browsingStore.ts:dayLabel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "file:desktop-app/src/main/downloadManager.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/downloadStore.ts:MucTaiXuong",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "class:desktop-app/src/renderer/src/store/downloadStore.ts:DownloadStoreState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:fromLocal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.apply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.tamDung",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.tiepTuc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.huy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/downloadStore.ts",
+      "target": "function:desktop-app/src/renderer/src/store/downloadStore.ts:useDownloadStore.moTep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,1793 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "type": "file",
+      "name": "CorpusStats.java",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "summary": "Computes corpus summary statistics including daily crawl counts and host distributions.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "type": "class",
+      "name": "CorpusStats",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        64,
+        279
+      ],
+      "summary": "Computes corpus summary statistics including daily crawl counts and host distributions.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.DayCount",
+      "type": "class",
+      "name": "CorpusStats.DayCount",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        98,
+        99
+      ],
+      "summary": "Computes corpus summary statistics including daily crawl counts and host distributions.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.empty",
+      "type": "function",
+      "name": "CorpusStats.empty",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        102,
+        105
+      ],
+      "summary": "Implements empty for CorpusStats; source operations include CorpusStats, of.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "type": "function",
+      "name": "CorpusStats.from",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        123,
+        189
+      ],
+      "summary": "Implements from for CorpusStats; source operations include isEmpty, empty, newTargetFilter, size, merge, hostOf, getUrl, getLanguage, isBlank, getOutlinks, countDistinctTargets, max, applyAsInt, getCrawledAt, isBefore, .",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.countDistinctTargets",
+      "type": "function",
+      "name": "CorpusStats.countDistinctTargets",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        217,
+        229
+      ],
+      "summary": "Implements count distinct targets for CorpusStats; source operations include mightContain, add.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.newTargetFilter",
+      "type": "function",
+      "name": "CorpusStats.newTargetFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        231,
+        235
+      ],
+      "summary": "Implements new target filter for CorpusStats; source operations include min, max, BloomFilter.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.lastDays",
+      "type": "function",
+      "name": "CorpusStats.lastDays",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        243,
+        251
+      ],
+      "summary": "Implements last days for CorpusStats; source operations include now, minusDays, add, DayCount, toString, getOrDefault.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.toCounted",
+      "type": "function",
+      "name": "CorpusStats.toCounted",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        253,
+        257
+      ],
+      "summary": "Implements to counted for CorpusStats; source operations include size, forEach, add, Counted.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.sortedDesc",
+      "type": "function",
+      "name": "CorpusStats.sortedDesc",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        259,
+        263
+      ],
+      "summary": "Implements sorted desc for CorpusStats; source operations include toCounted, sort, comparingLong, reversed.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.hostOf",
+      "type": "function",
+      "name": "CorpusStats.hostOf",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        265,
+        278
+      ],
+      "summary": "Implements host of for CorpusStats; source operations include create, getHost, isBlank, startsWith, substring.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.DayCount.DayCount",
+      "type": "function",
+      "name": "CorpusStats.DayCount.DayCount",
+      "filePath": "backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "lineRange": [
+        98,
+        99
+      ],
+      "summary": "Constructs CorpusStats.DayCount and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "type": "file",
+      "name": "BackQueues.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "summary": "Routes tasks to host-bound FIFO queues and schedules ready hosts through a min-heap of availability times.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "type": "class",
+      "name": "BackQueues",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        73,
+        277
+      ],
+      "summary": "Routes tasks to host-bound FIFO queues and schedules ready hosts through a min-heap of availability times.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.BackQueues",
+      "type": "function",
+      "name": "BackQueues.BackQueues",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        104,
+        135
+      ],
+      "summary": "Constructs BackQueues and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.refillFrom",
+      "type": "function",
+      "name": "BackQueues.refillFrom",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        145,
+        155
+      ],
+      "summary": "Drains front tasks into host-bound back queues until no free queue remains or the front tier empties.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.poll",
+      "type": "function",
+      "name": "BackQueues.poll",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        163,
+        186
+      ],
+      "summary": "Extracts the ready host with the earliest availability, pops a FIFO task, updates its cooldown outside the heap, then reinserts a nonempty queue.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.earliestAvailableAt",
+      "type": "function",
+      "name": "BackQueues.earliestAvailableAt",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        193,
+        195
+      ],
+      "summary": "Implements earliest available at for BackQueues; source operations include isEmpty, peek.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.pendingCount",
+      "type": "function",
+      "name": "BackQueues.pendingCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        198,
+        200
+      ],
+      "summary": "Implements pending count for BackQueues.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.boundHostCount",
+      "type": "function",
+      "name": "BackQueues.boundHostCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        203,
+        205
+      ],
+      "summary": "Implements bound host count for BackQueues; source operations include size.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.queueCount",
+      "type": "function",
+      "name": "BackQueues.queueCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        207,
+        209
+      ],
+      "summary": "Implements queue count for BackQueues; source operations include size.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.hostOfQueue",
+      "type": "function",
+      "name": "BackQueues.hostOfQueue",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        212,
+        214
+      ],
+      "summary": "Implements host of queue for BackQueues.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.nextFreeSlot",
+      "type": "function",
+      "name": "BackQueues.nextFreeSlot",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        219,
+        228
+      ],
+      "summary": "Implements next free slot for BackQueues; source operations include isEmpty, peekFirst, pollFirst.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.fillSlot",
+      "type": "function",
+      "name": "BackQueues.fillSlot",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        235,
+        250
+      ],
+      "summary": "Implements fill slot for BackQueues; source operations include poll, get, host, push, bind.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.bind",
+      "type": "function",
+      "name": "BackQueues.bind",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        252,
+        259
+      ],
+      "summary": "Implements bind for BackQueues; source operations include equals, remove, put.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.push",
+      "type": "function",
+      "name": "BackQueues.push",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        261,
+        269
+      ],
+      "summary": "Implements push for BackQueues; source operations include get, addLast, insert.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.markEmpty",
+      "type": "function",
+      "name": "BackQueues.markEmpty",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "lineRange": [
+        271,
+        276
+      ],
+      "summary": "Implements mark empty for BackQueues; source operations include addLast.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "type": "file",
+      "name": "BloomFilter.java",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "summary": "Probabilistic string membership filter using packed long-array bits and double hashing.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "type": "class",
+      "name": "BloomFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        44,
+        163
+      ],
+      "summary": "Probabilistic string membership filter using packed long-array bits and double hashing.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.BloomFilter@50",
+      "type": "function",
+      "name": "BloomFilter.BloomFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        50,
+        64
+      ],
+      "summary": "Constructs BloomFilter and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.BloomFilter@67",
+      "type": "function",
+      "name": "BloomFilter.BloomFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        67,
+        71
+      ],
+      "summary": "Constructs BloomFilter and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getNumBits",
+      "type": "function",
+      "name": "BloomFilter.getNumBits",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        73,
+        75
+      ],
+      "summary": "Returns num bits from BloomFilter state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getNumHashes",
+      "type": "function",
+      "name": "BloomFilter.getNumHashes",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        77,
+        79
+      ],
+      "summary": "Returns num hashes from BloomFilter state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.add",
+      "type": "function",
+      "name": "BloomFilter.add",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        82,
+        89
+      ],
+      "summary": "Hashes the string twice and sets numHashes positions in a packed bit array.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.mightContain",
+      "type": "function",
+      "name": "BloomFilter.mightContain",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        96,
+        106
+      ],
+      "summary": "Hashes the string twice and checks every required bit; a missing bit proves absence.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.indexFor",
+      "type": "function",
+      "name": "BloomFilter.indexFor",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        108,
+        111
+      ],
+      "summary": "Implements index for for BloomFilter; source operations include return, floorMod.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.setBit",
+      "type": "function",
+      "name": "BloomFilter.setBit",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        113,
+        115
+      ],
+      "summary": "Updates bit on BloomFilter.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getBit",
+      "type": "function",
+      "name": "BloomFilter.getBit",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        117,
+        119
+      ],
+      "summary": "Returns bit from BloomFilter state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash1",
+      "type": "function",
+      "name": "BloomFilter.hash1",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        125,
+        133
+      ],
+      "summary": "Implements hash1 for BloomFilter; source operations include getBytes.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash2",
+      "type": "function",
+      "name": "BloomFilter.hash2",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        139,
+        149
+      ],
+      "summary": "Implements hash2 for BloomFilter; source operations include length, charAt.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.main",
+      "type": "function",
+      "name": "BloomFilter.main",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "lineRange": [
+        152,
+        162
+      ],
+      "summary": "Implements main for BloomFilter; source operations include BloomFilter, println, getNumBits, getNumHashes, add, mightContain.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "type": "file",
+      "name": "MinHeap.java",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "summary": "Generic binary min-heap supporting insertion, extraction, replacement, and linear-time heap construction.",
+      "tags": [
+        "code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "type": "class",
+      "name": "MinHeap",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        52,
+        241
+      ],
+      "summary": "Generic binary min-heap supporting insertion, extraction, replacement, and linear-time heap construction.",
+      "tags": [
+        "class",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.MinHeap@57",
+      "type": "function",
+      "name": "MinHeap.MinHeap",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        57,
+        60
+      ],
+      "summary": "Constructs MinHeap and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.MinHeap@66",
+      "type": "function",
+      "name": "MinHeap.MinHeap",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        66,
+        70
+      ],
+      "summary": "Constructs MinHeap and initializes its collaborators or state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.heapify",
+      "type": "function",
+      "name": "MinHeap.heapify",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        73,
+        78
+      ],
+      "summary": "Implements heapify for MinHeap; source operations include size, siftDown.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.size",
+      "type": "function",
+      "name": "MinHeap.size",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        80,
+        82
+      ],
+      "summary": "Returns size from MinHeap state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.isEmpty",
+      "type": "function",
+      "name": "MinHeap.isEmpty",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        84,
+        86
+      ],
+      "summary": "Returns is empty from MinHeap state.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.peek",
+      "type": "function",
+      "name": "MinHeap.peek",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        89,
+        94
+      ],
+      "summary": "Implements peek for MinHeap; source operations include isEmpty, NoSuchElementException, get.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.insert",
+      "type": "function",
+      "name": "MinHeap.insert",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        97,
+        100
+      ],
+      "summary": "Implements insert for MinHeap; source operations include add, siftUp, size.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.extractMin",
+      "type": "function",
+      "name": "MinHeap.extractMin",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        103,
+        114
+      ],
+      "summary": "Implements extract min for MinHeap; source operations include isEmpty, NoSuchElementException, get, remove, size, set, siftDown.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftUp",
+      "type": "function",
+      "name": "MinHeap.siftUp",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        121,
+        133
+      ],
+      "summary": "Implements sift up for MinHeap; source operations include get, compare, set.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftDown",
+      "type": "function",
+      "name": "MinHeap.siftDown",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        140,
+        162
+      ],
+      "summary": "Implements sift down for MinHeap; source operations include size, get, compare, set.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.topK",
+      "type": "function",
+      "name": "MinHeap.topK",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        187,
+        219
+      ],
+      "summary": "Implements top k for MinHeap; source operations include isEmpty, min, size, add, compare, peek, extractMin, insert, reverse.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.main",
+      "type": "function",
+      "name": "MinHeap.main",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "lineRange": [
+        222,
+        240
+      ],
+      "summary": "Implements main for MinHeap; source operations include naturalOrder, asList, insert, print, isEmpty, extractMin, println, peek, topK.",
+      "tags": [
+        "method",
+        "java"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.DayCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.DayCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.empty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.empty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.countDistinctTargets",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.countDistinctTargets",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.newTargetFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.newTargetFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.lastDays",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.lastDays",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.toCounted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.toCounted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.sortedDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.sortedDesc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.hostOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.hostOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.DayCount.DayCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.DayCount",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.DayCount.DayCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.empty",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 127
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.newTargetFilter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 133
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 145
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.countDistinctTargets",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 156
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.sortedDesc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 185
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.toCounted",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 186
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.from",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.lastDays",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 188
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.sortedDesc",
+      "target": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.toCounted",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 260
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.BackQueues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.BackQueues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.refillFrom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.refillFrom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.poll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.poll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.earliestAvailableAt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.earliestAvailableAt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.pendingCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.pendingCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.boundHostCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.boundHostCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.queueCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.queueCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.hostOfQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.hostOfQueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.nextFreeSlot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.nextFreeSlot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.fillSlot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.fillSlot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.bind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.bind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.push",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.push",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.markEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.markEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.refillFrom",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.nextFreeSlot",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 147
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.refillFrom",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.fillSlot",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 151
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.poll",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.markEmpty",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 180
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.fillSlot",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.push",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 247
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.fillSlot",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/BackQueues.java:BackQueues.bind",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 246
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.BloomFilter@50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.BloomFilter@50",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.BloomFilter@67",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.BloomFilter@67",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getNumBits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getNumBits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getNumHashes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getNumHashes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.mightContain",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.mightContain",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.indexFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.indexFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.setBit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.setBit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getBit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getBit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.add",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash1",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 83
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.add",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash2",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 84
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.add",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.indexFor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 86
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.add",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.setBit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 87
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.mightContain",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash1",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 97
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.mightContain",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.hash2",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 98
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.mightContain",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.indexFor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 100
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.mightContain",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/BloomFilter.java:BloomFilter.getBit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 101
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.MinHeap@57",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.MinHeap@57",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.MinHeap@66",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.MinHeap@66",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.heapify",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.heapify",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.isEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.isEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.peek",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.peek",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.insert",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.insert",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.extractMin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.extractMin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.topK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.topK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.MinHeap@66",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.heapify",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 69
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.heapify",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftDown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 76
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.insert",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftUp",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 99
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.extractMin",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.siftDown",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 111
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/MinHeap.java:MinHeap.topK",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "lineNumber": 238
+    }
+  ]
+}

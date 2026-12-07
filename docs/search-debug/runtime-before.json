@@ -1,0 +1,16 @@
+﻿[
+    {
+        "ProcessId":  37292,
+        "ParentProcessId":  22400,
+        "Name":  "java.exe",
+        "CommandLine":  "C:\\Users\\ThinkPad\\AppData\\Roaming\\Code\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\latest\\bin\\java.exe -XX:TieredStopAtLevel=1 -cp @C:\\Users\\ThinkPad\\AppData\\Local\\Temp\\spring-boot-11414565184270403866.argfile com.vnsearch.SearchEngineApplication",
+        "CreationDate":  "\/Date(1796655732122)\/"
+    },
+    {
+        "ProcessId":  22400,
+        "ParentProcessId":  38108,
+        "Name":  "java.exe",
+        "CommandLine":  "\"C:\\Users\\ThinkPad\\AppData\\Roaming\\Code\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\latest\\bin\\java.exe\"       --enable-native-access=ALL-UNNAMED          -classpath \"C:\\Users\\ThinkPad\\.m2\\wrapper\\dists\\apache-maven-3.9.16\\0daed3be3ebd1c706f0e69e8b07c6b73f5cc4ea3dfce72a8d0ec2e849ca2ddb0\\boot\\plexus-classworlds-2.11.0.jar\"   \"-Dclassworlds.conf=C:\\Users\\ThinkPad\\.m2\\wrapper\\dists\\apache-maven-3.9.16\\0daed3be3ebd1c706f0e69e8b07c6b73f5cc4ea3dfce72a8d0ec2e849ca2ddb0\\bin\\m2.conf\"   \"-Dmaven.home=C:\\Users\\ThinkPad\\.m2\\wrapper\\dists\\apache-maven-3.9.16\\0daed3be3ebd1c706f0e69e8b07c6b73f5cc4ea3dfce72a8d0ec2e849ca2ddb0\"   \"-Dlibrary.jansi.path=C:\\Users\\ThinkPad\\.m2\\wrapper\\dists\\apache-maven-3.9.16\\0daed3be3ebd1c706f0e69e8b07c6b73f5cc4ea3dfce72a8d0ec2e849ca2ddb0\\lib\\jansi-native\"   \"-Dmaven.multiModuleProjectDirectory=C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\"   org.codehaus.plexus.classworlds.launcher.Launcher  spring-boot:run",
+        "CreationDate":  "\/Date(1796655728855)\/"
+    }
+]

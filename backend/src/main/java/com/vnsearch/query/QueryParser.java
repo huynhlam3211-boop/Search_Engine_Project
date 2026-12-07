@@ -40,6 +40,7 @@ import java.util.regex.Pattern;
 public class QueryParser {
 
     private static final Pattern PHRASE_PATTERN = Pattern.compile("\"([^\"]*)\"");
+    private static final Pattern QUERY_PART = Pattern.compile("\"[^\"]*\"|\\S+");
     private static final String OR_KEYWORD = "OR";
     private static final String SITE_PREFIX = "site:";
 
@@ -64,7 +65,12 @@ public class QueryParser {
      */
     public record ParsedQuery(List<String> mustTerms, List<List<String>> phrases,
                                List<String> excludedTerms, List<List<String>> orGroups,
-                               String siteFilter) {
+                               String siteFilter, String normalizedText, List<String> originalPhrases) {
+
+        public ParsedQuery(List<String> mustTerms, List<List<String>> phrases,
+                           List<String> excludedTerms, List<List<String>> orGroups, String siteFilter) {
+            this(mustTerms, phrases, excludedTerms, orGroups, siteFilter, "", List.of());
+        }
 
         /** Constructor rut gon giu tuong thich voi ma cu (khong OR, khong site:). */
         public ParsedQuery(List<String> mustTerms, List<List<String>> phrases, List<String> excludedTerms) {
@@ -153,10 +159,12 @@ public class QueryParser {
         List<String> excludedTerms = tokenizeToTerms(String.join(" ", excludedRaw));
 
         List<List<String>> phrases = new ArrayList<>();
+        List<String> originalPhrases = new ArrayList<>();
         for (String phraseRaw : phrasesRaw) {
             List<String> phraseTerms = tokenizeToTerms(phraseRaw);
             if (!phraseTerms.isEmpty()) {
                 phrases.add(phraseTerms);
+                originalPhrases.add(com.vnsearch.ranking.SearchText.normalize(phraseRaw));
             }
         }
 
@@ -174,7 +182,12 @@ public class QueryParser {
             }
         }
 
-        return new ParsedQuery(mustTerms, phrases, excludedTerms, orGroups, siteFilter);
+        // Preserve the original positive text, including stopwords and word order.
+        // OR alternatives do not describe a single phrase.
+        String positiveText = orGroupsRaw.isEmpty()
+                ? positiveText(rawQuery) : "";
+        return new ParsedQuery(mustTerms, phrases, excludedTerms, orGroups, siteFilter,
+                positiveText, List.copyOf(originalPhrases));
     }
 
     /**
@@ -197,8 +210,9 @@ public class QueryParser {
         for (String term : parsed.mustTerms()) {
             children.add(new TermNode(term));
         }
-        for (List<String> phrase : parsed.phrases()) {
-            children.add(new PhraseNode(phrase));
+        for (int i = 0; i < parsed.phrases().size(); i++) {
+            String original = i < parsed.originalPhrases().size() ? parsed.originalPhrases().get(i) : null;
+            children.add(new PhraseNode(parsed.phrases().get(i), original));
         }
         for (List<String> group : parsed.orGroups()) {
             List<QueryNode> alternatives = new ArrayList<>(group.size());
@@ -214,6 +228,18 @@ public class QueryParser {
             children.add(new NotNode(new TermNode(excluded)));
         }
         return new AndNode(children);
+    }
+
+    private static String positiveText(String rawQuery) {
+        StringBuilder positive = new StringBuilder();
+        Matcher parts = QUERY_PART.matcher(rawQuery);
+        while (parts.find()) {
+            String part = parts.group();
+            if (!part.startsWith("\"") && (part.startsWith("-")
+                    || part.toLowerCase(Locale.ROOT).startsWith(SITE_PREFIX))) continue;
+            positive.append(part).append(' ');
+        }
+        return com.vnsearch.ranking.SearchText.normalize(positive.toString());
     }
 
     private List<String> tokenizeToTerms(String text) {

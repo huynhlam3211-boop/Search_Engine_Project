@@ -1,0 +1,147 @@
+{
+  "batchImportData": {
+    ".archify/architecture-coccoc-plus-20261128-222941/crawling.browser-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/crawling.delivery.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/crawling.finalize-summary.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/crawling.finalize.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/crawling.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/crawling.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/indexing.browser-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/indexing.delivery.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/indexing.finalize-summary.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/indexing.finalize.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/indexing.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/indexing.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/query-processing.browser-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/query-processing.delivery.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/query-processing.finalize-summary.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/query-processing.finalize.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/query-processing.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/query-processing.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/ranking.browser-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/ranking.delivery.json": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/crawling.browser-check.json",
+      "language": "json",
+      "sizeLines": 961,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/crawling.delivery.json",
+      "language": "json",
+      "sizeLines": 17,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/crawling.finalize-summary.json",
+      "language": "json",
+      "sizeLines": 56,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/crawling.finalize.json",
+      "language": "json",
+      "sizeLines": 1256,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/crawling.html",
+      "language": "html",
+      "sizeLines": 16613,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/crawling.json",
+      "language": "json",
+      "sizeLines": 310,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/indexing.browser-check.json",
+      "language": "json",
+      "sizeLines": 925,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/indexing.delivery.json",
+      "language": "json",
+      "sizeLines": 17,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/indexing.finalize-summary.json",
+      "language": "json",
+      "sizeLines": 56,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/indexing.finalize.json",
+      "language": "json",
+      "sizeLines": 1220,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/indexing.html",
+      "language": "html",
+      "sizeLines": 16548,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/indexing.json",
+      "language": "json",
+      "sizeLines": 203,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/query-processing.browser-check.json",
+      "language": "json",
+      "sizeLines": 949,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/query-processing.delivery.json",
+      "language": "json",
+      "sizeLines": 17,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/query-processing.finalize-summary.json",
+      "language": "json",
+      "sizeLines": 56,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/query-processing.finalize.json",
+      "language": "json",
+      "sizeLines": 1244,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/query-processing.html",
+      "language": "html",
+      "sizeLines": 16600,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/query-processing.json",
+      "language": "json",
+      "sizeLines": 274,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/ranking.browser-check.json",
+      "language": "json",
+      "sizeLines": 949,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/ranking.delivery.json",
+      "language": "json",
+      "sizeLines": 17,
+      "fileCategory": "config"
+    }
+  ]
+}

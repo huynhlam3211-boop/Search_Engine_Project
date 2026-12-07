@@ -54,7 +54,17 @@ public class IndexPersistence {
         if (parent != null) {
             Files.createDirectories(parent);
         }
-        createMapper().writeValue(new File(path), index.exportData());
+        Path absolute = filePath.toAbsolutePath();
+        Path temporary = Files.createTempFile(absolute.getParent(), "index-", ".tmp");
+        try {
+            createMapper().writeValue(temporary.toFile(), index.exportData());
+            try {
+                Files.move(temporary, absolute, java.nio.file.StandardCopyOption.ATOMIC_MOVE,
+                        java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+            } catch (java.nio.file.AtomicMoveNotSupportedException unsupported) {
+                Files.move(temporary, absolute, java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+            }
+        } finally { Files.deleteIfExists(temporary); }
     }
 
     /**
@@ -81,6 +91,7 @@ public class IndexPersistence {
         if (data.version() != InvertedIndex.FORMAT_VERSION) {
             throw new IOException(formatMismatchMessage(path, data.version()));
         }
+        if (data.fields() == null) throw new IOException("Missing field postings in " + path + "; rebuild from corpus");
         checkTokenizerMatches(path, data.tokenizer(), tokenizer);
         return InvertedIndex.importData(data, tokenizer);
     }

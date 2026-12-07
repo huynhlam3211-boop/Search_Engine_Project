@@ -1,0 +1,1139 @@
+{
+  "batches": [
+    4,
+    5,
+    6,
+    7,
+    19,
+    20
+  ],
+  "warnings": [
+    "Bundled Java extraction omitted abstract interface signatures; exact source declarations were supplemented. Implicit generated record accessors are not declared nodes.",
+    "Call edges are conservative static source relationships, not exhaustive runtime dispatch; ambiguous overloads and dynamic receivers are omitted.",
+    "Abstract declaration supplement was audited and restricted to interface files; earlier false call-site matches were removed before final merge.",
+    "Nested declarations and interface default/static bodies omitted by bundled extraction were manually source-inspected and added by exact ranges."
+  ],
+  "methodIds": {
+    "backend/src/main/java/com/vnsearch/controller/HealthController.java": [
+      "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.HealthController",
+      "function:backend/src/main/java/com/vnsearch/controller/HealthController.java:HealthController.health"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/SearchController.java": [
+      "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.SearchController",
+      "function:backend/src/main/java/com/vnsearch/controller/SearchController.java:SearchController.search"
+    ],
+    "backend/src/main/java/com/vnsearch/controller/SuggestController.java": [
+      "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.SuggestController",
+      "function:backend/src/main/java/com/vnsearch/controller/SuggestController.java:SuggestController.suggest"
+    ],
+    "backend/src/main/java/com/vnsearch/datastructure/Trie.java": [
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.clear",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.normalize",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@99",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.insert@119",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.search",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.startsWith",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.findNode",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.getSuggestions",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.collectWords",
+      "function:backend/src/main/java/com/vnsearch/datastructure/Trie.java:Trie.main"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.EvaluationHarness@71",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.EvaluationHarness@75",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.search",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java:EvaluationHarness.candidateCount"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.MemoryBreakdown",
+      "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.usedBytes",
+      "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.settle",
+      "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.mb",
+      "function:backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java:MemoryBreakdown.main"
+    ],
+    "backend/src/main/java/com/vnsearch/index/IndexPersistence.java": [
+      "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.createMapper",
+      "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.save",
+      "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.load@74",
+      "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.checkTokenizerMatches",
+      "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.formatMismatchMessage",
+      "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.load@137",
+      "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.saveRaw",
+      "function:backend/src/main/java/com/vnsearch/index/IndexPersistence.java:IndexPersistence.main"
+    ],
+    "backend/src/main/java/com/vnsearch/index/PostingCursor.java": [
+      "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.docId",
+      "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.termFrequency",
+      "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.positions",
+      "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.next",
+      "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.skipTo",
+      "function:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor.size"
+    ],
+    "backend/src/main/java/com/vnsearch/index/SearchIndex.java": [
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getPostings",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getDocumentFrequency",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getTermFrequency",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getPositions",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getBodyText",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.cursor",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getDocument",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getTermCount",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getDocLength",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getAverageDocLength",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getTotalDocs",
+      "function:backend/src/main/java/com/vnsearch/index/SearchIndex.java:SearchIndex.getAllDocuments"
+    ],
+    "backend/src/main/java/com/vnsearch/index/Tokenizer.java": [
+      "function:backend/src/main/java/com/vnsearch/index/Tokenizer.java:Tokenizer.tokenize",
+      "function:backend/src/main/java/com/vnsearch/index/Tokenizer.java:Tokenizer.name"
+    ],
+    "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java": [
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.sharedDictionary",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.VietnameseTokenizer@120",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.VietnameseTokenizer@129",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.loadResourceLines",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.normalizeForLookup",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.splitIntoSyllables",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.stripDiacritics",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.indexOfMark",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.isCombiningMark",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.name",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.tokenize",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.joinWithUnderscore",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java:VietnameseTokenizer.main"
+    ],
+    "backend/src/main/java/com/vnsearch/model/SearchResponse.java": [],
+    "backend/src/main/java/com/vnsearch/query/CandidateResolver.java": [
+      "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.CandidateResolver",
+      "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.resolve",
+      "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.applyFilters",
+      "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.relaxAndRetry",
+      "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.attempt",
+      "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.isUnmatchable",
+      "function:backend/src/main/java/com/vnsearch/query/CandidateResolver.java:CandidateResolver.buildQueryTermFrequency"
+    ],
+    "backend/src/main/java/com/vnsearch/query/PostingListMerger.java": [
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.PostingListMerger",
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.docIdsOf",
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.intersect",
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.union",
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.intersectCursors",
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.intersectAll",
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.intersectCursorWithList",
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.matchesPhrase",
+      "function:backend/src/main/java/com/vnsearch/query/PostingListMerger.java:PostingListMerger.main"
+    ],
+    "backend/src/main/java/com/vnsearch/query/QueryParser.java": [
+      "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.QueryParser@48",
+      "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.QueryParser@52",
+      "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.parse",
+      "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.buildAst",
+      "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.tokenizeToTerms",
+      "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.main"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/AndNode.java": [
+      "function:backend/src/main/java/com/vnsearch/query/ast/AndNode.java:AndNode.evaluate",
+      "function:backend/src/main/java/com/vnsearch/query/ast/AndNode.java:AndNode.estimatedSize",
+      "function:backend/src/main/java/com/vnsearch/query/ast/AndNode.java:AndNode.describe"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/NotNode.java": [
+      "function:backend/src/main/java/com/vnsearch/query/ast/NotNode.java:NotNode.evaluate",
+      "function:backend/src/main/java/com/vnsearch/query/ast/NotNode.java:NotNode.evaluateAgainst",
+      "function:backend/src/main/java/com/vnsearch/query/ast/NotNode.java:NotNode.estimatedSize",
+      "function:backend/src/main/java/com/vnsearch/query/ast/NotNode.java:NotNode.describe"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/OrNode.java": [
+      "function:backend/src/main/java/com/vnsearch/query/ast/OrNode.java:OrNode.evaluate",
+      "function:backend/src/main/java/com/vnsearch/query/ast/OrNode.java:OrNode.estimatedSize",
+      "function:backend/src/main/java/com/vnsearch/query/ast/OrNode.java:OrNode.describe"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/ContentParser.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractDeclaredLanguage",
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractMetaDescription",
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractBodyText"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.save",
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.applyOutlinks",
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.size",
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.all",
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.saveToJson",
+      "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.loadFromJson"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.detect",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.normalizeLanguageTag",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.isViOrEn",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedVietnameseCount",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedEnglishCount",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedUndeterminedCount",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getRejectedCount",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getRejectedByLanguage",
+      "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.main"
+    ],
+    "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java": [
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.SparseMatrix",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getRows",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getCols",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.set",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.freeze",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiply",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyCsr",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyAdjacencyList",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.nnz",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.density",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.estimatedBytes",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main"
+    ],
+    "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java": [
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.SyllableTrie@98",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.SyllableTrie@106",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.tableSizeFor",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.hash",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.edgeKey",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.intern",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.idOf",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.insert",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.childOrCreate",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.allocateNode",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.growEdgeTable",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.root",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.child",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.weightAt",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.isWord",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.syllableCount",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.nodeCount",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.edgeCount",
+      "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.approximateBytes"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.main",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.analyseScoreScales",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.buildIndex",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.buildConfigs",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.evaluate",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.renderSignificanceSection",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.findByLabel",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.formatPValue",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.renderTable",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationRunner.java:EvaluationRunner.buildMarkdownReport"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java:KnownItemQueryGenerator.KnownItemQueryGenerator@62",
+      "function:backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java:KnownItemQueryGenerator.KnownItemQueryGenerator@66",
+      "function:backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java:KnownItemQueryGenerator.generate",
+      "function:backend/src/main/java/com/vnsearch/eval/KnownItemQueryGenerator.java:KnownItemQueryGenerator.pickDistinctiveTerms"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/PoolBuilder.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/PoolBuilder.java:PoolBuilder.PoolBuilder",
+      "function:backend/src/main/java/com/vnsearch/eval/PoolBuilder.java:PoolBuilder.buildPools",
+      "function:backend/src/main/java/com/vnsearch/eval/PoolBuilder.java:PoolBuilder.shorten",
+      "function:backend/src/main/java/com/vnsearch/eval/PoolBuilder.java:PoolBuilder.writePools",
+      "function:backend/src/main/java/com/vnsearch/eval/PoolBuilder.java:PoolBuilder.loadQrels",
+      "function:backend/src/main/java/com/vnsearch/eval/PoolBuilder.java:PoolBuilder.summarise"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java:QrelsEvaluationRunner.main",
+      "function:backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java:QrelsEvaluationRunner.poolConfigs",
+      "function:backend/src/main/java/com/vnsearch/eval/QrelsEvaluationRunner.java:QrelsEvaluationRunner.buildIndex"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.main",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.report",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.timeDp",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.timeGreedy",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.compareSegmentations",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.countDifferingBoundaries",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.firstDifference",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.render",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.segmentGreedy",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.flattenToStringSet",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.text",
+      "function:backend/src/main/java/com/vnsearch/eval/TokenizerBenchmark.java:TokenizerBenchmark.splitIntoSyllables"
+    ],
+    "backend/src/main/java/com/vnsearch/index/InvertedIndex.java": [
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.InvertedIndex@69",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.InvertedIndex@73",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.addDocument@86",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.indexableText",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.addDocument@115",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getPostings",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getDocumentFrequency",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getTermFrequency",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getPositions",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.cursor",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.binarySearchPosting",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getDocument",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getBodyText",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getTermCount",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getDocLength",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getAverageDocLength",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getTotalDocs",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getAllDocuments",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getInternedTermCount",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getAllTerms",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.exportData",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.importData",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.recomputeDerivedState",
+      "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.main"
+    ],
+    "backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java": [
+      "function:backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java:MaxWeightSegmenter.MaxWeightSegmenter@74",
+      "function:backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java:MaxWeightSegmenter.MaxWeightSegmenter@78",
+      "function:backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java:MaxWeightSegmenter.segment",
+      "function:backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java:MaxWeightSegmenter.relax",
+      "function:backend/src/main/java/com/vnsearch/index/MaxWeightSegmenter.java:MaxWeightSegmenter.traceBack"
+    ],
+    "backend/src/main/java/com/vnsearch/index/Posting.java": [
+      "function:backend/src/main/java/com/vnsearch/index/Posting.java:Posting.positionCount",
+      "function:backend/src/main/java/com/vnsearch/index/Posting.java:Posting.equals",
+      "function:backend/src/main/java/com/vnsearch/index/Posting.java:Posting.hashCode",
+      "function:backend/src/main/java/com/vnsearch/index/Posting.java:Posting.toString"
+    ],
+    "backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java": [
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.VietnameseWordDictionary@116",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.VietnameseWordDictionary@124",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.weightOf",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.log2",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.load",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.parsePositiveInt",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.addWord",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.normalize",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.trie",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.wordCount",
+      "function:backend/src/main/java/com/vnsearch/index/VietnameseWordDictionary.java:VietnameseWordDictionary.compoundCount"
+    ],
+    "backend/src/main/java/com/vnsearch/model/WebDocument.java": [
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.WebDocument@34",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.WebDocument@37",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getDocId",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getUrl",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getTitle",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getMetaDescription",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setMetaDescription",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getBodyText",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getOutlinks",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setOutlinks",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getLanguage",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setLanguage",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getCrawledAt",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setCrawledAt",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.withoutBodyText",
+      "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.toString"
+    ],
+    "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java": [
+      "function:backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java:DomainFilter.isApplicable",
+      "function:backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java:DomainFilter.apply",
+      "function:backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java:DomainFilter.hostOf",
+      "function:backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java:DomainFilter.name"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java:BM25Scorer.BM25Scorer@56",
+      "function:backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java:BM25Scorer.BM25Scorer@60",
+      "function:backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java:BM25Scorer.idf",
+      "function:backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java:BM25Scorer.score",
+      "function:backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java:BM25Scorer.prepare",
+      "function:backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java:BM25Scorer.name"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/PageRankService.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/PageRankService.java:PageRankService.computePageRank",
+      "function:backend/src/main/java/com/vnsearch/ranking/PageRankService.java:PageRankService.main"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java": [
+      "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.evaluate",
+      "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.estimatedSize",
+      "function:backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java:PhraseNode.describe"
+    ],
+    "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java": [],
+    "backend/src/main/java/com/vnsearch/query/ast/TermNode.java": [
+      "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.evaluate",
+      "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.estimatedSize",
+      "function:backend/src/main/java/com/vnsearch/query/ast/TermNode.java:TermNode.describe"
+    ],
+    "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java": [
+      "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.apply",
+      "function:backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java:CandidateFilter.name"
+    ],
+    "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java": [
+      "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.MaxCandidatesFilter@33",
+      "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.MaxCandidatesFilter@37",
+      "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.isApplicable",
+      "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.apply",
+      "function:backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java:MaxCandidatesFilter.name"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.from",
+      "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.matches",
+      "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.isEmpty",
+      "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.titleMatchRatio",
+      "function:backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java:QuerySyllables.stripPunctuation"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.score@39",
+      "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.name",
+      "function:backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java:RelevanceScorer.score@58"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.ResultRanker@46",
+      "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.ResultRanker@50",
+      "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.rank",
+      "function:backend/src/main/java/com/vnsearch/ranking/ResultRanker.java:ResultRanker.main"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@59",
+      "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@63",
+      "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.ScorerFactory@68",
+      "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.createBase",
+      "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@95",
+      "function:backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java:ScorerFactory.create@99"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.PageRankBoostScorer",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.score",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.prepare",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java:PageRankBoostScorer.name"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.RecencyBoostScorer",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.score",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.prepare",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java:RecencyBoostScorer.name"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java:TitleBoostScorer.TitleBoostScorer",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java:TitleBoostScorer.score",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java:TitleBoostScorer.prepare",
+      "function:backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java:TitleBoostScorer.name"
+    ],
+    "backend/src/main/java/com/vnsearch/service/IndexBuilder.java": [
+      "function:backend/src/main/java/com/vnsearch/service/IndexBuilder.java:IndexBuilder.IndexBuilder",
+      "function:backend/src/main/java/com/vnsearch/service/IndexBuilder.java:IndexBuilder.build",
+      "function:backend/src/main/java/com/vnsearch/service/IndexBuilder.java:IndexBuilder.buildInBatches"
+    ],
+    "backend/src/main/java/com/vnsearch/service/LanguageDetector.java": [
+      "function:backend/src/main/java/com/vnsearch/service/LanguageDetector.java:LanguageDetector.LanguageDetector",
+      "function:backend/src/main/java/com/vnsearch/service/LanguageDetector.java:LanguageDetector.looksVietnamese"
+    ],
+    "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java": [
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.SearchEngineFacade",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.init",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.loadCorpus",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.persistIndex",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.buildStoreChain",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.refreshDerivedState",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.crawledAtEpochMillis",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.search",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.suggest",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.startCrawl",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getCrawlStatus",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.reindex",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getIndexedDocumentCount",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getDocumentAt",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getCacheHitRate",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getTermCount",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getCorpusStats",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getIndexSizeBytes",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getScorerName",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getBloomFilterBits",
+      "function:backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java:SearchEngineFacade.getStats"
+    ],
+    "backend/src/main/java/com/vnsearch/service/SuggestionService.java": [
+      "function:backend/src/main/java/com/vnsearch/service/SuggestionService.java:SuggestionService.SuggestionService",
+      "function:backend/src/main/java/com/vnsearch/service/SuggestionService.java:SuggestionService.rebuild",
+      "function:backend/src/main/java/com/vnsearch/service/SuggestionService.java:SuggestionService.learnFromQuery",
+      "function:backend/src/main/java/com/vnsearch/service/SuggestionService.java:SuggestionService.insertBothForms",
+      "function:backend/src/main/java/com/vnsearch/service/SuggestionService.java:SuggestionService.suggest"
+    ],
+    "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java": [
+      "function:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java:JsonDocumentStore.JsonDocumentStore@29",
+      "function:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java:JsonDocumentStore.JsonDocumentStore@33",
+      "function:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java:JsonDocumentStore.isAvailable",
+      "function:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java:JsonDocumentStore.loadAll",
+      "function:backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java:JsonDocumentStore.describe"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java": [
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.doc",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.setUp",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.pageRankBoostIsInvariantToBaseScorerScale",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.zeroBaseScoreStaysZero",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.titleBoostRaisesScoreOfMatchingTitle",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.zeroWeightIsIdentity",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.decoratorsComposeAndNamesChain",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.rejectsInvalidArguments",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.factoryBuildsConfiguredChain",
+      "function:backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java:ScorerDecoratorTest.factoryRejectsUnknownScorerType"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.name",
+      "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.tf",
+      "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.idf",
+      "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.score",
+      "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.prepare",
+      "function:backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java:TfIdfScorer.main"
+    ],
+    "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java": [
+      "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.tokenizer",
+      "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.pageRankService",
+      "function:backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java:EngineBeansConfig.imageStore"
+    ],
+    "backend/src/main/java/com/vnsearch/storage/DocumentStore.java": [
+      "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.isAvailable",
+      "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.loadAll",
+      "function:backend/src/main/java/com/vnsearch/storage/DocumentStore.java:DocumentStore.describe"
+    ],
+    "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java": [
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.doc",
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.emptyCorpusReturnsZeroNotNaN",
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.treatsNullListAsEmptyCorpus",
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.countsPagesHostsAndLinks",
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.languageDistributionIsSortedDescending",
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.reportsAverageAndMedianBodyLength",
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.tracksOldestAndNewestTimestamps",
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.dailySeriesIsContiguousAndFullLength",
+      "function:backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java:CorpusStatsTest.pageWithoutTimestampBreaksNothing"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.extractsTitleDescriptionAndBody",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.missingMetaDescriptionFallsBackToEmptyString",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.ogDescriptionUsedWhenNoStandardMetaDescription",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java:ContentParserTest.parserDoesNotExtractLinks"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.keepsVietnamese",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.keepsEnglish",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.rejectsChineseByScript",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.rejectsFrenchEvenThoughItIsLatinWithDiacritics",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.toleratesAFewForeignCharactersInsideAVietnamesePage",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.shortPagesFallBackToDeclaredLanguageAndAreKeptWhenUnknown",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.vietnameseDiacriticsDecideEvenInVeryShortText",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.contentBeatsAWrongHtmlLangAttribute",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptTagsTheDocumentAndCountsPerLanguage",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.acceptWritesDetectedLanguageBackIntoTheDocument",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.titleCountsAsEvidenceWhenTheBodyIsEmpty",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.normalizeLanguageTagKeepsOnlyThePrimarySubtag",
+      "function:backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java:LanguageFilterTest.docWith"
+    ],
+    "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java": [
+      "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.rankingQualityStaysAboveThreshold",
+      "function:backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java:RankingQualityTest.buildIndex"
+    ],
+    "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java": [
+      "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.roundTripPreservesVietnameseText",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.handlesEmptyAndNull",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.actuallyCompresses",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedTextTest.java:CompressedTextTest.indexKeepsBodyTextOutOfTheDocument"
+    ],
+    "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java": [
+      "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.saveAndLoadRoundTripPreservesIndexState",
+      "function:backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java:IndexPersistenceTest.loadRejectsIndexBuiltByADifferentTokenizer"
+    ],
+    "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java": [
+      "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.doc",
+      "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.emptyIndexReturnsEmptyPostings",
+      "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.singleDocumentIndexing",
+      "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.postingListsStayOrderedByDocId",
+      "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.diacriticAndNoDiacriticFormsShareThePosting",
+      "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.documentFrequencyCountsDistinctDocuments",
+      "function:backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java:InvertedIndexTest.docLengthTracksTokenCountAfterStopwordRemoval"
+    ],
+    "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java": [
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segment",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.segmenterOf",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.emptyInputGivesNoTokens",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllablesEachBecomeTheirOwnToken",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.resolvesAmbiguityThatGreedyLongestMatchingGetsWrong",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.stillPrefersLongWordWhenItScoresHigher",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.mergesUpToFourSyllables",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.neverMergesBeyondMaxSyllables",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.unknownSyllableInTheMiddleDoesNotBreakThePath",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.boundariesCoverEveryInputSyllableExactlyOnce",
+      "function:backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java:MaxWeightSegmenterTest.realDictionaryResolvesNhaHangXom"
+    ],
+    "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java": [
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.document",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.setUp",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.resolve",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.corpusAssumptions",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.fullMatchIsNotRelaxed",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.unknownTermIsDropped",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.allUnknownTermsDroppedAtOnce",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.dropsMostCommonTermFirst",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.scoringKeepsOriginalQueryTerms",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.singleUnmatchedTermStaysEmpty",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.quotedPhraseIsNeverDropped",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.exclusionSurvivesRelaxation",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.unmatchableOrGroupBailsOut",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.relaxedCandidatesStaySorted",
+      "function:backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java:CandidateResolverTest.emptyQuery"
+    ],
+    "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java": [
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.p",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectWithEmptyListsIsEmpty",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectFindsCommonDocIds",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectWithNoOverlapIsEmpty",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.unionCombinesAndDeduplicates",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.unionWithEmptyListReturnsTheOther",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.docIdsOfExtractsInOrder",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectAllOfThreeTermsFindsCommonDocs",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectAllWithEmptyInputReturnsEmpty",
+      "function:backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java:PostingListMergerTest.intersectAllShortCircuitsWhenOneListIsEmpty"
+    ],
+    "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java": [
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.doc",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.setUp",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.termNodeReturnsPostingList",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.termNodeEstimatedSizeIsDocumentFrequency",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.andNodeIntersects",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.andNodeShortCircuitsOnEmptyChild",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.orNodeUnitesAndKeepsSortedOrder",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.orInsideAndWorks",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.notInsideAndSubtracts",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.standaloneNotIsRejectedWithClearMessage",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.andOfOnlyNegationsIsRejected",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.phraseNodeRequiresConsecutivePositions",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.phraseNodeRejectsNonAdjacentTerms",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.describeProducesReadableTree",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.parserBuildsOrTreeFromKeyword",
+      "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.parserExtractsSiteOperator"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java": [
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfMatchesHandComputedValue",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfStaysPositiveEvenForTermInEveryDocument",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.rarerTermsGetHigherIdf",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfIsZeroForUnknownTerm",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.termFrequencySaturates",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.scoreIsZeroWhenTermAbsentFromDocument",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.emptyIndexScoresZero",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.shorterDocumentWinsWhenTermFrequencyIsEqual",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.bParameterZeroDisablesLengthNormalisation",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.isUsableAsRelevanceScorerAlongsideTfIdf",
+      "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.averageDocLengthIsTrackedCorrectly"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java": [
+      "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.emptyCorpusReturnsEmptyResult",
+      "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.symmetricCycleConvergesToUniformDistribution",
+      "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.scoresSumToApproximatelyOne",
+      "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.danglingNodesGetEqualLowScore",
+      "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.moreIncomingLinksGivesHigherPageRank",
+      "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.convergesWithinMaxIterations"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java": [
+      "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.higherPageRankWinsWhenTfIdfIsEqual",
+      "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.topNLimitsResultCount",
+      "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.resultsAreSortedDescendingByFinalScore",
+      "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetHighlightsMatchingKeywords",
+      "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.emptyBodyProducesEmptySnippet",
+      "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetDoesNotHighlightWordsDifferingOnlyByDiacritics",
+      "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetStillHighlightsWhenUserTypesWithoutDiacritics"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java": [
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.tfIsZeroForZeroFrequency",
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.tfIsLogNormalized",
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfIsZeroWhenTermInEveryDocument",
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfIsHigherForRarerTerms",
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfWithZeroDocumentFrequencyIsZero",
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.doc",
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.docContainingTermScoresHigherThanDocWithout",
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.nonExistentTermProducesZeroScore",
+      "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.higherTermFrequencyInDocGivesHigherScore"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.DefaultPrioritizer@41",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.DefaultPrioritizer@45",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levels",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levelOf",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.main"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector.select"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.FrontQueues",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.add",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.poll",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.isEmpty",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.size",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.levels",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.sizeOfLevel"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer.levels",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer.levelOf"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java:StrictPrioritySelector.select"
+    ],
+    "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java": [
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@55",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@59",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@63",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.select",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.weightOf",
+      "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.main"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.EvaluationMetrics",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gradeOf",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.precisionAtK",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.recallAtK",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.countRelevant",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.averagePrecision",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanAveragePrecision",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.ndcgAtK",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gain",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.discount",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@177",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@187",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanReciprocalRank",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.successAtK",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.f1AtK",
+      "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.mean"
+    ],
+    "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java": [
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.SignificanceTest",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.mean",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.standardError",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.randomizationTwoTailed",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTTwoTailed",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTQuantile975",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.regularizedIncompleteBeta",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.betaContinuedFraction",
+      "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.logGamma"
+    ],
+    "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java": [
+      "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.ArrayPostingCursor",
+      "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.docId",
+      "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.termFrequency",
+      "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.positions",
+      "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.next",
+      "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.size",
+      "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.skipTo"
+    ],
+    "backend/src/main/java/com/vnsearch/index/CompressedPostings.java": [
+      "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.of",
+      "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.toPostings",
+      "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.totalBytes"
+    ],
+    "backend/src/main/java/com/vnsearch/index/CompressedText.java": [
+      "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.CompressedText",
+      "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.compress",
+      "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.decompress"
+    ],
+    "backend/src/main/java/com/vnsearch/index/TermDictionary.java": [
+      "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.TermDictionary@45",
+      "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.TermDictionary@49",
+      "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.intern",
+      "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.size",
+      "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.estimatedBytes",
+      "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.clear",
+      "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.main"
+    ],
+    "backend/src/main/java/com/vnsearch/index/VByteCodec.java": [
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.VByteCodec",
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSorted",
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSorted",
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSegments",
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSegments",
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.writeVInt",
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.readVInt",
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodedSize",
+      "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.main"
+    ],
+    "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java": [
+      "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.SnippetBuilder@32",
+      "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.SnippetBuilder@36",
+      "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.build",
+      "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.findBestWindow",
+      "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.render",
+      "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.escapeHtml"
+    ],
+    "backend/src/main/java/com/vnsearch/service/CrawlStatus.java": [
+      "function:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus.canTransitionTo",
+      "function:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus.isTerminal"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.firstCheckpointIsAlwaysAllowed",
+      "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.writesEveryNWhileCorpusIsSmall",
+      "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.thresholdGrowsWithCorpusSize",
+      "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.wholeSessionWritesFarFewerTimes"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest.firstTimeContentIsNotSeen",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest.identicalContentIsDetectedAsDuplicate",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest.whitespaceAndCaseDifferencesStillCountAsDuplicate",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest.differentContentIsNotDuplicate",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest.blankContentIsAlwaysLetThrough",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest.fingerprintIsStableAndDiffersForDifferentText",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest.concurrentIdenticalContentLetsExactlyOneThrough",
+      "function:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest.manyDistinctDocumentsProduceDistinctFingerprints"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.defaultsAreSane",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.fluentSettersApplyValues",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.urlStorageIsOffByDefaultAndBlankPathMeansOff",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.allowedDomainsIsDefensiveCopy",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.allowedDomainsIsUnmodifiable",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.nullDomainsBecomesEmptySet",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.validationRejectsNonPositiveMaxPages",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.validationRejectsNegativeDepth",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.validationRejectsNonPositiveThreadCount",
+      "function:backend/src/test/java/com/vnsearch/crawler/CrawlConfigTest.java:CrawlConfigTest.validationRejectsNonPositiveDuration"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java:LinkExtractorTest.convertsRelativeLinksToAbsoluteAndSkipsSelfAnchor",
+      "function:backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java:LinkExtractorTest.duplicateLinksAreDeduplicated",
+      "function:backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java:LinkExtractorTest.nonHttpSchemesAreSkipped",
+      "function:backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java:LinkExtractorTest.trailingSlashVariantOfSelfIsNotAnOutlink",
+      "function:backend/src/test/java/com/vnsearch/crawler/LinkExtractorTest.java:LinkExtractorTest.orderOfFirstAppearanceIsPreserved"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java:RobotsTxtParserTest.emptyRobotsTxtAllowsEverything",
+      "function:backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java:RobotsTxtParserTest.wildcardDisallowBlocksMatchingPath",
+      "function:backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java:RobotsTxtParserTest.specificUserAgentSectionOverridesWildcard",
+      "function:backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java:RobotsTxtParserTest.unmatchedUserAgentFallsBackToWildcard",
+      "function:backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java:RobotsTxtParserTest.longestMatchingPathWins",
+      "function:backend/src/test/java/com/vnsearch/crawler/RobotsTxtParserTest.java:RobotsTxtParserTest.commentsAndBlankLinesAreIgnored"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/SsrfProtectionTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.trailingSlashIsRemoved",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.trailingSlashOnPathIsRemoved",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.fragmentIsRemoved",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.schemeAndHostAreLowercasedButPathIsNot",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.defaultPortsAreRemoved",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.nonDefaultPortIsKept",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.queryStringIsPreserved",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.malformedUrlIsReturnedAsIsWithoutFragment",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.nullAndBlankAreHandled",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlCanonicalizerTest.java:UrlCanonicalizerTest.frontierTreatsVariantsOfSameUrlAsDuplicate"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.rejectsNegativeMaxDepth",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.acceptsHtmlPageInsideAllowedDomain",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.rejectsUrlDeeperThanMaxDepth",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.rejectsDomainOutsideAllowedSet",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.emptyAllowedDomainsMeansNoDomainRestriction",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.subdomainOfAllowedDomainIsAccepted",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.rejectsNonHtmlFileExtensions",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.acceptsHtmlAndExtensionlessPaths",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.dotInHostIsNotTreatedAsFileExtension",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.rejectsNonHttpSchemes",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.totalRejectedSumsEveryReason",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.foreignLanguageSubdomainsAreRejectedButEnglishIsKept",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.hostPrefixMatchRequiresADotAndDoesNotCatchSimilarNames",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlFilterTest.java:UrlFilterTest.emptyPrefixSetRejectsNothingExtra"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.firstSightOfUrlIsNew",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.seenBeforeDoesNotRecord",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.blankUrlIsNeverAccepted",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.filterIsSizedForUrlsSeenNotPagesStored",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.smallCrawlStillGetsMinimumFilterSize",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.concurrentMarkOfSameUrlLetsExactlyOneThrough",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.withoutStorageNothingIsWritten",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.storageRecordsEverySeenUrl",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.replayRebuildsFilterFromStorage",
+      "function:backend/src/test/java/com/vnsearch/crawler/UrlSeenFilterTest.java:UrlSeenFilterTest.replayOnMissingFileReturnsZero"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/CrawlEventTest.java:CrawlEventTest.page"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.everyHandlerReceivesEveryPage",
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.oneFailingHandlerDoesNotStopTheOthers",
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.publishNeverThrowsToTheCaller",
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.allFourChannelsAreDelivered",
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.nullPayloadsAreIgnored",
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.nullSubscribersAreIgnored",
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.isThreadSafeUnderConcurrentPublishing",
+      "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.noopBusSwallowsEverything"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.hostOf",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.rejectsInvalidArguments",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.emptyBackQueuesHaveNothingToPoll",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.eachQueueHoldsExactlyOneHost",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.politenessDelayAppliesWithinOneHost",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.differentHostsAreServedWithoutWaiting",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.extraHostsWaitInTheFrontTier",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.drainedQueueIsReboundToANewHost",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.reboundQueueInheritsThePolitenessClock"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.rejectsNonPositiveLevels",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.depthIsTheStartingPoint",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.vnDomainMovesUpOneLevel",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.manyBacklinksMoveUpOneLevel",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.bothSignalsStackButAreClampedAtZero",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.deepUrlsAreClampedToTheLowestLevel",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.sideSignalsCannotOverturnDepthByMoreThanTwoLevels",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.everyLevelIsWithinRange"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.strictSelectorAlwaysTakesHighestLevelFirst",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.sameLevelIsFifo",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.tracksSizePerLevel",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.rejectsInvalidArguments",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorNeverStarvesTheLowestLevel",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorStillFavoursHighLevels",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorIsReproducibleWithTheSameSeed",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.drainWithSeed",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.levelOf"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java": [
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.strictFrontier@35",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.strictFrontier@39",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.emptyFrontierReturnsNull",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.rejectsDuplicateUrls",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.vnDomainGetsHigherPriority",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.shallowerDepthGetsHigherPriority",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.moreBacklinksGetsHigherPriority",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.sameLevelKeepsDiscoveryOrder",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.politenessDelayForcesRoundRobinAcrossDomains",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.doesNotBlockForeverWhenOnlyDelayedDomainRemains",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.respectsMaxSizeCap",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.rejectsInvalidConstructorArguments",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.tracksDistinctDomainCount",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.domainCountShrinksWhenUrlsAreHandedOut",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.urlsMoveFromFrontTierToBackTier",
+      "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.neverHandsOutSameUrlTwiceUnderConcurrency"
+    ],
+    "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java": [
+      "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.constructorRejectsInvalidArguments",
+      "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.mightContainOnEmptyFilterIsFalse",
+      "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.singleItemAddedIsAlwaysFound",
+      "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.addingSameItemTwiceIsIdempotent",
+      "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.neverProducesFalseNegative",
+      "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.falsePositiveRateIsApproximatelyAsConfigured",
+      "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.vietnameseUrlsWithDiacritics"
+    ],
+    "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java": [
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyProducesValidHeapOrder",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyOnEmptyCollectionWorks",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyMatchesRepeatedInsertOnRandomData",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapMaintainsMinimumAfterMixedOperations",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.topKStillCorrectAfterHoleOptimisation",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.frozenMatrixProducesSameResultAsAdjacencyList",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezePreservesNnz",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezeReducesEstimatedMemory",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.setAfterFreezeIsRejected",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezeIsIdempotent",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.densityMatchesNnzOverCells",
+      "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.emptyFrozenMatrixMultipliesToZeros"
+    ],
+    "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java": [
+      "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.constructorRejectsNonPositiveCapacity",
+      "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.getOnEmptyCacheReturnsNull",
+      "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.singleEntryPutAndGet",
+      "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.evictsLeastRecentlyUsedWhenOverCapacity",
+      "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.puttingExistingKeyUpdatesValueAndRecency",
+      "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.duplicatePutsDoNotGrowSize",
+      "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.concurrentAccessDoesNotCorruptState"
+    ],
+    "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java": [
+      "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.peekAndExtractOnEmptyHeapThrows",
+      "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.singleElement",
+      "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.extractsInAscendingOrder",
+      "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.duplicateValuesHandledCorrectly",
+      "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKReturnsDescendingLargest",
+      "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithEmptyCollectionReturnsEmpty",
+      "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithKGreaterThanSizeReturnsAllSorted",
+      "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithKZeroReturnsEmpty"
+    ],
+    "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java": [
+      "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multiplyOnEmptyMatrixReturnsZeroVector",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.singleEntryMultiply",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multipleEntriesSameRowAreSummed",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.outOfBoundsSetThrows",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multiplyWithWrongVectorLengthThrows",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.nnzCountsOnlyExplicitlySetEntries"
+    ],
+    "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java": [
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.syllables",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.storesAndRetrievesWordWeight",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.prefixOfAWordIsNotItselfAWord",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.childReturnsNoneForUnknownSyllable",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.deadEndIsDetectableAfterOneStep",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.sameWordFromTwoSourcesKeepsLargerWeight",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.wordsSharingPrefixShareNodes",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.survivesRehashingWithManyWords",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.sameSyllableUnderManyParentsStaysCorrect",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.emptyInsertIsIgnored",
+      "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.walk"
+    ],
+    "backend/src/test/java/com/vnsearch/datastructure/TrieTest.java": [
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.searchOnEmptyTrieReturnsFalse",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.insertAndSearchSingleWord",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.prefixOfAnInsertedWordIsNotItselfAWord",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.duplicateInsertsIncreaseFrequencyAndRankHigher",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.vietnameseUnicodeDiacritics",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.nfcAndNfdInputsOfSameWordAreTreatedAsEqual",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.getSuggestionsRespectsLimit",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.nonExistentPrefixReturnsEmptyList",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.clearRemovesAllWords",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.lookupKeyCanDifferFromDisplayString",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.duplicateDisplayStringsAreMergedInSuggestions",
+      "function:backend/src/test/java/com/vnsearch/datastructure/TrieTest.java:TrieTest.frequencyArgumentDrivesRanking"
+    ],
+    "backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java": [
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.precisionAtKCountsRelevantInTopK",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.precisionAtKDividesByKNotByResultCount",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.unlabelledDocumentsCountAsIrrelevant",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.recallAtKDividesByTotalRelevant",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.recallIsZeroWhenNothingIsLabelledRelevant",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.averagePrecisionRewardsEarlyRelevantResults",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.averagePrecisionIsOneForPerfectRanking",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.averagePrecisionPenalisesMissedRelevantDocuments",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.averagePrecisionIsSensitiveToOrderUnlikePrecisionAtK",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.ndcgMatchesHandComputedValue",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.ndcgIsOneForIdealOrdering",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.ndcgPrefersHighlyRelevantDocumentFirst",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.ndcgIsZeroWhenNoJudgmentsExist",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.ndcgStaysWithinUnitInterval",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.reciprocalRankUsesFirstRelevantPosition",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.reciprocalRankIsOneWhenTargetIsFirst",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.reciprocalRankIsZeroWhenTargetIsAbsent",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.successAtKRespectsCutoff",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.meanAveragesAcrossQueries",
+      "function:backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java:EvaluationMetricsTest.f1CombinesPrecisionAndRecall"
+    ],
+    "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java": [
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.df1MatchesCauchy",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.df2MatchesClosedForm",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.zeroTGivesPOne",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.symmetricInT",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.monotoneDecreasingInT",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.heavierTailsAtLowDf",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.quantileMatchesPublishedTable",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.quantileInvertsDistribution",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.quantileApproachesNormal",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.incompleteBetaUniformCase",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.incompleteBetaSymmetry",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.logGammaMatchesFactorial",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.identicalSeriesShowNoEffect",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.consistentImprovementIsSignificant",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.noisyTinyDifferenceIsNotSignificant",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.meanDifferenceEqualsDifferenceOfMeans",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.confidenceIntervalIsCentred",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.randomizationPValueHasFloor",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.resultsAreReproducible",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.swappingArgumentsFlipsSignOnly",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.mismatchedLengthsRejected",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.singleObservationDegradesGracefully",
+      "function:backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java:SignificanceTestTest.constantNonZeroDifferenceDoesNotProduceNaN"
+    ],
+    "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java": [
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.posting",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.handWorkedExample",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.roundTripRestoresTermFrequency",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.emptyList",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.postingWithoutPositions",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.positionsResetAtPostingBoundary",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.enforcesTermFrequencyInvariant",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.randomisedRoundTrip",
+      "function:backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java:CompressedPostingsTest.largeGapsUseMultipleBytes"
+    ],
+    "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java": [
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.postings",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.emptyCursorIsImmediatelyExhausted",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.iteratesInAscendingOrder",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnExactMatch",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToLandsOnFirstGreaterWhenNoExactMatch",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBeyondEndExhaustsCursor",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.skipToBackwardsIsNoOp",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingFindsEveryTargetInLargeList",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.gallopingMatchesLinearScanOnEveryPosition",
+      "function:backend/src/test/java/com/vnsearch/index/PostingCursorTest.java:PostingCursorTest.exposesTermFrequencyAndPositions"
+    ],
+    "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java": [
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.emptyListEncodesToEmptyArray",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.roundTripPreservesValues",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.smallDeltasUseOneByteEach",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.compressionBeatsRawIntOnRealisticPostingList",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.handlesLargeDeltasSpanningMultipleBytes",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.randomSortedListsRoundTrip",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.rejectsUnsortedInput",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.rejectsNegativeValues",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.encodedSizeMatchesActualEncoding",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentsRoundTripPreservesEachSegment",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentBoundaryResetsDeltaBase",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.segmentsRejectUnsortedWithinSegment",
+      "function:backend/src/test/java/com/vnsearch/index/VByteCodecTest.java:VByteCodecTest.manySegmentsRoundTripOnRandomData"
+    ],
+    "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java": [
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.emptyAndBlankTextReturnsEmptyList",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stopwordsAreRemoved",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundWordsAreMerged",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.singleSyllableWordsNotInDictionaryStayUnmerged",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.ambiguousPhraseIsSegmentedByGlobalScoreNotGreedily",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.sameCompoundIsStillMergedInAnUnambiguousSentence",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.compoundIsNotDroppedWhenOneSyllableIsAStopword",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.dictionaryIsSharedAcrossInstances",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.diacriticFormIsProvidedForEachToken",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.stripDiacriticsHandlesDStroke",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.punctuationIsStripped",
+      "function:backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java:VietnameseTokenizerTest.terms"
+    ],
+    "backend/src/test/java/com/vnsearch/query/QueryParserTest.java": [
+      "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.emptyQueryReturnsAllEmpty",
+      "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.simpleQueryProducesMustTermsOnly",
+      "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.quotedPhraseIsExtractedSeparately",
+      "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.dashExcludesSingleWord",
+      "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.combinedQueryWithPhraseMustAndExclusion",
+      "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.dashOnlyExcludesTheSingleFollowingSyllable",
+      "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.multipleQuotedPhrasesAreAllExtracted",
+      "function:backend/src/test/java/com/vnsearch/query/QueryParserTest.java:QueryParserTest.blankPhraseIsIgnored"
+    ],
+    "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java": [
+      "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.startedCanGoToRunningOrFailed",
+      "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.startedCannotJumpStraightToDone",
+      "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.runningCanGoToDoneOrFailed",
+      "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.runningCannotGoBackToStarted",
+      "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.terminalStatesAcceptNoTransition",
+      "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.isTerminalIdentifiesEndStates",
+      "function:backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java:CrawlStatusTest.noStateCanTransitionToItself"
+    ],
+    "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java": [
+      "function:backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java:EmptyCorpusFallbackTest.emptySourceDoesNotShadowTheSeedCorpus"
+    ],
+    "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java": [
+      "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.ensureNoStaleIndexFile",
+      "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.url",
+      "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchReturnsMatchingDocumentWithSnippetAndScores",
+      "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.searchWithNoMatchesReturnsEmptyResults",
+      "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.missingQueryParamReturns400",
+      "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.suggestReturnsSuggestionsForKnownPrefix",
+      "function:backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java:SearchEngineFacadeApiTest.publicEndpointsAreOpen"
+    ],
+    "backend/src/test/resources/fixtures/empty-corpus.json": [],
+    "backend/src/test/resources/fixtures/test-crawled-documents.json": [],
+    "backend/tools/build_dict.py": [
+      "function:backend/tools/build_dict.py:build_dict.has_vietnamese_char",
+      "function:backend/tools/build_dict.py:build_dict.is_clean",
+      "function:backend/tools/build_dict.py:build_dict.parse",
+      "function:backend/tools/build_dict.py:build_dict.feed"
+    ]
+  },
+  "guide": {
+    "path": ".ua/learning/02-indexing-query-and-ranking.md",
+    "sourceLinks": 73,
+    "mermaidDiagrams": 3,
+    "approach": "source/test-derived walkthrough; no test execution or benchmark pass claims"
+  }
+}

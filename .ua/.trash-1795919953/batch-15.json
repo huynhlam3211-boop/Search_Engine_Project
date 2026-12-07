@@ -1,0 +1,594 @@
+{
+  "nodes": [
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Project documentation or language-resource data in README.md.",
+      "tags": [
+        "docs",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:crawl-stats.bat",
+      "type": "file",
+      "name": "crawl-stats.bat",
+      "filePath": "crawl-stats.bat",
+      "summary": "Provides crawl-stats application support and launch behavior.",
+      "tags": [
+        "script",
+        "batch"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:crawl-stats.bat:parse",
+      "type": "function",
+      "name": "parse",
+      "filePath": "crawl-stats.bat",
+      "lineRange": [
+        18,
+        26
+      ],
+      "summary": "Implements parse for crawl-stats; source operations include else.",
+      "tags": [
+        "function",
+        "batch",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.bat:parsed",
+      "type": "function",
+      "name": "parsed",
+      "filePath": "crawl-stats.bat",
+      "lineRange": [
+        27,
+        34
+      ],
+      "summary": "Implements parsed for crawl-stats.",
+      "tags": [
+        "function",
+        "batch",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.bat:done",
+      "type": "function",
+      "name": "done",
+      "filePath": "crawl-stats.bat",
+      "lineRange": [
+        35,
+        39
+      ],
+      "summary": "Implements done for crawl-stats.",
+      "tags": [
+        "function",
+        "batch",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.bat:fail",
+      "type": "function",
+      "name": "fail",
+      "filePath": "crawl-stats.bat",
+      "lineRange": [
+        40,
+        49
+      ],
+      "summary": "Implements fail for crawl-stats; source operations include NOPAUSE.",
+      "tags": [
+        "function",
+        "batch",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.bat:restore_cp",
+      "type": "function",
+      "name": "restore_cp",
+      "filePath": "crawl-stats.bat",
+      "lineRange": [
+        50,
+        52
+      ],
+      "summary": "Implements restore_cp for crawl-stats.",
+      "tags": [
+        "function",
+        "batch",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:crawl-stats.ps1",
+      "type": "file",
+      "name": "crawl-stats.ps1",
+      "filePath": "crawl-stats.ps1",
+      "summary": "Provides crawl-stats application support and launch behavior.",
+      "tags": [
+        "script",
+        "powershell"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Format-Size",
+      "type": "function",
+      "name": "Format-Size",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        15,
+        21
+      ],
+      "summary": "Implements format- size for crawl-stats; source operations include param, return, f.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Format-Age",
+      "type": "function",
+      "name": "Format-Age",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        23,
+        30
+      ],
+      "summary": "Implements format- age for crawl-stats; source operations include param, return.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Format-Span",
+      "type": "function",
+      "name": "Format-Span",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        32,
+        38
+      ],
+      "summary": "Implements format- span for crawl-stats; source operations include param, return.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Write-Field",
+      "type": "function",
+      "name": "Write-Field",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        40,
+        44
+      ],
+      "summary": "Implements write- field for crawl-stats; source operations include param, Host.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Write-Sub",
+      "type": "function",
+      "name": "Write-Sub",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        46,
+        49
+      ],
+      "summary": "Implements write- sub for crawl-stats; source operations include param, Host.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Format-Url",
+      "type": "function",
+      "name": "Format-Url",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        51,
+        55
+      ],
+      "summary": "Implements format- url for crawl-stats; source operations include param, Substring.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Measure-Corpus",
+      "type": "function",
+      "name": "Measure-Corpus",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        57,
+        185
+      ],
+      "summary": "Implements measure- corpus for crawl-stats; source operations include param, StreamReader, ne, ReadLine, Trim, IndexOf, Substring, Add, StartsWith, Match, ContainsKey, LastIndexOf, Dispose, ExceptWith, foreach, elseif, ToArray, So.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Add-Links",
+      "type": "function",
+      "name": "Add-Links",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        187,
+        206
+      ],
+      "summary": "Implements add- links for crawl-stats; source operations include param, Trim, TrimEnd, IndexOf, Substring, foreach, Add, Matches.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Get-ImagePath",
+      "type": "function",
+      "name": "Get-ImagePath",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        208,
+        214
+      ],
+      "summary": "Implements get- image path for crawl-stats; source operations include param, EndsWith, Substring.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Measure-Images",
+      "type": "function",
+      "name": "Measure-Images",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        216,
+        341
+      ],
+      "summary": "Implements measure- images for crawl-stats; source operations include param, StreamReader, ne, ReadLine, Trim, StartsWith, Match, Add, ContainsKey, Split, LastIndexOf, and, Substring, ToLower, IsNullOrWhiteSpace, Dispose, foreach,.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Show-ImageReport",
+      "type": "function",
+      "name": "Show-ImageReport",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        343,
+        428
+      ],
+      "summary": "Implements show- image report for crawl-stats; source operations include param, Field, Sub, Host, GetEnumerator, foreach, in, f.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Get-CorpusKind",
+      "type": "function",
+      "name": "Get-CorpusKind",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        430,
+        437
+      ],
+      "summary": "Implements get- corpus kind for crawl-stats; source operations include param, ToLower, EndsWith.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Show-IndexReport",
+      "type": "function",
+      "name": "Show-IndexReport",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        439,
+        499
+      ],
+      "summary": "Implements show- index report for crawl-stats; source operations include param, Host, Max, Field, f, StreamReader, Read, Dispose, Match, foreach.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Get-Host2",
+      "type": "function",
+      "name": "Get-Host2",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        501,
+        509
+      ],
+      "summary": "Implements get- host2 for crawl-stats; source operations include param, IndexOf, Substring, IndexOfAny.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:crawl-stats.ps1:Show-Report",
+      "type": "function",
+      "name": "Show-Report",
+      "filePath": "crawl-stats.ps1",
+      "lineRange": [
+        511,
+        588
+      ],
+      "summary": "Implements show- report for crawl-stats; source operations include param, Host, Max, Field, f, Size, GetEnumerator, foreach, in, Sub.",
+      "tags": [
+        "function",
+        "powershell",
+        "supplemented-declaration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:crawl.bat",
+      "type": "file",
+      "name": "crawl.bat",
+      "filePath": "crawl.bat",
+      "summary": "Provides crawl application support and launch behavior.",
+      "tags": [
+        "script",
+        "batch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:docker-compose.yml",
+      "type": "service",
+      "name": "docker-compose.yml",
+      "filePath": "docker-compose.yml",
+      "summary": "Container build and runtime instructions for docker-compose.yml.",
+      "tags": [
+        "infra",
+        "yaml"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:start.bat",
+      "type": "file",
+      "name": "start.bat",
+      "filePath": "start.bat",
+      "summary": "Provides start application support and launch behavior.",
+      "tags": [
+        "script",
+        "batch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:start.bat:fail",
+      "type": "function",
+      "name": "fail",
+      "filePath": "start.bat",
+      "lineRange": [
+        34,
+        38
+      ],
+      "summary": "Implements fail for start.",
+      "tags": [
+        "function",
+        "batch",
+        "supplemented-declaration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:stop.bat",
+      "type": "file",
+      "name": "stop.bat",
+      "filePath": "stop.bat",
+      "summary": "Provides stop application support and launch behavior.",
+      "tags": [
+        "script",
+        "batch"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:crawl-stats.bat",
+      "target": "function:crawl-stats.bat:parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.bat",
+      "target": "function:crawl-stats.bat:parsed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.bat",
+      "target": "function:crawl-stats.bat:done",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.bat",
+      "target": "function:crawl-stats.bat:fail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.bat",
+      "target": "function:crawl-stats.bat:restore_cp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Format-Size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Format-Age",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Format-Span",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Write-Field",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Write-Sub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Format-Url",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Measure-Corpus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Add-Links",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Get-ImagePath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Measure-Images",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Show-ImageReport",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Get-CorpusKind",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Show-IndexReport",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Get-Host2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:crawl-stats.ps1",
+      "target": "function:crawl-stats.ps1:Show-Report",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:start.bat",
+      "target": "function:start.bat:fail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

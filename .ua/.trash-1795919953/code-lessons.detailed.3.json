@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T15:58:06.782Z",
+  "files": {
+    "backend/src/main/java/com/vnsearch/query/CandidateResolver.java": {
+      "overview": "CandidateResolver nối kết quả phân tích cú pháp với tập docId được phép chấm điểm. Lớp này thực thi AST, chạy bộ lọc rồi nới lỏng một số term AND ngầm định khi không còn ứng viên. Bản đồ tần suất gửi sang ranking luôn được tạo từ truy vấn gốc, kể cả khi tập điều kiện truy hồi đã thay đổi.",
+      "sections": [
+        {
+          "title": "Hợp đồng kết quả",
+          "lineRange": [
+            47,
+            88
+          ],
+          "explanation": "Danh sách FILTERS có thứ tự cố định: DomainFilter trước, MaxCandidatesFilter sau. ResolvedQuery mang candidateDocIds, queryTermFrequency và droppedTerms để bên gọi biết những term đã bị bỏ. wasRelaxed là phương thức viết tường minh; các accessor của record là cơ chế Java, không phải thuật toán truy hồi mới.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Thực thi truy vấn đầy đủ",
+          "lineRange": [
+            90,
+            126
+          ],
+          "explanation": "resolve tạo tần suất một lần, gọi AST_BUILDER.buildAst rồi ast.evaluate trước khi applyFilters. Không có cây thì kết quả rỗng; nếu lọc xong còn ứng viên thì trả ngay, chưa thử nới lỏng. applyFilters dừng khi tập rỗng và chỉ gọi apply của bộ lọc có isApplicable đúng, vì vậy điều kiện site vẫn được áp trên mỗi lần thử.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Bỏ điều kiện có kiểm soát",
+          "lineRange": [
+            156,
+            199
+          ],
+          "explanation": "relaxAndRetry chỉ xét mustTerms, không xóa cụm từ, nhóm OR, site hay term loại trừ. Đầu tiên nó bỏ toàn bộ term có df=0 cùng lúc; nếu vẫn không khớp, nó sắp xếp phần còn lại theo df giảm dần rồi bỏ term phổ biến nhất trước. Vòng lặp dừng khi còn một term, nên đây không phải phép chuyển toàn bộ truy vấn thành OR. Với k term, có O(k) lần đánh giá AST; ngoài chi phí mỗi lần đánh giá còn có O(k log k) sắp xếp và có thể O(k²) dịch/copy danh sách.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Thử lại và giữ ràng buộc",
+          "lineRange": [
+            206,
+            253
+          ],
+          "explanation": "attempt tạo ParsedQuery mới với danh sách must-term rút gọn nhưng giữ nguyên phrases, excludedTerms, orGroups và siteFilter. Nó dựng và đánh giá cây mới, chạy lại các bộ lọc rồi trả về tần suất truy vấn gốc cùng bản sao droppedTerms nếu thành công. isUnmatchable dừng sớm khi một phrase chứa term không tồn tại hoặc cả nhóm OR không có lựa chọn tồn tại; bỏ must-term sẽ không cứu được các ràng buộc đó.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Tần suất truy vấn gốc",
+          "lineRange": [
+            265,
+            281
+          ],
+          "explanation": "buildQueryTermFrequency cộng từng must-term, từng term trong phrase và từng lựa chọn trong nhóm OR vào HashMap. Các term loại trừ không được cộng vào điểm. Ví dụ minh họa: nếu truy hồi bỏ term x để có ứng viên, x vẫn có khóa/tần suất trong map này; scorer sẽ quyết định đóng góp theo posting và công thức của chính nó, chứ resolver không xóa trọng số x.",
+          "tourOrder": 9
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/filter/DomainFilter.java": {
+      "overview": "DomainFilter giới hạn ứng viên theo hostname của tài liệu sau khi truy hồi Boolean. Nó đọc metadata URL qua SearchIndex và không có posting list host riêng. Việc đặt lớp này trước bộ cắt số ứng viên giúp kiểm tra domain trên toàn tập vừa truy hồi trước khi lấy tiền tố.",
+      "sections": [
+        {
+          "title": "Khi nào áp bộ lọc",
+          "lineRange": [
+            27,
+            32
+          ],
+          "explanation": "isApplicable chỉ kiểm tra parsed.siteFilter khác null. Điều này phân biệt truy vấn có toán tử site với truy vấn bình thường, không tự suy domain từ nội dung term. Việc tách điều kiện áp dụng ra khỏi apply cho phép CandidateResolver dùng cùng một vòng lặp filter.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Giữ host và subdomain",
+          "lineRange": [
+            34,
+            49
+          ],
+          "explanation": "apply duyệt từng docId, bỏ tài liệu không tồn tại và chỉ giữ host bằng wanted hoặc kết thúc bằng dấu chấm cộng wanted. Ví dụ site:example.com có thể giữ news.example.com nhưng không giữ notexample.com chỉ vì chuỗi đuôi giống nhau. Chi phí tỷ lệ với số ứng viên và tổng độ dài URL/host được phân tích; danh sách filtered có bộ nhớ O(C) theo số ứng viên ban đầu.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Chuẩn hóa hostname",
+          "lineRange": [
+            51,
+            70
+          ],
+          "explanation": "hostOf dùng URI.create(...).getHost, chuyển chữ thường với Locale.ROOT rồi bỏ tiền tố www. nếu có. URL rỗng, host không xác định hoặc ngoại lệ đều cho null và bị apply loại. name trả nhãn site để nhận diện bộ lọc; phương thức này không thay đổi hành vi khớp.",
+          "tourOrder": 9
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java": {
+      "overview": "MaxCandidatesFilter bảo vệ bước chấm điểm bằng cách giới hạn độ dài tập ứng viên. Ngưỡng mặc định là 10.000 và constructor khác cho phép truyền số dương. Nó giữ tiền tố theo thứ tự docId hiện có, vì vậy không phải WAND, MaxScore hay thuật toán bảo toàn top-K toàn corpus.",
+      "sections": [
+        {
+          "title": "Ngưỡng và kiểm tra đầu vào",
+          "lineRange": [
+            26,
+            42
+          ],
+          "explanation": "Constructor không tham số chuyển tiếp tới ngưỡng DEFAULT_MAX_CANDIDATES=10_000. Constructor nhận số kiểm tra maxCandidates phải lớn hơn 0 trước khi lưu vào trường final. Đây là giới hạn số tài liệu gửi đi chấm, không phải số kết quả mà người dùng yêu cầu trên một trang.",
+          "tourOrder": 9
+        },
+        {
+          "title": "Cắt tiền tố docId",
+          "lineRange": [
+            44,
+            60
+          ],
+          "explanation": "isApplicable luôn đúng; apply trả nguyên danh sách nếu chưa vượt ngưỡng nên không cấp phát thêm trong nhánh này. Khi vượt, List.copyOf(candidates.subList(0,maxCandidates)) sao chép đúng K phần tử đầu với O(K) thời gian và bộ nhớ bổ sung. Vì danh sách được truy hồi theo docId chứ không theo score, một tài liệu điểm cao nằm sau tiền tố có thể bị loại trước ranking; totalResults của đường phục vụ vì thế không nhất thiết là tổng số khớp không giới hạn.",
+          "tourOrder": 9
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java": {
+      "overview": "RelevanceScorer là hợp đồng Strategy để thay TF-IDF, BM25 hoặc chuỗi decorator mà ResultRanker vẫn dùng cùng API. Có hai cấp gọi: score cho một tài liệu và prepare cho một truy vấn, trả về DocumentScorer chỉ nhận docId. Phân biệt hai cấp này giúp hiểu tối ưu thực tế mà không nhầm rằng toàn bộ ranking chỉ còn O(q).",
+      "sections": [
+        {
+          "title": "Hợp đồng chấm điểm",
+          "lineRange": [
+            30,
+            48
+          ],
+          "explanation": "score nhận bản đồ tần suất truy vấn, docId và SearchIndex; đây là khai báo interface, không chứa công thức mặc định. name cung cấp nhãn mô hình và decorator có thể ghép nhãn của mô hình bên trong. Các số chất lượng trong phần chú thích phía trên là ghi chép cũ trong source, không phải phép đo vừa được thực hiện bởi bài phân tích này.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Hàm gắn với truy vấn",
+          "lineRange": [
+            50,
+            59
+          ],
+          "explanation": "DocumentScorer là functional interface có duy nhất score(int docId). TF-IDF và BM25 có thể trả lambda giữ sẵn mảng term, IDF và các trọng số tính từ query. Lambda đó vẫn phải tra tần suất trong từng tài liệu; chuẩn bị truy vấn không làm mất chi phí phụ thuộc số ứng viên.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Chuẩn bị một lần",
+          "lineRange": [
+            61,
+            87
+          ],
+          "explanation": "prepare mặc định chỉ trả lambda chuyển tiếp về score(queryTermFrequency,docId,index), nên bản mặc định chưa tự tính trước gì. Các scorer chuyên biệt override prepare để chuẩn bị trọng số; decorator gọi prepare của inner và bọc DocumentScorer đã chuẩn bị. ResultRanker gọi prepare đúng một lần rồi dùng prepared.score cho mọi ứng viên, tránh lặp các phép logarit chỉ phụ thuộc truy vấn.",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java": {
+      "overview": "TfIdfScorer hiện thực điểm TF-IDF với log-TF và chuẩn hóa độ dài tài liệu bằng căn bậc hai số token. Tên trả về là TF-IDF cosine nhưng mẫu số phía tài liệu là xấp xỉ độ dài, không phải norm vector TF-IDF đầy đủ. prepare giữ các mảng song song cho truy vấn và score đơn lẻ chuyển tiếp về cùng công thức để tránh hai bản cài đặt lệch nhau.",
+      "sections": [
+        {
+          "title": "TF và IDF chính xác",
+          "lineRange": [
+            33,
+            51
+          ],
+          "explanation": "tf(f)=1+log10(f) khi f>0, ngược lại bằng 0; idf(N,df)=log10(N/df) khi cả N và df dương, ngược lại bằng 0. Ví dụ tính tay: tf(10)=2 và idf(100,10)=1. Một term xuất hiện ở toàn bộ tài liệu có IDF bằng 0, nên với riêng term đó mô hình này không tạo độ phân biệt.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Lối gọi điểm đơn lẻ",
+          "lineRange": [
+            53,
+            70
+          ],
+          "explanation": "score(queryTermFrequency,docId,index) gọi prepare(...).score(docId), không có công thức thứ hai. Nếu gọi score trực tiếp cho từng ứng viên thì sẽ chuẩn bị lại từng lần. Đường nóng ResultRanker dùng prepare một lần, vì vậy khi đánh giá hiệu năng phải phân biệt hai cách gọi này.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Chuẩn bị vector truy vấn",
+          "lineRange": [
+            90,
+            117
+          ],
+          "explanation": "Với mỗi term t, prepare tính wq(t)=tf(fq(t))*idf(t), bỏ IDF không dương rồi lưu terms, idfValues và queryWeights vào ba mảng. queryNorm bằng sqrt(sum(wq(t)²)); nếu không giữ term nào hoặc norm bằng 0 thì lambda trả điểm 0. Chuẩn bị tốn O(q) tra thống kê và O(q) bộ nhớ theo số term phân biệt, dưới giả định bảng băm của index tra cứu trung bình O(1).",
+          "tourOrder": 10
+        },
+        {
+          "title": "Tích vô hướng và norm",
+          "lineRange": [
+            119,
+            133
+          ],
+          "explanation": "Lambda tính dot=sum(wq(t)*tf(fd(t))*idf(t)) trên các term được giữ, rồi chia cho queryNorm*sqrt(max(docLength,1)). Mỗi getTermFrequency hiện dùng binary search trên posting list, nên một tài liệu tốn O(q log d) với d là độ dài posting lớn nhất. Không được thay sqrt(docLength) bằng norm vector đầy đủ khi giải thích source: đó sẽ là công thức khác với mã đang chạy.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Ví dụ có sẵn trong mã",
+          "lineRange": [
+            135,
+            155
+          ],
+          "explanation": "main dựng hai WebDocument về máy tính và nấu ăn, thêm theo docId 0 rồi 1 và chấm query Map.of(\"máy_tính\",1). Đây là demo thật có sẵn để đọc đường gọi và dự đoán tài liệu nào có term liên quan. Các dòng println không phải kết quả đã được ghi lại ở đây; muốn đối chiếu số chính xác phải chạy demo với từ điển/tokenizer hiện tại.",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/BM25Scorer.java": {
+      "overview": "BM25Scorer là lựa chọn Strategy khác sử dụng bão hòa tần suất và chuẩn hóa độ dài theo avgdl. prepare tính IDF một lần cho mỗi khóa term có trong corpus, sau đó lambda tính điểm từng tài liệu. Mã này duyệt queryTermFrequency.keySet, vì vậy tần suất lặp của term trong query không được nhân thêm như biến thể TF-IDF bên cạnh.",
+      "sections": [
+        {
+          "title": "Tham số của BM25",
+          "lineRange": [
+            45,
+            69
+          ],
+          "explanation": "Mặc định k1=1.2 và b=0.75; constructor từ chối k1 âm và b ngoài [0,1]. k1 điều khiển bão hòa tần suất, còn b điều khiển mức chuẩn hóa độ dài. Đọc kiểm tra thực tế này thay vì giả định có thêm quy tắc kiểm tra số hữu hạn chưa được viết trong constructor.",
+          "tourOrder": 10
+        },
+        {
+          "title": "IDF và lời gọi score",
+          "lineRange": [
+            71,
+            83
+          ],
+          "explanation": "idf(N,df)=ln(1+(N-df+0.5)/(df+0.5)) với N,df dương; trường hợp N hoặc df không dương trả 0. Đây là log tự nhiên Math.log, khác log10 của TF-IDF. score đơn lẻ lại gọi prepare(...).score(docId), nên đường dùng nhiều ứng viên cần giữ DocumentScorer đã chuẩn bị.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Chuẩn bị theo khóa term",
+          "lineRange": [
+            95,
+            123
+          ],
+          "explanation": "prepare đọc N và avgdl từ SearchIndex, trả lambda 0 nếu corpus rỗng hoặc độ dài trung bình không dương. Nó duyệt các khóa term khác nhau, bỏ df=0 và lưu IDF trong mảng song song với terms. Do không đọc entry.getValue, query lặp một term không làm tăng hệ số term ấy trong BM25 này; đây là khác biệt triển khai cụ thể cần giữ khi so sánh mô hình.",
+          "tourOrder": 10
+        },
+        {
+          "title": "Công thức theo tài liệu",
+          "lineRange": [
+            125,
+            144
+          ],
+          "explanation": "Với mỗi tài liệu, lengthNorm=k1*(1-b+b*docLength/avgdl) được tính một lần ngoài vòng term. Mỗi term có tần suất f>0 đóng góp idf(t)*f*(k1+1)/(f+lengthNorm), rồi các đóng góp được cộng. Mỗi tài liệu tốn O(q log d) do tra tần suất trên posting; mảng truy vấn tốn O(q), không quét toàn bộ từ vựng để chấm một ứng viên.",
+          "tourOrder": 10
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/PageRankService.java": {
+      "overview": "PageRankService tính trước mức quan trọng của tài liệu từ đồ thị outlink trong corpus. Nó tạo ma trận thưa theo chiều đích–nguồn và chạy power iteration với damping 0.85. Điểm này độc lập truy vấn; việc kết hợp với mức liên quan được giao cho PageRankBoostScorer, không phải tự mở rộng tập ứng viên.",
+      "sections": [
+        {
+          "title": "Ánh xạ tài liệu sang chỉ số",
+          "lineRange": [
+            40,
+            71
+          ],
+          "explanation": "computePageRank sắp xếp docId rồi xây urlToIndex để chuyển URL đích thành chỉ số mảng. Corpus rỗng trả Map.of và 0 vòng lặp. Bước sắp xếp tốn O(N log N); phần ánh xạ dùng O(N) bộ nhớ, đồng thời cho phép docId thực tế không cần bằng vị trí trong vector.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Đồ thị nội bộ và dangling",
+          "lineRange": [
+            73,
+            104
+          ],
+          "explanation": "Hai lượt qua outlink đếm outDegree rồi ghi incoming.set(targetIdx,idx,1/outDegree[idx]), chỉ nhận đích nằm trong corpus và khác nguồn. Trang không còn cạnh đi hợp lệ được đánh dấu dangling; các URL ngoài corpus không được tính vào mẫu số outDegree ở đây. incoming.freeze đổi sang biểu diễn CSR trước khi lặp, vì ma trận được nhân lặp lại nhiều lần; đây là ma trận thưa, không cấp phát ma trận N×N đặc.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Power iteration thật sự",
+          "lineRange": [
+            106,
+            132
+          ],
+          "explanation": "Vector ban đầu có mọi phần tử bằng 1/N. Mỗi vòng tính newPR[j]=(1-0.85)/N+0.85*sum_i(incoming[j,i]*PR[i])+0.85*danglingSum/N, rồi cộng sai khác tuyệt đối để lấy chuẩn L1. Vòng dừng khi diff<1e-6 hoặc đạt 100 lần; mỗi vòng tốn O(nnz+N), bộ nhớ ma trận/vector O(nnz+N).",
+          "tourOrder": 11
+        },
+        {
+          "title": "Trả điểm và đọc demo",
+          "lineRange": [
+            134,
+            187
+          ],
+          "explanation": "Kết quả được đổi ngược từ chỉ số vector về docId và trả cùng số vòng thực tế. main có đồ thị sáu node A..F với các cạnh viết tường minh và node dangling để kiểm tra bằng tay. Các giá trị PageRank in ra phụ thuộc quá trình tính; bài học này mô tả source và không tự khẳng định một số vòng hội tụ chưa quan sát khi chạy.",
+          "tourOrder": 11
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java": {
+      "overview": "ScorerFactory chọn scorer cơ sở từ cấu hình và lắp chuỗi decorator cho các tín hiệu bổ sung. Mặc định trong trường cấu hình là tfidf, k1=1.2, b=0.75 cùng các trọng số PageRank, title và recency. Factory không chấm từng tài liệu; nó tạo đối tượng mà ResultRanker sẽ prepare và sử dụng.",
+      "sections": [
+        {
+          "title": "Cấu hình và constructor",
+          "lineRange": [
+            38,
+            76
+          ],
+          "explanation": "Các @Value đọc scorerType và trọng số; constructor tham số cho phép test hoặc chương trình ngoài Spring cấp giá trị trực tiếp. Constructor năm tham số chuyển tiếp sang bản sáu tham số với recencyWeight=0.20. Sự tồn tại của BM25 không có nghĩa nó luôn được chọn: phải đọc scorerType hiện hành.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Chọn mô hình cơ sở",
+          "lineRange": [
+            78,
+            87
+          ],
+          "explanation": "createBase chuẩn hóa chuỗi bằng trim và Locale.ROOT rồi switch giữa bm25, tfidf và tf-idf. Giá trị khác gây IllegalArgumentException thay vì tự chọn một thuật toán không được yêu cầu. Lớp này chỉ tạo BM25Scorer hoặc TfIdfScorer; các phép xếp top-K nằm trong ResultRanker/MinHeap.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Bọc các tín hiệu",
+          "lineRange": [
+            89,
+            112
+          ],
+          "explanation": "create gọi createBase rồi lần lượt bọc PageRankBoostScorer, TitleBoostScorer, RecencyBoostScorer nếu trọng số và dữ liệu tương ứng đủ điều kiện. Thứ tự đối tượng từ trong ra ngoài là base → PageRank → title → recency; prepare của lớp ngoài sẽ chuyển tiếp xuống inner. Overload chỉ có pageRankScores truyền Map.of cho thời điểm crawl, nên overload đó không bật recency dựa trên dữ liệu ngày giờ.",
+          "tourOrder": 11
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java": {
+      "overview": "PageRankBoostScorer bọc một RelevanceScorer và nhân điểm liên quan với hệ số suy ra từ PageRank tính sẵn. Nó chuẩn hóa bằng log của tỷ lệ so với PageRank dương nhỏ nhất. Điểm cơ sở 0 vẫn giữ 0, nên uy tín trang không thay thế được việc khớp truy vấn.",
+      "sections": [
+        {
+          "title": "Chuẩn hóa được tính trước",
+          "lineRange": [
+            57,
+            88
+          ],
+          "explanation": "Constructor yêu cầu inner khác null và weight không âm, sau đó giữ map điểm hoặc map rỗng. Nó quét giá trị để tìm min dương, max và logRange=max(log1p(max/min),1e-9); nhánh không có giá trị dùng min dự phòng 1e-9. Quét thống kê này tốn O(N) lúc tạo decorator, không phải O(N) cho mỗi ứng viên.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Chuẩn bị chuỗi và nhân điểm",
+          "lineRange": [
+            90,
+            110
+          ],
+          "explanation": "prepare gọi inner.prepare đúng một lần; nếu weight=0 thì trả thẳng DocumentScorer bên trong. Với điểm cơ sở khác 0, normalized=log1p(pageRank/minPageRank)/logRange và final=baseScore*(1+weight*normalized). Tra map là trung bình O(1) và phép log được thực hiện cho mỗi tài liệu có điểm cơ sở khác 0; không có phép cộng thô beta*PageRank như công thức cũ trong chú thích.",
+          "tourOrder": 11
+        },
+        {
+          "title": "Giá trị thiếu và tên mô hình",
+          "lineRange": [
+            112,
+            116
+          ],
+          "explanation": "name nối tên inner với trọng số PageRank để bên gọi biết chuỗi đang dùng. Khi một docId thiếu trong map, phần chấm điểm phía trên dùng minPageRank làm dự phòng, vì vậy hệ số dự phòng không nhất thiết bằng 1. Các số MRR và ví dụ cũ trong chú thích là bối cảnh lịch sử, không phải số đo mới của corpus hiện tại.",
+          "tourOrder": 11
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/datastructure/MinHeap.java": {
+      "overview": "MinHeap<T> là heap nhị phân trên ArrayList, so sánh bằng Comparator do bên gọi cung cấp. Ranking dùng topK để giữ các ứng viên có score lớn nhất dù cấu trúc là min-heap: phần tử nhỏ nhất trong nhóm đang giữ là ngưỡng bị thay. Bộ nhớ O(K) của riêng topK không có nghĩa toàn bộ ResultRanker chỉ dùng O(K), vì ranker đã lưu danh sách điểm của mọi ứng viên.",
+      "sections": [
+        {
+          "title": "Mảng và dựng heap",
+          "lineRange": [
+            52,
+            86
+          ],
+          "explanation": "Các chỉ số con/cha được tính số học nên heap không cần node có con trỏ. Constructor nhận Collection sao chép phần tử rồi heapify từ node trong cuối về gốc bằng siftDown, có O(n) thời gian. size và isEmpty đọc trực tiếp ArrayList; lớp không tự đồng bộ giữa nhiều luồng.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Thao tác cơ bản",
+          "lineRange": [
+            88,
+            114
+          ],
+          "explanation": "peek trả phần tử ở chỉ số 0 trong O(1) và ném ngoại lệ khi rỗng. insert thêm ở cuối rồi siftUp; extractMin lấy gốc, chuyển phần tử cuối về gốc và siftDown nếu còn phần tử. Hai thao tác thay đổi heap có O(log n) bước so sánh/di chuyển, với chi phí tăng dung lượng mảng được xét theo nghĩa amortized.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Khôi phục bằng lỗ trống",
+          "lineRange": [
+            116,
+            162
+          ],
+          "explanation": "siftUp giữ item trong biến tạm và kéo cha xuống cho đến khi tìm đúng vị trí. siftDown chọn con nhỏ hơn trước khi kéo nó lên; chọn sai con sẽ phá tính chất min-heap. Kỹ thuật này giảm số phép gán so với đổi chỗ liên tục nhưng không đổi bậc O(log n).",
+          "tourOrder": 12
+        },
+        {
+          "title": "Chọn tiền tố tốt nhất",
+          "lineRange": [
+            164,
+            211
+          ],
+          "explanation": "topK gom k phần tử đầu vào seed và dựng heap một lần; với phần tử sau đó chỉ thay gốc khi cmp.compare(item,heap.peek())>0. Điểm bằng ngưỡng bị bỏ qua, nên không có quy tắc tie-break docId tường minh trong lời gọi ranking chỉ so sánh finalScore. Khi k lớn hơn số nguồn, seed chứa tất cả và được dựng heap ở cuối vòng duyệt.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Xuất kết quả đã có thứ tự",
+          "lineRange": [
+            213,
+            240
+          ],
+          "explanation": "topK extractMin liên tục để tạo thứ tự tăng rồi reverse thành giảm; bước xuất này cũng tốn O(h log h) với h=min(k,n). Một cách ghi đầy đủ là O(n log(h+1)+h log(h+1)) thời gian và O(h) bộ nhớ phụ, bao gồm chọn lẫn xuất. main minh họa tập [5,3,8,1,9,2,7] và lời gọi topK(...,3), là ví dụ nguồn thực để tự mô phỏng các thay thế ở gốc.",
+          "tourOrder": 12
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java": {
+      "overview": "ResultRanker nối ba việc trên đường phục vụ: dùng scorer chuẩn bị sẵn để tính điểm ứng viên, chọn topN bằng MinHeap rồi tạo snippet cho những tài liệu được chọn. Nó nhận ứng viên từ CandidateResolver chứ không tự quét toàn corpus. Điểm PageRank thô trong RankedResult dùng để báo cáo; tác động vào thứ hạng thuộc decorator trong scorer.",
+      "sections": [
+        {
+          "title": "Trạng thái trung gian và đầu ra",
+          "lineRange": [
+            42,
+            74
+          ],
+          "explanation": "Hai constructor cấp SnippetBuilder mặc định hoặc nhận bản được truyền vào. ScoredCandidate giữ document, finalScore và pageRankScore trước khi cần văn bản snippet; RankedResult thêm snippet vào đầu ra. Đây là hai record khai báo trong mã, không có các trường relevanceScore hay tfidfScore độc lập mà chú thích kể về phiên bản cũ.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Chuẩn bị rồi chấm mọi ứng viên",
+          "lineRange": [
+            88,
+            108
+          ],
+          "explanation": "rank gọi scorer.prepare một lần rồi tạo ArrayList scored có sức chứa candidateDocIds.size. Mỗi docId có metadata hợp lệ tạo một ScoredCandidate với prepared.score(docId); vì vậy danh sách này giữ O(C) đối tượng theo số ứng viên. Với TF-IDF/BM25 hiện tại, phần cơ sở tốn O(C*q*log d), cộng các chi phí của decorator theo metadata thực tế.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Heap chọn theo finalScore",
+          "lineRange": [
+            110,
+            116
+          ],
+          "explanation": "MinHeap.topK nhận toàn bộ scored và comparator chỉ so sánh finalScore. Hệ số PageRank báo cáo không được cộng thêm ở đây, tránh nhân/đếm tín hiệu hai lần. Heap chỉ cần O(min(topN,C)) bộ nhớ phụ, nhưng không giải phóng hay thay thế được danh sách scored O(C) đã tồn tại.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Snippet sau khi chọn topN",
+          "lineRange": [
+            117,
+            130
+          ],
+          "explanation": "Vòng cuối chỉ gọi index.getBodyText và SnippetBuilder.build cho top đã chọn, nên thân bài được giải nén sau chấm điểm. SearchEngineFacade ở bên gọi yêu cầu topN=max(page*size,size) rồi mới cắt trang; vì vậy trang 3 cỡ 10 có thể tạo snippet cho 30 kết quả đầu, không chỉ 10 dòng cuối được trả. Tổng chi phí snippet phụ thuộc tổng độ dài các thân bài trong tiền tố topN, ngoài chi phí top-K và chấm điểm.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Demo gọi chuỗi thật",
+          "lineRange": [
+            132,
+            168
+          ],
+          "explanation": "main dựng hai tài liệu, query máy_tính và điểm PageRank minh họa, rồi lắp TF-IDF → PageRank → title bằng constructor thật. rank được gọi với danh sách [0,1] và topN=5 để in các kết quả còn có. Đây là ví dụ đọc luồng đã có trong repository, không phải bằng chứng một số điểm cụ thể đã được đo trong lần phân tích này.",
+          "tourOrder": 12
+        }
+      ]
+    },
+    "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java": {
+      "overview": "SnippetBuilder tạo đoạn trích HTML từ bodyText và QuerySyllables, tách biệt với việc xếp hạng tài liệu. Nó chia theo khoảng trắng, đánh dấu vị trí có từ khớp rồi tìm cửa sổ chứa nhiều lần khớp nhất. Từ gốc được escape trước khi bọc mark, để nội dung văn bản không tự trở thành HTML chạy được.",
+      "sections": [
+        {
+          "title": "Cửa sổ và đầu vào hợp lệ",
+          "lineRange": [
+            21,
+            41
+          ],
+          "explanation": "Kích thước mặc định là 25 từ phân tách bởi khoảng trắng. Constructor từ chối windowSize không dương, còn Pattern cho khoảng trắng được biên dịch sẵn. Đơn vị cửa sổ ở đây là phần tử của chuỗi words sau split, không phải token đã ghép bằng dấu gạch dưới trong inverted index.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Đánh dấu rồi chọn đoạn",
+          "lineRange": [
+            43,
+            68
+          ],
+          "explanation": "build trả chuỗi rỗng cho thân bài null hoặc trắng; ngược lại split toàn bộ bodyText và tạo boolean[] isMatch có cùng độ dài. Mỗi từ được bỏ dấu câu qua QuerySyllables.stripPunctuation rồi đưa vào syllables.matches; lớp này không tự bỏ dấu tiếng Việt trước khi đối chiếu. Bộ nhớ tạm tỷ lệ với số từ và văn bản được tách, dù đầu ra cuối chỉ dài tối đa windowSize từ.",
+          "tourOrder": 12
+        },
+        {
+          "title": "Bất biến cửa sổ trượt",
+          "lineRange": [
+            70,
+            94
+          ],
+          "explanation": "findBestWindow đếm cửa sổ đầu một lần; mỗi lần dịch chỉ trừ phần tử rời bên trái và cộng phần tử mới bên phải. currentMatches đếm số vị trí khớp, không phải số term khác nhau được phủ. Điều kiện > giữ cửa sổ sớm nhất khi đồng điểm; chi phí theo số từ là O(n) thay vì O(n*window).",
+          "tourOrder": 12
+        },
+        {
+          "title": "HTML đầu ra an toàn",
+          "lineRange": [
+            96,
+            133
+          ],
+          "explanation": "render nối từ trong cửa sổ, bọc mark cho vị trí khớp và thêm dấu ba chấm chỉ khi đoạn thực sự cắt bớt phần đầu hoặc cuối. escapeHtml thay &, <, > và dấu nháy kép trước khi ghép nội dung từ vào HTML; thẻ mark là phần do chương trình tự tạo. Tính theo ký tự phải cộng chi phí split, đối chiếu và escape chuỗi, không coi mọi từ có độ dài tùy ý đều là một thao tác O(1).",
+          "tourOrder": 12
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "batchImportData": {
+    "desktop-app/.prettierrc.yaml": [],
+    "desktop-app/README.md": [],
+    "desktop-app/docker-entrypoint.sh": [],
+    "desktop-app/electron-builder.yml": [],
+    "desktop-app/package.json": [],
+    "desktop-app/tsconfig.json": [],
+    "desktop-app/tsconfig.node.json": [],
+    "desktop-app/tsconfig.web.json": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": "desktop-app/.prettierrc.yaml",
+      "language": "yaml",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/README.md",
+      "language": "markdown",
+      "sizeLines": 34,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "desktop-app/docker-entrypoint.sh",
+      "language": "shell",
+      "sizeLines": 9,
+      "fileCategory": "script"
+    },
+    {
+      "path": "desktop-app/electron-builder.yml",
+      "language": "yaml",
+      "sizeLines": 43,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/package.json",
+      "language": "json",
+      "sizeLines": 53,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/tsconfig.json",
+      "language": "json",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/tsconfig.node.json",
+      "language": "json",
+      "sizeLines": 8,
+      "fileCategory": "config"
+    },
+    {
+      "path": "desktop-app/tsconfig.web.json",
+      "language": "json",
+      "sizeLines": 16,
+      "fileCategory": "config"
+    }
+  ]
+}

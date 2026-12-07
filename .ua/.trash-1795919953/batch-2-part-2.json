@@ -1,0 +1,1834 @@
+{
+  "nodes": [
+    {
+      "id": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:EmptyState",
+      "type": "function",
+      "name": "EmptyState",
+      "filePath": "desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "lineRange": [
+        912,
+        923
+      ],
+      "summary": "Implements EmptyState within ImageResultGrid.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:GridSkeleton",
+      "type": "function",
+      "name": "GridSkeleton",
+      "filePath": "desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "lineRange": [
+        932,
+        958
+      ],
+      "summary": "Implements GridSkeleton within ImageResultGrid.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "type": "file",
+      "name": "NavigationButtons.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "summary": "Dispatches back, forward, reload and home actions.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NavigationButtons.tsx:NavigationButtons",
+      "type": "function",
+      "name": "NavigationButtons",
+      "filePath": "desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "lineRange": [
+        6,
+        56
+      ],
+      "summary": "Implements NavigationButtons within NavigationButtons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "type": "file",
+      "name": "NewTabPage.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "summary": "Renders internal new-tab content, search input and paginated feed cards.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:NewTabPage",
+      "type": "function",
+      "name": "NewTabPage",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        69,
+        118
+      ],
+      "summary": "Implements NewTabPage within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroBackdrop",
+      "type": "function",
+      "name": "HeroBackdrop",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        142,
+        237
+      ],
+      "summary": "Implements HeroBackdrop within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:WeatherOverlay",
+      "type": "function",
+      "name": "WeatherOverlay",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        239,
+        282
+      ],
+      "summary": "Implements WeatherOverlay within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:ShortcutRow",
+      "type": "function",
+      "name": "ShortcutRow",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        284,
+        369
+      ],
+      "summary": "Implements ShortcutRow within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:AddShortcutDialog",
+      "type": "function",
+      "name": "AddShortcutDialog",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        371,
+        463
+      ],
+      "summary": "Implements AddShortcutDialog within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:AddShortcutDialog.onKeyDown",
+      "type": "function",
+      "name": "AddShortcutDialog.onKeyDown",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        378,
+        382
+      ],
+      "summary": "Implements AddShortcutDialog.onKeyDown within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:AddShortcutDialog.submit",
+      "type": "function",
+      "name": "AddShortcutDialog.submit",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        387,
+        394
+      ],
+      "summary": "Implements AddShortcutDialog.submit within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:useTypedPlaceholder",
+      "type": "function",
+      "name": "useTypedPlaceholder",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        475,
+        507
+      ],
+      "summary": "Implements useTypedPlaceholder within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox",
+      "type": "function",
+      "name": "HeroSearchBox",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        509,
+        683
+      ],
+      "summary": "Implements HeroSearchBox within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox.runSearch",
+      "type": "function",
+      "name": "HeroSearchBox.runSearch",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        530,
+        538
+      ],
+      "summary": "Stores a trimmed query, resets web mode and conditionally persists search history.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox.handleKeyDown",
+      "type": "function",
+      "name": "HeroSearchBox.handleKeyDown",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        540,
+        554
+      ],
+      "summary": "Implements HeroSearchBox.handleKeyDown within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HotNews",
+      "type": "function",
+      "name": "HotNews",
+      "filePath": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "lineRange": [
+        697,
+        921
+      ],
+      "summary": "Implements HotNews within NewTabPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/Popover.tsx",
+      "type": "file",
+      "name": "Popover.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/Popover.tsx",
+      "summary": "Renders transient positioned UI while coordinating overlay visibility.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/components/Popover.tsx:PopoverProps",
+      "type": "class",
+      "name": "PopoverProps",
+      "filePath": "desktop-app/src/renderer/src/components/Popover.tsx",
+      "lineRange": [
+        4,
+        11
+      ],
+      "summary": "Declares the shape of PopoverProps used in Popover.tsx.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/Popover.tsx:Popover",
+      "type": "function",
+      "name": "Popover",
+      "filePath": "desktop-app/src/renderer/src/components/Popover.tsx",
+      "lineRange": [
+        13,
+        66
+      ],
+      "summary": "Implements Popover within Popover.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/Popover.tsx:Popover.onKeyDown",
+      "type": "function",
+      "name": "Popover.onKeyDown",
+      "filePath": "desktop-app/src/renderer/src/components/Popover.tsx",
+      "lineRange": [
+        30,
+        35
+      ],
+      "summary": "Implements Popover.onKeyDown within Popover.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "type": "file",
+      "name": "SearchResultList.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "summary": "Fetches paginated web results with stale-response protection and renders web/image modes and score diagnostics.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchOutcome",
+      "type": "class",
+      "name": "SearchOutcome",
+      "filePath": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "lineRange": [
+        20,
+        24
+      ],
+      "summary": "Declares the shape of SearchOutcome used in SearchResultList.tsx.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:ModeTab",
+      "type": "function",
+      "name": "ModeTab",
+      "filePath": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "lineRange": [
+        40,
+        81
+      ],
+      "summary": "Implements ModeTab within SearchResultList.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList",
+      "type": "function",
+      "name": "SearchResultList",
+      "filePath": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "lineRange": [
+        83,
+        371
+      ],
+      "summary": "Implements SearchResultList within SearchResultList.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList.metaLine",
+      "type": "function",
+      "name": "SearchResultList.metaLine",
+      "filePath": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "lineRange": [
+        153,
+        164
+      ],
+      "summary": "Implements SearchResultList.metaLine within SearchResultList.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:ScoreChip",
+      "type": "function",
+      "name": "ScoreChip",
+      "filePath": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "lineRange": [
+        373,
+        382
+      ],
+      "summary": "Implements ScoreChip within SearchResultList.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:ResultSkeletons",
+      "type": "function",
+      "name": "ResultSkeletons",
+      "filePath": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "lineRange": [
+        384,
+        400
+      ],
+      "summary": "Implements ResultSkeletons within SearchResultList.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:Pagination",
+      "type": "function",
+      "name": "Pagination",
+      "filePath": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "lineRange": [
+        402,
+        455
+      ],
+      "summary": "Implements Pagination within SearchResultList.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "type": "file",
+      "name": "SettingsPage.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "summary": "Renders persisted user preferences and browsing-data controls.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:SettingsPage",
+      "type": "function",
+      "name": "SettingsPage",
+      "filePath": "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "lineRange": [
+        14,
+        136
+      ],
+      "summary": "Implements SettingsPage within SettingsPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:Section",
+      "type": "function",
+      "name": "Section",
+      "filePath": "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "lineRange": [
+        138,
+        147
+      ],
+      "summary": "Implements Section within SettingsPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:ToggleRow",
+      "type": "function",
+      "name": "ToggleRow",
+      "filePath": "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "lineRange": [
+        149,
+        177
+      ],
+      "summary": "Implements ToggleRow within SettingsPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:RadioGroup",
+      "type": "function",
+      "name": "RadioGroup",
+      "filePath": "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "lineRange": [
+        179,
+        213
+      ],
+      "summary": "Implements RadioGroup within SettingsPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:TextField",
+      "type": "function",
+      "name": "TextField",
+      "filePath": "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "lineRange": [
+        215,
+        268
+      ],
+      "summary": "Implements TextField within SettingsPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "type": "file",
+      "name": "SidePanel.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "summary": "Renders selected rail content and bookmark/download/app panels.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:SidePanel",
+      "type": "function",
+      "name": "SidePanel",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        24,
+        67
+      ],
+      "summary": "Implements SidePanel within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AddSiteBody",
+      "type": "function",
+      "name": "AddSiteBody",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        69,
+        141
+      ],
+      "summary": "Implements AddSiteBody within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AddSiteBody.submit",
+      "type": "function",
+      "name": "AddSiteBody.submit",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        77,
+        84
+      ],
+      "summary": "Implements AddSiteBody.submit within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AppBody",
+      "type": "function",
+      "name": "AppBody",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        143,
+        192
+      ],
+      "summary": "Implements AppBody within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AppBody.open",
+      "type": "function",
+      "name": "AppBody.open",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        159,
+        164
+      ],
+      "summary": "Implements AppBody.open within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:BookmarksBody",
+      "type": "function",
+      "name": "BookmarksBody",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        194,
+        278
+      ],
+      "summary": "Implements BookmarksBody within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:BookmarksBody.open",
+      "type": "function",
+      "name": "BookmarksBody.open",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        206,
+        211
+      ],
+      "summary": "Implements BookmarksBody.open within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AskAiBody",
+      "type": "function",
+      "name": "AskAiBody",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        280,
+        288
+      ],
+      "summary": "Implements AskAiBody within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:EmptyState",
+      "type": "function",
+      "name": "EmptyState",
+      "filePath": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "lineRange": [
+        290,
+        310
+      ],
+      "summary": "Implements EmptyState within SidePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "type": "file",
+      "name": "SideRail.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/SideRail.tsx",
+      "summary": "Renders pinned application and website shortcuts and controls panel selection.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SideRail.tsx:SideRail",
+      "type": "function",
+      "name": "SideRail",
+      "filePath": "desktop-app/src/renderer/src/components/SideRail.tsx",
+      "lineRange": [
+        18,
+        90
+      ],
+      "summary": "Implements SideRail within SideRail.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/components/SideRail.tsx:RailAppButtonProps",
+      "type": "class",
+      "name": "RailAppButtonProps",
+      "filePath": "desktop-app/src/renderer/src/components/SideRail.tsx",
+      "lineRange": [
+        92,
+        97
+      ],
+      "summary": "Declares the shape of RailAppButtonProps used in SideRail.tsx.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/SideRail.tsx:RailAppButton",
+      "type": "function",
+      "name": "RailAppButton",
+      "filePath": "desktop-app/src/renderer/src/components/SideRail.tsx",
+      "lineRange": [
+        99,
+        150
+      ],
+      "summary": "Implements RailAppButton within SideRail.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "type": "file",
+      "name": "TabBar.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "summary": "Renders tab controls and forwards tab/window commands through stores and preload APIs.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:TabBar",
+      "type": "function",
+      "name": "TabBar",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        18,
+        57
+      ],
+      "summary": "Implements TabBar within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/components/TabBar.tsx:TabProps",
+      "type": "class",
+      "name": "TabProps",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        59,
+        65
+      ],
+      "summary": "Declares the shape of TabProps used in TabBar.tsx.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:Tab",
+      "type": "function",
+      "name": "Tab",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        67,
+        152
+      ],
+      "summary": "Implements Tab within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:WindowControls",
+      "type": "function",
+      "name": "WindowControls",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        154,
+        198
+      ],
+      "summary": "Implements WindowControls within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/components/TabBar.tsx:WindowDragHandlers",
+      "type": "class",
+      "name": "WindowDragHandlers",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        200,
+        203
+      ],
+      "summary": "Declares the shape of WindowDragHandlers used in TabBar.tsx.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag",
+      "type": "function",
+      "name": "useWindowDrag",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        205,
+        250
+      ],
+      "summary": "Implements useWindowDrag within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag.stop",
+      "type": "function",
+      "name": "useWindowDrag.stop",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        209,
+        214
+      ],
+      "summary": "Implements useWindowDrag.stop within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag.onMouseDown",
+      "type": "function",
+      "name": "useWindowDrag.onMouseDown",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        223,
+        247
+      ],
+      "summary": "Implements useWindowDrag.onMouseDown within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:onMouseDown.cleanup",
+      "type": "function",
+      "name": "onMouseDown.cleanup",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        230,
+        233
+      ],
+      "summary": "Implements onMouseDown.cleanup within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:onMouseDown.onMove",
+      "type": "function",
+      "name": "onMouseDown.onMove",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        235,
+        243
+      ],
+      "summary": "Implements onMouseDown.onMove within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:Props",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageMeta",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:PlacedImage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:Row",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:buildRows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:buildRows.flush",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:useContainerWidth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageResultGrid",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageResultGrid.onKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:CellProps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:PreviewProps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImagePreview",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:EmptyState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:GridSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageResultGrid",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:useContainerWidth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageResultGrid",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:searchImages",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageResultGrid",
+      "target": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:buildRows",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageCell",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageCell",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImageCell",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImagePreview",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImagePreview",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/ImageResultGrid.tsx:ImagePreview",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NavigationButtons.tsx:NavigationButtons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/AutocompleteDropdown.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/newsApi.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:NewTabPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroBackdrop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:WeatherOverlay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:ShortcutRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:AddShortcutDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:AddShortcutDialog.onKeyDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:AddShortcutDialog.submit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:useTypedPlaceholder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox.runSearch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox.handleKeyDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HotNews",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:ShortcutRow",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:ShortcutRow",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:useTypedPlaceholder",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:suggest",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox.handleKeyDown",
+      "target": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HeroSearchBox.runSearch",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HotNews",
+      "target": "function:desktop-app/src/renderer/src/lib/newsApi.ts:fetchFeed",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HotNews",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HotNews",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HotNews",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/NewTabPage.tsx:HotNews",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:relativeTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Popover.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/overlayStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Popover.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/Popover.tsx:PopoverProps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Popover.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/Popover.tsx:Popover",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Popover.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/Popover.tsx:Popover.onKeyDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/searchApi.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchOutcome",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:ModeTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList.metaLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:ScoreChip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:ResultSkeletons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:Pagination",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList",
+      "target": "function:desktop-app/src/renderer/src/lib/searchApi.ts:search",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:prettyUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SearchResultList.tsx:SearchResultList",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:relativeTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/overlayStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/pagesStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/settingsStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:SettingsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:Section",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:ToggleRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:RadioGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SettingsPage.tsx:TextField",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/AppTile.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/DownloadsPanel.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/apps.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:SidePanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AddSiteBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AddSiteBody.submit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AppBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AppBody.open",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:BookmarksBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:BookmarksBody.open",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AskAiBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:EmptyState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AddSiteBody",
+      "target": "function:desktop-app/src/renderer/src/store/sidePanelStore.ts:normalizeUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AppBody",
+      "target": "function:desktop-app/src/renderer/src/lib/apps.tsx:findApp",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AppBody",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AppBody",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:AppBody",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:BookmarksBody",
+      "target": "function:desktop-app/src/renderer/src/store/bookmarkStore.ts:collectBookmarks",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:BookmarksBody",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:BookmarksBody",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SidePanel.tsx:BookmarksBody",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/AppTile.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

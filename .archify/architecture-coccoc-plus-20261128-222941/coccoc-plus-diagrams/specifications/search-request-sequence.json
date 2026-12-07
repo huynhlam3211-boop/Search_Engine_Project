@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "CocCoc-Plus | Search Request Sequence",
+    "locale": "en",
+    "output": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/KietAnhCS/CocCoc-Plus.git",
+      "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2"
+    },
+    "parentHref": "system-architecture.html"
+  },
+  "participants": [
+    {
+      "id": "client",
+      "type": "frontend",
+      "label": "Desktop UI",
+      "sublabel": "React search client",
+      "sources": [
+        {
+          "path": "desktop-app/src/renderer/src/lib/searchApi.ts",
+          "line": 26,
+          "end_line": 78
+        },
+        {
+          "path": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+          "line": 100,
+          "end_line": 140
+        }
+      ]
+    },
+    {
+      "id": "controller",
+      "type": "backend",
+      "label": "REST API",
+      "sublabel": "SearchController",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+          "line": 43,
+          "end_line": 49
+        }
+      ]
+    },
+    {
+      "id": "facade",
+      "type": "backend",
+      "label": "Facade",
+      "sublabel": "Cache + orchestration",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 264,
+          "end_line": 320
+        }
+      ]
+    },
+    {
+      "id": "retrieval",
+      "type": "backend",
+      "label": "Retrieval",
+      "sublabel": "Parser + resolver",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+          "line": 79,
+          "end_line": 177
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+          "line": 90,
+          "end_line": 125
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+          "line": 156,
+          "end_line": 222
+        }
+      ]
+    },
+    {
+      "id": "ranker",
+      "type": "backend",
+      "label": "Ranker",
+      "sublabel": "Scoring + top K",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+          "line": 88,
+          "end_line": 129
+        }
+      ]
+    },
+    {
+      "id": "index",
+      "type": "database",
+      "label": "Index",
+      "sublabel": "In-memory postings",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+          "line": 115,
+          "end_line": 158
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+          "line": 161,
+          "end_line": 206
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "from": "client",
+      "to": "controller",
+      "y": 160,
+      "label": "GET /api/search?q&page&size",
+      "variant": "emphasis"
+    },
+    {
+      "id": "m2",
+      "from": "controller",
+      "to": "facade",
+      "y": 200,
+      "label": "search(q, safePage, safeSize)",
+      "variant": "default"
+    },
+    {
+      "id": "m3",
+      "from": "facade",
+      "to": "controller",
+      "y": 240,
+      "label": "[cache hit] cached response",
+      "variant": "return"
+    },
+    {
+      "id": "m4",
+      "from": "controller",
+      "to": "client",
+      "y": 280,
+      "label": "[cache hit] 200 JSON; end",
+      "variant": "return"
+    },
+    {
+      "id": "m5",
+      "from": "facade",
+      "to": "retrieval",
+      "y": 320,
+      "label": "[cache miss] parse + resolve",
+      "variant": "emphasis"
+    },
+    {
+      "id": "m6",
+      "from": "retrieval",
+      "to": "index",
+      "y": 360,
+      "label": "AST evaluation + candidate filters",
+      "variant": "default"
+    },
+    {
+      "id": "m7",
+      "from": "index",
+      "to": "retrieval",
+      "y": 400,
+      "label": "Candidate docIds; retry if eligible",
+      "variant": "return"
+    },
+    {
+      "id": "m8",
+      "from": "retrieval",
+      "to": "facade",
+      "y": 440,
+      "label": "Candidates + original TF + droppedTerms",
+      "variant": "return"
+    },
+    {
+      "id": "m9",
+      "from": "facade",
+      "to": "ranker",
+      "y": 480,
+      "label": "rank(..., K = page * size)",
+      "variant": "emphasis"
+    },
+    {
+      "id": "m10",
+      "from": "ranker",
+      "to": "index",
+      "y": 520,
+      "label": "Read TF, lengths, metadata; score all",
+      "variant": "default"
+    },
+    {
+      "id": "m11",
+      "from": "index",
+      "to": "ranker",
+      "y": 560,
+      "label": "Index statistics + document metadata",
+      "variant": "return"
+    },
+    {
+      "id": "m12",
+      "from": "ranker",
+      "to": "index",
+      "y": 600,
+      "label": "After heap selection: read top-K bodies",
+      "variant": "default"
+    },
+    {
+      "id": "m13",
+      "from": "index",
+      "to": "ranker",
+      "y": 640,
+      "label": "Decompressed body text",
+      "variant": "return"
+    },
+    {
+      "id": "m14",
+      "from": "ranker",
+      "to": "facade",
+      "y": 680,
+      "label": "Ranked top K + snippets",
+      "variant": "return"
+    },
+    {
+      "id": "m15",
+      "from": "facade",
+      "to": "controller",
+      "y": 720,
+      "label": "Slice page; cache; learn if candidates",
+      "variant": "return"
+    },
+    {
+      "id": "m16",
+      "from": "controller",
+      "to": "client",
+      "y": 760,
+      "label": "200 JSON: results + droppedTerms",
+      "variant": "return"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Conditional execution",
+      "items": [
+        "The cache-hit return ends the request. Only a cache miss executes the retrieval and ranking messages below it.",
+        "Cache lookup and cache write belong to the facade; the LRU cache is an in-process object."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Call ownership",
+      "items": [
+        "The facade calls the parser and CandidateResolver in sequence; the Retrieval lifeline groups these operations.",
+        "Index reads are in-process calls, not database or network requests. Repeated candidate/term reads are summarized.",
+        "No elapsed durations are implied by the vertical spacing."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Response behavior",
+      "items": [
+        "The controller clamps page to 1..1000 and replaces size outside 1..100 with 20.",
+        "The facade slices the ranked list, caches the response, and learns the query only if resolved candidates exist.",
+        "The desktop client normalizes returned fields and displays the result list."
+      ]
+    }
+  ]
+}

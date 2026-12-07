@@ -69,21 +69,27 @@ function createWindow(incognito = false): BrowserWindow {
   return mainWindow
 }
 
-app.whenReady().then(() => {
-  electronApp.setAppUserModelId('com.vnsearch.browser')
+app
+  .whenReady()
+  .then(() => {
+    electronApp.setAppUserModelId('com.vnsearch.browser')
 
-  app.on('browser-window-created', (_, window) => {
-    optimizer.watchWindowShortcuts(window)
+    app.on('browser-window-created', (_, window) => {
+      optimizer.watchWindowShortcuts(window)
+    })
+
+    createWindow()
+
+    app.on('activate', () => {
+      if (BrowserWindow.getAllWindows().length === 0) {
+        createWindow()
+      }
+    })
   })
-
-  createWindow()
-
-  app.on('activate', () => {
-    if (BrowserWindow.getAllWindows().length === 0) {
-      createWindow()
-    }
+  .catch((error: unknown) => {
+    console.error('[startup] Failed to initialize the browser window:', error)
+    app.exit(1)
   })
-})
 
 app.on('window-all-closed', () => {
   if (process.platform !== 'darwin') {

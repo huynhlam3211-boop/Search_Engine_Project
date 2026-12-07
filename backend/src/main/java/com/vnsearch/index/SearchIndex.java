@@ -84,4 +84,14 @@ public interface SearchIndex {
 
     /** Toan bo tai lieu, <b>khong sua doi duoc</b> (bao ve dong goi). */
     Map<Integer, WebDocument> getAllDocuments();
+    /** Field postings are optional for legacy experimental SearchIndex implementations. */
+    default FieldIndex fieldIndex() { return null; }
+
+    default SearchIndex forCandidates(boolean accentInsensitive) {
+        return fieldIndex() == null ? this : new FieldCandidateIndex(this, accentInsensitive);
+    }
+
+    default boolean matchesPhrase(List<String> terms, String original, int docId) {
+        return com.vnsearch.query.PostingListMerger.matchesPhrase(this, terms, docId);
+    }
 }

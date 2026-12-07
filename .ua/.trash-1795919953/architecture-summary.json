@@ -1,0 +1,52 @@
+{
+  "layers": [
+    {
+      "name": "Backend API and Coordination",
+      "files": 15
+    },
+    {
+      "name": "Crawling and Event Processing",
+      "files": 42
+    },
+    {
+      "name": "Indexing and Vietnamese Text",
+      "files": 17
+    },
+    {
+      "name": "Query Evaluation and Ranking",
+      "files": 23
+    },
+    {
+      "name": "Data Structures and Models",
+      "files": 13
+    },
+    {
+      "name": "Electron Main and Bridge",
+      "files": 8
+    },
+    {
+      "name": "React Browser Interface",
+      "files": 49
+    },
+    {
+      "name": "Regression Tests and Fixtures",
+      "files": 63
+    },
+    {
+      "name": "Build and Runtime Configuration",
+      "files": 30
+    },
+    {
+      "name": "Documentation and Evaluation Tools",
+      "files": 68
+    }
+  ],
+  "containers": 42,
+  "notes": [
+    "Layers are responsibility groupings inside a Spring Boot monolith plus a separate Electron process, not independently deployed services.",
+    "There are no static source imports crossing backend and desktop-app; HTTP and IPC integration requires behavioral edges and the source-backed execution guide.",
+    "Historical .archify and report sources are isolated from current implementation layers.",
+    "All 328 inventory-level nodes assigned exactly once.",
+    "External REST controllers map only GET /api/search, /api/suggest, /api/images, /api/feed, and /api/health. SearchEngineFacade.startCrawl/getCrawlStatus/reindex are Java service methods with no controller routes in this checkout; CLI runner is the wired external crawl entry."
+  ]
+}

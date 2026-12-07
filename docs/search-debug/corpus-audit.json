@@ -1,0 +1,638 @@
+[
+  {
+    "file": "backend/data/seed-documents.json",
+    "query": "bóng đá",
+    "documents": 40,
+    "indexedDocuments": null,
+    "uniqueDomains": 4,
+    "domains": {
+      "vnexpress.net": 19,
+      "e.vnexpress.net": 17,
+      "vm.vnexpress.net": 3,
+      "aquaman.vnexpress.net": 1
+    },
+    "counts": {
+      "title": 0,
+      "description": 0,
+      "body": 1
+    },
+    "missing": {
+      "title": 0,
+      "description": 1,
+      "body": 0,
+      "url": 0
+    },
+    "samples": {
+      "title": [],
+      "description": [],
+      "body": [
+        {
+          "title": "Thể thao - Tin thể thao 24h, lịch thi đấu, video clip - VnExpress Thể Thao",
+          "url": "https://vnexpress.net/the-thao"
+        }
+      ]
+    }
+  },
+  {
+    "file": "backend/data/crawled-multi.json",
+    "query": "bóng đá",
+    "documents": 11058,
+    "indexedDocuments": null,
+    "uniqueDomains": 53,
+    "domains": {
+      "tuyensinhso.vn": 347,
+      "vietnamnet.vn": 345,
+      "hochiminh.nhandan.vn": 315,
+      "baochinhphu.vn": 345,
+      "vnexpress.net": 348,
+      "hanoi.vietnamplus.vn": 339,
+      "video.vnexpress.net": 329,
+      "cuoi.tuoitre.vn": 342,
+      "vieclam.tuoitre.vn": 339,
+      "news.tuoitre.vn": 337,
+      "raovat.vnexpress.net": 297,
+      "podcast.tuoitre.vn": 161,
+      "e.vnexpress.net": 347,
+      "english.vov.vn": 313,
+      "thanhnien.vn": 331,
+      "en.nhandan.vn": 348,
+      "vietnamplus.vn": 348,
+      "thuonghieuquocgia.nhandan.vn": 49,
+      "tuoitre.vn": 326,
+      "vm.vnexpress.net": 208,
+      "cuoituan.tuoitre.vn": 342,
+      "vietnamnews.vn": 342,
+      "en.vietnamplus.vn": 345,
+      "dantri.com.vn": 344,
+      "dtinews.dantri.com.vn": 312,
+      "radio.nhandan.vn": 296,
+      "giamngheobenvung.vietnamnet.vn": 287,
+      "noivuxahoi.dantri.com.vn": 322,
+      "nguyenphutrong.nhandan.vn": 339,
+      "en.baochinhphu.vn": 348,
+      "special.nhandan.vn": 81,
+      "vir.com.vn": 333,
+      "ngoisao.vnexpress.net": 312,
+      "nguyenvanlinh.nhandan.vn": 125,
+      "mediahub.tuoitre.vn": 190,
+      "raovat.thanhnien.vn": 4,
+      "nhandan.vn": 343,
+      "special.vietnamplus.vn": 109,
+      "banggia.thanhnien.vn": 40,
+      "ketnoi.thanhnien.vn": 1,
+      "cnxh.nhandan.vn": 51,
+      "dienbienphu.nhandan.vn": 20,
+      "netzero.nhandan.vn": 1,
+      "pay.tuoitre.vn": 28,
+      "my.thanhnien.vn": 8,
+      "sso.tuoitre.vn": 6,
+      "toanquockhangchien.nhandan.vn": 4,
+      "quangcao.tuoitre.vn": 2,
+      "account.vietnamnet.vn": 3,
+      "camnangtuyensinh.thanhnien.vn": 2,
+      "datbao.thanhnien.vn": 1,
+      "id.tuoitre.vn": 2,
+      "imgbizhub.vietnamnews.vn": 1
+    },
+    "counts": {
+      "title": 24,
+      "description": 37,
+      "body": 919
+    },
+    "missing": {
+      "title": 87,
+      "description": 681,
+      "body": 75,
+      "url": 0
+    },
+    "samples": {
+      "title": [
+        {
+          "title": "Nhận định bóng đá - Soi kèo, tỷ lệ, dự đoán kết quả hôm nay",
+          "url": "https://thanhnien.vn/the-thao/du-doan-bong-da.htm"
+        },
+        {
+          "title": "Bóng đá quốc tế - Bảng xếp hạng, lịch thi đấu thế giới 24h",
+          "url": "https://thanhnien.vn/the-thao/bong-da-quoc-te.htm"
+        },
+        {
+          "title": "Tin chuyển nhượng bóng đá mới nhất - Thông tin thị trường",
+          "url": "https://thanhnien.vn/the-thao/tin-chuyen-nhuong.htm"
+        },
+        {
+          "title": "Trực tiếp bóng đá - Link xem và tường thuật bóng đá trực tuyến",
+          "url": "https://vietnamnet.vn/the-thao/xem-truc-tiep-bong-da"
+        },
+        {
+          "title": "Lịch thi đấu bóng đá | VOV.VN",
+          "url": "https://english.vov.vn/the-thao/lich-thi-dau-bong-da"
+        }
+      ],
+      "description": [
+        {
+          "title": "Nhận định bóng đá - Soi kèo, tỷ lệ, dự đoán kết quả hôm nay",
+          "url": "https://thanhnien.vn/the-thao/du-doan-bong-da.htm"
+        },
+        {
+          "title": "Bóng đá quốc tế - Bảng xếp hạng, lịch thi đấu thế giới 24h",
+          "url": "https://thanhnien.vn/the-thao/bong-da-quoc-te.htm"
+        },
+        {
+          "title": "Tin chuyển nhượng bóng đá mới nhất - Thông tin thị trường",
+          "url": "https://thanhnien.vn/the-thao/tin-chuyen-nhuong.htm"
+        },
+        {
+          "title": "Trực tiếp bóng đá - Link xem và tường thuật bóng đá trực tuyến",
+          "url": "https://vietnamnet.vn/the-thao/xem-truc-tiep-bong-da"
+        },
+        {
+          "title": "Lịch thi đấu bóng đá | VOV.VN",
+          "url": "https://english.vov.vn/the-thao/lich-thi-dau-bong-da"
+        }
+      ],
+      "body": [
+        {
+          "title": "TP Hồ Chí Minh lấy mẫu ADN, tìm danh tính liệt sỹ",
+          "url": "https://www.vietnamplus.vn/tp-ho-chi-minh-thap-hy-vong-tim-lai-danh-tinh-liet-sy-bang-giam-dinh-adn-post1147839.vnp"
+        },
+        {
+          "title": "Tin tức, bài hát, video clip mới về âm nhạc - Tuổi Trẻ Online",
+          "url": "https://tuoitre.vn/giai-tri/am-nhac.htm"
+        },
+        {
+          "title": "Công nghệ - Tin tức công nghệ mới nhất, xu hướng số - Báo điện tử Tuổi Trẻ - Tuổi Trẻ Online",
+          "url": "https://tuoitre.vn/cong-nghe.htm"
+        },
+        {
+          "title": "Mừng dấu mốc Thương hiệu Quốc gia, Hóa Dầu Mekong triển khai khuyến mại lớn - Tuổi Trẻ Online",
+          "url": "https://tuoitre.vn/mung-dau-moc-thuong-hieu-quoc-gia-hoa-dau-mekong-trien-khai-khuyen-mai-lon-100261126120440986.htm"
+        },
+        {
+          "title": "Nghị quyết 21 - SỬA ĐỔI LUẬT ĐẤT ĐAI",
+          "url": "https://www.vietnamplus.vn/topic/nghi-quyet-21-sua-doi-luat-dat-dai-1401.vnp"
+        }
+      ]
+    }
+  },
+  {
+    "file": "backend/data/index.json",
+    "version": 4,
+    "query": "bóng đá",
+    "documents": 40,
+    "indexedDocuments": 40,
+    "uniqueDomains": 4,
+    "domains": {
+      "vnexpress.net": 19,
+      "e.vnexpress.net": 17,
+      "vm.vnexpress.net": 3,
+      "aquaman.vnexpress.net": 1
+    },
+    "counts": {
+      "title": 0,
+      "description": 0,
+      "body": 1
+    },
+    "missing": {
+      "title": 0,
+      "description": 1,
+      "body": 0,
+      "url": 0
+    },
+    "samples": {
+      "title": [],
+      "description": [],
+      "body": [
+        {
+          "title": "Thể thao - Tin thể thao 24h, lịch thi đấu, video clip - VnExpress Thể Thao",
+          "url": "https://vnexpress.net/the-thao"
+        }
+      ]
+    }
+  },
+  {
+    "file": "backend/data/index-bm25f.json",
+    "version": 4,
+    "query": "bóng đá",
+    "documents": 11058,
+    "indexedDocuments": 11058,
+    "uniqueDomains": 53,
+    "domains": {
+      "hochiminh.nhandan.vn": 315,
+      "vietnamnet.vn": 345,
+      "nhandan.vn": 343,
+      "cuoituan.tuoitre.vn": 342,
+      "video.vnexpress.net": 329,
+      "hanoi.vietnamplus.vn": 339,
+      "en.baochinhphu.vn": 348,
+      "baochinhphu.vn": 345,
+      "special.nhandan.vn": 81,
+      "en.vietnamplus.vn": 345,
+      "vir.com.vn": 333,
+      "banggia.thanhnien.vn": 40,
+      "news.tuoitre.vn": 337,
+      "vietnamnews.vn": 342,
+      "tuyensinhso.vn": 347,
+      "cuoi.tuoitre.vn": 342,
+      "nguyenphutrong.nhandan.vn": 339,
+      "radio.nhandan.vn": 296,
+      "pay.tuoitre.vn": 28,
+      "podcast.tuoitre.vn": 161,
+      "dantri.com.vn": 344,
+      "my.thanhnien.vn": 8,
+      "vnexpress.net": 348,
+      "tuoitre.vn": 326,
+      "vm.vnexpress.net": 208,
+      "vietnamplus.vn": 348,
+      "nguyenvanlinh.nhandan.vn": 125,
+      "vieclam.tuoitre.vn": 339,
+      "english.vov.vn": 313,
+      "en.nhandan.vn": 348,
+      "e.vnexpress.net": 347,
+      "thanhnien.vn": 331,
+      "noivuxahoi.dantri.com.vn": 322,
+      "raovat.thanhnien.vn": 4,
+      "mediahub.tuoitre.vn": 190,
+      "giamngheobenvung.vietnamnet.vn": 287,
+      "ketnoi.thanhnien.vn": 1,
+      "cnxh.nhandan.vn": 51,
+      "sso.tuoitre.vn": 6,
+      "quangcao.tuoitre.vn": 2,
+      "ngoisao.vnexpress.net": 312,
+      "datbao.thanhnien.vn": 1,
+      "id.tuoitre.vn": 2,
+      "raovat.vnexpress.net": 297,
+      "camnangtuyensinh.thanhnien.vn": 2,
+      "imgbizhub.vietnamnews.vn": 1,
+      "special.vietnamplus.vn": 109,
+      "dtinews.dantri.com.vn": 312,
+      "account.vietnamnet.vn": 3,
+      "toanquockhangchien.nhandan.vn": 4,
+      "thuonghieuquocgia.nhandan.vn": 49,
+      "dienbienphu.nhandan.vn": 20,
+      "netzero.nhandan.vn": 1
+    },
+    "counts": {
+      "title": 24,
+      "description": 37,
+      "body": 919
+    },
+    "missing": {
+      "title": 87,
+      "description": 681,
+      "body": 75,
+      "url": 0
+    },
+    "samples": {
+      "title": [
+        {
+          "title": "Giải bóng đá công nhân, viên chức Việt Nam 2026 - Bình chọn bàn thắng đẹp",
+          "url": "https://mediahub.tuoitre.vn/binh-chon-ban-thang"
+        },
+        {
+          "title": "Bóng đá Việt Nam - Tin tức bóng đá trong nước cập nhật liên tục 24h",
+          "url": "https://vietnamnet.vn/the-thao/bong-da-viet-nam"
+        },
+        {
+          "title": "Báo bóng đá - Tin tức bóng đá quốc tế cập nhật liên tục 24h",
+          "url": "https://vietnamnet.vn/the-thao/bong-da-quoc-te"
+        },
+        {
+          "title": "Tin tức về chuyển nhượng bóng đá mùa giải 2025/2026 mới nhất",
+          "url": "https://vietnamnet.vn/the-thao/tin-chuyen-nhuong"
+        },
+        {
+          "title": "Trực tiếp bóng đá - Link xem và tường thuật bóng đá trực tuyến",
+          "url": "https://vietnamnet.vn/the-thao/xem-truc-tiep-bong-da"
+        }
+      ],
+      "description": [
+        {
+          "title": "Tin tức thể thao 24h, lịch thi đấu, kết quả, video clip | Báo Dân trí",
+          "url": "https://dantri.com.vn/the-thao.htm"
+        },
+        {
+          "title": "Tin tức 360, thông tin nhanh trong ngày, tin nóng | Báo Thanh Niên",
+          "url": "https://thanhnien.vn/tin-nhanh-360.htm"
+        },
+        {
+          "title": "Thể Thao: Tin thể thao vui nhộn 24h, video clip, tình huống hài thể thao - Tuổi Trẻ Online",
+          "url": "https://cuoi.tuoitre.vn/the-thao-cuoi.htm"
+        },
+        {
+          "title": "Bóng đá Việt Nam - Tin tức bóng đá trong nước cập nhật liên tục 24h",
+          "url": "https://vietnamnet.vn/the-thao/bong-da-viet-nam"
+        },
+        {
+          "title": "Báo bóng đá - Tin tức bóng đá quốc tế cập nhật liên tục 24h",
+          "url": "https://vietnamnet.vn/the-thao/bong-da-quoc-te"
+        }
+      ],
+      "body": [
+        {
+          "title": "Sự kiện - Quảng cáo",
+          "url": "https://banggia.thanhnien.vn/su-kien.html"
+        },
+        {
+          "title": "Đăng nhập TNO",
+          "url": "https://my.thanhnien.vn/page/login.html?redirect_url=https://thanhnien.vn/cong-nghe.htm"
+        },
+        {
+          "title": "Công nghệ - Tin tức công nghệ mới nhất, xu hướng số - Báo điện tử Tuổi Trẻ - Tuổi Trẻ Online",
+          "url": "https://tuoitre.vn/cong-nghe.htm"
+        },
+        {
+          "title": "Tin tức, video mới, nóng, nhanh trong 24h - Thời sự - Tuổi Trẻ Online",
+          "url": "https://tuoitre.vn/thoi-su.htm"
+        },
+        {
+          "title": "Trang cá nhân trên TNO",
+          "url": "https://my.thanhnien.vn/binh-luan"
+        }
+      ]
+    }
+  },
+  {
+    "file": "backend/data/index-crawled-20261128-2109.json",
+    "version": 3,
+    "query": "bóng đá",
+    "documents": 11058,
+    "indexedDocuments": 11058,
+    "uniqueDomains": 53,
+    "domains": {
+      "hochiminh.nhandan.vn": 315,
+      "vietnamnet.vn": 345,
+      "nhandan.vn": 343,
+      "cuoituan.tuoitre.vn": 342,
+      "video.vnexpress.net": 329,
+      "hanoi.vietnamplus.vn": 339,
+      "en.baochinhphu.vn": 348,
+      "baochinhphu.vn": 345,
+      "special.nhandan.vn": 81,
+      "en.vietnamplus.vn": 345,
+      "vir.com.vn": 333,
+      "banggia.thanhnien.vn": 40,
+      "news.tuoitre.vn": 337,
+      "vietnamnews.vn": 342,
+      "tuyensinhso.vn": 347,
+      "cuoi.tuoitre.vn": 342,
+      "nguyenphutrong.nhandan.vn": 339,
+      "radio.nhandan.vn": 296,
+      "pay.tuoitre.vn": 28,
+      "podcast.tuoitre.vn": 161,
+      "dantri.com.vn": 344,
+      "my.thanhnien.vn": 8,
+      "vnexpress.net": 348,
+      "tuoitre.vn": 326,
+      "vm.vnexpress.net": 208,
+      "vietnamplus.vn": 348,
+      "nguyenvanlinh.nhandan.vn": 125,
+      "vieclam.tuoitre.vn": 339,
+      "english.vov.vn": 313,
+      "en.nhandan.vn": 348,
+      "e.vnexpress.net": 347,
+      "thanhnien.vn": 331,
+      "noivuxahoi.dantri.com.vn": 322,
+      "raovat.thanhnien.vn": 4,
+      "mediahub.tuoitre.vn": 190,
+      "giamngheobenvung.vietnamnet.vn": 287,
+      "ketnoi.thanhnien.vn": 1,
+      "cnxh.nhandan.vn": 51,
+      "sso.tuoitre.vn": 6,
+      "quangcao.tuoitre.vn": 2,
+      "ngoisao.vnexpress.net": 312,
+      "datbao.thanhnien.vn": 1,
+      "id.tuoitre.vn": 2,
+      "raovat.vnexpress.net": 297,
+      "camnangtuyensinh.thanhnien.vn": 2,
+      "imgbizhub.vietnamnews.vn": 1,
+      "special.vietnamplus.vn": 109,
+      "dtinews.dantri.com.vn": 312,
+      "account.vietnamnet.vn": 3,
+      "toanquockhangchien.nhandan.vn": 4,
+      "thuonghieuquocgia.nhandan.vn": 49,
+      "dienbienphu.nhandan.vn": 20,
+      "netzero.nhandan.vn": 1
+    },
+    "counts": {
+      "title": 24,
+      "description": 37,
+      "body": 919
+    },
+    "missing": {
+      "title": 87,
+      "description": 681,
+      "body": 75,
+      "url": 0
+    },
+    "samples": {
+      "title": [
+        {
+          "title": "Giải bóng đá công nhân, viên chức Việt Nam 2026 - Bình chọn bàn thắng đẹp",
+          "url": "https://mediahub.tuoitre.vn/binh-chon-ban-thang"
+        },
+        {
+          "title": "Bóng đá Việt Nam - Tin tức bóng đá trong nước cập nhật liên tục 24h",
+          "url": "https://vietnamnet.vn/the-thao/bong-da-viet-nam"
+        },
+        {
+          "title": "Báo bóng đá - Tin tức bóng đá quốc tế cập nhật liên tục 24h",
+          "url": "https://vietnamnet.vn/the-thao/bong-da-quoc-te"
+        },
+        {
+          "title": "Tin tức về chuyển nhượng bóng đá mùa giải 2025/2026 mới nhất",
+          "url": "https://vietnamnet.vn/the-thao/tin-chuyen-nhuong"
+        },
+        {
+          "title": "Trực tiếp bóng đá - Link xem và tường thuật bóng đá trực tuyến",
+          "url": "https://vietnamnet.vn/the-thao/xem-truc-tiep-bong-da"
+        }
+      ],
+      "description": [
+        {
+          "title": "Tin tức thể thao 24h, lịch thi đấu, kết quả, video clip | Báo Dân trí",
+          "url": "https://dantri.com.vn/the-thao.htm"
+        },
+        {
+          "title": "Tin tức 360, thông tin nhanh trong ngày, tin nóng | Báo Thanh Niên",
+          "url": "https://thanhnien.vn/tin-nhanh-360.htm"
+        },
+        {
+          "title": "Thể Thao: Tin thể thao vui nhộn 24h, video clip, tình huống hài thể thao - Tuổi Trẻ Online",
+          "url": "https://cuoi.tuoitre.vn/the-thao-cuoi.htm"
+        },
+        {
+          "title": "Bóng đá Việt Nam - Tin tức bóng đá trong nước cập nhật liên tục 24h",
+          "url": "https://vietnamnet.vn/the-thao/bong-da-viet-nam"
+        },
+        {
+          "title": "Báo bóng đá - Tin tức bóng đá quốc tế cập nhật liên tục 24h",
+          "url": "https://vietnamnet.vn/the-thao/bong-da-quoc-te"
+        }
+      ],
+      "body": [
+        {
+          "title": "Sự kiện - Quảng cáo",
+          "url": "https://banggia.thanhnien.vn/su-kien.html"
+        },
+        {
+          "title": "Đăng nhập TNO",
+          "url": "https://my.thanhnien.vn/page/login.html?redirect_url=https://thanhnien.vn/cong-nghe.htm"
+        },
+        {
+          "title": "Công nghệ - Tin tức công nghệ mới nhất, xu hướng số - Báo điện tử Tuổi Trẻ - Tuổi Trẻ Online",
+          "url": "https://tuoitre.vn/cong-nghe.htm"
+        },
+        {
+          "title": "Tin tức, video mới, nóng, nhanh trong 24h - Thời sự - Tuổi Trẻ Online",
+          "url": "https://tuoitre.vn/thoi-su.htm"
+        },
+        {
+          "title": "Trang cá nhân trên TNO",
+          "url": "https://my.thanhnien.vn/binh-luan"
+        }
+      ]
+    }
+  },
+  {
+    "file": "backend/data/index-crawled-local.json",
+    "version": 3,
+    "query": "bóng đá",
+    "documents": 1028,
+    "indexedDocuments": 1028,
+    "uniqueDomains": 47,
+    "domains": {
+      "tuyensinhso.vn": 36,
+      "thanhnien.vn": 37,
+      "en.baochinhphu.vn": 36,
+      "e.vnexpress.net": 36,
+      "vir.com.vn": 36,
+      "vnexpress.net": 36,
+      "en.nhandan.vn": 36,
+      "nhandan.vn": 35,
+      "vietnamplus.vn": 36,
+      "english.vov.vn": 17,
+      "datbao.thanhnien.vn": 1,
+      "dantri.com.vn": 33,
+      "en.vietnamplus.vn": 33,
+      "vietnamnews.vn": 33,
+      "nguyenvanlinh.nhandan.vn": 32,
+      "radio.nhandan.vn": 35,
+      "raovat.thanhnien.vn": 4,
+      "vietnamnet.vn": 33,
+      "nguyenphutrong.nhandan.vn": 32,
+      "my.thanhnien.vn": 8,
+      "baochinhphu.vn": 33,
+      "banggia.thanhnien.vn": 33,
+      "hanoi.vietnamplus.vn": 33,
+      "imgbizhub.vietnamnews.vn": 1,
+      "cnxh.nhandan.vn": 5,
+      "tuoitre.vn": 32,
+      "id.tuoitre.vn": 2,
+      "giamngheobenvung.vietnamnet.vn": 32,
+      "quangcao.tuoitre.vn": 2,
+      "cuoi.tuoitre.vn": 31,
+      "cuoituan.tuoitre.vn": 31,
+      "ketnoi.thanhnien.vn": 1,
+      "news.tuoitre.vn": 31,
+      "camnangtuyensinh.thanhnien.vn": 2,
+      "hochiminh.nhandan.vn": 6,
+      "sso.tuoitre.vn": 6,
+      "vieclam.tuoitre.vn": 31,
+      "pay.tuoitre.vn": 23,
+      "noivuxahoi.dantri.com.vn": 11,
+      "special.nhandan.vn": 6,
+      "podcast.tuoitre.vn": 30,
+      "mediahub.tuoitre.vn": 18,
+      "vm.vnexpress.net": 20,
+      "video.vnexpress.net": 20,
+      "ngoisao.vnexpress.net": 1,
+      "special.vietnamplus.vn": 1,
+      "raovat.vnexpress.net": 1
+    },
+    "counts": {
+      "title": 0,
+      "description": 3,
+      "body": 88
+    },
+    "missing": {
+      "title": 11,
+      "description": 100,
+      "body": 14,
+      "url": 0
+    },
+    "samples": {
+      "title": [],
+      "description": [
+        {
+          "title": "Tin tức thể thao 24h, lịch thi đấu, kết quả, video clip | Báo Dân trí",
+          "url": "https://dantri.com.vn/the-thao.htm"
+        },
+        {
+          "title": "Thể Thao: Tin thể thao vui nhộn 24h, video clip, tình huống hài thể thao - Tuổi Trẻ Online",
+          "url": "https://cuoi.tuoitre.vn/the-thao-cuoi.htm"
+        },
+        {
+          "title": "Tin tức 360, thông tin nhanh trong ngày, tin nóng | Báo Thanh Niên",
+          "url": "https://thanhnien.vn/tin-nhanh-360.htm"
+        }
+      ],
+      "body": [
+        {
+          "title": "Tin thể thao - Lịch thi đấu, bảng xếp hạng mới nhất 24h",
+          "url": "https://thanhnien.vn/the-thao.htm"
+        },
+        {
+          "title": "Vietnam+ (VietnamPlus)",
+          "url": "https://www.vietnamplus.vn"
+        },
+        {
+          "title": "Bạn cần biết - Thông tin sản phẩm, dịch vụ, kinh doanh - Báo Thanh Niên",
+          "url": "https://thanhnien.vn/ban-can-biet.htm"
+        },
+        {
+          "title": "Home | VOV.VN",
+          "url": "https://english.vov.vn"
+        },
+        {
+          "title": "Danh sách chủ đề",
+          "url": "https://www.vietnamplus.vn/topics.html"
+        }
+      ]
+    }
+  },
+  {
+    "file": "backend/data/index.json.bak",
+    "version": 3,
+    "query": "bóng đá",
+    "documents": 40,
+    "indexedDocuments": 40,
+    "uniqueDomains": 4,
+    "domains": {
+      "vnexpress.net": 19,
+      "e.vnexpress.net": 17,
+      "vm.vnexpress.net": 3,
+      "aquaman.vnexpress.net": 1
+    },
+    "counts": {
+      "title": 0,
+      "description": 0,
+      "body": 1
+    },
+    "missing": {
+      "title": 0,
+      "description": 1,
+      "body": 0,
+      "url": 0
+    },
+    "samples": {
+      "title": [],
+      "description": [],
+      "body": [
+        {
+          "title": "Thể thao - Tin thể thao 24h, lịch thi đấu, video clip - VnExpress Thể Thao",
+          "url": "https://vnexpress.net/the-thao"
+        }
+      ]
+    }
+  }
+]

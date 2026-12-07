@@ -14,7 +14,9 @@ export type SearchMode = 'web' | 'images'
 interface SearchViewState {
   query: string | null
   mode: SearchMode
+  requestId: number
   runSearch: (query: string) => void
+  refresh: () => void
   setMode: (mode: SearchMode) => void
   clear: () => void
 }
@@ -22,6 +24,7 @@ interface SearchViewState {
 export const useSearchViewStore = create<SearchViewState>((set) => ({
   query: null,
   mode: 'web',
+  requestId: 0,
 
   /**
    * Một truy vấn MỚI luôn quay về tab Web.
@@ -36,7 +39,8 @@ export const useSearchViewStore = create<SearchViewState>((set) => ({
    */
   runSearch: (query) => {
     const trimmed = query.trim()
-    set({ query: trimmed || null, mode: 'web' })
+    // Every submission is a new request, including retrying the same query after a backend rebuild.
+    set((state) => ({ query: trimmed || null, mode: 'web', requestId: state.requestId + 1 }))
 
     if (!trimmed) {
       return
@@ -55,6 +59,9 @@ export const useSearchViewStore = create<SearchViewState>((set) => ({
     }
     void historyApi.recordSearch(trimmed, 0)
   },
+
+  // Reload must refresh the internal search view without recording another history entry.
+  refresh: () => set((state) => (state.query ? { requestId: state.requestId + 1 } : state)),
 
   setMode: (mode) => set({ mode }),
 

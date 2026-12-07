@@ -1,0 +1,472 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 11,
+  "filesSkipped": [
+    "desktop-app/.prettierignore",
+    "desktop-app/src/renderer/index.html",
+    "desktop-app/src/renderer/src/index.css",
+    "desktop-app/tsconfig.web.tsbuildinfo",
+    "docs/report/SplatEditor.pptx",
+    "docs/report/coccoc_plus_vi.tex",
+    "docs/report/main.tex",
+    "docs/report/main_vi.tex",
+    "docs/report/project3d_table.tex",
+    "docs/report/search_engine_knowledge.tex",
+    "docs/report/search_engine_knowledge_vi.tex"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 11,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 10,
+      "failed": 0,
+      "skipped": 1
+    }
+  },
+  "results": [
+    {
+      "path": "desktop-app/electron.vite.config.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/eslint.config.mjs",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 32,
+      "nonEmptyLines": 31,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/env.d.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/BookmarkTrie.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 71,
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 48,
+      "classes": [
+        {
+          "name": "TrieNode",
+          "startLine": 1,
+          "endLine": 5,
+          "methods": [],
+          "properties": [
+            "children",
+            "isEndOfWord",
+            "bookmarkIds"
+          ]
+        },
+        {
+          "name": "BookmarkTrie",
+          "startLine": 7,
+          "endLine": 55,
+          "methods": [
+            "insert",
+            "searchByPrefix",
+            "collect"
+          ],
+          "properties": [
+            "root"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BookmarkTrie",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "insert",
+          "callee": "word.toLowerCase",
+          "lineNumber": 11
+        },
+        {
+          "caller": "insert",
+          "callee": "node.children.get",
+          "lineNumber": 18
+        },
+        {
+          "caller": "insert",
+          "callee": "node.children.set",
+          "lineNumber": 21
+        },
+        {
+          "caller": "insert",
+          "callee": "node.bookmarkIds.includes",
+          "lineNumber": 27
+        },
+        {
+          "caller": "insert",
+          "callee": "node.bookmarkIds.push",
+          "lineNumber": 28
+        },
+        {
+          "caller": "searchByPrefix",
+          "callee": "prefix.toLowerCase",
+          "lineNumber": 34
+        },
+        {
+          "caller": "searchByPrefix",
+          "callee": "node.children.get",
+          "lineNumber": 35
+        },
+        {
+          "caller": "searchByPrefix",
+          "callee": "this.collect",
+          "lineNumber": 43
+        },
+        {
+          "caller": "searchByPrefix",
+          "callee": "Array.from",
+          "lineNumber": 44
+        },
+        {
+          "caller": "collect",
+          "callee": "out.push",
+          "lineNumber": 49
+        },
+        {
+          "caller": "collect",
+          "callee": "node.children.values",
+          "lineNumber": 51
+        },
+        {
+          "caller": "collect",
+          "callee": "this.collect",
+          "lineNumber": 52
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 2
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/Stack.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 71,
+      "nonEmptyLines": 59,
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 24,
+      "classes": [
+        {
+          "name": "Stack",
+          "startLine": 1,
+          "endLine": 31,
+          "methods": [
+            "push",
+            "pop",
+            "peek",
+            "isEmpty",
+            "size",
+            "clear",
+            "toArray"
+          ],
+          "properties": [
+            "items"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Stack",
+          "line": 1,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "push",
+          "callee": "this.items.push",
+          "lineNumber": 5
+        },
+        {
+          "caller": "pop",
+          "callee": "this.items.pop",
+          "lineNumber": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 115,
+      "nonEmptyLines": 94,
+      "functions": [
+        {
+          "name": "the",
+          "startLine": 44,
+          "endLine": 46,
+          "params": [
+            "url",
+            "loading",
+            "extra"
+          ]
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/vitest.config.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 36,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "docs/HUONG_DAN_PIPELINE_TIM_KIEM.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 190,
+      "nonEmptyLines": 129,
+      "sections": [
+        {
+          "heading": "Học pipeline tìm kiếm của VnSearch",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Hai luồng gặp nhau ở chỉ mục",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "2. Index — từ tài liệu đến posting list",
+          "level": 2,
+          "line": 25
+        },
+        {
+          "heading": "Vì sao crawl xong vẫn có thể thấy chỉ mục cũ?",
+          "level": 3,
+          "line": 51
+        },
+        {
+          "heading": "3. Query — từ ô tìm kiếm đến ứng viên",
+          "level": 2,
+          "line": 57
+        },
+        {
+          "heading": "Lần theo một query từ đầu đến cuối",
+          "level": 3,
+          "line": 77
+        },
+        {
+          "heading": "Bước 1 — Nhận chuỗi và kiểm tra cache",
+          "level": 4,
+          "line": 93
+        },
+        {
+          "heading": "Bước 2 — Tách toán tử và tokenize",
+          "level": 4,
+          "line": 99
+        },
+        {
+          "heading": "Bước 3 — Dựng cây và đọc posting list",
+          "level": 4,
+          "line": 113
+        },
+        {
+          "heading": "Bước 4 — Tính ứng viên theo từng điều kiện",
+          "level": 4,
+          "line": 126
+        },
+        {
+          "heading": "Bước 5 — Xử lý trường hợp không có ứng viên",
+          "level": 4,
+          "line": 140
+        },
+        {
+          "heading": "Bước 6 — Bàn giao cho ranking và trả response",
+          "level": 4,
+          "line": 146
+        },
+        {
+          "heading": "4. Ranking — từ ứng viên đến kết quả đầu trang",
+          "level": 2,
+          "line": 153
+        },
+        {
+          "heading": "Điểm liên quan cơ sở",
+          "level": 3,
+          "line": 157
+        },
+        {
+          "heading": "Tín hiệu bổ sung và top-K",
+          "level": 3,
+          "line": 162
+        },
+        {
+          "heading": "5. Tự lần theo code trên VS Code",
+          "level": 2,
+          "line": 176
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 16
+      }
+    },
+    {
+      "path": "docs/report/scripts/patch_tex.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 239,
+      "nonEmptyLines": 200,
+      "functions": [
+        {
+          "name": "fig",
+          "startLine": 6,
+          "endLine": 8,
+          "params": [
+            "name",
+            "cap",
+            "lab",
+            "w"
+          ]
+        },
+        {
+          "name": "before",
+          "startLine": 11,
+          "endLine": 14,
+          "params": [
+            "anchor",
+            "text"
+          ]
+        },
+        {
+          "name": "sub",
+          "startLine": 17,
+          "endLine": 20,
+          "params": [
+            "anchor",
+            "new"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "fig",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "before",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "sub",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "before",
+          "callee": "s.count",
+          "lineNumber": 13
+        },
+        {
+          "caller": "before",
+          "callee": "s.replace",
+          "lineNumber": 14
+        },
+        {
+          "caller": "sub",
+          "callee": "s.count",
+          "lineNumber": 19
+        },
+        {
+          "caller": "sub",
+          "callee": "s.replace",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    }
+  ]
+}

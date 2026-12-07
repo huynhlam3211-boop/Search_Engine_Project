@@ -30,6 +30,14 @@ afterEach(() => {
 })
 
 describe('search', () => {
+  it('preserves backend relevance order even when secondary scores differ', async () => {
+    mockFetchJson({ results: [
+      { title: 'Bóng đá', url: 'https://test.local/title', score: 11.2, pageRankScore: 0 },
+      { title: 'Body only', url: 'https://test.local/body', score: 3.1, pageRankScore: 100 }
+    ] })
+    const response = await search('bóng đá')
+    expect(response.results.map((r) => r.url)).toEqual(['https://test.local/title', 'https://test.local/body'])
+  })
   it('dựng đúng URL và tham số truy vấn', async () => {
     mockFetchJson({ query: 'máy tính', results: [] })
     await search('máy tính', 2, 15)

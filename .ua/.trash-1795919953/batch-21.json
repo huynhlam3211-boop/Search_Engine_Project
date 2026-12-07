@@ -1,0 +1,959 @@
+{
+  "nodes": [
+    {
+      "id": "file:desktop-app/.prettierignore",
+      "type": "file",
+      "name": ".prettierignore",
+      "filePath": "desktop-app/.prettierignore",
+      "summary": "Contains .prettierignore repository support content.",
+      "tags": [
+        "frontend",
+        "unknown",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/electron.vite.config.ts",
+      "type": "file",
+      "name": "electron.vite.config.ts",
+      "filePath": "desktop-app/electron.vite.config.ts",
+      "summary": "Contains electron.vite.config.ts repository support content.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/eslint.config.mjs",
+      "type": "file",
+      "name": "eslint.config.mjs",
+      "filePath": "desktop-app/eslint.config.mjs",
+      "summary": "Contains eslint.config.mjs repository support content.",
+      "tags": [
+        "frontend",
+        "javascript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/index.html",
+      "type": "file",
+      "name": "index.html",
+      "filePath": "desktop-app/src/renderer/index.html",
+      "summary": "Contains index.html renderer layout/style definitions.",
+      "tags": [
+        "frontend",
+        "html",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/env.d.ts",
+      "type": "file",
+      "name": "env.d.ts",
+      "filePath": "desktop-app/src/renderer/src/env.d.ts",
+      "summary": "Contains env.d.ts repository support content.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/index.css",
+      "type": "file",
+      "name": "index.css",
+      "filePath": "desktop-app/src/renderer/src/index.css",
+      "summary": "Contains index.css renderer layout/style definitions.",
+      "tags": [
+        "frontend",
+        "css",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.test.ts",
+      "type": "file",
+      "name": "BookmarkTrie.test.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/BookmarkTrie.test.ts",
+      "summary": "Exercises BookmarkTrie.ts behavior with concrete Vitest cases.",
+      "tags": [
+        "test",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "type": "file",
+      "name": "BookmarkTrie.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "summary": "Indexes bookmark IDs at terminal character-trie nodes and collects IDs under a case-insensitive prefix.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:TrieNode",
+      "type": "class",
+      "name": "TrieNode",
+      "filePath": "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "lineRange": [
+        1,
+        5
+      ],
+      "summary": "Defines TrieNode used in BookmarkTrie.ts.",
+      "tags": [
+        "data-structure",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie",
+      "type": "class",
+      "name": "BookmarkTrie",
+      "filePath": "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "lineRange": [
+        7,
+        55
+      ],
+      "summary": "Defines BookmarkTrie used in BookmarkTrie.ts.",
+      "tags": [
+        "data-structure",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.insert",
+      "type": "function",
+      "name": "BookmarkTrie.insert",
+      "filePath": "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "lineRange": [
+        10,
+        30
+      ],
+      "summary": "Walks/creates trie character nodes and stores the bookmark ID once at the terminal node.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.searchByPrefix",
+      "type": "function",
+      "name": "BookmarkTrie.searchByPrefix",
+      "filePath": "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "lineRange": [
+        32,
+        45
+      ],
+      "summary": "Collects IDs reachable below the normalized trie prefix or rebuilds the bookmark trie in the store wrapper.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.collect",
+      "type": "function",
+      "name": "BookmarkTrie.collect",
+      "filePath": "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "lineRange": [
+        47,
+        54
+      ],
+      "summary": "Recursively traverses trie descendants and appends terminal bookmark IDs.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/Stack.test.ts",
+      "type": "file",
+      "name": "Stack.test.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.test.ts",
+      "summary": "Exercises Stack.ts behavior with concrete Vitest cases.",
+      "tags": [
+        "test",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "type": "file",
+      "name": "Stack.ts",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "summary": "Implements a generic array-backed stack for per-tab navigation history.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "type": "class",
+      "name": "Stack",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "lineRange": [
+        1,
+        31
+      ],
+      "summary": "Defines Stack used in Stack.ts.",
+      "tags": [
+        "data-structure",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.push",
+      "type": "function",
+      "name": "Stack.push",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "lineRange": [
+        4,
+        6
+      ],
+      "summary": "Implements Stack.push within Stack.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.pop",
+      "type": "function",
+      "name": "Stack.pop",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "lineRange": [
+        8,
+        10
+      ],
+      "summary": "Implements Stack.pop within Stack.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.peek",
+      "type": "function",
+      "name": "Stack.peek",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "lineRange": [
+        12,
+        14
+      ],
+      "summary": "Implements Stack.peek within Stack.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.isEmpty",
+      "type": "function",
+      "name": "Stack.isEmpty",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "lineRange": [
+        16,
+        18
+      ],
+      "summary": "Implements Stack.isEmpty within Stack.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.size",
+      "type": "function",
+      "name": "Stack.size",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "lineRange": [
+        20,
+        22
+      ],
+      "summary": "Implements Stack.size within Stack.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.clear",
+      "type": "function",
+      "name": "Stack.clear",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "lineRange": [
+        24,
+        26
+      ],
+      "summary": "Implements Stack.clear within Stack.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.toArray",
+      "type": "function",
+      "name": "Stack.toArray",
+      "filePath": "desktop-app/src/renderer/src/lib/Stack.ts",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "Implements Stack.toArray within Stack.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "type": "file",
+      "name": "tabStore.test.ts",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "summary": "Exercises tabStore.ts behavior with concrete Vitest cases.",
+      "tags": [
+        "test",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:getState",
+      "type": "function",
+      "name": "getState",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "Implements getState within tabStore.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:getState@20",
+      "type": "function",
+      "name": "getState",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "lineRange": [
+        20,
+        20
+      ],
+      "summary": "Implements getState within tabStore.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:getState@24",
+      "type": "function",
+      "name": "getState",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "lineRange": [
+        24,
+        29
+      ],
+      "summary": "Implements getState within tabStore.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:trackedTabIds",
+      "type": "function",
+      "name": "trackedTabIds",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "lineRange": [
+        27,
+        27
+      ],
+      "summary": "Implements trackedTabIds within tabStore.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/renderer/src/store/tabStore.test.ts:TabLike",
+      "type": "class",
+      "name": "TabLike",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "lineRange": [
+        33,
+        39
+      ],
+      "summary": "Declares the shape of TabLike used in tabStore.test.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:the",
+      "type": "function",
+      "name": "the",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "lineRange": [
+        44,
+        46
+      ],
+      "summary": "Implements the within tabStore.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:onTabsChanged",
+      "type": "function",
+      "name": "onTabsChanged",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "lineRange": [
+        56,
+        58
+      ],
+      "summary": "Implements onTabsChanged within tabStore.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:listTabs",
+      "type": "function",
+      "name": "listTabs",
+      "filePath": "desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "lineRange": [
+        59,
+        59
+      ],
+      "summary": "Implements listTabs within tabStore.test.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/tsconfig.web.tsbuildinfo",
+      "type": "file",
+      "name": "tsconfig.web.tsbuildinfo",
+      "filePath": "desktop-app/tsconfig.web.tsbuildinfo",
+      "summary": "Contains tsconfig.web.tsbuildinfo repository support content.",
+      "tags": [
+        "frontend",
+        "tsbuildinfo",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/vitest.config.ts",
+      "type": "file",
+      "name": "vitest.config.ts",
+      "filePath": "desktop-app/vitest.config.ts",
+      "summary": "Contains vitest.config.ts repository support content.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/HUONG_DAN_PIPELINE_TIM_KIEM.md",
+      "type": "document",
+      "name": "HUONG_DAN_PIPELINE_TIM_KIEM.md",
+      "filePath": "docs/HUONG_DAN_PIPELINE_TIM_KIEM.md",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "markdown",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:docs/report/SplatEditor.pptx",
+      "type": "file",
+      "name": "SplatEditor.pptx",
+      "filePath": "docs/report/SplatEditor.pptx",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "pptx",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/report/coccoc_plus_vi.tex",
+      "type": "file",
+      "name": "coccoc_plus_vi.tex",
+      "filePath": "docs/report/coccoc_plus_vi.tex",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "tex",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/report/main.tex",
+      "type": "file",
+      "name": "main.tex",
+      "filePath": "docs/report/main.tex",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "tex",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/report/main_vi.tex",
+      "type": "file",
+      "name": "main_vi.tex",
+      "filePath": "docs/report/main_vi.tex",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "tex",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/report/project3d_table.tex",
+      "type": "file",
+      "name": "project3d_table.tex",
+      "filePath": "docs/report/project3d_table.tex",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "tex",
+        "source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:docs/report/scripts/patch_tex.py",
+      "type": "file",
+      "name": "patch_tex.py",
+      "filePath": "docs/report/scripts/patch_tex.py",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "python",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:docs/report/scripts/patch_tex.py:fig",
+      "type": "function",
+      "name": "fig",
+      "filePath": "docs/report/scripts/patch_tex.py",
+      "lineRange": [
+        6,
+        8
+      ],
+      "summary": "Builds a LaTeX figure environment string for the existing report.",
+      "tags": [
+        "function",
+        "python",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:docs/report/scripts/patch_tex.py:before",
+      "type": "function",
+      "name": "before",
+      "filePath": "docs/report/scripts/patch_tex.py",
+      "lineRange": [
+        11,
+        14
+      ],
+      "summary": "Inserts report text before one asserted unique anchor.",
+      "tags": [
+        "function",
+        "python",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:docs/report/scripts/patch_tex.py:sub",
+      "type": "function",
+      "name": "sub",
+      "filePath": "docs/report/scripts/patch_tex.py",
+      "lineRange": [
+        17,
+        20
+      ],
+      "summary": "Replaces one asserted unique report anchor.",
+      "tags": [
+        "function",
+        "python",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:docs/report/search_engine_knowledge.tex",
+      "type": "file",
+      "name": "search_engine_knowledge.tex",
+      "filePath": "docs/report/search_engine_knowledge.tex",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "tex",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/report/search_engine_knowledge_vi.tex",
+      "type": "file",
+      "name": "search_engine_knowledge_vi.tex",
+      "filePath": "docs/report/search_engine_knowledge_vi.tex",
+      "summary": "Pre-existing report/teaching artifact; historical documentation rather than implementation evidence.",
+      "tags": [
+        "frontend",
+        "tex",
+        "source"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.test.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:TrieNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.insert",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie",
+      "target": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.insert",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.searchByPrefix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie",
+      "target": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.searchByPrefix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.collect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie",
+      "target": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.collect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.searchByPrefix",
+      "target": "function:desktop-app/src/renderer/src/lib/BookmarkTrie.ts:BookmarkTrie.collect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.test.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "target": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.push",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.push",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.pop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.pop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.peek",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.peek",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.isEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.isEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/Stack.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.toArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/renderer/src/lib/Stack.ts:Stack",
+      "target": "function:desktop-app/src/renderer/src/lib/Stack.ts:Stack.toArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:getState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:getState@20",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:getState@24",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:trackedTabIds",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "target": "class:desktop-app/src/renderer/src/store/tabStore.test.ts:TabLike",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:the",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:onTabsChanged",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/store/tabStore.test.ts",
+      "target": "function:desktop-app/src/renderer/src/store/tabStore.test.ts:listTabs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:docs/report/scripts/patch_tex.py",
+      "target": "function:docs/report/scripts/patch_tex.py:fig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:docs/report/scripts/patch_tex.py",
+      "target": "function:docs/report/scripts/patch_tex.py:before",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:docs/report/scripts/patch_tex.py",
+      "target": "function:docs/report/scripts/patch_tex.py:sub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

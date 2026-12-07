@@ -1,0 +1,210 @@
+{
+  "batchImportData": {
+    "desktop-app/src/renderer/src/lib/localData.ts": [],
+    "desktop-app/src/renderer/src/lib/newsApi.ts": [
+      "desktop-app/src/renderer/src/lib/searchApi.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/searchApi.test.ts": [
+      "desktop-app/src/renderer/src/lib/searchApi.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/searchApi.ts": [],
+    "desktop-app/src/renderer/src/lib/seedSites.ts": [],
+    "desktop-app/src/renderer/src/lib/site.test.ts": [
+      "desktop-app/src/renderer/src/lib/site.ts"
+    ],
+    "desktop-app/src/renderer/src/lib/site.ts": [],
+    "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts": [
+      "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "desktop-app/src/renderer/src/store/findStore.ts",
+      "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/main.tsx": [
+      "desktop-app/src/renderer/src/App.tsx",
+      "desktop-app/src/renderer/src/index.css"
+    ],
+    "desktop-app/src/renderer/src/store/bookmarkStore.ts": [
+      "desktop-app/src/renderer/src/lib/BookmarkTrie.ts",
+      "desktop-app/src/renderer/src/lib/seedSites.ts"
+    ],
+    "desktop-app/src/renderer/src/store/browsingStore.ts": [
+      "desktop-app/src/renderer/src/lib/localData.ts"
+    ],
+    "desktop-app/src/renderer/src/store/downloadStore.ts": [
+      "desktop-app/src/main/downloadManager.ts"
+    ],
+    "desktop-app/src/renderer/src/store/findStore.ts": [],
+    "desktop-app/src/renderer/src/store/historyStore.ts": [
+      "desktop-app/src/renderer/src/lib/Stack.ts"
+    ],
+    "desktop-app/src/renderer/src/store/overlayStore.ts": [],
+    "desktop-app/src/renderer/src/store/pagesStore.ts": [],
+    "desktop-app/src/renderer/src/store/searchViewStore.ts": [
+      "desktop-app/src/renderer/src/lib/localData.ts",
+      "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ],
+    "desktop-app/src/renderer/src/store/settingsStore.ts": [],
+    "desktop-app/src/renderer/src/store/shortcutStore.ts": [
+      "desktop-app/src/renderer/src/lib/seedSites.ts",
+      "desktop-app/src/renderer/src/store/sidePanelStore.ts"
+    ],
+    "desktop-app/src/renderer/src/store/sidePanelStore.ts": [
+      "desktop-app/src/renderer/src/lib/apps.tsx"
+    ],
+    "desktop-app/src/renderer/src/store/tabStore.ts": [
+      "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "desktop-app/src/renderer/src/store/findStore.ts",
+      "desktop-app/src/renderer/src/store/historyStore.ts",
+      "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "desktop-app/src/renderer/src/store/settingsStore.ts"
+    ],
+    "desktop-app/src/renderer/src/store/themeStore.ts": [],
+    "desktop-app/src/renderer/src/store/zoomStore.ts": [
+      "desktop-app/src/renderer/src/store/tabStore.ts"
+    ]
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": "desktop-app/src/renderer/src/lib/localData.ts",
+      "language": "typescript",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/newsApi.ts",
+      "language": "typescript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/searchApi.test.ts",
+      "language": "typescript",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/searchApi.ts",
+      "language": "typescript",
+      "sizeLines": 178,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/seedSites.ts",
+      "language": "typescript",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/site.test.ts",
+      "language": "typescript",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/site.ts",
+      "language": "typescript",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/useBrowserShortcuts.ts",
+      "language": "typescript",
+      "sizeLines": 169,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/main.tsx",
+      "language": "typescript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/bookmarkStore.ts",
+      "language": "typescript",
+      "sizeLines": 126,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/browsingStore.ts",
+      "language": "typescript",
+      "sizeLines": 186,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/downloadStore.ts",
+      "language": "typescript",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/findStore.ts",
+      "language": "typescript",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/historyStore.ts",
+      "language": "typescript",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/overlayStore.ts",
+      "language": "typescript",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/pagesStore.ts",
+      "language": "typescript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/searchViewStore.ts",
+      "language": "typescript",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/settingsStore.ts",
+      "language": "typescript",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/shortcutStore.ts",
+      "language": "typescript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "language": "typescript",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/tabStore.ts",
+      "language": "typescript",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/themeStore.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "desktop-app/src/renderer/src/store/zoomStore.ts",
+      "language": "typescript",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    }
+  ]
+}

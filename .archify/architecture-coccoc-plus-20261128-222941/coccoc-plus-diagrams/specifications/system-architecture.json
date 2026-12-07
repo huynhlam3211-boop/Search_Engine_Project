@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "CocCoc-Plus | System Architecture",
+    "locale": "en",
+    "output": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/KietAnhCS/CocCoc-Plus.git",
+      "revision": "38ad80ab5f6199dc5541f589ff06789998da81b2"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "desktop",
+      "type": "frontend",
+      "label": "Desktop client",
+      "sublabel": "Electron / React",
+      "sources": [
+        {
+          "path": "desktop-app/src/renderer/src/lib/searchApi.ts",
+          "line": 26,
+          "end_line": 78
+        },
+        {
+          "path": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+          "line": 100,
+          "end_line": 140
+        }
+      ],
+      "drilldowns": [
+        {
+          "href": "search-request-sequence.html",
+          "label": "Search request sequence",
+          "diagram_type": "sequence"
+        }
+      ]
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "Search API & cache",
+      "sublabel": "Spring Boot :8080",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+          "line": 43,
+          "end_line": 49
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 264,
+          "end_line": 320
+        }
+      ],
+      "drilldowns": [
+        {
+          "href": "query-processing.html",
+          "label": "Query processing",
+          "diagram_type": "workflow"
+        }
+      ]
+    },
+    {
+      "id": "retrieval",
+      "type": "backend",
+      "label": "Query retrieval",
+      "sublabel": "Parser + CandidateResolver",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+          "line": 79,
+          "end_line": 177
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+          "line": 90,
+          "end_line": 125
+        }
+      ],
+      "href": "query-processing.html"
+    },
+    {
+      "id": "ranking",
+      "type": "backend",
+      "label": "Result ranking",
+      "sublabel": "Scorers + MinHeap + snippets",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+          "line": 88,
+          "end_line": 129
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+          "line": 79,
+          "end_line": 111
+        }
+      ],
+      "href": "ranking.html"
+    },
+    {
+      "id": "index",
+      "type": "database",
+      "label": "Search index",
+      "sublabel": "In-memory positional postings",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+          "line": 115,
+          "end_line": 158
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+          "line": 161,
+          "end_line": 206
+        }
+      ]
+    },
+    {
+      "id": "builder",
+      "type": "backend",
+      "label": "Index builder",
+      "sublabel": "Shared Vietnamese tokenizer",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+          "line": 93,
+          "end_line": 132
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 137,
+          "end_line": 181
+        }
+      ],
+      "href": "indexing.html"
+    },
+    {
+      "id": "corpus",
+      "type": "database",
+      "label": "Corpus files",
+      "sublabel": "Crawled JSON / seed fallback",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 164,
+          "end_line": 181
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 221,
+          "end_line": 226
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+          "line": 191,
+          "end_line": 208
+        }
+      ]
+    },
+    {
+      "id": "snapshot",
+      "type": "database",
+      "label": "Index snapshot",
+      "sublabel": "data/index.json",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+          "line": 51,
+          "end_line": 85
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+          "line": 206,
+          "end_line": 217
+        }
+      ]
+    },
+    {
+      "id": "crawler",
+      "type": "backend",
+      "label": "Crawl subsystem",
+      "sublabel": "Workers + local event bus",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 296,
+          "end_line": 327
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 563,
+          "end_line": 666
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/MultiDomainCrawlRunner.java",
+          "line": 191,
+          "end_line": 208
+        }
+      ],
+      "href": "crawling.html"
+    },
+    {
+      "id": "web",
+      "type": "external",
+      "label": "Public websites",
+      "sublabel": "HTML / DNS / robots.txt",
+      "sources": [
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/HtmlDownloader.java",
+          "line": 93,
+          "end_line": 122
+        },
+        {
+          "path": "backend/src/main/java/com/vnsearch/crawler/CrawlerService.java",
+          "line": 584,
+          "end_line": 615
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "desktop-to-api",
+      "from": "desktop",
+      "to": "api",
+      "variant": "emphasis",
+      "label": "HTTP /api/search"
+    },
+    {
+      "id": "api-to-retrieval",
+      "from": "api",
+      "to": "retrieval",
+      "label": "cache miss"
+    },
+    {
+      "id": "retrieval-to-ranking",
+      "from": "retrieval",
+      "to": "ranking",
+      "label": "candidates + terms"
+    },
+    {
+      "id": "retrieval-to-index",
+      "from": "retrieval",
+      "to": "index",
+      "label": "read postings"
+    },
+    {
+      "id": "ranking-to-index",
+      "from": "ranking",
+      "to": "index",
+      "label": "read TF + bodies"
+    },
+    {
+      "id": "corpus-to-builder",
+      "from": "corpus",
+      "to": "builder",
+      "label": "load nonempty corpus"
+    },
+    {
+      "id": "builder-to-index",
+      "from": "builder",
+      "to": "index",
+      "label": "build"
+    },
+    {
+      "id": "builder-to-snapshot",
+      "from": "builder",
+      "to": "snapshot",
+      "label": "persist via facade"
+    },
+    {
+      "id": "snapshot-to-index",
+      "from": "snapshot",
+      "to": "index",
+      "label": "load valid snapshot"
+    },
+    {
+      "id": "crawler-to-corpus",
+      "from": "crawler",
+      "to": "corpus",
+      "label": "save JSON"
+    },
+    {
+      "id": "crawler-to-web",
+      "from": "crawler",
+      "to": "web",
+      "label": "fetch HTML"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Runtime boundaries",
+      "items": [
+        "The backend is one Spring Boot process; retrieval and ranking are modules, not network services.",
+        "Docker Compose starts the desktop client and backend; the crawl container runs only with the crawl profile."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Data lifecycle",
+      "items": [
+        "Startup prefers a valid, nonempty index snapshot. Otherwise it builds from crawled JSON, then seed JSON.",
+        "The CLI crawl writes corpus files; a running backend must reload/reindex to consume changed files.",
+        "Within crawling, synchronous PageEvent handlers extract URLs, inspect images and collect analytics."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Scope & evidence",
+      "items": [
+        "Text search is the main journey. Suggestion, image and feed endpoints are supporting capabilities.",
+        "Every component links to inspected source at commit 38ad80ab5f61.",
+        "Use the linked pipeline diagrams for implementation details."
+      ]
+    }
+  ]
+}

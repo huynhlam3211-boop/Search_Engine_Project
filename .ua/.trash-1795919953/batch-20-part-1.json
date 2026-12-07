@@ -1,0 +1,1846 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "type": "file",
+      "name": "InProcessCrawlEventBusTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "summary": "Test fixtures and regression assertions for InProcessCrawlEventBus.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "type": "class",
+      "name": "InProcessCrawlEventBusTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        21,
+        193
+      ],
+      "summary": "Test fixtures and regression assertions for InProcessCrawlEventBus.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.page",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        23,
+        26
+      ],
+      "summary": "Tests page using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.everyHandlerReceivesEveryPage",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.everyHandlerReceivesEveryPage",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        33,
+        52
+      ],
+      "summary": "Tests every handler receives every page using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.oneFailingHandlerDoesNotStopTheOthers",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.oneFailingHandlerDoesNotStopTheOthers",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        61,
+        78
+      ],
+      "summary": "Tests one failing handler does not stop the others using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.publishNeverThrowsToTheCaller",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.publishNeverThrowsToTheCaller",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        81,
+        89
+      ],
+      "summary": "Tests publish never throws to the caller using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.allFourChannelsAreDelivered",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.allFourChannelsAreDelivered",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        91,
+        118
+      ],
+      "summary": "Tests all four channels are delivered using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.nullPayloadsAreIgnored",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.nullPayloadsAreIgnored",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        121,
+        137
+      ],
+      "summary": "Tests null payloads are ignored using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.nullSubscribersAreIgnored",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.nullSubscribersAreIgnored",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        140,
+        146
+      ],
+      "summary": "Tests null subscribers are ignored using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.isThreadSafeUnderConcurrentPublishing",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.isThreadSafeUnderConcurrentPublishing",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        152,
+        180
+      ],
+      "summary": "Tests is thread safe under concurrent publishing using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.noopBusSwallowsEverything",
+      "type": "function",
+      "name": "InProcessCrawlEventBusTest.noopBusSwallowsEverything",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "lineRange": [
+        183,
+        192
+      ],
+      "summary": "Tests noop bus swallows everything using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "type": "file",
+      "name": "BackQueuesTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "summary": "Test fixtures and regression assertions for BackQueues.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "type": "class",
+      "name": "BackQueuesTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        16,
+        150
+      ],
+      "summary": "Test fixtures and regression assertions for BackQueues.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "function",
+      "name": "BackQueuesTest.frontWith",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        20,
+        26
+      ],
+      "summary": "Tests front with using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.hostOf",
+      "type": "function",
+      "name": "BackQueuesTest.hostOf",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "Tests host of using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.rejectsInvalidArguments",
+      "type": "function",
+      "name": "BackQueuesTest.rejectsInvalidArguments",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        32,
+        36
+      ],
+      "summary": "Tests rejects invalid arguments using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.emptyBackQueuesHaveNothingToPoll",
+      "type": "function",
+      "name": "BackQueuesTest.emptyBackQueuesHaveNothingToPoll",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        38,
+        44
+      ],
+      "summary": "Tests empty back queues have nothing to poll using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.eachQueueHoldsExactlyOneHost",
+      "type": "function",
+      "name": "BackQueuesTest.eachQueueHoldsExactlyOneHost",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        47,
+        63
+      ],
+      "summary": "Tests each queue holds exactly one host using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.politenessDelayAppliesWithinOneHost",
+      "type": "function",
+      "name": "BackQueuesTest.politenessDelayAppliesWithinOneHost",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        65,
+        75
+      ],
+      "summary": "Tests politeness delay applies within one host using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.differentHostsAreServedWithoutWaiting",
+      "type": "function",
+      "name": "BackQueuesTest.differentHostsAreServedWithoutWaiting",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        77,
+        90
+      ],
+      "summary": "Tests different hosts are served without waiting using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.extraHostsWaitInTheFrontTier",
+      "type": "function",
+      "name": "BackQueuesTest.extraHostsWaitInTheFrontTier",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        97,
+        106
+      ],
+      "summary": "Tests extra hosts wait in the front tier using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.drainedQueueIsReboundToANewHost",
+      "type": "function",
+      "name": "BackQueuesTest.drainedQueueIsReboundToANewHost",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        109,
+        130
+      ],
+      "summary": "Tests drained queue is rebound to a new host using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.reboundQueueInheritsThePolitenessClock",
+      "type": "function",
+      "name": "BackQueuesTest.reboundQueueInheritsThePolitenessClock",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "lineRange": [
+        137,
+        149
+      ],
+      "summary": "Tests rebound queue inherits the politeness clock using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "type": "file",
+      "name": "DefaultPrioritizerTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "summary": "Test fixtures and regression assertions for DefaultPrioritizer.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "type": "class",
+      "name": "DefaultPrioritizerTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        10,
+        78
+      ],
+      "summary": "Test fixtures and regression assertions for DefaultPrioritizer.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.rejectsNonPositiveLevels",
+      "type": "function",
+      "name": "DefaultPrioritizerTest.rejectsNonPositiveLevels",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        14,
+        18
+      ],
+      "summary": "Tests rejects non positive levels using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.depthIsTheStartingPoint",
+      "type": "function",
+      "name": "DefaultPrioritizerTest.depthIsTheStartingPoint",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        20,
+        25
+      ],
+      "summary": "Tests depth is the starting point using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.vnDomainMovesUpOneLevel",
+      "type": "function",
+      "name": "DefaultPrioritizerTest.vnDomainMovesUpOneLevel",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        27,
+        31
+      ],
+      "summary": "Tests vn domain moves up one level using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.manyBacklinksMoveUpOneLevel",
+      "type": "function",
+      "name": "DefaultPrioritizerTest.manyBacklinksMoveUpOneLevel",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        33,
+        38
+      ],
+      "summary": "Tests many backlinks move up one level using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.bothSignalsStackButAreClampedAtZero",
+      "type": "function",
+      "name": "DefaultPrioritizerTest.bothSignalsStackButAreClampedAtZero",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        40,
+        45
+      ],
+      "summary": "Tests both signals stack but are clamped at zero using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.deepUrlsAreClampedToTheLowestLevel",
+      "type": "function",
+      "name": "DefaultPrioritizerTest.deepUrlsAreClampedToTheLowestLevel",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        47,
+        51
+      ],
+      "summary": "Tests deep urls are clamped to the lowest level using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.sideSignalsCannotOverturnDepthByMoreThanTwoLevels",
+      "type": "function",
+      "name": "DefaultPrioritizerTest.sideSignalsCannotOverturnDepthByMoreThanTwoLevels",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        59,
+        64
+      ],
+      "summary": "Tests side signals cannot overturn depth by more than two levels using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.everyLevelIsWithinRange",
+      "type": "function",
+      "name": "DefaultPrioritizerTest.everyLevelIsWithinRange",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "lineRange": [
+        66,
+        77
+      ],
+      "summary": "Tests every level is within range using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "type": "file",
+      "name": "FrontQueuesTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "summary": "Test fixtures and regression assertions for FrontQueues.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "type": "class",
+      "name": "FrontQueuesTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        13,
+        144
+      ],
+      "summary": "Test fixtures and regression assertions for FrontQueues.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "function",
+      "name": "FrontQueuesTest.task",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        15,
+        17
+      ],
+      "summary": "Tests task using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.strictSelectorAlwaysTakesHighestLevelFirst",
+      "type": "function",
+      "name": "FrontQueuesTest.strictSelectorAlwaysTakesHighestLevelFirst",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        19,
+        30
+      ],
+      "summary": "Tests strict selector always takes highest level first using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.sameLevelIsFifo",
+      "type": "function",
+      "name": "FrontQueuesTest.sameLevelIsFifo",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        32,
+        42
+      ],
+      "summary": "Tests same level is fifo using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.tracksSizePerLevel",
+      "type": "function",
+      "name": "FrontQueuesTest.tracksSizePerLevel",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        44,
+        55
+      ],
+      "summary": "Tests tracks size per level using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.rejectsInvalidArguments",
+      "type": "function",
+      "name": "FrontQueuesTest.rejectsInvalidArguments",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        57,
+        66
+      ],
+      "summary": "Tests rejects invalid arguments using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorNeverStarvesTheLowestLevel",
+      "type": "function",
+      "name": "FrontQueuesTest.weightedSelectorNeverStarvesTheLowestLevel",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        72,
+        94
+      ],
+      "summary": "Tests weighted selector never starves the lowest level using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorStillFavoursHighLevels",
+      "type": "function",
+      "name": "FrontQueuesTest.weightedSelectorStillFavoursHighLevels",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        97,
+        116
+      ],
+      "summary": "Tests weighted selector still favours high levels using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorIsReproducibleWithTheSameSeed",
+      "type": "function",
+      "name": "FrontQueuesTest.weightedSelectorIsReproducibleWithTheSameSeed",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        119,
+        122
+      ],
+      "summary": "Tests weighted selector is reproducible with the same seed using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.drainWithSeed",
+      "type": "function",
+      "name": "FrontQueuesTest.drainWithSeed",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        124,
+        137
+      ],
+      "summary": "Tests drain with seed using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.levelOf",
+      "type": "function",
+      "name": "FrontQueuesTest.levelOf",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "lineRange": [
+        140,
+        143
+      ],
+      "summary": "Tests level of using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "type": "file",
+      "name": "UrlFrontierTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "summary": "Test fixtures and regression assertions for UrlFrontier.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "type": "class",
+      "name": "UrlFrontierTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        33,
+        247
+      ],
+      "summary": "Test fixtures and regression assertions for UrlFrontier.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.strictFrontier@35",
+      "type": "function",
+      "name": "UrlFrontierTest.strictFrontier",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        35,
+        37
+      ],
+      "summary": "Tests strict frontier using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.strictFrontier@39",
+      "type": "function",
+      "name": "UrlFrontierTest.strictFrontier",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        39,
+        42
+      ],
+      "summary": "Tests strict frontier using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.emptyFrontierReturnsNull",
+      "type": "function",
+      "name": "UrlFrontierTest.emptyFrontierReturnsNull",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        44,
+        50
+      ],
+      "summary": "Tests empty frontier returns null using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.rejectsDuplicateUrls",
+      "type": "function",
+      "name": "UrlFrontierTest.rejectsDuplicateUrls",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        52,
+        58
+      ],
+      "summary": "Tests rejects duplicate urls using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.vnDomainGetsHigherPriority",
+      "type": "function",
+      "name": "UrlFrontierTest.vnDomainGetsHigherPriority",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        60,
+        70
+      ],
+      "summary": "Tests vn domain gets higher priority using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.shallowerDepthGetsHigherPriority",
+      "type": "function",
+      "name": "UrlFrontierTest.shallowerDepthGetsHigherPriority",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        72,
+        81
+      ],
+      "summary": "Tests shallower depth gets higher priority using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.moreBacklinksGetsHigherPriority",
+      "type": "function",
+      "name": "UrlFrontierTest.moreBacklinksGetsHigherPriority",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        83,
+        92
+      ],
+      "summary": "Tests more backlinks gets higher priority using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.sameLevelKeepsDiscoveryOrder",
+      "type": "function",
+      "name": "UrlFrontierTest.sameLevelKeepsDiscoveryOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        95,
+        105
+      ],
+      "summary": "Tests same level keeps discovery order using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.politenessDelayForcesRoundRobinAcrossDomains",
+      "type": "function",
+      "name": "UrlFrontierTest.politenessDelayForcesRoundRobinAcrossDomains",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        107,
+        125
+      ],
+      "summary": "Tests politeness delay forces round robin across domains using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.doesNotBlockForeverWhenOnlyDelayedDomainRemains",
+      "type": "function",
+      "name": "UrlFrontierTest.doesNotBlockForeverWhenOnlyDelayedDomainRemains",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        127,
+        141
+      ],
+      "summary": "Tests does not block forever when only delayed domain remains using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.respectsMaxSizeCap",
+      "type": "function",
+      "name": "UrlFrontierTest.respectsMaxSizeCap",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        143,
+        153
+      ],
+      "summary": "Tests respects max size cap using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.rejectsInvalidConstructorArguments",
+      "type": "function",
+      "name": "UrlFrontierTest.rejectsInvalidConstructorArguments",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        155,
+        162
+      ],
+      "summary": "Tests rejects invalid constructor arguments using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.tracksDistinctDomainCount",
+      "type": "function",
+      "name": "UrlFrontierTest.tracksDistinctDomainCount",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        164,
+        171
+      ],
+      "summary": "Tests tracks distinct domain count using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.everyHandlerReceivesEveryPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.everyHandlerReceivesEveryPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.oneFailingHandlerDoesNotStopTheOthers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.oneFailingHandlerDoesNotStopTheOthers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.publishNeverThrowsToTheCaller",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.publishNeverThrowsToTheCaller",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.allFourChannelsAreDelivered",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.allFourChannelsAreDelivered",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.nullPayloadsAreIgnored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.nullPayloadsAreIgnored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.nullSubscribersAreIgnored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.nullSubscribersAreIgnored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.isThreadSafeUnderConcurrentPublishing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.isThreadSafeUnderConcurrentPublishing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.noopBusSwallowsEverything",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.noopBusSwallowsEverything",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.everyHandlerReceivesEveryPage",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.oneFailingHandlerDoesNotStopTheOthers",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.publishNeverThrowsToTheCaller",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.allFourChannelsAreDelivered",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.isThreadSafeUnderConcurrentPublishing",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.noopBusSwallowsEverything",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java:InProcessCrawlEventBusTest.page",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.hostOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.hostOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.rejectsInvalidArguments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.rejectsInvalidArguments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.emptyBackQueuesHaveNothingToPoll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.emptyBackQueuesHaveNothingToPoll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.eachQueueHoldsExactlyOneHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.eachQueueHoldsExactlyOneHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.politenessDelayAppliesWithinOneHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.politenessDelayAppliesWithinOneHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.differentHostsAreServedWithoutWaiting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.differentHostsAreServedWithoutWaiting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.extraHostsWaitInTheFrontTier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.extraHostsWaitInTheFrontTier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.drainedQueueIsReboundToANewHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.drainedQueueIsReboundToANewHost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.reboundQueueInheritsThePolitenessClock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.reboundQueueInheritsThePolitenessClock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.eachQueueHoldsExactlyOneHost",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.politenessDelayAppliesWithinOneHost",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.differentHostsAreServedWithoutWaiting",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.extraHostsWaitInTheFrontTier",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.drainedQueueIsReboundToANewHost",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.reboundQueueInheritsThePolitenessClock",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java:BackQueuesTest.frontWith",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.rejectsNonPositiveLevels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.rejectsNonPositiveLevels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.depthIsTheStartingPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.depthIsTheStartingPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.vnDomainMovesUpOneLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.vnDomainMovesUpOneLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.manyBacklinksMoveUpOneLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.manyBacklinksMoveUpOneLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.bothSignalsStackButAreClampedAtZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.bothSignalsStackButAreClampedAtZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.deepUrlsAreClampedToTheLowestLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.deepUrlsAreClampedToTheLowestLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.sideSignalsCannotOverturnDepthByMoreThanTwoLevels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.sideSignalsCannotOverturnDepthByMoreThanTwoLevels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.everyLevelIsWithinRange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java:DefaultPrioritizerTest.everyLevelIsWithinRange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.strictSelectorAlwaysTakesHighestLevelFirst",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.strictSelectorAlwaysTakesHighestLevelFirst",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.sameLevelIsFifo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.sameLevelIsFifo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.tracksSizePerLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.tracksSizePerLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.rejectsInvalidArguments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.rejectsInvalidArguments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorNeverStarvesTheLowestLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorNeverStarvesTheLowestLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorStillFavoursHighLevels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorStillFavoursHighLevels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorIsReproducibleWithTheSameSeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorIsReproducibleWithTheSameSeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.drainWithSeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.drainWithSeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.levelOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.levelOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.strictSelectorAlwaysTakesHighestLevelFirst",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.sameLevelIsFifo",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.tracksSizePerLevel",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.rejectsInvalidArguments",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorNeverStarvesTheLowestLevel",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorNeverStarvesTheLowestLevel",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.levelOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorStillFavoursHighLevels",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorStillFavoursHighLevels",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.levelOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.weightedSelectorIsReproducibleWithTheSameSeed",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.drainWithSeed",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.drainWithSeed",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java:FrontQueuesTest.task",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.strictFrontier@35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.strictFrontier@35",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.strictFrontier@39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.strictFrontier@39",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.emptyFrontierReturnsNull",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.emptyFrontierReturnsNull",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.rejectsDuplicateUrls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.rejectsDuplicateUrls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.vnDomainGetsHigherPriority",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.vnDomainGetsHigherPriority",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.shallowerDepthGetsHigherPriority",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.shallowerDepthGetsHigherPriority",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.moreBacklinksGetsHigherPriority",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.moreBacklinksGetsHigherPriority",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.sameLevelKeepsDiscoveryOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.sameLevelKeepsDiscoveryOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.politenessDelayForcesRoundRobinAcrossDomains",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.politenessDelayForcesRoundRobinAcrossDomains",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

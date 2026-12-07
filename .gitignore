@@ -11,6 +11,7 @@ desktop-app/dist/
 
 # Data / runtime (nhung van commit mot mau seed nho de demo khong can crawl lai)
 backend/data/*.json
+backend/data/*.source
 !backend/data/seed-documents.json
 
 # IDE / OS

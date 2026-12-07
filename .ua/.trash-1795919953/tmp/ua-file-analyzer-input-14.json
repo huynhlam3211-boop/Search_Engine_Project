@@ -1,0 +1,119 @@
+{
+  "batchImportData": {
+    ".archify/architecture-coccoc-plus-20261128-222941/ranking.finalize-summary.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/ranking.finalize.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/ranking.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/ranking.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.browser-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.delivery.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.finalize-summary.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.finalize.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.browser-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.delivery.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.finalize-summary.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.finalize.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.json": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/ranking.finalize-summary.json",
+      "language": "json",
+      "sizeLines": 56,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/ranking.finalize.json",
+      "language": "json",
+      "sizeLines": 1244,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/ranking.html",
+      "language": "html",
+      "sizeLines": 16582,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/ranking.json",
+      "language": "json",
+      "sizeLines": 258,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.browser-check.json",
+      "language": "json",
+      "sizeLines": 697,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.delivery.json",
+      "language": "json",
+      "sizeLines": 17,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.finalize-summary.json",
+      "language": "json",
+      "sizeLines": 56,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.finalize.json",
+      "language": "json",
+      "sizeLines": 1004,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.html",
+      "language": "html",
+      "sizeLines": 16644,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.json",
+      "language": "json",
+      "sizeLines": 274,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.browser-check.json",
+      "language": "json",
+      "sizeLines": 721,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.delivery.json",
+      "language": "json",
+      "sizeLines": 17,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.finalize-summary.json",
+      "language": "json",
+      "sizeLines": 78,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.finalize.json",
+      "language": "json",
+      "sizeLines": 1040,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.html",
+      "language": "html",
+      "sizeLines": 16786,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.json",
+      "language": "json",
+      "sizeLines": 325,
+      "fileCategory": "config"
+    }
+  ]
+}

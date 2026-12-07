@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "0fa29856-b8c0-44a1-a652-3bd4d8ec7f71",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\system-architecture.json",
+  "output": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\.archify\\architecture-coccoc-plus-20261128-222941\\system-architecture.html",
+  "specification": {
+    "sha256": "7c605ee0fc57418adc1935b48bb49b84ab6d45da47ef44e51ab8bbe28d83031d",
+    "bytes": 8902
+  },
+  "artifact": {
+    "sha256": "bff3915dec537a79eb265cfb90a4773593ad70bf6d586189987f393d3be2cf38",
+    "bytes": 961978
+  }
+}

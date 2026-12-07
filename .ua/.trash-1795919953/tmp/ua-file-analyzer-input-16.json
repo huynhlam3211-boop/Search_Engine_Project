@@ -1,0 +1,35 @@
+{
+  "batchImportData": {
+    "backend/src/main/resources/application.properties": [],
+    "backend/src/main/resources/vietnamese-bigrams.txt": [],
+    "backend/src/main/resources/vietnamese-stopwords.txt": [],
+    "backend/src/main/resources/vietnamese-words.txt": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": "backend/src/main/resources/application.properties",
+      "language": "properties",
+      "sizeLines": 26,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/src/main/resources/vietnamese-bigrams.txt",
+      "language": "txt",
+      "sizeLines": 158,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/src/main/resources/vietnamese-stopwords.txt",
+      "language": "txt",
+      "sizeLines": 99,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/src/main/resources/vietnamese-words.txt",
+      "language": "txt",
+      "sizeLines": 49644,
+      "fileCategory": "docs"
+    }
+  ]
+}

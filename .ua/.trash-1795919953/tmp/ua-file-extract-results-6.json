@@ -1,0 +1,4242 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 18,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 18,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 18,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/PhraseNode.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 48,
+      "functions": [
+        {
+          "name": "evaluate",
+          "startLine": 22,
+          "endLine": 40,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "estimatedSize",
+          "startLine": 42,
+          "endLine": 49,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "describe",
+          "startLine": 51,
+          "endLine": 54,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "PhraseNode",
+          "startLine": 20,
+          "endLine": 55,
+          "methods": [
+            "evaluate",
+            "estimatedSize",
+            "describe"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "evaluate",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "estimatedSize",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "describe",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "PhraseNode",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "evaluate",
+          "callee": "terms.isEmpty",
+          "lineNumber": 24
+        },
+        {
+          "caller": "evaluate",
+          "callee": "List.of",
+          "lineNumber": 25
+        },
+        {
+          "caller": "evaluate",
+          "callee": "new ArrayList<>",
+          "lineNumber": 27
+        },
+        {
+          "caller": "evaluate",
+          "callee": "terms.size",
+          "lineNumber": 27
+        },
+        {
+          "caller": "evaluate",
+          "callee": "asTerms.add",
+          "lineNumber": 29
+        },
+        {
+          "caller": "evaluate",
+          "callee": "new TermNode",
+          "lineNumber": 29
+        },
+        {
+          "caller": "evaluate",
+          "callee": "new AndNode(asTerms).evaluate",
+          "lineNumber": 31
+        },
+        {
+          "caller": "evaluate",
+          "callee": "new AndNode",
+          "lineNumber": 31
+        },
+        {
+          "caller": "evaluate",
+          "callee": "new ArrayList<>",
+          "lineNumber": 33
+        },
+        {
+          "caller": "evaluate",
+          "callee": "rough.size",
+          "lineNumber": 33
+        },
+        {
+          "caller": "evaluate",
+          "callee": "PostingListMerger.matchesPhrase",
+          "lineNumber": 35
+        },
+        {
+          "caller": "evaluate",
+          "callee": "exact.add",
+          "lineNumber": 36
+        },
+        {
+          "caller": "estimatedSize",
+          "callee": "Math.min",
+          "lineNumber": 46
+        },
+        {
+          "caller": "estimatedSize",
+          "callee": "index.getDocumentFrequency",
+          "lineNumber": 46
+        },
+        {
+          "caller": "describe",
+          "callee": "String.join",
+          "lineNumber": 53
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/QueryNode.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 53,
+      "classes": [
+        {
+          "name": "QueryNode",
+          "startLine": 40,
+          "endLine": 59,
+          "methods": [
+            "evaluate",
+            "estimatedSize",
+            "describe"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "QueryNode",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/TermNode.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 25,
+      "functions": [
+        {
+          "name": "evaluate",
+          "startLine": 17,
+          "endLine": 20,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "estimatedSize",
+          "startLine": 22,
+          "endLine": 25,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "describe",
+          "startLine": 27,
+          "endLine": 30,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "TermNode",
+          "startLine": 15,
+          "endLine": 31,
+          "methods": [
+            "evaluate",
+            "estimatedSize",
+            "describe"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "evaluate",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "estimatedSize",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "describe",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "TermNode",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "evaluate",
+          "callee": "PostingListMerger.docIdsOf",
+          "lineNumber": 19
+        },
+        {
+          "caller": "evaluate",
+          "callee": "index.getPostings",
+          "lineNumber": 19
+        },
+        {
+          "caller": "estimatedSize",
+          "callee": "index.getDocumentFrequency",
+          "lineNumber": 24
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/filter/CandidateFilter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 47,
+      "classes": [
+        {
+          "name": "CandidateFilter",
+          "startLine": 30,
+          "endLine": 54,
+          "methods": [
+            "apply",
+            "name",
+            "isApplicable"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CandidateFilter",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/filter/MaxCandidatesFilter.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 52,
+      "functions": [
+        {
+          "name": "MaxCandidatesFilter",
+          "startLine": 33,
+          "endLine": 35,
+          "params": []
+        },
+        {
+          "name": "MaxCandidatesFilter",
+          "startLine": 37,
+          "endLine": 42,
+          "params": [
+            "maxCandidates"
+          ]
+        },
+        {
+          "name": "isApplicable",
+          "startLine": 44,
+          "endLine": 47,
+          "params": [
+            "context"
+          ]
+        },
+        {
+          "name": "apply",
+          "startLine": 49,
+          "endLine": 55,
+          "params": [
+            "candidates",
+            "context"
+          ]
+        },
+        {
+          "name": "name",
+          "startLine": 57,
+          "endLine": 60,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "MaxCandidatesFilter",
+          "startLine": 26,
+          "endLine": 61,
+          "methods": [
+            "MaxCandidatesFilter",
+            "MaxCandidatesFilter",
+            "isApplicable",
+            "apply",
+            "name"
+          ],
+          "properties": [
+            "DEFAULT_MAX_CANDIDATES",
+            "maxCandidates"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DEFAULT_MAX_CANDIDATES",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "MaxCandidatesFilter",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "MaxCandidatesFilter",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "isApplicable",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "apply",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "MaxCandidatesFilter",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MaxCandidatesFilter",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 39
+        },
+        {
+          "caller": "apply",
+          "callee": "candidates.size",
+          "lineNumber": 51
+        },
+        {
+          "caller": "apply",
+          "callee": "List.copyOf",
+          "lineNumber": 54
+        },
+        {
+          "caller": "apply",
+          "callee": "candidates.subList",
+          "lineNumber": 54
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/QuerySyllables.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 121,
+      "nonEmptyLines": 112,
+      "functions": [
+        {
+          "name": "from",
+          "startLine": 59,
+          "endLine": 76,
+          "params": [
+            "terms"
+          ]
+        },
+        {
+          "name": "matches",
+          "startLine": 79,
+          "endLine": 89,
+          "params": [
+            "word"
+          ]
+        },
+        {
+          "name": "isEmpty",
+          "startLine": 91,
+          "endLine": 93,
+          "params": []
+        },
+        {
+          "name": "titleMatchRatio",
+          "startLine": 103,
+          "endLine": 115,
+          "params": [
+            "title"
+          ]
+        },
+        {
+          "name": "stripPunctuation",
+          "startLine": 118,
+          "endLine": 120,
+          "params": [
+            "word"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "QuerySyllables",
+          "startLine": 47,
+          "endLine": 121,
+          "methods": [
+            "from",
+            "matches",
+            "isEmpty",
+            "titleMatchRatio",
+            "stripPunctuation"
+          ],
+          "properties": [
+            "PUNCTUATION",
+            "WHITESPACE_RUN"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "from",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "matches",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "isEmpty",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "titleMatchRatio",
+          "line": 103,
+          "isDefault": false
+        },
+        {
+          "name": "stripPunctuation",
+          "line": 118,
+          "isDefault": false
+        },
+        {
+          "name": "QuerySyllables",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "from",
+          "callee": "new HashSet<>",
+          "lineNumber": 60
+        },
+        {
+          "caller": "from",
+          "callee": "new HashSet<>",
+          "lineNumber": 61
+        },
+        {
+          "caller": "from",
+          "callee": "term.split",
+          "lineNumber": 63
+        },
+        {
+          "caller": "from",
+          "callee": "syllable.toLowerCase",
+          "lineNumber": 64
+        },
+        {
+          "caller": "from",
+          "callee": "lower.isEmpty",
+          "lineNumber": 65
+        },
+        {
+          "caller": "from",
+          "callee": "exact.add",
+          "lineNumber": 68
+        },
+        {
+          "caller": "from",
+          "callee": "VietnameseTokenizer.stripDiacritics(lower).equalsIgnoreCase",
+          "lineNumber": 70
+        },
+        {
+          "caller": "from",
+          "callee": "VietnameseTokenizer.stripDiacritics",
+          "lineNumber": 70
+        },
+        {
+          "caller": "from",
+          "callee": "loose.add",
+          "lineNumber": 71
+        },
+        {
+          "caller": "from",
+          "callee": "new QuerySyllables",
+          "lineNumber": 75
+        },
+        {
+          "caller": "matches",
+          "callee": "word.isEmpty",
+          "lineNumber": 80
+        },
+        {
+          "caller": "matches",
+          "callee": "word.toLowerCase",
+          "lineNumber": 83
+        },
+        {
+          "caller": "matches",
+          "callee": "exact.contains",
+          "lineNumber": 84
+        },
+        {
+          "caller": "matches",
+          "callee": "loose.isEmpty",
+          "lineNumber": 87
+        },
+        {
+          "caller": "matches",
+          "callee": "loose.contains",
+          "lineNumber": 88
+        },
+        {
+          "caller": "matches",
+          "callee": "VietnameseTokenizer.stripDiacritics(lower).toLowerCase",
+          "lineNumber": 88
+        },
+        {
+          "caller": "matches",
+          "callee": "VietnameseTokenizer.stripDiacritics",
+          "lineNumber": 88
+        },
+        {
+          "caller": "isEmpty",
+          "callee": "exact.isEmpty",
+          "lineNumber": 92
+        },
+        {
+          "caller": "titleMatchRatio",
+          "callee": "title.isBlank",
+          "lineNumber": 104
+        },
+        {
+          "caller": "titleMatchRatio",
+          "callee": "exact.isEmpty",
+          "lineNumber": 104
+        },
+        {
+          "caller": "titleMatchRatio",
+          "callee": "WHITESPACE_RUN.split",
+          "lineNumber": 107
+        },
+        {
+          "caller": "titleMatchRatio",
+          "callee": "title.toLowerCase",
+          "lineNumber": 107
+        },
+        {
+          "caller": "titleMatchRatio",
+          "callee": "matches",
+          "lineNumber": 110
+        },
+        {
+          "caller": "titleMatchRatio",
+          "callee": "stripPunctuation",
+          "lineNumber": 110
+        },
+        {
+          "caller": "titleMatchRatio",
+          "callee": "Math.min",
+          "lineNumber": 114
+        },
+        {
+          "caller": "titleMatchRatio",
+          "callee": "exact.size",
+          "lineNumber": 114
+        },
+        {
+          "caller": "stripPunctuation",
+          "callee": "PUNCTUATION.matcher(word).replaceAll",
+          "lineNumber": 119
+        },
+        {
+          "caller": "stripPunctuation",
+          "callee": "PUNCTUATION.matcher",
+          "lineNumber": 119
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/RelevanceScorer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 88,
+      "nonEmptyLines": 81,
+      "classes": [
+        {
+          "name": "RelevanceScorer",
+          "startLine": 30,
+          "endLine": 88,
+          "methods": [
+            "score",
+            "name",
+            "prepare"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "RelevanceScorer",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "prepare",
+          "callee": "score",
+          "lineNumber": 86
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/ResultRanker.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 169,
+      "nonEmptyLines": 151,
+      "functions": [
+        {
+          "name": "ResultRanker",
+          "startLine": 46,
+          "endLine": 48,
+          "params": []
+        },
+        {
+          "name": "ResultRanker",
+          "startLine": 50,
+          "endLine": 52,
+          "params": [
+            "snippetBuilder"
+          ]
+        },
+        {
+          "name": "rank",
+          "startLine": 88,
+          "endLine": 130,
+          "params": [
+            "candidateDocIds",
+            "queryTermFrequency",
+            "index",
+            "scorer",
+            "pageRankScores",
+            "topN"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 133,
+          "endLine": 168,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ResultRanker",
+          "startLine": 42,
+          "endLine": 169,
+          "methods": [
+            "ResultRanker",
+            "ResultRanker",
+            "rank",
+            "main"
+          ],
+          "properties": [
+            "snippetBuilder"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ResultRanker",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "ResultRanker",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "rank",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "ResultRanker",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ResultRanker",
+          "callee": "new SnippetBuilder",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ResultRanker",
+          "callee": "new SnippetBuilder",
+          "lineNumber": 51
+        },
+        {
+          "caller": "rank",
+          "callee": "scorer.prepare",
+          "lineNumber": 97
+        },
+        {
+          "caller": "rank",
+          "callee": "new ArrayList<>",
+          "lineNumber": 100
+        },
+        {
+          "caller": "rank",
+          "callee": "candidateDocIds.size",
+          "lineNumber": 100
+        },
+        {
+          "caller": "rank",
+          "callee": "index.getDocument",
+          "lineNumber": 102
+        },
+        {
+          "caller": "rank",
+          "callee": "pageRankScores.getOrDefault",
+          "lineNumber": 106
+        },
+        {
+          "caller": "rank",
+          "callee": "scored.add",
+          "lineNumber": 107
+        },
+        {
+          "caller": "rank",
+          "callee": "new ScoredCandidate",
+          "lineNumber": 107
+        },
+        {
+          "caller": "rank",
+          "callee": "prepared.score",
+          "lineNumber": 107
+        },
+        {
+          "caller": "rank",
+          "callee": "MinHeap.topK",
+          "lineNumber": 112
+        },
+        {
+          "caller": "rank",
+          "callee": "Comparator.comparingDouble",
+          "lineNumber": 112
+        },
+        {
+          "caller": "rank",
+          "callee": "QuerySyllables.from",
+          "lineNumber": 115
+        },
+        {
+          "caller": "rank",
+          "callee": "queryTermFrequency.keySet",
+          "lineNumber": 115
+        },
+        {
+          "caller": "rank",
+          "callee": "new ArrayList<>",
+          "lineNumber": 116
+        },
+        {
+          "caller": "rank",
+          "callee": "top.size",
+          "lineNumber": 116
+        },
+        {
+          "caller": "rank",
+          "callee": "results.add",
+          "lineNumber": 122
+        },
+        {
+          "caller": "rank",
+          "callee": "new RankedResult",
+          "lineNumber": 122
+        },
+        {
+          "caller": "rank",
+          "callee": "candidate.document",
+          "lineNumber": 123
+        },
+        {
+          "caller": "rank",
+          "callee": "candidate.finalScore",
+          "lineNumber": 124
+        },
+        {
+          "caller": "rank",
+          "callee": "candidate.pageRankScore",
+          "lineNumber": 125
+        },
+        {
+          "caller": "rank",
+          "callee": "snippetBuilder.build",
+          "lineNumber": 126
+        },
+        {
+          "caller": "rank",
+          "callee": "index.getBodyText",
+          "lineNumber": 126
+        },
+        {
+          "caller": "rank",
+          "callee": "candidate.document().getDocId",
+          "lineNumber": 126
+        },
+        {
+          "caller": "rank",
+          "callee": "candidate.document",
+          "lineNumber": 126
+        },
+        {
+          "caller": "main",
+          "callee": "new com.vnsearch.index.InvertedIndex",
+          "lineNumber": 134
+        },
+        {
+          "caller": "main",
+          "callee": "new WebDocument",
+          "lineNumber": 136
+        },
+        {
+          "caller": "main",
+          "callee": "doc0.setDocId",
+          "lineNumber": 137
+        },
+        {
+          "caller": "main",
+          "callee": "doc0.setUrl",
+          "lineNumber": 138
+        },
+        {
+          "caller": "main",
+          "callee": "doc0.setTitle",
+          "lineNumber": 139
+        },
+        {
+          "caller": "main",
+          "callee": "doc0.setBodyText",
+          "lineNumber": 140
+        },
+        {
+          "caller": "main",
+          "callee": "index.addDocument",
+          "lineNumber": 142
+        },
+        {
+          "caller": "main",
+          "callee": "new WebDocument",
+          "lineNumber": 144
+        },
+        {
+          "caller": "main",
+          "callee": "doc1.setDocId",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "doc1.setUrl",
+          "lineNumber": 146
+        },
+        {
+          "caller": "main",
+          "callee": "doc1.setTitle",
+          "lineNumber": 147
+        },
+        {
+          "caller": "main",
+          "callee": "doc1.setBodyText",
+          "lineNumber": 148
+        },
+        {
+          "caller": "main",
+          "callee": "index.addDocument",
+          "lineNumber": 149
+        },
+        {
+          "caller": "main",
+          "callee": "Map.of",
+          "lineNumber": 151
+        },
+        {
+          "caller": "main",
+          "callee": "Map.of",
+          "lineNumber": 152
+        },
+        {
+          "caller": "main",
+          "callee": "new com.vnsearch.ranking.decorator.TitleBoostScorer",
+          "lineNumber": 155
+        },
+        {
+          "caller": "main",
+          "callee": "new com.vnsearch.ranking.decorator.PageRankBoostScorer",
+          "lineNumber": 156
+        },
+        {
+          "caller": "main",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 157
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "scorer.name",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "new ResultRanker",
+          "lineNumber": 161
+        },
+        {
+          "caller": "main",
+          "callee": "ranker.rank",
+          "lineNumber": 162
+        },
+        {
+          "caller": "main",
+          "callee": "List.of",
+          "lineNumber": 162
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 164
+        },
+        {
+          "caller": "main",
+          "callee": "r.document().getTitle",
+          "lineNumber": 164
+        },
+        {
+          "caller": "main",
+          "callee": "r.document",
+          "lineNumber": 164
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 165
+        },
+        {
+          "caller": "main",
+          "callee": "r.finalScore",
+          "lineNumber": 165
+        },
+        {
+          "caller": "main",
+          "callee": "r.pageRankScore",
+          "lineNumber": 165
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 166
+        },
+        {
+          "caller": "main",
+          "callee": "r.snippet",
+          "lineNumber": 166
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/ScorerFactory.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 113,
+      "nonEmptyLines": 98,
+      "functions": [
+        {
+          "name": "ScorerFactory",
+          "startLine": 59,
+          "endLine": 60,
+          "params": []
+        },
+        {
+          "name": "ScorerFactory",
+          "startLine": 63,
+          "endLine": 66,
+          "params": [
+            "scorerType",
+            "k1",
+            "b",
+            "pageRankWeight",
+            "titleWeight"
+          ]
+        },
+        {
+          "name": "ScorerFactory",
+          "startLine": 68,
+          "endLine": 76,
+          "params": [
+            "scorerType",
+            "k1",
+            "b",
+            "pageRankWeight",
+            "titleWeight",
+            "recencyWeight"
+          ]
+        },
+        {
+          "name": "createBase",
+          "startLine": 79,
+          "endLine": 87,
+          "params": []
+        },
+        {
+          "name": "create",
+          "startLine": 95,
+          "endLine": 97,
+          "params": [
+            "pageRankScores"
+          ]
+        },
+        {
+          "name": "create",
+          "startLine": 99,
+          "endLine": 112,
+          "params": [
+            "pageRankScores",
+            "crawledAtEpochMillis"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "ScorerFactory",
+          "startLine": 38,
+          "endLine": 113,
+          "methods": [
+            "ScorerFactory",
+            "ScorerFactory",
+            "ScorerFactory",
+            "createBase",
+            "create",
+            "create"
+          ],
+          "properties": [
+            "scorerType",
+            "k1",
+            "b",
+            "pageRankWeight",
+            "titleWeight",
+            "recencyWeight"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ScorerFactory",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "ScorerFactory",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "ScorerFactory",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "createBase",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "create",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "create",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "ScorerFactory",
+          "line": 38,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createBase",
+          "callee": "scorerType.trim().toLowerCase",
+          "lineNumber": 80
+        },
+        {
+          "caller": "createBase",
+          "callee": "scorerType.trim",
+          "lineNumber": 80
+        },
+        {
+          "caller": "createBase",
+          "callee": "new BM25Scorer",
+          "lineNumber": 82
+        },
+        {
+          "caller": "createBase",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 83
+        },
+        {
+          "caller": "createBase",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 84
+        },
+        {
+          "caller": "create",
+          "callee": "create",
+          "lineNumber": 96
+        },
+        {
+          "caller": "create",
+          "callee": "Map.of",
+          "lineNumber": 96
+        },
+        {
+          "caller": "create",
+          "callee": "createBase",
+          "lineNumber": 101
+        },
+        {
+          "caller": "create",
+          "callee": "pageRankScores.isEmpty",
+          "lineNumber": 102
+        },
+        {
+          "caller": "create",
+          "callee": "new PageRankBoostScorer",
+          "lineNumber": 103
+        },
+        {
+          "caller": "create",
+          "callee": "new TitleBoostScorer",
+          "lineNumber": 106
+        },
+        {
+          "caller": "create",
+          "callee": "crawledAtEpochMillis.isEmpty",
+          "lineNumber": 108
+        },
+        {
+          "caller": "create",
+          "callee": "new RecencyBoostScorer",
+          "lineNumber": 109
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 7,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/PageRankBoostScorer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 116,
+      "nonEmptyLines": 107,
+      "functions": [
+        {
+          "name": "PageRankBoostScorer",
+          "startLine": 70,
+          "endLine": 88,
+          "params": [
+            "inner",
+            "pageRankScores",
+            "weight"
+          ]
+        },
+        {
+          "name": "score",
+          "startLine": 90,
+          "endLine": 93,
+          "params": [
+            "queryTermFrequency",
+            "docId",
+            "index"
+          ]
+        },
+        {
+          "name": "prepare",
+          "startLine": 95,
+          "endLine": 110,
+          "params": [
+            "queryTermFrequency",
+            "index"
+          ]
+        },
+        {
+          "name": "name",
+          "startLine": 112,
+          "endLine": 115,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "PageRankBoostScorer",
+          "startLine": 57,
+          "endLine": 116,
+          "methods": [
+            "PageRankBoostScorer",
+            "score",
+            "prepare",
+            "name"
+          ],
+          "properties": [
+            "inner",
+            "pageRankScores",
+            "weight",
+            "minPageRank",
+            "logRange"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PageRankBoostScorer",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "score",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "prepare",
+          "line": 95,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "PageRankBoostScorer",
+          "line": 57,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 72
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 75
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "Map.of",
+          "lineNumber": 78
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream()\n                .mapToDouble(Double::doubleValue).filter(v -> v > 0).min().orElse",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream()\n                .mapToDouble(Double::doubleValue).filter(v -> v > 0).min",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream()\n                .mapToDouble(Double::doubleValue).filter",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream().mapToDouble",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream()\n                .mapToDouble(Double::doubleValue).max().orElse",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream()\n                .mapToDouble(Double::doubleValue).max",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream().mapToDouble",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values().stream",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "this.pageRankScores.values",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "Math.max",
+          "lineNumber": 87
+        },
+        {
+          "caller": "PageRankBoostScorer",
+          "callee": "Math.log1p",
+          "lineNumber": 87
+        },
+        {
+          "caller": "score",
+          "callee": "prepare(queryTermFrequency, index).score",
+          "lineNumber": 92
+        },
+        {
+          "caller": "score",
+          "callee": "prepare",
+          "lineNumber": 92
+        },
+        {
+          "caller": "prepare",
+          "callee": "inner.prepare",
+          "lineNumber": 97
+        },
+        {
+          "caller": "prepare",
+          "callee": "base.score",
+          "lineNumber": 102
+        },
+        {
+          "caller": "prepare",
+          "callee": "pageRankScores.getOrDefault",
+          "lineNumber": 106
+        },
+        {
+          "caller": "prepare",
+          "callee": "Math.log1p",
+          "lineNumber": 107
+        },
+        {
+          "caller": "name",
+          "callee": "String.format",
+          "lineNumber": 114
+        },
+        {
+          "caller": "name",
+          "callee": "inner.name",
+          "lineNumber": 114
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/RecencyBoostScorer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 94,
+      "nonEmptyLines": 85,
+      "functions": [
+        {
+          "name": "RecencyBoostScorer",
+          "startLine": 39,
+          "endLine": 58,
+          "params": [
+            "inner",
+            "crawledAtEpochMillis",
+            "weight"
+          ]
+        },
+        {
+          "name": "score",
+          "startLine": 60,
+          "endLine": 63,
+          "params": [
+            "queryTermFrequency",
+            "docId",
+            "index"
+          ]
+        },
+        {
+          "name": "prepare",
+          "startLine": 65,
+          "endLine": 88,
+          "params": [
+            "queryTermFrequency",
+            "index"
+          ]
+        },
+        {
+          "name": "name",
+          "startLine": 90,
+          "endLine": 93,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "RecencyBoostScorer",
+          "startLine": 26,
+          "endLine": 94,
+          "methods": [
+            "RecencyBoostScorer",
+            "score",
+            "prepare",
+            "name"
+          ],
+          "properties": [
+            "inner",
+            "weight",
+            "minEpochMillis",
+            "rangeMillis",
+            "crawledAtEpochMillis"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RecencyBoostScorer",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "score",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "prepare",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "RecencyBoostScorer",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 43
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 46
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "Map.of",
+          "lineNumber": 50
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values().stream()\n                .mapToLong(Long::longValue).min().orElse",
+          "lineNumber": 52
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values().stream()\n                .mapToLong(Long::longValue).min",
+          "lineNumber": 52
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values().stream().mapToLong",
+          "lineNumber": 52
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values().stream",
+          "lineNumber": 52
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values",
+          "lineNumber": 52
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values().stream()\n                .mapToLong(Long::longValue).max().orElse",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values().stream()\n                .mapToLong(Long::longValue).max",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values().stream().mapToLong",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values().stream",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "this.crawledAtEpochMillis.values",
+          "lineNumber": 54
+        },
+        {
+          "caller": "RecencyBoostScorer",
+          "callee": "Math.max",
+          "lineNumber": 57
+        },
+        {
+          "caller": "score",
+          "callee": "prepare(queryTermFrequency, index).score",
+          "lineNumber": 62
+        },
+        {
+          "caller": "score",
+          "callee": "prepare",
+          "lineNumber": 62
+        },
+        {
+          "caller": "prepare",
+          "callee": "inner.prepare",
+          "lineNumber": 67
+        },
+        {
+          "caller": "prepare",
+          "callee": "crawledAtEpochMillis.isEmpty",
+          "lineNumber": 68
+        },
+        {
+          "caller": "prepare",
+          "callee": "base.score",
+          "lineNumber": 72
+        },
+        {
+          "caller": "prepare",
+          "callee": "crawledAtEpochMillis.get",
+          "lineNumber": 76
+        },
+        {
+          "caller": "name",
+          "callee": "String.format",
+          "lineNumber": 92
+        },
+        {
+          "caller": "name",
+          "callee": "inner.name",
+          "lineNumber": 92
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/decorator/TitleBoostScorer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 96,
+      "nonEmptyLines": 87,
+      "functions": [
+        {
+          "name": "TitleBoostScorer",
+          "startLine": 41,
+          "endLine": 50,
+          "params": [
+            "inner",
+            "weight"
+          ]
+        },
+        {
+          "name": "score",
+          "startLine": 52,
+          "endLine": 55,
+          "params": [
+            "queryTermFrequency",
+            "docId",
+            "index"
+          ]
+        },
+        {
+          "name": "prepare",
+          "startLine": 67,
+          "endLine": 90,
+          "params": [
+            "queryTermFrequency",
+            "index"
+          ]
+        },
+        {
+          "name": "name",
+          "startLine": 92,
+          "endLine": 95,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "TitleBoostScorer",
+          "startLine": 32,
+          "endLine": 96,
+          "methods": [
+            "TitleBoostScorer",
+            "score",
+            "prepare",
+            "name"
+          ],
+          "properties": [
+            "inner",
+            "weight"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "TitleBoostScorer",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "score",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "prepare",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "TitleBoostScorer",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TitleBoostScorer",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 43
+        },
+        {
+          "caller": "TitleBoostScorer",
+          "callee": "new IllegalArgumentException",
+          "lineNumber": 46
+        },
+        {
+          "caller": "score",
+          "callee": "prepare(queryTermFrequency, index).score",
+          "lineNumber": 54
+        },
+        {
+          "caller": "score",
+          "callee": "prepare",
+          "lineNumber": 54
+        },
+        {
+          "caller": "prepare",
+          "callee": "inner.prepare",
+          "lineNumber": 69
+        },
+        {
+          "caller": "prepare",
+          "callee": "QuerySyllables.from",
+          "lineNumber": 73
+        },
+        {
+          "caller": "prepare",
+          "callee": "queryTermFrequency.keySet",
+          "lineNumber": 73
+        },
+        {
+          "caller": "prepare",
+          "callee": "syllables.isEmpty",
+          "lineNumber": 74
+        },
+        {
+          "caller": "prepare",
+          "callee": "base.score",
+          "lineNumber": 79
+        },
+        {
+          "caller": "prepare",
+          "callee": "index.getDocument",
+          "lineNumber": 83
+        },
+        {
+          "caller": "prepare",
+          "callee": "syllables.titleMatchRatio",
+          "lineNumber": 87
+        },
+        {
+          "caller": "prepare",
+          "callee": "document.getTitle",
+          "lineNumber": 87
+        },
+        {
+          "caller": "name",
+          "callee": "String.format",
+          "lineNumber": 94
+        },
+        {
+          "caller": "name",
+          "callee": "inner.name",
+          "lineNumber": 94
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/IndexBuilder.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 135,
+      "nonEmptyLines": 119,
+      "functions": [
+        {
+          "name": "IndexBuilder",
+          "startLine": 72,
+          "endLine": 74,
+          "params": [
+            "tokenizer"
+          ]
+        },
+        {
+          "name": "build",
+          "startLine": 93,
+          "endLine": 116,
+          "params": [
+            "documents"
+          ]
+        },
+        {
+          "name": "buildInBatches",
+          "startLine": 119,
+          "endLine": 134,
+          "params": [
+            "index",
+            "sorted"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "IndexBuilder",
+          "startLine": 47,
+          "endLine": 135,
+          "methods": [
+            "IndexBuilder",
+            "build",
+            "buildInBatches"
+          ],
+          "properties": [
+            "log",
+            "BATCH_SIZE",
+            "PARALLEL_THRESHOLD",
+            "tokenizer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IndexBuilder",
+          "line": 72,
+          "isDefault": false
+        },
+        {
+          "name": "build",
+          "line": 93,
+          "isDefault": false
+        },
+        {
+          "name": "IndexBuilder",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "build",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 94
+        },
+        {
+          "caller": "build",
+          "callee": "new InvertedIndex",
+          "lineNumber": 95
+        },
+        {
+          "caller": "build",
+          "callee": "new ArrayList<>",
+          "lineNumber": 97
+        },
+        {
+          "caller": "build",
+          "callee": "sorted.sort",
+          "lineNumber": 98
+        },
+        {
+          "caller": "build",
+          "callee": "Comparator.comparingInt",
+          "lineNumber": 98
+        },
+        {
+          "caller": "build",
+          "callee": "doc.setDocId",
+          "lineNumber": 102
+        },
+        {
+          "caller": "build",
+          "callee": "sorted.size",
+          "lineNumber": 105
+        },
+        {
+          "caller": "build",
+          "callee": "index.addDocument",
+          "lineNumber": 107
+        },
+        {
+          "caller": "build",
+          "callee": "buildInBatches",
+          "lineNumber": 110
+        },
+        {
+          "caller": "build",
+          "callee": "log.info",
+          "lineNumber": 113
+        },
+        {
+          "caller": "build",
+          "callee": "index.getTotalDocs",
+          "lineNumber": 114
+        },
+        {
+          "caller": "build",
+          "callee": "index.getTermCount",
+          "lineNumber": 114
+        },
+        {
+          "caller": "build",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 114
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "sorted.size",
+          "lineNumber": 120
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "Math.min",
+          "lineNumber": 121
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "sorted.size",
+          "lineNumber": 121
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "sorted.subList",
+          "lineNumber": 122
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "batch.parallelStream()\n                    .map(doc -> tokenizer.tokenize(InvertedIndex.indexableText(doc))).toList",
+          "lineNumber": 126
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "batch.parallelStream().map",
+          "lineNumber": 126
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "batch.parallelStream",
+          "lineNumber": 126
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "tokenizer.tokenize",
+          "lineNumber": 127
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "InvertedIndex.indexableText",
+          "lineNumber": 127
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "batch.size",
+          "lineNumber": 130
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "index.addDocument",
+          "lineNumber": 131
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "batch.get",
+          "lineNumber": 131
+        },
+        {
+          "caller": "buildInBatches",
+          "callee": "tokensPerDoc.get",
+          "lineNumber": 131
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/LanguageDetector.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 49,
+      "functions": [
+        {
+          "name": "LanguageDetector",
+          "startLine": 36,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "looksVietnamese",
+          "startLine": 40,
+          "endLine": 53,
+          "params": [
+            "text"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LanguageDetector",
+          "startLine": 26,
+          "endLine": 54,
+          "methods": [
+            "LanguageDetector",
+            "looksVietnamese"
+          ],
+          "properties": [
+            "MIN_LENGTH_TO_JUDGE"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MIN_LENGTH_TO_JUDGE",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "looksVietnamese",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "LanguageDetector",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "looksVietnamese",
+          "callee": "text.trim",
+          "lineNumber": 44
+        },
+        {
+          "caller": "looksVietnamese",
+          "callee": "trimmed.isEmpty",
+          "lineNumber": 45
+        },
+        {
+          "caller": "looksVietnamese",
+          "callee": "trimmed.length",
+          "lineNumber": 48
+        },
+        {
+          "caller": "looksVietnamese",
+          "callee": "VietnameseTokenizer.stripDiacritics(trimmed).equals",
+          "lineNumber": 52
+        },
+        {
+          "caller": "looksVietnamese",
+          "callee": "VietnameseTokenizer.stripDiacritics",
+          "lineNumber": 52
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 493,
+      "nonEmptyLines": 453,
+      "functions": [
+        {
+          "name": "SearchEngineFacade",
+          "startLine": 100,
+          "endLine": 116,
+          "params": [
+            "tokenizer",
+            "indexBuilder",
+            "suggestionService",
+            "crawlJobManager",
+            "scorerFactory",
+            "pageRankService"
+          ]
+        },
+        {
+          "name": "init",
+          "startLine": 118,
+          "endLine": 128,
+          "params": []
+        },
+        {
+          "name": "loadCorpus",
+          "startLine": 137,
+          "endLine": 184,
+          "params": []
+        },
+        {
+          "name": "persistIndex",
+          "startLine": 206,
+          "endLine": 219,
+          "params": []
+        },
+        {
+          "name": "buildStoreChain",
+          "startLine": 221,
+          "endLine": 227,
+          "params": []
+        },
+        {
+          "name": "refreshDerivedState",
+          "startLine": 230,
+          "endLine": 251,
+          "params": []
+        },
+        {
+          "name": "crawledAtEpochMillis",
+          "startLine": 253,
+          "endLine": 262,
+          "params": []
+        },
+        {
+          "name": "search",
+          "startLine": 264,
+          "endLine": 321,
+          "params": [
+            "rawQuery",
+            "page",
+            "size"
+          ]
+        },
+        {
+          "name": "suggest",
+          "startLine": 323,
+          "endLine": 325,
+          "params": [
+            "prefix",
+            "limit"
+          ]
+        },
+        {
+          "name": "startCrawl",
+          "startLine": 327,
+          "endLine": 347,
+          "params": [
+            "seedUrls",
+            "maxDepth",
+            "maxPages"
+          ]
+        },
+        {
+          "name": "getCrawlStatus",
+          "startLine": 349,
+          "endLine": 351,
+          "params": [
+            "jobId"
+          ]
+        },
+        {
+          "name": "reindex",
+          "startLine": 370,
+          "endLine": 391,
+          "params": []
+        },
+        {
+          "name": "getIndexedDocumentCount",
+          "startLine": 401,
+          "endLine": 404,
+          "params": []
+        },
+        {
+          "name": "getDocumentAt",
+          "startLine": 418,
+          "endLine": 424,
+          "params": [
+            "docId"
+          ]
+        },
+        {
+          "name": "getCacheHitRate",
+          "startLine": 427,
+          "endLine": 431,
+          "params": []
+        },
+        {
+          "name": "getTermCount",
+          "startLine": 433,
+          "endLine": 436,
+          "params": []
+        },
+        {
+          "name": "getCorpusStats",
+          "startLine": 444,
+          "endLine": 446,
+          "params": []
+        },
+        {
+          "name": "getIndexSizeBytes",
+          "startLine": 449,
+          "endLine": 457,
+          "params": []
+        },
+        {
+          "name": "getScorerName",
+          "startLine": 460,
+          "endLine": 463,
+          "params": []
+        },
+        {
+          "name": "getBloomFilterBits",
+          "startLine": 466,
+          "endLine": 468,
+          "params": []
+        },
+        {
+          "name": "getStats",
+          "startLine": 470,
+          "endLine": 492,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SearchEngineFacade",
+          "startLine": 64,
+          "endLine": 493,
+          "methods": [
+            "SearchEngineFacade",
+            "init",
+            "loadCorpus",
+            "persistIndex",
+            "buildStoreChain",
+            "refreshDerivedState",
+            "crawledAtEpochMillis",
+            "search",
+            "suggest",
+            "startCrawl",
+            "getCrawlStatus",
+            "reindex",
+            "getIndexedDocumentCount",
+            "getDocumentAt",
+            "getCacheHitRate",
+            "getTermCount",
+            "getCorpusStats",
+            "getIndexSizeBytes",
+            "getScorerName",
+            "getBloomFilterBits",
+            "getStats"
+          ],
+          "properties": [
+            "log",
+            "indexDataPath",
+            "crawledDataPath",
+            "seedDataPath",
+            "cacheSize",
+            "tokenizer",
+            "queryParser",
+            "indexBuilder",
+            "suggestionService",
+            "crawlJobManager",
+            "scorerFactory",
+            "pageRankService",
+            "resultRanker",
+            "cacheHits",
+            "cacheMisses",
+            "index",
+            "corpusStats",
+            "pageRankScores",
+            "scorer",
+            "searchCache"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SearchEngineFacade",
+          "line": 100,
+          "isDefault": false
+        },
+        {
+          "name": "init",
+          "line": 118,
+          "isDefault": false
+        },
+        {
+          "name": "search",
+          "line": 264,
+          "isDefault": false
+        },
+        {
+          "name": "suggest",
+          "line": 323,
+          "isDefault": false
+        },
+        {
+          "name": "startCrawl",
+          "line": 327,
+          "isDefault": false
+        },
+        {
+          "name": "getCrawlStatus",
+          "line": 349,
+          "isDefault": false
+        },
+        {
+          "name": "reindex",
+          "line": 370,
+          "isDefault": false
+        },
+        {
+          "name": "getIndexedDocumentCount",
+          "line": 401,
+          "isDefault": false
+        },
+        {
+          "name": "getDocumentAt",
+          "line": 418,
+          "isDefault": false
+        },
+        {
+          "name": "getCacheHitRate",
+          "line": 427,
+          "isDefault": false
+        },
+        {
+          "name": "getTermCount",
+          "line": 433,
+          "isDefault": false
+        },
+        {
+          "name": "getCorpusStats",
+          "line": 444,
+          "isDefault": false
+        },
+        {
+          "name": "getIndexSizeBytes",
+          "line": 449,
+          "isDefault": false
+        },
+        {
+          "name": "getScorerName",
+          "line": 460,
+          "isDefault": false
+        },
+        {
+          "name": "getBloomFilterBits",
+          "line": 466,
+          "isDefault": false
+        },
+        {
+          "name": "getStats",
+          "line": 470,
+          "isDefault": false
+        },
+        {
+          "name": "SearchEngineFacade",
+          "line": 64,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SearchEngineFacade",
+          "callee": "new QueryParser",
+          "lineNumber": 113
+        },
+        {
+          "caller": "SearchEngineFacade",
+          "callee": "new ResultRanker",
+          "lineNumber": 114
+        },
+        {
+          "caller": "SearchEngineFacade",
+          "callee": "new InvertedIndex",
+          "lineNumber": 115
+        },
+        {
+          "caller": "init",
+          "callee": "new LRUCache<>",
+          "lineNumber": 120
+        },
+        {
+          "caller": "init",
+          "callee": "loadCorpus",
+          "lineNumber": 122
+        },
+        {
+          "caller": "init",
+          "callee": "log.error",
+          "lineNumber": 124
+        },
+        {
+          "caller": "init",
+          "callee": "new InvertedIndex",
+          "lineNumber": 125
+        },
+        {
+          "caller": "init",
+          "callee": "refreshDerivedState",
+          "lineNumber": 127
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "Files.exists",
+          "lineNumber": 139
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "Path.of",
+          "lineNumber": 139
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "IndexPersistence.load",
+          "lineNumber": 141
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "prebuilt.getTotalDocs",
+          "lineNumber": 148
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "log.info",
+          "lineNumber": 150
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "prebuilt.getTotalDocs",
+          "lineNumber": 151
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "log.warn",
+          "lineNumber": 154
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "log.warn",
+          "lineNumber": 160
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "e.toString",
+          "lineNumber": 161
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "buildStoreChain",
+          "lineNumber": 164
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "store.isAvailable",
+          "lineNumber": 165
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "store.loadAll",
+          "lineNumber": 168
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "docs.isEmpty",
+          "lineNumber": 174
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "log.warn",
+          "lineNumber": 175
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "store.describe",
+          "lineNumber": 175
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "indexBuilder.build",
+          "lineNumber": 178
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "log.info",
+          "lineNumber": 179
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "store.describe",
+          "lineNumber": 179
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "docs.size",
+          "lineNumber": 179
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "persistIndex",
+          "lineNumber": 180
+        },
+        {
+          "caller": "loadCorpus",
+          "callee": "log.warn",
+          "lineNumber": 183
+        },
+        {
+          "caller": "persistIndex",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 211
+        },
+        {
+          "caller": "persistIndex",
+          "callee": "IndexPersistence.save",
+          "lineNumber": 212
+        },
+        {
+          "caller": "persistIndex",
+          "callee": "log.info",
+          "lineNumber": 213
+        },
+        {
+          "caller": "persistIndex",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 214
+        },
+        {
+          "caller": "persistIndex",
+          "callee": "log.warn",
+          "lineNumber": 216
+        },
+        {
+          "caller": "persistIndex",
+          "callee": "e.toString",
+          "lineNumber": 217
+        },
+        {
+          "caller": "buildStoreChain",
+          "callee": "new ArrayList<>",
+          "lineNumber": 222
+        },
+        {
+          "caller": "buildStoreChain",
+          "callee": "chain.add",
+          "lineNumber": 223
+        },
+        {
+          "caller": "buildStoreChain",
+          "callee": "new JsonDocumentStore",
+          "lineNumber": 223
+        },
+        {
+          "caller": "buildStoreChain",
+          "callee": "chain.add",
+          "lineNumber": 225
+        },
+        {
+          "caller": "buildStoreChain",
+          "callee": "new JsonDocumentStore",
+          "lineNumber": 225
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "index.getTotalDocs",
+          "lineNumber": 231
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "pageRankService.computePageRank(index.getAllDocuments()).scores",
+          "lineNumber": 232
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "pageRankService.computePageRank",
+          "lineNumber": 232
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "index.getAllDocuments",
+          "lineNumber": 232
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "Map.of",
+          "lineNumber": 233
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "scorerFactory.create",
+          "lineNumber": 234
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "crawledAtEpochMillis",
+          "lineNumber": 234
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "suggestionService.rebuild",
+          "lineNumber": 235
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "new LRUCache<>",
+          "lineNumber": 236
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "current.getTotalDocs",
+          "lineNumber": 242
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "CorpusStats.from",
+          "lineNumber": 246
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "current.getAllDocuments().values",
+          "lineNumber": 246
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "current.getAllDocuments",
+          "lineNumber": 246
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "current.getDocLength",
+          "lineNumber": 247
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "document.getDocId",
+          "lineNumber": 247
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "ZoneId.systemDefault",
+          "lineNumber": 248
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "CorpusStats.empty",
+          "lineNumber": 249
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "log.info",
+          "lineNumber": 250
+        },
+        {
+          "caller": "refreshDerivedState",
+          "callee": "scorer.name",
+          "lineNumber": 250
+        },
+        {
+          "caller": "crawledAtEpochMillis",
+          "callee": "new HashMap<>",
+          "lineNumber": 254
+        },
+        {
+          "caller": "crawledAtEpochMillis",
+          "callee": "index.getAllDocuments().entrySet",
+          "lineNumber": 255
+        },
+        {
+          "caller": "crawledAtEpochMillis",
+          "callee": "index.getAllDocuments",
+          "lineNumber": 255
+        },
+        {
+          "caller": "crawledAtEpochMillis",
+          "callee": "entry.getValue().getCrawledAt",
+          "lineNumber": 256
+        },
+        {
+          "caller": "crawledAtEpochMillis",
+          "callee": "entry.getValue",
+          "lineNumber": 256
+        },
+        {
+          "caller": "crawledAtEpochMillis",
+          "callee": "result.put",
+          "lineNumber": 258
+        },
+        {
+          "caller": "crawledAtEpochMillis",
+          "callee": "entry.getKey",
+          "lineNumber": 258
+        },
+        {
+          "caller": "crawledAtEpochMillis",
+          "callee": "crawledAt.toEpochMilli",
+          "lineNumber": 258
+        },
+        {
+          "caller": "search",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 265
+        },
+        {
+          "caller": "search",
+          "callee": "rawQuery.trim",
+          "lineNumber": 266
+        },
+        {
+          "caller": "search",
+          "callee": "normalizedQuery.toLowerCase",
+          "lineNumber": 279
+        },
+        {
+          "caller": "search",
+          "callee": "cache.get",
+          "lineNumber": 280
+        },
+        {
+          "caller": "search",
+          "callee": "cacheHits.incrementAndGet",
+          "lineNumber": 282
+        },
+        {
+          "caller": "search",
+          "callee": "cacheMisses.incrementAndGet",
+          "lineNumber": 285
+        },
+        {
+          "caller": "search",
+          "callee": "queryParser.parse",
+          "lineNumber": 287
+        },
+        {
+          "caller": "search",
+          "callee": "CandidateResolver.resolve",
+          "lineNumber": 290
+        },
+        {
+          "caller": "search",
+          "callee": "resolved.candidateDocIds",
+          "lineNumber": 291
+        },
+        {
+          "caller": "search",
+          "callee": "Math.max",
+          "lineNumber": 293
+        },
+        {
+          "caller": "search",
+          "callee": "resultRanker.rank",
+          "lineNumber": 294
+        },
+        {
+          "caller": "search",
+          "callee": "resolved.queryTermFrequency",
+          "lineNumber": 295
+        },
+        {
+          "caller": "search",
+          "callee": "Math.min",
+          "lineNumber": 298
+        },
+        {
+          "caller": "search",
+          "callee": "Math.max",
+          "lineNumber": 298
+        },
+        {
+          "caller": "search",
+          "callee": "ranked.size",
+          "lineNumber": 298
+        },
+        {
+          "caller": "search",
+          "callee": "Math.min",
+          "lineNumber": 299
+        },
+        {
+          "caller": "search",
+          "callee": "ranked.size",
+          "lineNumber": 299
+        },
+        {
+          "caller": "search",
+          "callee": "new ArrayList<>",
+          "lineNumber": 300
+        },
+        {
+          "caller": "search",
+          "callee": "ranked.subList",
+          "lineNumber": 301
+        },
+        {
+          "caller": "search",
+          "callee": "pageResults.add",
+          "lineNumber": 302
+        },
+        {
+          "caller": "search",
+          "callee": "new SearchResult",
+          "lineNumber": 302
+        },
+        {
+          "caller": "search",
+          "callee": "r.document().getTitle",
+          "lineNumber": 303
+        },
+        {
+          "caller": "search",
+          "callee": "r.document",
+          "lineNumber": 303
+        },
+        {
+          "caller": "search",
+          "callee": "r.document().getUrl",
+          "lineNumber": 303
+        },
+        {
+          "caller": "search",
+          "callee": "r.document",
+          "lineNumber": 303
+        },
+        {
+          "caller": "search",
+          "callee": "r.snippet",
+          "lineNumber": 303
+        },
+        {
+          "caller": "search",
+          "callee": "r.finalScore",
+          "lineNumber": 304
+        },
+        {
+          "caller": "search",
+          "callee": "r.pageRankScore",
+          "lineNumber": 304
+        },
+        {
+          "caller": "search",
+          "callee": "r.document().getCrawledAt",
+          "lineNumber": 304
+        },
+        {
+          "caller": "search",
+          "callee": "r.document",
+          "lineNumber": 304
+        },
+        {
+          "caller": "search",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 307
+        },
+        {
+          "caller": "search",
+          "callee": "new SearchResponse",
+          "lineNumber": 310
+        },
+        {
+          "caller": "search",
+          "callee": "candidates.size",
+          "lineNumber": 311
+        },
+        {
+          "caller": "search",
+          "callee": "resolved.droppedTerms",
+          "lineNumber": 312
+        },
+        {
+          "caller": "search",
+          "callee": "cache.put",
+          "lineNumber": 313
+        },
+        {
+          "caller": "search",
+          "callee": "candidates.isEmpty",
+          "lineNumber": 317
+        },
+        {
+          "caller": "search",
+          "callee": "suggestionService.learnFromQuery",
+          "lineNumber": 318
+        },
+        {
+          "caller": "suggest",
+          "callee": "suggestionService.suggest",
+          "lineNumber": 324
+        },
+        {
+          "caller": "startCrawl",
+          "callee": "crawlJobManager.start",
+          "lineNumber": 328
+        },
+        {
+          "caller": "startCrawl",
+          "callee": "ContentStorage.saveToJson",
+          "lineNumber": 332
+        },
+        {
+          "caller": "startCrawl",
+          "callee": "indexBuilder.build",
+          "lineNumber": 333
+        },
+        {
+          "caller": "startCrawl",
+          "callee": "persistIndex",
+          "lineNumber": 341
+        },
+        {
+          "caller": "startCrawl",
+          "callee": "refreshDerivedState",
+          "lineNumber": 342
+        },
+        {
+          "caller": "startCrawl",
+          "callee": "new java.io.UncheckedIOException",
+          "lineNumber": 344
+        },
+        {
+          "caller": "getCrawlStatus",
+          "callee": "crawlJobManager.getStatus",
+          "lineNumber": 350
+        },
+        {
+          "caller": "reindex",
+          "callee": "List.of",
+          "lineNumber": 371
+        },
+        {
+          "caller": "reindex",
+          "callee": "Files.exists",
+          "lineNumber": 372
+        },
+        {
+          "caller": "reindex",
+          "callee": "Path.of",
+          "lineNumber": 372
+        },
+        {
+          "caller": "reindex",
+          "callee": "ContentStorage.loadFromJson",
+          "lineNumber": 373
+        },
+        {
+          "caller": "reindex",
+          "callee": "docs.isEmpty",
+          "lineNumber": 375
+        },
+        {
+          "caller": "reindex",
+          "callee": "buildStoreChain",
+          "lineNumber": 378
+        },
+        {
+          "caller": "reindex",
+          "callee": "store.isAvailable",
+          "lineNumber": 379
+        },
+        {
+          "caller": "reindex",
+          "callee": "store.loadAll",
+          "lineNumber": 380
+        },
+        {
+          "caller": "reindex",
+          "callee": "candidate.isEmpty",
+          "lineNumber": 381
+        },
+        {
+          "caller": "reindex",
+          "callee": "indexBuilder.build",
+          "lineNumber": 388
+        },
+        {
+          "caller": "reindex",
+          "callee": "persistIndex",
+          "lineNumber": 389
+        },
+        {
+          "caller": "reindex",
+          "callee": "refreshDerivedState",
+          "lineNumber": 390
+        },
+        {
+          "caller": "getIndexedDocumentCount",
+          "callee": "current.getTotalDocs",
+          "lineNumber": 403
+        },
+        {
+          "caller": "getDocumentAt",
+          "callee": "current.getTotalDocs",
+          "lineNumber": 420
+        },
+        {
+          "caller": "getDocumentAt",
+          "callee": "current.getDocument",
+          "lineNumber": 423
+        },
+        {
+          "caller": "getCacheHitRate",
+          "callee": "cacheHits.get",
+          "lineNumber": 428
+        },
+        {
+          "caller": "getCacheHitRate",
+          "callee": "cacheMisses.get",
+          "lineNumber": 429
+        },
+        {
+          "caller": "getTermCount",
+          "callee": "current.getTermCount",
+          "lineNumber": 435
+        },
+        {
+          "caller": "getIndexSizeBytes",
+          "callee": "Path.of",
+          "lineNumber": 451
+        },
+        {
+          "caller": "getIndexSizeBytes",
+          "callee": "Files.exists",
+          "lineNumber": 452
+        },
+        {
+          "caller": "getIndexSizeBytes",
+          "callee": "Files.size",
+          "lineNumber": 452
+        },
+        {
+          "caller": "getIndexSizeBytes",
+          "callee": "log.debug",
+          "lineNumber": 454
+        },
+        {
+          "caller": "getScorerName",
+          "callee": "current.name",
+          "lineNumber": 462
+        },
+        {
+          "caller": "getBloomFilterBits",
+          "callee": "crawlJobManager.lastBloomFilterBits",
+          "lineNumber": 467
+        },
+        {
+          "caller": "getStats",
+          "callee": "new LinkedHashMap<>",
+          "lineNumber": 484
+        },
+        {
+          "caller": "getStats",
+          "callee": "stats.put",
+          "lineNumber": 485
+        },
+        {
+          "caller": "getStats",
+          "callee": "current.getTotalDocs",
+          "lineNumber": 485
+        },
+        {
+          "caller": "getStats",
+          "callee": "stats.put",
+          "lineNumber": 486
+        },
+        {
+          "caller": "getStats",
+          "callee": "current.getTermCount",
+          "lineNumber": 486
+        },
+        {
+          "caller": "getStats",
+          "callee": "stats.put",
+          "lineNumber": 487
+        },
+        {
+          "caller": "getStats",
+          "callee": "getIndexSizeBytes",
+          "lineNumber": 487
+        },
+        {
+          "caller": "getStats",
+          "callee": "stats.put",
+          "lineNumber": 488
+        },
+        {
+          "caller": "getStats",
+          "callee": "getCacheHitRate",
+          "lineNumber": 488
+        },
+        {
+          "caller": "getStats",
+          "callee": "stats.put",
+          "lineNumber": 489
+        },
+        {
+          "caller": "getStats",
+          "callee": "getBloomFilterBits",
+          "lineNumber": 489
+        },
+        {
+          "caller": "getStats",
+          "callee": "stats.put",
+          "lineNumber": 490
+        },
+        {
+          "caller": "getStats",
+          "callee": "getScorerName",
+          "lineNumber": 490
+        }
+      ],
+      "metrics": {
+        "importCount": 18,
+        "exportCount": 17,
+        "functionCount": 21,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/SuggestionService.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 136,
+      "nonEmptyLines": 124,
+      "functions": [
+        {
+          "name": "SuggestionService",
+          "startLine": 52,
+          "endLine": 54,
+          "params": [
+            "tokenizer"
+          ]
+        },
+        {
+          "name": "rebuild",
+          "startLine": 63,
+          "endLine": 97,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "learnFromQuery",
+          "startLine": 106,
+          "endLine": 111,
+          "params": [
+            "query"
+          ]
+        },
+        {
+          "name": "insertBothForms",
+          "startLine": 120,
+          "endLine": 127,
+          "params": [
+            "phrase",
+            "frequency"
+          ]
+        },
+        {
+          "name": "suggest",
+          "startLine": 130,
+          "endLine": 135,
+          "params": [
+            "prefix",
+            "limit"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SuggestionService",
+          "startLine": 43,
+          "endLine": 136,
+          "methods": [
+            "SuggestionService",
+            "rebuild",
+            "learnFromQuery",
+            "insertBothForms",
+            "suggest"
+          ],
+          "properties": [
+            "MIN_SUGGESTION_FREQUENCY",
+            "tokenizer",
+            "trie"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MIN_SUGGESTION_FREQUENCY",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "SuggestionService",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "rebuild",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "learnFromQuery",
+          "line": 106,
+          "isDefault": false
+        },
+        {
+          "name": "suggest",
+          "line": 130,
+          "isDefault": false
+        },
+        {
+          "name": "SuggestionService",
+          "line": 43,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "rebuild",
+          "callee": "trie.clear",
+          "lineNumber": 64
+        },
+        {
+          "caller": "rebuild",
+          "callee": "new HashMap<>",
+          "lineNumber": 66
+        },
+        {
+          "caller": "rebuild",
+          "callee": "index.getAllDocuments().values",
+          "lineNumber": 67
+        },
+        {
+          "caller": "rebuild",
+          "callee": "index.getAllDocuments",
+          "lineNumber": 67
+        },
+        {
+          "caller": "rebuild",
+          "callee": "doc.getTitle",
+          "lineNumber": 68
+        },
+        {
+          "caller": "rebuild",
+          "callee": "title.isBlank",
+          "lineNumber": 72
+        },
+        {
+          "caller": "rebuild",
+          "callee": "LanguageDetector.looksVietnamese",
+          "lineNumber": 72
+        },
+        {
+          "caller": "rebuild",
+          "callee": "tokenizer.tokenize",
+          "lineNumber": 75
+        },
+        {
+          "caller": "rebuild",
+          "callee": "tokens.size",
+          "lineNumber": 76
+        },
+        {
+          "caller": "rebuild",
+          "callee": "tokens.get(i).term",
+          "lineNumber": 77
+        },
+        {
+          "caller": "rebuild",
+          "callee": "tokens.get",
+          "lineNumber": 77
+        },
+        {
+          "caller": "rebuild",
+          "callee": "term.indexOf",
+          "lineNumber": 79
+        },
+        {
+          "caller": "rebuild",
+          "callee": "phraseFrequency.merge",
+          "lineNumber": 80
+        },
+        {
+          "caller": "rebuild",
+          "callee": "term.replace",
+          "lineNumber": 80
+        },
+        {
+          "caller": "rebuild",
+          "callee": "tokens.size",
+          "lineNumber": 84
+        },
+        {
+          "caller": "rebuild",
+          "callee": "(term + \" \" + tokens.get(i + 1).term()).replace",
+          "lineNumber": 85
+        },
+        {
+          "caller": "rebuild",
+          "callee": "tokens.get(i + 1).term",
+          "lineNumber": 85
+        },
+        {
+          "caller": "rebuild",
+          "callee": "tokens.get",
+          "lineNumber": 85
+        },
+        {
+          "caller": "rebuild",
+          "callee": "phraseFrequency.merge",
+          "lineNumber": 86
+        },
+        {
+          "caller": "rebuild",
+          "callee": "phraseFrequency.entrySet",
+          "lineNumber": 91
+        },
+        {
+          "caller": "rebuild",
+          "callee": "entry.getValue",
+          "lineNumber": 92
+        },
+        {
+          "caller": "rebuild",
+          "callee": "insertBothForms",
+          "lineNumber": 95
+        },
+        {
+          "caller": "rebuild",
+          "callee": "entry.getKey",
+          "lineNumber": 95
+        },
+        {
+          "caller": "rebuild",
+          "callee": "entry.getValue",
+          "lineNumber": 95
+        },
+        {
+          "caller": "learnFromQuery",
+          "callee": "query.isBlank",
+          "lineNumber": 107
+        },
+        {
+          "caller": "learnFromQuery",
+          "callee": "insertBothForms",
+          "lineNumber": 110
+        },
+        {
+          "caller": "learnFromQuery",
+          "callee": "query.trim().toLowerCase",
+          "lineNumber": 110
+        },
+        {
+          "caller": "learnFromQuery",
+          "callee": "query.trim",
+          "lineNumber": 110
+        },
+        {
+          "caller": "insertBothForms",
+          "callee": "trie.insert",
+          "lineNumber": 121
+        },
+        {
+          "caller": "insertBothForms",
+          "callee": "VietnameseTokenizer.stripDiacritics",
+          "lineNumber": 122
+        },
+        {
+          "caller": "insertBothForms",
+          "callee": "withoutDiacritics.equals",
+          "lineNumber": 124
+        },
+        {
+          "caller": "insertBothForms",
+          "callee": "trie.insert",
+          "lineNumber": 125
+        },
+        {
+          "caller": "suggest",
+          "callee": "prefix.isBlank",
+          "lineNumber": 131
+        },
+        {
+          "caller": "suggest",
+          "callee": "List.of",
+          "lineNumber": 132
+        },
+        {
+          "caller": "suggest",
+          "callee": "trie.getSuggestions",
+          "lineNumber": 134
+        },
+        {
+          "caller": "suggest",
+          "callee": "prefix.trim().toLowerCase",
+          "lineNumber": 134
+        },
+        {
+          "caller": "suggest",
+          "callee": "prefix.trim",
+          "lineNumber": 134
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/storage/JsonDocumentStore.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 43,
+      "functions": [
+        {
+          "name": "JsonDocumentStore",
+          "startLine": 29,
+          "endLine": 31,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "JsonDocumentStore",
+          "startLine": 33,
+          "endLine": 36,
+          "params": [
+            "path",
+            "label"
+          ]
+        },
+        {
+          "name": "isAvailable",
+          "startLine": 38,
+          "endLine": 41,
+          "params": []
+        },
+        {
+          "name": "loadAll",
+          "startLine": 43,
+          "endLine": 46,
+          "params": []
+        },
+        {
+          "name": "describe",
+          "startLine": 48,
+          "endLine": 51,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "JsonDocumentStore",
+          "startLine": 24,
+          "endLine": 52,
+          "methods": [
+            "JsonDocumentStore",
+            "JsonDocumentStore",
+            "isAvailable",
+            "loadAll",
+            "describe"
+          ],
+          "properties": [
+            "path",
+            "label"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JsonDocumentStore",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "JsonDocumentStore",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "isAvailable",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "loadAll",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "describe",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "JsonDocumentStore",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isAvailable",
+          "callee": "path.isBlank",
+          "lineNumber": 40
+        },
+        {
+          "caller": "isAvailable",
+          "callee": "Files.exists",
+          "lineNumber": 40
+        },
+        {
+          "caller": "isAvailable",
+          "callee": "Path.of",
+          "lineNumber": 40
+        },
+        {
+          "caller": "loadAll",
+          "callee": "ContentStorage.loadFromJson",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 6,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/ScorerDecoratorTest.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 141,
+      "nonEmptyLines": 117,
+      "functions": [
+        {
+          "name": "doc",
+          "startLine": 22,
+          "endLine": 29,
+          "params": [
+            "id",
+            "title",
+            "body"
+          ]
+        },
+        {
+          "name": "setUp",
+          "startLine": 31,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "startLine": 44,
+          "endLine": 56,
+          "params": []
+        },
+        {
+          "name": "pageRankBoostIsInvariantToBaseScorerScale",
+          "startLine": 58,
+          "endLine": 72,
+          "params": []
+        },
+        {
+          "name": "zeroBaseScoreStaysZero",
+          "startLine": 74,
+          "endLine": 80,
+          "params": []
+        },
+        {
+          "name": "titleBoostRaisesScoreOfMatchingTitle",
+          "startLine": 82,
+          "endLine": 95,
+          "params": []
+        },
+        {
+          "name": "zeroWeightIsIdentity",
+          "startLine": 97,
+          "endLine": 104,
+          "params": []
+        },
+        {
+          "name": "decoratorsComposeAndNamesChain",
+          "startLine": 106,
+          "endLine": 115,
+          "params": []
+        },
+        {
+          "name": "rejectsInvalidArguments",
+          "startLine": 117,
+          "endLine": 125,
+          "params": []
+        },
+        {
+          "name": "factoryBuildsConfiguredChain",
+          "startLine": 127,
+          "endLine": 134,
+          "params": []
+        },
+        {
+          "name": "factoryRejectsUnknownScorerType",
+          "startLine": 136,
+          "endLine": 140,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "ScorerDecoratorTest",
+          "startLine": 17,
+          "endLine": 141,
+          "methods": [
+            "doc",
+            "setUp",
+            "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+            "pageRankBoostIsInvariantToBaseScorerScale",
+            "zeroBaseScoreStaysZero",
+            "titleBoostRaisesScoreOfMatchingTitle",
+            "zeroWeightIsIdentity",
+            "decoratorsComposeAndNamesChain",
+            "rejectsInvalidArguments",
+            "factoryBuildsConfiguredChain",
+            "factoryRejectsUnknownScorerType"
+          ],
+          "properties": [
+            "index",
+            "query"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "doc",
+          "callee": "new WebDocument",
+          "lineNumber": 23
+        },
+        {
+          "caller": "doc",
+          "callee": "d.setDocId",
+          "lineNumber": 24
+        },
+        {
+          "caller": "doc",
+          "callee": "d.setUrl",
+          "lineNumber": 25
+        },
+        {
+          "caller": "doc",
+          "callee": "d.setTitle",
+          "lineNumber": 26
+        },
+        {
+          "caller": "doc",
+          "callee": "d.setBodyText",
+          "lineNumber": 27
+        },
+        {
+          "caller": "setUp",
+          "callee": "new InvertedIndex",
+          "lineNumber": 33
+        },
+        {
+          "caller": "setUp",
+          "callee": "index.addDocument",
+          "lineNumber": 36
+        },
+        {
+          "caller": "setUp",
+          "callee": "doc",
+          "lineNumber": 36
+        },
+        {
+          "caller": "setUp",
+          "callee": "index.addDocument",
+          "lineNumber": 37
+        },
+        {
+          "caller": "setUp",
+          "callee": "doc",
+          "lineNumber": 37
+        },
+        {
+          "caller": "setUp",
+          "callee": "index.addDocument",
+          "lineNumber": 38
+        },
+        {
+          "caller": "setUp",
+          "callee": "doc",
+          "lineNumber": 38
+        },
+        {
+          "caller": "setUp",
+          "callee": "index.addDocument",
+          "lineNumber": 40
+        },
+        {
+          "caller": "setUp",
+          "callee": "doc",
+          "lineNumber": 40
+        },
+        {
+          "caller": "setUp",
+          "callee": "Map.of",
+          "lineNumber": 41
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "Map.of",
+          "lineNumber": 46
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 47
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "new PageRankBoostScorer",
+          "lineNumber": 48
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "base.score",
+          "lineNumber": 50
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "base.score",
+          "lineNumber": 51
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "assertEquals",
+          "lineNumber": 52
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "assertTrue",
+          "lineNumber": 54
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "boosted.score",
+          "lineNumber": 54
+        },
+        {
+          "caller": "pageRankBoostRaisesScoreOfMoreAuthoritativeDoc",
+          "callee": "boosted.score",
+          "lineNumber": 54
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "Map.of",
+          "lineNumber": 62
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "new PageRankBoostScorer",
+          "lineNumber": 64
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 64
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "new PageRankBoostScorer",
+          "lineNumber": 65
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "new BM25Scorer",
+          "lineNumber": 65
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "tfidf.score",
+          "lineNumber": 67
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "tfidf.score",
+          "lineNumber": 67
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "bm25.score",
+          "lineNumber": 68
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "bm25.score",
+          "lineNumber": 68
+        },
+        {
+          "caller": "pageRankBoostIsInvariantToBaseScorerScale",
+          "callee": "assertEquals",
+          "lineNumber": 70
+        },
+        {
+          "caller": "zeroBaseScoreStaysZero",
+          "callee": "Map.of",
+          "lineNumber": 76
+        },
+        {
+          "caller": "zeroBaseScoreStaysZero",
+          "callee": "new PageRankBoostScorer",
+          "lineNumber": 77
+        },
+        {
+          "caller": "zeroBaseScoreStaysZero",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 77
+        },
+        {
+          "caller": "zeroBaseScoreStaysZero",
+          "callee": "assertEquals",
+          "lineNumber": 78
+        },
+        {
+          "caller": "zeroBaseScoreStaysZero",
+          "callee": "boosted.score",
+          "lineNumber": 78
+        },
+        {
+          "caller": "titleBoostRaisesScoreOfMatchingTitle",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 84
+        },
+        {
+          "caller": "titleBoostRaisesScoreOfMatchingTitle",
+          "callee": "new TitleBoostScorer",
+          "lineNumber": 85
+        },
+        {
+          "caller": "titleBoostRaisesScoreOfMatchingTitle",
+          "callee": "boosted.score",
+          "lineNumber": 88
+        },
+        {
+          "caller": "titleBoostRaisesScoreOfMatchingTitle",
+          "callee": "base.score",
+          "lineNumber": 88
+        },
+        {
+          "caller": "titleBoostRaisesScoreOfMatchingTitle",
+          "callee": "boosted.score",
+          "lineNumber": 89
+        },
+        {
+          "caller": "titleBoostRaisesScoreOfMatchingTitle",
+          "callee": "base.score",
+          "lineNumber": 89
+        },
+        {
+          "caller": "titleBoostRaisesScoreOfMatchingTitle",
+          "callee": "assertTrue",
+          "lineNumber": 91
+        },
+        {
+          "caller": "titleBoostRaisesScoreOfMatchingTitle",
+          "callee": "assertEquals",
+          "lineNumber": 94
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 99
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "assertEquals",
+          "lineNumber": 100
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "base.score",
+          "lineNumber": 100
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "new TitleBoostScorer(base, 0.0).score",
+          "lineNumber": 101
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "new TitleBoostScorer",
+          "lineNumber": 101
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "assertEquals",
+          "lineNumber": 102
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "base.score",
+          "lineNumber": 102
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "new PageRankBoostScorer(base, Map.of(1, 0.5), 0.0).score",
+          "lineNumber": 103
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "new PageRankBoostScorer",
+          "lineNumber": 103
+        },
+        {
+          "caller": "zeroWeightIsIdentity",
+          "callee": "Map.of",
+          "lineNumber": 103
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "new TitleBoostScorer",
+          "lineNumber": 108
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "new PageRankBoostScorer",
+          "lineNumber": 109
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "new BM25Scorer",
+          "lineNumber": 109
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "Map.of",
+          "lineNumber": 109
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "scorer.name",
+          "lineNumber": 111
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "assertTrue",
+          "lineNumber": 112
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "name.contains",
+          "lineNumber": 112
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "assertTrue",
+          "lineNumber": 113
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "name.contains",
+          "lineNumber": 113
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "assertTrue",
+          "lineNumber": 114
+        },
+        {
+          "caller": "decoratorsComposeAndNamesChain",
+          "callee": "name.contains",
+          "lineNumber": 114
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "assertThrows",
+          "lineNumber": 119
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "new TitleBoostScorer",
+          "lineNumber": 120
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "assertThrows",
+          "lineNumber": 121
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "new TitleBoostScorer",
+          "lineNumber": 122
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 122
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "assertThrows",
+          "lineNumber": 123
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "new PageRankBoostScorer",
+          "lineNumber": 124
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "new TfIdfScorer",
+          "lineNumber": 124
+        },
+        {
+          "caller": "rejectsInvalidArguments",
+          "callee": "Map.of",
+          "lineNumber": 124
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "new ScorerFactory",
+          "lineNumber": 129
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "factory.create",
+          "lineNumber": 130
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "Map.of",
+          "lineNumber": 130
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "assertTrue",
+          "lineNumber": 131
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name().startsWith",
+          "lineNumber": 131
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name",
+          "lineNumber": 131
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name",
+          "lineNumber": 131
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "assertTrue",
+          "lineNumber": 132
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name().contains",
+          "lineNumber": 132
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name",
+          "lineNumber": 132
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name",
+          "lineNumber": 132
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "assertTrue",
+          "lineNumber": 133
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name().contains",
+          "lineNumber": 133
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name",
+          "lineNumber": 133
+        },
+        {
+          "caller": "factoryBuildsConfiguredChain",
+          "callee": "scorer.name",
+          "lineNumber": 133
+        },
+        {
+          "caller": "factoryRejectsUnknownScorerType",
+          "callee": "new ScorerFactory",
+          "lineNumber": 138
+        },
+        {
+          "caller": "factoryRejectsUnknownScorerType",
+          "callee": "assertThrows",
+          "lineNumber": 139
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 11,
+        "classCount": 1
+      }
+    }
+  ]
+}

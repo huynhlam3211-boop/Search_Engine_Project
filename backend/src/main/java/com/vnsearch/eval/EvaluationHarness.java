@@ -94,7 +94,7 @@ public class EvaluationHarness {
 
         List<ResultRanker.RankedResult> ranked = ranker.rank(
                 resolved.candidateDocIds(), resolved.queryTermFrequency(),
-                index, config.scorer(), pageRankScores, topN);
+                index, config.scorer(), pageRankScores, topN, parsed.normalizedText());
 
         List<String> urls = new ArrayList<>(ranked.size());
         for (ResultRanker.RankedResult result : ranked) {

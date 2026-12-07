@@ -1,0 +1,182 @@
+{
+  "batchImportData": {
+    ".archify/architecture-coccoc-plus-20261128-222941/author.py": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/crawling/crawling.visual-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/ranking/ranking.visual-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/search-request-sequence/search-request-sequence.visual-check.json": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.html": [],
+    ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.json": [],
+    ".gitattributes": [],
+    ".github/pull_request_template.md": [],
+    "backend/.mvn/wrapper/maven-wrapper.properties": [],
+    "backend/data/index.json.bak": [],
+    "backend/data/seed-documents.json": [],
+    "backend/mvnw": [],
+    "backend/mvnw.cmd": [],
+    "backend/pom.xml": [],
+    "backend/src/main/java/com/vnsearch/SearchEngineApplication.java": [],
+    "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java": [],
+    "backend/src/main/java/com/vnsearch/config/CorsConfig.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java": [],
+    "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus",
+  "batchFiles": [
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/author.py",
+      "language": "python",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/crawling/crawling.visual-check.json",
+      "language": "json",
+      "sizeLines": 70,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.html",
+      "language": "html",
+      "sizeLines": 32,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.json",
+      "language": "json",
+      "sizeLines": 1234,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.html",
+      "language": "html",
+      "sizeLines": 32,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.json",
+      "language": "json",
+      "sizeLines": 1266,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/ranking/ranking.visual-check.json",
+      "language": "json",
+      "sizeLines": 70,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/search-request-sequence/search-request-sequence.visual-check.json",
+      "language": "json",
+      "sizeLines": 70,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.html",
+      "language": "html",
+      "sizeLines": 32,
+      "fileCategory": "markup"
+    },
+    {
+      "path": ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.json",
+      "language": "json",
+      "sizeLines": 962,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".gitattributes",
+      "language": "unknown",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "language": "markdown",
+      "sizeLines": 34,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/.mvn/wrapper/maven-wrapper.properties",
+      "language": "properties",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/data/index.json.bak",
+      "language": "bak",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/data/seed-documents.json",
+      "language": "json",
+      "sizeLines": 689,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/mvnw",
+      "language": "unknown",
+      "sizeLines": 295,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/mvnw.cmd",
+      "language": "batch",
+      "sizeLines": 189,
+      "fileCategory": "script"
+    },
+    {
+      "path": "backend/pom.xml",
+      "language": "xml",
+      "sizeLines": 81,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/SearchEngineApplication.java",
+      "language": "java",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java",
+      "language": "java",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/config/CorsConfig.java",
+      "language": "java",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ContentSeenFilter.java",
+      "language": "java",
+      "sizeLines": 148,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java",
+      "language": "java",
+      "sizeLines": 245,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java",
+      "language": "java",
+      "sizeLines": 170,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/crawler/UrlStorage.java",
+      "language": "java",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "recordedAt": "2026-12-07T15:45:06.442Z",
+  "backendCommand": ".\\mvnw.cmd test",
+  "totals": {
+    "suites": 56,
+    "tests": 551,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "suites": [
+    {
+      "name": "com.vnsearch.analytics.CorpusStatsTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.166"
+    },
+    {
+      "name": "com.vnsearch.crawler.bus.CrawlEventTest",
+      "tests": 24,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.864"
+    },
+    {
+      "name": "com.vnsearch.crawler.bus.InProcessCrawlEventBusTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.154"
+    },
+    {
+      "name": "com.vnsearch.crawler.CheckpointCrawlListenerTest",
+      "tests": 4,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.011"
+    },
+    {
+      "name": "com.vnsearch.crawler.ContentParserTest",
+      "tests": 4,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.177"
+    },
+    {
+      "name": "com.vnsearch.crawler.ContentSeenFilterTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.133"
+    },
+    {
+      "name": "com.vnsearch.crawler.CrawlConfigTest",
+      "tests": 10,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.029"
+    },
+    {
+      "name": "com.vnsearch.crawler.CrawlerServiceBusWiringTest",
+      "tests": 14,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.395"
+    },
+    {
+      "name": "com.vnsearch.crawler.frontier.BackQueuesTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.019"
+    },
+    {
+      "name": "com.vnsearch.crawler.frontier.DefaultPrioritizerTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.02"
+    },
+    {
+      "name": "com.vnsearch.crawler.frontier.FrontQueuesTest",
+      "tests": 7,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.081"
+    },
+    {
+      "name": "com.vnsearch.crawler.frontier.UrlFrontierTest",
+      "tests": 14,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.073"
+    },
+    {
+      "name": "com.vnsearch.crawler.LanguageFilterTest",
+      "tests": 12,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.02"
+    },
+    {
+      "name": "com.vnsearch.crawler.LinkExtractorTest",
+      "tests": 5,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.012"
+    },
+    {
+      "name": "com.vnsearch.crawler.modular.CrawlAnalyticsServiceTest",
+      "tests": 15,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.079"
+    },
+    {
+      "name": "com.vnsearch.crawler.modular.ImageDownloadServiceTest",
+      "tests": 19,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.037"
+    },
+    {
+      "name": "com.vnsearch.crawler.modular.ImageStorageTest",
+      "tests": 9,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.145"
+    },
+    {
+      "name": "com.vnsearch.crawler.modular.ImageStoreTest",
+      "tests": 19,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.061"
+    },
+    {
+      "name": "com.vnsearch.crawler.modular.UrlExtractorServiceTest",
+      "tests": 14,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.071"
+    },
+    {
+      "name": "com.vnsearch.crawler.RobotsTxtParserTest",
+      "tests": 6,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.024"
+    },
+    {
+      "name": "com.vnsearch.crawler.SsrfProtectionTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.086"
+    },
+    {
+      "name": "com.vnsearch.crawler.UrlCanonicalizerTest",
+      "tests": 10,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.008"
+    },
+    {
+      "name": "com.vnsearch.crawler.UrlFilterTest",
+      "tests": 14,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.066"
+    },
+    {
+      "name": "com.vnsearch.crawler.UrlSeenFilterTest",
+      "tests": 10,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.076"
+    },
+    {
+      "name": "com.vnsearch.datastructure.BloomFilterTest",
+      "tests": 7,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.029"
+    },
+    {
+      "name": "com.vnsearch.datastructure.HeapifyAndFreezeTest",
+      "tests": 12,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.029"
+    },
+    {
+      "name": "com.vnsearch.datastructure.LRUCacheTest",
+      "tests": 7,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.018"
+    },
+    {
+      "name": "com.vnsearch.datastructure.MinHeapTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.013"
+    },
+    {
+      "name": "com.vnsearch.datastructure.SparseMatrixTest",
+      "tests": 6,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.011"
+    },
+    {
+      "name": "com.vnsearch.datastructure.SyllableTrieTest",
+      "tests": 9,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.034"
+    },
+    {
+      "name": "com.vnsearch.datastructure.TrieTest",
+      "tests": 12,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.032"
+    },
+    {
+      "name": "com.vnsearch.eval.EvaluationMetricsTest",
+      "tests": 20,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.026"
+    },
+    {
+      "name": "com.vnsearch.eval.RankingQualityTest",
+      "tests": 1,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.26"
+    },
+    {
+      "name": "com.vnsearch.eval.SignificanceTestTest",
+      "tests": 23,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.128"
+    },
+    {
+      "name": "com.vnsearch.index.CompressedPostingsTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.02"
+    },
+    {
+      "name": "com.vnsearch.index.CompressedTextTest",
+      "tests": 4,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.01"
+    },
+    {
+      "name": "com.vnsearch.index.IndexPersistenceTest",
+      "tests": 2,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.135"
+    },
+    {
+      "name": "com.vnsearch.index.InvertedIndexTest",
+      "tests": 6,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.022"
+    },
+    {
+      "name": "com.vnsearch.index.MaxWeightSegmenterTest",
+      "tests": 9,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.009"
+    },
+    {
+      "name": "com.vnsearch.index.PostingCursorTest",
+      "tests": 9,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.025"
+    },
+    {
+      "name": "com.vnsearch.index.VByteCodecTest",
+      "tests": 13,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.013"
+    },
+    {
+      "name": "com.vnsearch.index.VietnameseTokenizerTest",
+      "tests": 11,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.037"
+    },
+    {
+      "name": "com.vnsearch.query.ast.QueryAstTest",
+      "tests": 14,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.057"
+    },
+    {
+      "name": "com.vnsearch.query.CandidateResolverTest",
+      "tests": 12,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.067"
+    },
+    {
+      "name": "com.vnsearch.query.PostingListMergerTest",
+      "tests": 9,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.007"
+    },
+    {
+      "name": "com.vnsearch.query.QueryParserTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.022"
+    },
+    {
+      "name": "com.vnsearch.ranking.BM25FScorerTest",
+      "tests": 26,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.828"
+    },
+    {
+      "name": "com.vnsearch.ranking.BM25ScorerTest",
+      "tests": 11,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.025"
+    },
+    {
+      "name": "com.vnsearch.ranking.PageRankServiceTest",
+      "tests": 6,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.009"
+    },
+    {
+      "name": "com.vnsearch.ranking.ResultRankerTest",
+      "tests": 7,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.029"
+    },
+    {
+      "name": "com.vnsearch.ranking.ScorerDecoratorTest",
+      "tests": 9,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.027"
+    },
+    {
+      "name": "com.vnsearch.ranking.TfIdfScorerTest",
+      "tests": 8,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.011"
+    },
+    {
+      "name": "com.vnsearch.service.CorpusSelectionTest",
+      "tests": 2,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.824"
+    },
+    {
+      "name": "com.vnsearch.service.CrawlStatusTest",
+      "tests": 7,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.031"
+    },
+    {
+      "name": "com.vnsearch.service.EmptyCorpusFallbackTest",
+      "tests": 1,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "3.385"
+    },
+    {
+      "name": "com.vnsearch.service.SearchEngineFacadeApiTest",
+      "tests": 6,
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.646"
+    }
+  ],
+  "fingerprints": [
+    {
+      "file": "backend/target/vnsearch-0.0.1-SNAPSHOT.jar",
+      "sha256": "621f862bf9471cf7ff9f80d9c897fd0fca21f6e125abf95d24453c1574684e0b",
+      "modified": "2026-12-07T15:41:48.910Z"
+    },
+    {
+      "file": "backend/src/main/java/com/vnsearch/ranking/BM25FScorer.java",
+      "sha256": "d0e762260774eea8af83be356f412fddff32f68f6fcb361b222eddeb22f32f7a",
+      "modified": "2026-12-07T15:34:47.628Z"
+    },
+    {
+      "file": "backend/src/main/java/com/vnsearch/service/SearchEngineFacade.java",
+      "sha256": "ed781d322575b63f24bfe0bb42d30ec8586ca1acc9ae03ba6a0269f08e566f63",
+      "modified": "2026-12-07T15:39:47.407Z"
+    },
+    {
+      "file": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+      "sha256": "cba673cf27a146015b2f271ce67591f2dce3d1ac21e1f4fffe11a2b6ffb65bcf",
+      "modified": "2026-12-07T15:28:14.377Z"
+    }
+  ],
+  "frontendCommand": "npm.cmd test -- --run src/renderer/src/lib/searchApi.test.ts",
+  "frontendTests": 13,
+  "frontendBuild": "npm.cmd run build: passed both TypeScript projects and Electron/Vite production bundles"
+}

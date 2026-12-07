@@ -1,0 +1,1840 @@
+{
+  "nodes": [
+    {
+      "id": "file:desktop-app/src/main/downloadManager.ts",
+      "type": "file",
+      "name": "downloadManager.ts",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "summary": "Tracks Electron session downloads, speed samples, lifecycle states and commands, emitting sorted snapshots.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:desktop-app/src/main/downloadManager.ts:DownloadInfo",
+      "type": "class",
+      "name": "DownloadInfo",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        17,
+        32
+      ],
+      "summary": "Declares the shape of DownloadInfo used in downloadManager.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "type": "class",
+      "name": "DownloadManager",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        51,
+        247
+      ],
+      "summary": "Defines DownloadManager used in downloadManager.ts.",
+      "tags": [
+        "data-structure",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.constructor",
+      "type": "function",
+      "name": "DownloadManager.constructor",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        58,
+        58
+      ],
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.watch",
+      "type": "function",
+      "name": "DownloadManager.watch",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        70,
+        76
+      ],
+      "summary": "Registers one will-download listener for each session using a WeakSet guard.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.startTracking",
+      "type": "function",
+      "name": "DownloadManager.startTracking",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        78,
+        137
+      ],
+      "summary": "Allocates download state and subscribes to progress and completion events.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.measureSpeed",
+      "type": "function",
+      "name": "DownloadManager.measureSpeed",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        150,
+        164
+      ],
+      "summary": "Estimates byte throughput from timestamped adjacent progress samples.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.list",
+      "type": "function",
+      "name": "DownloadManager.list",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        166,
+        169
+      ],
+      "summary": "Copies tracked download information and sorts it newest first.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.pause",
+      "type": "function",
+      "name": "DownloadManager.pause",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        171,
+        173
+      ],
+      "summary": "Implements DownloadManager.pause within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.resume",
+      "type": "function",
+      "name": "DownloadManager.resume",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        175,
+        183
+      ],
+      "summary": "Implements DownloadManager.resume within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.cancel",
+      "type": "function",
+      "name": "DownloadManager.cancel",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        185,
+        187
+      ],
+      "summary": "Implements DownloadManager.cancel within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.openFile",
+      "type": "function",
+      "name": "DownloadManager.openFile",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        190,
+        199
+      ],
+      "summary": "Implements DownloadManager.openFile within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.showInFolder",
+      "type": "function",
+      "name": "DownloadManager.showInFolder",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        202,
+        207
+      ],
+      "summary": "Implements DownloadManager.showInFolder within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.remove",
+      "type": "function",
+      "name": "DownloadManager.remove",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        217,
+        223
+      ],
+      "summary": "Implements DownloadManager.remove within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.clearFinished",
+      "type": "function",
+      "name": "DownloadManager.clearFinished",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        227,
+        235
+      ],
+      "summary": "Implements DownloadManager.clearFinished within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.defaultDirectory",
+      "type": "function",
+      "name": "DownloadManager.defaultDirectory",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        238,
+        240
+      ],
+      "summary": "Implements DownloadManager.defaultDirectory within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.emit",
+      "type": "function",
+      "name": "DownloadManager.emit",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        242,
+        246
+      ],
+      "summary": "Sends the current state snapshot to the trusted renderer when its web contents still exist.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/downloadManager.ts:fileNameOf",
+      "type": "function",
+      "name": "fileNameOf",
+      "filePath": "desktop-app/src/main/downloadManager.ts",
+      "lineRange": [
+        250,
+        252
+      ],
+      "summary": "Implements fileNameOf within downloadManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/main/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "desktop-app/src/main/index.ts",
+      "summary": "Starts the Electron application, constructs native windows and browser managers, and registers lifecycle callbacks.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/index.ts:createWindow",
+      "type": "function",
+      "name": "createWindow",
+      "filePath": "desktop-app/src/main/index.ts",
+      "lineRange": [
+        23,
+        70
+      ],
+      "summary": "Implements createWindow within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/index.ts:openWindow",
+      "type": "function",
+      "name": "openWindow",
+      "filePath": "desktop-app/src/main/index.ts",
+      "lineRange": [
+        95,
+        97
+      ],
+      "summary": "Implements openWindow within index.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/main/ipcHandler.ts",
+      "type": "file",
+      "name": "ipcHandler.ts",
+      "filePath": "desktop-app/src/main/ipcHandler.ts",
+      "summary": "Registers explicit browser and download IPC handlers and replaces handlers when window ownership changes.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/ipcHandler.ts:registerIpcHandlers",
+      "type": "function",
+      "name": "registerIpcHandlers",
+      "filePath": "desktop-app/src/main/ipcHandler.ts",
+      "lineRange": [
+        38,
+        89
+      ],
+      "summary": "Implements registerIpcHandlers within ipcHandler.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/main/tabManager.ts",
+      "type": "file",
+      "name": "tabManager.ts",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "summary": "Owns native tab WebContentsViews, tab snapshots, navigation, layout and browser event forwarding.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:desktop-app/src/main/tabManager.ts:TabState",
+      "type": "class",
+      "name": "TabState",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        18,
+        25
+      ],
+      "summary": "Declares the shape of TabState used in tabManager.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:incognitoSession",
+      "type": "function",
+      "name": "incognitoSession",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        45,
+        47
+      ],
+      "summary": "Implements incognitoSession within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/main/tabManager.ts:TabsSnapshot",
+      "type": "class",
+      "name": "TabsSnapshot",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        49,
+        52
+      ],
+      "summary": "Declares the shape of TabsSnapshot used in tabManager.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:desktop-app/src/main/tabManager.ts:TabEntry",
+      "type": "class",
+      "name": "TabEntry",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        54,
+        57
+      ],
+      "summary": "Declares the shape of TabEntry used in tabManager.ts.",
+      "tags": [
+        "type-definition",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:shortcutName",
+      "type": "function",
+      "name": "shortcutName",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        59,
+        93
+      ],
+      "summary": "Implements shortcutName within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "type": "class",
+      "name": "TabManager",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        95,
+        470
+      ],
+      "summary": "Defines TabManager used in tabManager.ts.",
+      "tags": [
+        "data-structure",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.constructor",
+      "type": "function",
+      "name": "TabManager.constructor",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        115,
+        167
+      ],
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.chromeContents",
+      "type": "function",
+      "name": "TabManager.chromeContents",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        169,
+        171
+      ],
+      "summary": "Implements TabManager.chromeContents within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.onSession",
+      "type": "function",
+      "name": "TabManager.onSession",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        182,
+        185
+      ],
+      "summary": "Implements TabManager.onSession within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.hasIncognitoTab",
+      "type": "function",
+      "name": "TabManager.hasIncognitoTab",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        188,
+        190
+      ],
+      "summary": "Implements TabManager.hasIncognitoTab within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.onChromeReady",
+      "type": "function",
+      "name": "TabManager.onChromeReady",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        192,
+        194
+      ],
+      "summary": "Implements TabManager.onChromeReady within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.snapshot",
+      "type": "function",
+      "name": "TabManager.snapshot",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        196,
+        201
+      ],
+      "summary": "Materializes the ordered tab-state array and active tab ID.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "type": "function",
+      "name": "TabManager.createTab",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        203,
+        219
+      ],
+      "summary": "Allocates a tab entry, selects it and navigates or emits the home snapshot.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.closeTab",
+      "type": "function",
+      "name": "TabManager.closeTab",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        221,
+        243
+      ],
+      "summary": "Destroys a native view, removes its tab and chooses a surviving tab or creates home.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.switchTab",
+      "type": "function",
+      "name": "TabManager.switchTab",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        245,
+        252
+      ],
+      "summary": "Implements TabManager.switchTab within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "type": "function",
+      "name": "TabManager.navigate",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        254,
+        292
+      ],
+      "summary": "Handles internal home or validates a URL before loading it into a native content view.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.reload",
+      "type": "function",
+      "name": "TabManager.reload",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        294,
+        296
+      ],
+      "summary": "Implements TabManager.reload within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.findInPage",
+      "type": "function",
+      "name": "TabManager.findInPage",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        309,
+        319
+      ],
+      "summary": "Implements TabManager.findInPage within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.stopFindInPage",
+      "type": "function",
+      "name": "TabManager.stopFindInPage",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        328,
+        330
+      ],
+      "summary": "Implements TabManager.stopFindInPage within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.print",
+      "type": "function",
+      "name": "TabManager.print",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        332,
+        334
+      ],
+      "summary": "Implements TabManager.print within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.setZoom",
+      "type": "function",
+      "name": "TabManager.setZoom",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        336,
+        341
+      ],
+      "summary": "Implements TabManager.setZoom within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.setPanelWidth",
+      "type": "function",
+      "name": "TabManager.setPanelWidth",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        343,
+        346
+      ],
+      "summary": "Implements TabManager.setPanelWidth within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.setOverlay",
+      "type": "function",
+      "name": "TabManager.setOverlay",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        348,
+        351
+      ],
+      "summary": "Implements TabManager.setOverlay within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutChrome",
+      "type": "function",
+      "name": "TabManager.layoutChrome",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        353,
+        356
+      ],
+      "summary": "Implements TabManager.layoutChrome within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutTabView",
+      "type": "function",
+      "name": "TabManager.layoutTabView",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        358,
+        366
+      ],
+      "summary": "Implements TabManager.layoutTabView within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "function",
+      "name": "TabManager.layoutAll",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        368,
+        380
+      ],
+      "summary": "Updates chrome bounds and loops through tab views to show the active unobscured view.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.createView",
+      "type": "function",
+      "name": "TabManager.createView",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        382,
+        404
+      ],
+      "summary": "Creates a content WebContentsView with the tab session and attaches lifecycle callbacks.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.destroyView",
+      "type": "function",
+      "name": "TabManager.destroyView",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        406,
+        413
+      ],
+      "summary": "Detaches and closes the tab web contents and clears its view reference.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.bindViewEvents",
+      "type": "function",
+      "name": "TabManager.bindViewEvents",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        415,
+        448
+      ],
+      "summary": "Maps native loading, title, navigation and find events into renderer notifications.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.sync",
+      "type": "function",
+      "name": "TabManager.sync",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        417,
+        420
+      ],
+      "summary": "Implements TabManager.sync within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.forwardShortcuts",
+      "type": "function",
+      "name": "TabManager.forwardShortcuts",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        450,
+        462
+      ],
+      "summary": "Implements TabManager.forwardShortcuts within tabManager.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "type": "function",
+      "name": "TabManager.emit",
+      "filePath": "desktop-app/src/main/tabManager.ts",
+      "lineRange": [
+        464,
+        469
+      ],
+      "summary": "Sends the current state snapshot to the trusted renderer when its web contents still exist.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/main/urlPolicy.test.ts",
+      "type": "file",
+      "name": "urlPolicy.test.ts",
+      "filePath": "desktop-app/src/main/urlPolicy.test.ts",
+      "summary": "Exercises urlPolicy.ts behavior with concrete Vitest cases.",
+      "tags": [
+        "test",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:desktop-app/src/main/urlPolicy.ts",
+      "type": "file",
+      "name": "urlPolicy.ts",
+      "filePath": "desktop-app/src/main/urlPolicy.ts",
+      "summary": "Validates navigation protocols and clamps zoom input at the privileged main-process boundary.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/urlPolicy.ts:resolveNavigable",
+      "type": "function",
+      "name": "resolveNavigable",
+      "filePath": "desktop-app/src/main/urlPolicy.ts",
+      "lineRange": [
+        71,
+        111
+      ],
+      "summary": "Rejects unsupported schemes and returns a normalized HTTP(S) URL or internal home.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/main/urlPolicy.ts:clampZoomFactor",
+      "type": "function",
+      "name": "clampZoomFactor",
+      "filePath": "desktop-app/src/main/urlPolicy.ts",
+      "lineRange": [
+        124,
+        130
+      ],
+      "summary": "Returns a finite zoom factor constrained to the supported range.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "class:desktop-app/src/main/downloadManager.ts:DownloadInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.constructor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.constructor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.watch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.watch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.startTracking",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.startTracking",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.measureSpeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.measureSpeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.list",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.list",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.pause",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.pause",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.resume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.resume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.cancel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.cancel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.openFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.openFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.showInFolder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.showInFolder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.remove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.remove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.clearFinished",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.clearFinished",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.defaultDirectory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.defaultDirectory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.emit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/downloadManager.ts:DownloadManager",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.emit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/downloadManager.ts",
+      "target": "function:desktop-app/src/main/downloadManager.ts:fileNameOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.watch",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.startTracking",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.startTracking",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.emit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.startTracking",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.measureSpeed",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.remove",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.emit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.clearFinished",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.emit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.emit",
+      "target": "function:desktop-app/src/main/downloadManager.ts:DownloadManager.list",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/main/index.ts",
+      "target": "file:desktop-app/src/main/downloadManager.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/main/index.ts",
+      "target": "file:desktop-app/src/main/ipcHandler.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/main/index.ts",
+      "target": "file:desktop-app/src/main/tabManager.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/main/index.ts",
+      "target": "file:desktop-app/src/main/windowControls.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/main/index.ts",
+      "target": "function:desktop-app/src/main/index.ts:createWindow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/index.ts",
+      "target": "function:desktop-app/src/main/index.ts:openWindow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/main/index.ts:createWindow",
+      "target": "function:desktop-app/src/main/ipcHandler.ts:registerIpcHandlers",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/index.ts:createWindow",
+      "target": "function:desktop-app/src/main/windowControls.ts:registerWindowControls",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/index.ts:openWindow",
+      "target": "function:desktop-app/src/main/index.ts:createWindow",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/main/ipcHandler.ts",
+      "target": "file:desktop-app/src/main/downloadManager.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/main/ipcHandler.ts",
+      "target": "file:desktop-app/src/main/tabManager.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/main/ipcHandler.ts",
+      "target": "function:desktop-app/src/main/ipcHandler.ts:registerIpcHandlers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "file:desktop-app/src/main/urlPolicy.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "class:desktop-app/src/main/tabManager.ts:TabState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:incognitoSession",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "class:desktop-app/src/main/tabManager.ts:TabsSnapshot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "class:desktop-app/src/main/tabManager.ts:TabEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:shortcutName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.constructor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.constructor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.chromeContents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.chromeContents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.onSession",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.onSession",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.hasIncognitoTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.hasIncognitoTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.onChromeReady",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.onChromeReady",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.snapshot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.snapshot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.closeTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.closeTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.switchTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.switchTab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.reload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.reload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.findInPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.findInPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.stopFindInPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.stopFindInPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.print",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.print",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.setZoom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.setZoom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.setPanelWidth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.setPanelWidth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.setOverlay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.setOverlay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutChrome",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutChrome",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutTabView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutTabView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.createView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.createView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.destroyView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.destroyView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.bindViewEvents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.bindViewEvents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.sync",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.sync",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.forwardShortcuts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.forwardShortcuts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/main/tabManager.ts",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:desktop-app/src/main/tabManager.ts:TabManager",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.constructor",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.constructor",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutChrome",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.constructor",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.navigate",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.closeTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.destroyView",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.closeTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.createTab",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.closeTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.closeTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.switchTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.layoutAll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/main/tabManager.ts:TabManager.switchTab",
+      "target": "function:desktop-app/src/main/tabManager.ts:TabManager.emit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

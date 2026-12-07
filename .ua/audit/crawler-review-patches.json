@@ -1,0 +1,927 @@
+{
+  "checkedJavaSupplementNodes": 150,
+  "removeNodes": [
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onPageCrawled@27",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onError@37",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onDuplicateContent@47",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onFinished@52",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java:CrawlConfig.toString@89",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CrawlListener.java:CrawlListener.CrawlEvent.CrawlEvent",
+      "reason": "Record type header was mistakenly supplemented as an explicit constructor. Record class node already represents this declaration."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishPage@98",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishDiscoveredUrl@119",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishOutlinks@128",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishImage@136",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.getPublishFailureCount@157",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java:OutlinksExtracted.size@67",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java:PageEvent.htmlSizeBytes@139",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java:PageEvent.toString@157",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java:CrawlTask.toString@36",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java:CrawlAnalyticsService.onPage@159",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java:CrawlAnalyticsService.handlerName@230",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java:ImageDownloadService.onPage@152",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java:ImageDownloadService.handlerName@396",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java:UrlExtractorService.onPage@120",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java:UrlExtractorService.handlerName@185",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.defaultConstructorBuildsAnInProcessBus@41",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.modularServicesAreNotWiredBeforeTheFirstCrawl@54",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.injectedBusMeansNoLocalServices@67",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.nullBusFallsBackToInProcess@77",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.jobIdCanBeSetButBlankValuesAreIgnored@84",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptDiscoveredUrlPutsTheUrlStraightIntoTheFrontier@106",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptDiscoveredUrlIgnoresNull@118",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.frontierRejectsDuplicateUrls@126",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.outlinksForAnUnknownUrlAreCountedAsOrphans@142",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptOutlinksIgnoresNull@152",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.contentStorageAcceptsOutlinksAfterTheDocumentIsSaved@164",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.applyOutlinksReturnsFalseForUnknownOrNullInput@176",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.applyOutlinksCopiesTheList@185",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.fullLoopFromPageEventBackToTheFrontier@206",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.setUp@28",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.countsPagesAndExposesThemAsGauge@39",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.languageBecomesAPrometheusLabel@53",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.blankLanguageBecomesUnd@67",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.hostIsNeverUsedAsAPrometheusLabel@82",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.tracksDistinctHostsAndTopHosts@96",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.topHostsRespectsTheLimit@110",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.tracksMaximumDepthSeen@120",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsPageSizeDistribution@130",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsBodyTextLength@138",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.aggregatesImagesFromTheImageService@148",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsImagesPerPageWhenThePageArrives@165",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.snapshotContainsTheHeadlineNumbers@179",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.blankHostIsNotTracked@191",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.handlerNameIsReadableInLogs@198",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.constructorRequiresARegistry@203",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.setUp@32",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.extractsImageMetadataWithoutDownloading@44",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.prefersDataSrcOverPlaceholderSrc@66",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.fallsBackToDataOriginal@79",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.usesPlainSrcWhenThereIsNoLazyAttribute@87",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.resolvesRelativeImageUrls@94",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.acceptsImagesWithQueryStringAfterTheExtension@104",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.skipsNonImageExtensions@122",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.setUp@39",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.extractsLinksAndPublishesThemBothWays@58",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.childDepthIsParentPlusOne@84",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.jobIdIsPropagatedToEveryDownstreamEvent@91",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.sourceUrlPointsBackToThePage@99",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.resolvesRelativeLinksAgainstThePageUrl@110",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.urlFilterRejectionIsCountedAndNotPublished@116",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.alreadySeenUrlIsNotQueuedButStaysInOutlinks@128",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.outlinksKeepEverythingEvenWhatTheFilterRejects@151",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.seesTheCurrentFilterNotTheOneAtConstructionTime@192",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.handlerNameIsReadableInLogs@207",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.constructorRejectsMissingCollaborators@212",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.selfLinkIsNotQueued@225",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@80",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@141",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@169",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@92",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@105",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@25",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@46",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@61",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@83",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@93",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@109",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@125",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@148",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@176",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@28",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@42",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@51",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@60",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@71",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@86",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@106",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@117",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@133",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@146",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@160",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@174",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@194",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@212",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@228",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@243",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@250",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@258",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@279",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@318",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/CorpusStats.java:CorpusStats.DayCount.DayCount",
+      "reason": "Record type header was mistakenly supplemented as an explicit constructor. Record class node already represents this declaration."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.Counted.Counted",
+      "reason": "Record type header was mistakenly supplemented as an explicit constructor. Record class node already represents this declaration."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LinkCount.LinkCount",
+      "reason": "Record type header was mistakenly supplemented as an explicit constructor. Record class node already represents this declaration."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.HourPoint.HourPoint",
+      "reason": "Record type header was mistakenly supplemented as an explicit constructor. Record class node already represents this declaration."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/analytics/UsageSnapshot.java:UsageSnapshot.LatencyBucket.LatencyBucket",
+      "reason": "Record type header was mistakenly supplemented as an explicit constructor. Record class node already represents this declaration."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@16",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@124",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@150",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@155",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@160",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/RobotsTxtParser.java:RobotsTxtParser.Rule.Rule",
+      "reason": "Record type header was mistakenly supplemented as an explicit constructor. Record class node already represents this declaration."
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@142",
+      "reason": "Duplicate of bundled method declaration whose range starts at preceding annotation."
+    }
+  ],
+  "rewriteReferences": [
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onPageCrawled@27",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onPageCrawled@26"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onError@37",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onError@36"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onDuplicateContent@47",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onDuplicateContent@46"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onFinished@52",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/ConsoleCrawlListener.java:ConsoleCrawlListener.onFinished@51"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java:CrawlConfig.toString@89",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/CrawlConfig.java:CrawlConfig.toString@88"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishPage@98",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishPage@97"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishDiscoveredUrl@119",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishDiscoveredUrl@118"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishOutlinks@128",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishOutlinks@127"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishImage@136",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.publishImage@135"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.getPublishFailureCount@157",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/InProcessCrawlEventBus.java:InProcessCrawlEventBus.getPublishFailureCount@156"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java:OutlinksExtracted.size@67",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/OutlinksExtracted.java:OutlinksExtracted.size@66"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java:PageEvent.htmlSizeBytes@139",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java:PageEvent.htmlSizeBytes@138"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java:PageEvent.toString@157",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/PageEvent.java:PageEvent.toString@156"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java:CrawlTask.toString@36",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/frontier/CrawlTask.java:CrawlTask.toString@35"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java:CrawlAnalyticsService.onPage@159",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java:CrawlAnalyticsService.onPage@158"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java:CrawlAnalyticsService.handlerName@230",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/modular/CrawlAnalyticsService.java:CrawlAnalyticsService.handlerName@229"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java:ImageDownloadService.onPage@152",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java:ImageDownloadService.onPage@151"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java:ImageDownloadService.handlerName@396",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/modular/ImageDownloadService.java:ImageDownloadService.handlerName@395"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java:UrlExtractorService.onPage@120",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java:UrlExtractorService.onPage@119"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java:UrlExtractorService.handlerName@185",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/modular/UrlExtractorService.java:UrlExtractorService.handlerName@184"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.defaultConstructorBuildsAnInProcessBus@41",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.defaultConstructorBuildsAnInProcessBus@40"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.modularServicesAreNotWiredBeforeTheFirstCrawl@54",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.modularServicesAreNotWiredBeforeTheFirstCrawl@53"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.injectedBusMeansNoLocalServices@67",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.injectedBusMeansNoLocalServices@66"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.nullBusFallsBackToInProcess@77",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.nullBusFallsBackToInProcess@76"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.jobIdCanBeSetButBlankValuesAreIgnored@84",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.jobIdCanBeSetButBlankValuesAreIgnored@83"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptDiscoveredUrlPutsTheUrlStraightIntoTheFrontier@106",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptDiscoveredUrlPutsTheUrlStraightIntoTheFrontier@105"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptDiscoveredUrlIgnoresNull@118",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptDiscoveredUrlIgnoresNull@117"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.frontierRejectsDuplicateUrls@126",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.frontierRejectsDuplicateUrls@125"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.outlinksForAnUnknownUrlAreCountedAsOrphans@142",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.outlinksForAnUnknownUrlAreCountedAsOrphans@141"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptOutlinksIgnoresNull@152",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.acceptOutlinksIgnoresNull@151"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.contentStorageAcceptsOutlinksAfterTheDocumentIsSaved@164",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.contentStorageAcceptsOutlinksAfterTheDocumentIsSaved@163"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.applyOutlinksReturnsFalseForUnknownOrNullInput@176",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.applyOutlinksReturnsFalseForUnknownOrNullInput@175"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.applyOutlinksCopiesTheList@185",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.applyOutlinksCopiesTheList@184"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.fullLoopFromPageEventBackToTheFrontier@206",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/CrawlerServiceBusWiringTest.java:CrawlerServiceBusWiringTest.fullLoopFromPageEventBackToTheFrontier@205"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.setUp@28",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.setUp@27"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.countsPagesAndExposesThemAsGauge@39",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.countsPagesAndExposesThemAsGauge@38"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.languageBecomesAPrometheusLabel@53",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.languageBecomesAPrometheusLabel@52"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.blankLanguageBecomesUnd@67",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.blankLanguageBecomesUnd@66"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.hostIsNeverUsedAsAPrometheusLabel@82",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.hostIsNeverUsedAsAPrometheusLabel@81"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.tracksDistinctHostsAndTopHosts@96",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.tracksDistinctHostsAndTopHosts@95"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.topHostsRespectsTheLimit@110",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.topHostsRespectsTheLimit@109"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.tracksMaximumDepthSeen@120",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.tracksMaximumDepthSeen@119"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsPageSizeDistribution@130",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsPageSizeDistribution@129"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsBodyTextLength@138",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsBodyTextLength@137"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.aggregatesImagesFromTheImageService@148",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.aggregatesImagesFromTheImageService@147"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsImagesPerPageWhenThePageArrives@165",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.recordsImagesPerPageWhenThePageArrives@164"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.snapshotContainsTheHeadlineNumbers@179",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.snapshotContainsTheHeadlineNumbers@178"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.blankHostIsNotTracked@191",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.blankHostIsNotTracked@190"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.handlerNameIsReadableInLogs@198",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.handlerNameIsReadableInLogs@197"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.constructorRequiresARegistry@203",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/CrawlAnalyticsServiceTest.java:CrawlAnalyticsServiceTest.constructorRequiresARegistry@202"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.setUp@32",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.setUp@31"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.extractsImageMetadataWithoutDownloading@44",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.extractsImageMetadataWithoutDownloading@43"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.prefersDataSrcOverPlaceholderSrc@66",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.prefersDataSrcOverPlaceholderSrc@65"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.fallsBackToDataOriginal@79",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.fallsBackToDataOriginal@78"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.usesPlainSrcWhenThereIsNoLazyAttribute@87",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.usesPlainSrcWhenThereIsNoLazyAttribute@86"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.resolvesRelativeImageUrls@94",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.resolvesRelativeImageUrls@93"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.acceptsImagesWithQueryStringAfterTheExtension@104",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.acceptsImagesWithQueryStringAfterTheExtension@103"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.skipsNonImageExtensions@122",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageDownloadServiceTest.java:ImageDownloadServiceTest.skipsNonImageExtensions@121"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.setUp@39",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.setUp@38"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.extractsLinksAndPublishesThemBothWays@58",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.extractsLinksAndPublishesThemBothWays@57"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.childDepthIsParentPlusOne@84",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.childDepthIsParentPlusOne@83"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.jobIdIsPropagatedToEveryDownstreamEvent@91",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.jobIdIsPropagatedToEveryDownstreamEvent@90"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.sourceUrlPointsBackToThePage@99",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.sourceUrlPointsBackToThePage@98"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.resolvesRelativeLinksAgainstThePageUrl@110",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.resolvesRelativeLinksAgainstThePageUrl@109"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.urlFilterRejectionIsCountedAndNotPublished@116",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.urlFilterRejectionIsCountedAndNotPublished@115"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.alreadySeenUrlIsNotQueuedButStaysInOutlinks@128",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.alreadySeenUrlIsNotQueuedButStaysInOutlinks@127"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.outlinksKeepEverythingEvenWhatTheFilterRejects@151",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.outlinksKeepEverythingEvenWhatTheFilterRejects@150"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.seesTheCurrentFilterNotTheOneAtConstructionTime@192",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.seesTheCurrentFilterNotTheOneAtConstructionTime@191"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.handlerNameIsReadableInLogs@207",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.handlerNameIsReadableInLogs@206"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.constructorRejectsMissingCollaborators@212",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.constructorRejectsMissingCollaborators@211"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.selfLinkIsNotQueued@225",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/UrlExtractorServiceTest.java:UrlExtractorServiceTest.selfLinkIsNotQueued@224"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@80",
+      "to": "function:backend/src/main/java/com/vnsearch/config/ImageStorePreloader.java:ImageStorePreloader.preload@79"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@141",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onPageCrawled@140"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@169",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/CheckpointCrawlListener.java:CheckpointCrawlListener.onFinished@168"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@92",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.isDownloaded@91"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@105",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/bus/ImageFound.java:ImageFound.missingAlt@104"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@25",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.derivesImagePathFromCorpusPath@24"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@46",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesAndReadsBackEveryField@45"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@61",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.keepsMetadataOnlyRecordsIntact@60"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@83",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesFileEvenWhenThereAreNoImages@82"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@93",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.createsMissingParentDirectories@92"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@109",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.leavesNoTempFileBehind@108"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@125",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.overwritesInsteadOfAppending@124"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@148",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.writesOneFieldPerLineForTheStatsScript@147"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@176",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStorageTest.java:ImageStorageTest.loadQuietlyNeverThrows@175"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@28",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.setUp@27"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@42",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.storesOneImagePerPage@41"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@51",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.unknownPageGivesEmptyListNotNull@50"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@60",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aSecondImageNeverGrowsThePage@59"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@71",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsTheWiderImage@70"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@86",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.resultDoesNotDependOnArrivalOrder@85"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@106",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.aLogoLosesToAnArticlePhoto@105"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@117",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.svgLosesToAPhotoEvenWithoutDeclaredSize@116"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@133",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.keepsADecorativeImageWhenItIsTheOnlyOne@132"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@146",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesKeepsThePageOrder@145"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@160",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesShowsARepeatedImageOnlyOnce@159"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@174",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.repeatedReadsGiveTheSameOrder@173"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@194",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.consecutiveSlicesCoverEverythingExactlyOnce@193"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@212",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.forPagesRespectsTheLimit@211"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@228",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.addAllCollapsesAnOldMultiImageFile@227"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@243",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.nullImageIsIgnored@242"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@250",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.clearEmptiesTheStore@249"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@258",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.snapshotReportsTheHeadlineNumbers@257"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@279",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.isThreadSafeUnderConcurrentWrites@278"
+    },
+    {
+      "from": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@318",
+      "to": "function:backend/src/test/java/com/vnsearch/crawler/modular/ImageStoreTest.java:ImageStoreTest.respectsThePageLimit@317"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@16",
+      "to": "function:backend/src/main/java/com/vnsearch/config/CorsConfig.java:CorsConfig.addCorsMappings@15"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@124",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onPageCrawled@123"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@150",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onError@149"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@155",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onDuplicateContent@154"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@160",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/ProgressBarCrawlListener.java:ProgressBarCrawlListener.onFinished@159"
+    },
+    {
+      "from": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@142",
+      "to": "function:backend/src/main/java/com/vnsearch/crawler/UrlStorage.java:UrlStorage.close@141"
+    }
+  ],
+  "notes": [
+    "No call expressions were found among my supplemented declaration lines. Identified duplicate annotation-offset method declarations and implicit record-constructor false nodes.",
+    "Apply reference rewrites first; remove remaining edges whose endpoints are removed without replacement. Do not rewrite batches."
+  ]
+}

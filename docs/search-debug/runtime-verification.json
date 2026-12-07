@@ -1,0 +1,215 @@
+{
+  "checks": [
+    {
+      "query": "bóng đá",
+      "candidates": 8410,
+      "titlePhraseDocuments": 24,
+      "allTitlePhraseDocumentsEligible": true,
+      "normalDebugOrderIdentical": true,
+      "paginationVerified": true,
+      "fullCandidateRankingVerified": true,
+      "unicodeVerified": true,
+      "unaccentedQuery": "bong da",
+      "unaccentedTopTitle": "Bóng đá",
+      "topTitle": "Bóng đá"
+    },
+    {
+      "query": "công nghệ",
+      "candidates": 8492,
+      "titlePhraseDocuments": 166,
+      "allTitlePhraseDocumentsEligible": true,
+      "normalDebugOrderIdentical": true,
+      "paginationVerified": true,
+      "fullCandidateRankingVerified": true,
+      "unicodeVerified": true,
+      "unaccentedQuery": "cong nghe",
+      "unaccentedTopTitle": "Công nghệ",
+      "topTitle": "Công nghệ"
+    },
+    {
+      "query": "trí tuệ nhân tạo",
+      "candidates": 8676,
+      "titlePhraseDocuments": 11,
+      "allTitlePhraseDocumentsEligible": true,
+      "normalDebugOrderIdentical": true,
+      "paginationVerified": true,
+      "fullCandidateRankingVerified": true,
+      "unicodeVerified": true,
+      "unaccentedQuery": "tri tue nhan tao",
+      "unaccentedTopTitle": "Tin tức, sự kiện liên quan đến tri tue nhan tao - Tuổi Trẻ Cười - Tuổi Trẻ Online",
+      "topTitle": "Trí tuệ nhân tạo - Tuổi Trẻ Online"
+    },
+    {
+      "query": "kinh tế Việt Nam",
+      "candidates": 9088,
+      "titlePhraseDocuments": 2,
+      "allTitlePhraseDocumentsEligible": true,
+      "normalDebugOrderIdentical": true,
+      "paginationVerified": true,
+      "fullCandidateRankingVerified": true,
+      "unicodeVerified": true,
+      "unaccentedQuery": "kinh te viet nam",
+      "unaccentedTopTitle": "Kinh tế Việt Nam 10 tháng: Tăng tốc hướng tới mục tiêu 10%",
+      "topTitle": "Kinh tế Việt Nam 10 tháng: Tăng tốc hướng tới mục tiêu 10%"
+    },
+    {
+      "query": "thời tiết",
+      "candidates": 6931,
+      "titlePhraseDocuments": 7,
+      "allTitlePhraseDocumentsEligible": true,
+      "normalDebugOrderIdentical": true,
+      "paginationVerified": true,
+      "fullCandidateRankingVerified": true,
+      "unicodeVerified": true,
+      "unaccentedQuery": "thoi tiet",
+      "unaccentedTopTitle": "Thời tiết – dự báo thời tiết hôm nay và ngày mai - Tuổi Trẻ Online",
+      "topTitle": "Thời tiết – dự báo thời tiết hôm nay và ngày mai - Tuổi Trẻ Online"
+    }
+  ],
+  "constrainedQuery": {
+    "query": "\"bóng đá\" site:vietnamnet.vn",
+    "before": 8410,
+    "after": 10,
+    "results": [
+      {
+        "title": "Trực tiếp bóng đá - Link xem và tường thuật bóng đá trực tuyến",
+        "url": "https://vietnamnet.vn/the-thao/xem-truc-tiep-bong-da",
+        "snippet": "... V-League 2026/27. Thể thao Trực tiếp <mark>bóng</mark> <mark>đá</mark> Hà Nội 2-1 Hà Tĩnh: Thanh Minh ghi cú đúp (H2) Thể thao Trực tiếp <mark>bóng</mark> <mark>đá</mark> ...",
+        "score": 9.676096310209239,
+        "pageRankScore": 0.00023439588639647841,
+        "crawledAt": "2026-11-28T14:03:47.553744224Z"
+      },
+      {
+        "title": "Bóng đá Việt Nam - Tin tức bóng đá trong nước cập nhật liên tục 24h",
+        "url": "https://vietnamnet.vn/the-thao/bong-da-viet-nam",
+        "snippet": "... đấu vòng 10 V-League mùa giải 2026/27 mới nhất Lịch thi đấu <mark>bóng</mark> <mark>đá</mark> V-League 2026/27 - VietNamNet cung cấp lịch thi đấu <mark>bóng</mark> <mark>đá</mark> ...",
+        "score": 9.658282494301506,
+        "pageRankScore": 0.00023439588639647841,
+        "crawledAt": "2026-11-28T14:03:44.510112534Z"
+      },
+      {
+        "title": "Báo bóng đá - Tin tức bóng đá quốc tế cập nhật liên tục 24h",
+        "url": "https://vietnamnet.vn/the-thao/bong-da-quoc-te",
+        "snippet": "... <mark>bóng</mark> <mark>đá</mark> hôm nay 28/11: Chelsea thua đau Kết quả <mark>bóng</mark> <mark>đá</mark> hôm nay 28/11/2026 - VietNamNet cập nhật kết quả các trận đấu <mark>bóng</mark> ...",
+        "score": 9.65433337242455,
+        "pageRankScore": 0.00023439588639647841,
+        "crawledAt": "2026-11-28T14:03:45.516889676Z"
+      },
+      {
+        "title": "Dữ liệu lịch thi đấu, kết quả, BXH bóng đá",
+        "url": "https://vietnamnet.vn/the-thao/du-lieu-bong-da",
+        "snippet": "... 23:30 Manchester City Xem thêm Kết quả Thứ bảy, 28/11/2026 Nottingham Forest 3 - 2 Chelsea Xem thêm Bảng xếp hạng 2026/2027 TT Đội <mark>bóng</mark> ...",
+        "score": 9.55908752934264,
+        "pageRankScore": 0.00023589390397550343,
+        "crawledAt": "2026-11-28T14:03:49.551553948Z"
+      },
+      {
+        "title": "Tin tức về chuyển nhượng bóng đá mùa giải 2025/2026 mới nhất",
+        "url": "https://vietnamnet.vn/the-thao/tin-chuyen-nhuong",
+        "snippet": "Chính trị Thời sự Kinh doanh Dân tộc và Tôn giáo Thể thao Giáo dục Thế giới Đời sống Văn hóa - Giải trí Sức ...",
+        "score": 9.371185813005308,
+        "pageRankScore": 0.00023439588639647841,
+        "crawledAt": "2026-11-28T14:03:46.493729339Z"
+      },
+      {
+        "title": "Báo thể thao - Tin thể thao 24h, lịch thi đấu, kết quả mới nhất",
+        "url": "https://vietnamnet.vn/the-thao",
+        "snippet": "... <mark>bóng</mark> <mark>đá</mark> Ngoại hạng Anh Premier League mùa giải 2026/27. Thể thao Kết quả <mark>bóng</mark> <mark>đá</mark> hôm nay 28/11: Chelsea thua đau Kết quả <mark>bóng</mark> ...",
+        "score": 3.140828867768597,
+        "pageRankScore": 0.00028062566233145596,
+        "crawledAt": "2026-11-28T14:03:43.497484357Z"
+      },
+      {
+        "title": "Hậu trường thể thao, tin tức ngoài sân cỏ, sau trận đấu",
+        "url": "https://vietnamnet.vn/the-thao/hau-truong",
+        "snippet": "... sẵn tiệc ăn mừng Quả <mark>bóng</mark> vàng 2026. Hậu trường Fuyu và Fulian kết nối công nhân qua sân chơi <mark>bóng</mark> <mark>đá</mark> Giải <mark>bóng</mark> <mark>đá</mark> ...",
+        "score": 3.1402671910533737,
+        "pageRankScore": 0.00023439588639647841,
+        "crawledAt": "2026-11-28T14:03:50.508768018Z"
+      },
+      {
+        "title": "Video thể thao",
+        "url": "https://vietnamnet.vn/the-thao/video-the-thao",
+        "snippet": "... Lan tiếc nuối Thể thao U17 Việt Nam chia tay World Cup, CĐV Đông Nam Á đồng loạt lên tiếng Thể thao Video <mark>bóng</mark> <mark>đá</mark> ...",
+        "score": 3.1210877977792832,
+        "pageRankScore": 0.00023439588639647841,
+        "crawledAt": "2026-11-28T14:03:48.509398030Z"
+      },
+      {
+        "title": "Tin nhanh 24h online mới nhất",
+        "url": "https://vietnamnet.vn/tin-tuc-24h",
+        "snippet": "... trong quy hoạch tầm nhìn 100 năm. Thể thao Trực tiếp <mark>bóng</mark> <mark>đá</mark> MU vs Brentford: Vòng 12 Ngoại hạng Anh Trực tiếp <mark>bóng</mark> <mark>đá</mark> ...",
+        "score": 3.1116692629155174,
+        "pageRankScore": 0.0002806389620774641,
+        "crawledAt": "2026-11-28T14:04:57.508418951Z"
+      },
+      {
+        "title": "Cần Thơ khởi tố 53 vụ án kinh tế, tham nhũng với 95 bị can",
+        "url": "https://vietnamnet.vn/can-tho-khoi-to-53-vu-an-kinh-te-tham-nhung-voi-95-bi-can-2578932.html",
+        "snippet": "... 1,7 tỷ đồng. Điển hình, Công an TP triệt phá đường dây tổ chức đánh bạc và đánh bạc bằng hình cá độ <mark>bóng</mark> <mark>đá</mark> ...",
+        "score": 3.066845022710169,
+        "pageRankScore": 0.000017025602124373734,
+        "crawledAt": "2026-11-28T14:08:28.524567853Z"
+      }
+    ],
+    "excludedExamples": [
+      {
+        "docId": 0,
+        "title": "Tin tức | Trang thông tin đặc biệt về Chủ tịch Hồ Chí Minh",
+        "url": "https://hochiminh.nhandan.vn/tin-tuc-hcm.html",
+        "eligible": false,
+        "returned": false,
+        "excludedReason": "site filter",
+        "scores": {
+          "title": 0,
+          "description": 0,
+          "body": 0.0069523935493047235,
+          "url": 0,
+          "tier": 1,
+          "exactAccents": false,
+          "fieldScore": 0.0069523935493047235,
+          "qualityScore": 0.23039200570982832,
+          "finalScore": 2.0069523935493048
+        }
+      },
+      {
+        "docId": 1,
+        "title": "Tin Kinh doanh - Kinh tế thị trường, tài chính, mới nhất",
+        "url": "https://vietnamnet.vn/kinh-doanh",
+        "eligible": false,
+        "returned": false,
+        "excludedReason": "does not satisfy required boolean terms or quoted phrase",
+        "scores": {
+          "title": 0,
+          "description": 0,
+          "body": 0.007602540035595817,
+          "url": 0,
+          "tier": 1,
+          "exactAccents": false,
+          "fieldScore": 0.007602540035595817,
+          "qualityScore": 0.2007466558607947,
+          "finalScore": 2.0076025400355957
+        }
+      },
+      {
+        "docId": 3,
+        "title": "Cửa sổ khoa học",
+        "url": "https://cuoituan.tuoitre.vn/chu-de/cua-so-khoa-hoc-11.htm",
+        "eligible": false,
+        "returned": false,
+        "excludedReason": "site filter",
+        "scores": {
+          "title": 0,
+          "description": 0,
+          "body": 0.008744433628288115,
+          "url": 0,
+          "tier": 1,
+          "exactAccents": false,
+          "fieldScore": 0.008744433628288115,
+          "qualityScore": 0.2032423380948767,
+          "finalScore": 2.008744433628288
+        }
+      }
+    ]
+  }
+}

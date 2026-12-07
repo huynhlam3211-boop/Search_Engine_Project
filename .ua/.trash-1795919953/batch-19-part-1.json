@@ -1,0 +1,1834 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "type": "file",
+      "name": "DefaultPrioritizer.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "summary": "Maps crawl tasks to configured priority levels using URL/depth evidence.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer",
+      "type": "class",
+      "name": "DefaultPrioritizer",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "lineRange": [
+        31,
+        79
+      ],
+      "summary": "Maps crawl tasks to configured priority levels using URL/depth evidence.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.DefaultPrioritizer@41",
+      "type": "function",
+      "name": "DefaultPrioritizer.DefaultPrioritizer",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Initializes DefaultPrioritizer from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.DefaultPrioritizer@45",
+      "type": "function",
+      "name": "DefaultPrioritizer.DefaultPrioritizer",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "lineRange": [
+        45,
+        50
+      ],
+      "summary": "Initializes DefaultPrioritizer from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levels",
+      "type": "function",
+      "name": "DefaultPrioritizer.levels",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "lineRange": [
+        52,
+        55
+      ],
+      "summary": "Implements DefaultPrioritizer.levels; returns levels.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levelOf",
+      "type": "function",
+      "name": "DefaultPrioritizer.levelOf",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "lineRange": [
+        57,
+        67
+      ],
+      "summary": "Implements DefaultPrioritizer.levelOf; returns Math.max(0, Math.min(level, levels - 1)).",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.main",
+      "type": "function",
+      "name": "DefaultPrioritizer.main",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "lineRange": [
+        70,
+        78
+      ],
+      "summary": "Runs the DefaultPrioritizer standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java",
+      "type": "file",
+      "name": "FrontQueueSelector.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java",
+      "summary": "Defines selection of a nonempty priority queue for the crawl frontier.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector",
+      "type": "class",
+      "name": "FrontQueueSelector",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java",
+      "lineRange": [
+        19,
+        30
+      ],
+      "summary": "Defines selection of a nonempty priority queue for the crawl frontier.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector.select",
+      "type": "function",
+      "name": "FrontQueueSelector.select",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java",
+      "lineRange": [
+        29,
+        29
+      ],
+      "summary": "Chọn một hàng đợi trước đang có phần tử. @param queueSizes số phần tử của từng hàng đợi, chỉ số 0 là mức ưu tiên cao nhất. Không được sửa mảng này. @return chỉ số hàng đợi được chọn, hoặc -1 nếu mọi hàng đợi đều rỗng",
+      "tags": [
+        "method",
+        "crawler",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "type": "file",
+      "name": "FrontQueues.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "summary": "Stores per-priority FIFO crawl tasks and delegates nonempty-level selection to a selector strategy.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "type": "class",
+      "name": "FrontQueues",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "lineRange": [
+        35,
+        113
+      ],
+      "summary": "Stores per-priority FIFO crawl tasks and delegates nonempty-level selection to a selector strategy.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.FrontQueues",
+      "type": "function",
+      "name": "FrontQueues.FrontQueues",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "lineRange": [
+        48,
+        61
+      ],
+      "summary": "Initializes FrontQueues from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.add",
+      "type": "function",
+      "name": "FrontQueues.add",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "lineRange": [
+        64,
+        72
+      ],
+      "summary": "O(1) — xếp một URL vào hàng đợi của mức tương ứng.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.poll",
+      "type": "function",
+      "name": "FrontQueues.poll",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "lineRange": [
+        79,
+        95
+      ],
+      "summary": "Lấy URL kế tiếp theo chính sách của FrontQueueSelector. @return null nếu mọi hàng đợi đều rỗng",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.isEmpty",
+      "type": "function",
+      "name": "FrontQueues.isEmpty",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "lineRange": [
+        97,
+        99
+      ],
+      "summary": "Implements FrontQueues.isEmpty; returns total == 0.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.size",
+      "type": "function",
+      "name": "FrontQueues.size",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "lineRange": [
+        101,
+        103
+      ],
+      "summary": "Implements FrontQueues.size; returns total.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.levels",
+      "type": "function",
+      "name": "FrontQueues.levels",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "lineRange": [
+        105,
+        107
+      ],
+      "summary": "Implements FrontQueues.levels; returns queues.size().",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.sizeOfLevel",
+      "type": "function",
+      "name": "FrontQueues.sizeOfLevel",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "lineRange": [
+        110,
+        112
+      ],
+      "summary": "Số URL đang chờ ở một mức — dùng cho thống kê và kiểm thử.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "type": "file",
+      "name": "Prioritizer.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "summary": "Defines the number of priority levels and the priority assigned to a crawl task.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer",
+      "type": "class",
+      "name": "Prioritizer",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "lineRange": [
+        20,
+        35
+      ],
+      "summary": "Defines the number of priority levels and the priority assigned to a crawl task.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer.levels",
+      "type": "function",
+      "name": "Prioritizer.levels",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "lineRange": [
+        23,
+        23
+      ],
+      "summary": "Số mức ưu tiên, cũng chính là số hàng đợi trước (front queue).",
+      "tags": [
+        "method",
+        "crawler",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer.levelOf",
+      "type": "function",
+      "name": "Prioritizer.levelOf",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "lineRange": [
+        34,
+        34
+      ],
+      "summary": "Xếp một URL vào một mức ưu tiên. @param url URL đã chuẩn hoá @param host host của URL, không null @param depth độ sâu BFS tính từ seed @param knownBacklinks số liên kết đã biết trỏ tới URL này @return mức trong khoảng [0, levels()), 0 là cao nhất",
+      "tags": [
+        "method",
+        "crawler",
+        "contract"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java",
+      "type": "file",
+      "name": "StrictPrioritySelector.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java",
+      "summary": "Chooses the highest-priority nonempty front queue by scanning priority levels.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java:StrictPrioritySelector",
+      "type": "class",
+      "name": "StrictPrioritySelector",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java",
+      "lineRange": [
+        17,
+        28
+      ],
+      "summary": "Chooses the highest-priority nonempty front queue by scanning priority levels.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java:StrictPrioritySelector.select",
+      "type": "function",
+      "name": "StrictPrioritySelector.select",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java",
+      "lineRange": [
+        19,
+        27
+      ],
+      "summary": "Implements StrictPrioritySelector.select; returns i.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "type": "file",
+      "name": "WeightedRandomSelector.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "summary": "Chooses nonempty priority queues probabilistically from configured level weights to reduce starvation.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "type": "class",
+      "name": "WeightedRandomSelector",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "lineRange": [
+        42,
+        122
+      ],
+      "summary": "Chooses nonempty priority queues probabilistically from configured level weights to reduce starvation.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@55",
+      "type": "function",
+      "name": "WeightedRandomSelector.WeightedRandomSelector",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "lineRange": [
+        55,
+        57
+      ],
+      "summary": "Initializes WeightedRandomSelector from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@59",
+      "type": "function",
+      "name": "WeightedRandomSelector.WeightedRandomSelector",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "lineRange": [
+        59,
+        61
+      ],
+      "summary": "Initializes WeightedRandomSelector from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@63",
+      "type": "function",
+      "name": "WeightedRandomSelector.WeightedRandomSelector",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "lineRange": [
+        63,
+        68
+      ],
+      "summary": "Initializes WeightedRandomSelector from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.select",
+      "type": "function",
+      "name": "WeightedRandomSelector.select",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "lineRange": [
+        70,
+        102
+      ],
+      "summary": "Implements WeightedRandomSelector.select; returns -1.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.weightOf",
+      "type": "function",
+      "name": "WeightedRandomSelector.weightOf",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "lineRange": [
+        104,
+        106
+      ],
+      "summary": "Implements WeightedRandomSelector.weightOf; returns 1L << (levels - 1 - level).",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.main",
+      "type": "function",
+      "name": "WeightedRandomSelector.main",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "lineRange": [
+        109,
+        121
+      ],
+      "summary": "Runs the WeightedRandomSelector standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "type": "file",
+      "name": "EvaluationMetrics.java",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "summary": "Computes precision, recall, AP/MAP, graded nDCG, reciprocal rank, success and F1 from ranked results and relevance labels.",
+      "tags": [
+        "eval",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "type": "class",
+      "name": "EvaluationMetrics",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        28,
+        225
+      ],
+      "summary": "Computes precision, recall, AP/MAP, graded nDCG, reciprocal rank, success and F1 from ranked results and relevance labels.",
+      "tags": [
+        "eval",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.EvaluationMetrics",
+      "type": "function",
+      "name": "EvaluationMetrics.EvaluationMetrics",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        30,
+        31
+      ],
+      "summary": "Initializes EvaluationMetrics from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gradeOf",
+      "type": "function",
+      "name": "EvaluationMetrics.gradeOf",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        36,
+        39
+      ],
+      "summary": "Implements EvaluationMetrics.gradeOf; returns grade == null ? 0 : grade.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "type": "function",
+      "name": "EvaluationMetrics.isRelevant",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        41,
+        43
+      ],
+      "summary": "Implements EvaluationMetrics.isRelevant; returns gradeOf(qrels, url) >= RELEVANT_THRESHOLD.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.precisionAtK",
+      "type": "function",
+      "name": "EvaluationMetrics.precisionAtK",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        54,
+        66
+      ],
+      "summary": "Precision@k — trong k kết quả đầu, bao nhiêu phần là liên quan. Mẫu số luôn là k chứ không phải min(k, số kết quả trả về), theo đúng quy ước TREC. Lý do: một hệ thống trả về 3 kết quả đúng cả 3 KHÔNG nên được chấm P@10 = 1,0 ngang với hệ thống trả đủ 10 kết quả đúng cả 10 — việc trả về quá ít kết quả tự nó đã là một khiếm khuyết và phải bị phạt.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.recallAtK",
+      "type": "function",
+      "name": "EvaluationMetrics.recallAtK",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        73,
+        86
+      ],
+      "summary": "Recall@k — trong toàn bộ tài liệu liên quan đã biết, hệ thống lấy được bao nhiêu phần trong k kết quả đầu. Trả về 0 nếu không có tài liệu liên quan nào được gán nhãn (không xác định được).",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.countRelevant",
+      "type": "function",
+      "name": "EvaluationMetrics.countRelevant",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        89,
+        91
+      ],
+      "summary": "Số tài liệu được gán nhãn là liên quan cho một truy vấn.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.averagePrecision",
+      "type": "function",
+      "name": "EvaluationMetrics.averagePrecision",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        102,
+        116
+      ],
+      "summary": "Average Precision — trung bình của Precision@i tại MỌI vị trí i có tài liệu liên quan, chia cho tổng số tài liệu liên quan. Đây là độ đo nhạy với THỨ TỰ: đưa tài liệu đúng lên vị trí 1 được điểm cao hơn hẳn đưa nó xuống vị trí 10, trong khi P@10 thì không phân biệt. Chia cho tổng số tài liệu liên quan (chứ không phải số tài liệu liên quan tìm được) để hệ thống bỏ sót vẫn bị phạt.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanAveragePrecision",
+      "type": "function",
+      "name": "EvaluationMetrics.meanAveragePrecision",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        119,
+        121
+      ],
+      "summary": "Mean Average Precision — trung bình cộng của AP trên toàn bộ bộ truy vấn.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.ndcgAtK",
+      "type": "function",
+      "name": "EvaluationMetrics.ndcgAtK",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        139,
+        158
+      ],
+      "summary": "nDCG@k — Normalized Discounted Cumulative Gain, độ đo duy nhất ở đây tận dụng được mức độ liên quan nhiều bậc (0/1/2) thay vì chỉ nhị phân. DCG@k = Σ (2^rel_i − 1) / log2(i + 1), chuẩn hoá bằng cách chia cho IDCG@k là DCG của thứ tự lý tưởng (sắp mọi nhãn giảm dần). Kết quả luôn nằm trong [0, 1] nên so sánh được giữa các truy vấn có số tài liệu liên quan khác nhau. Dùng độ lợi HÀM MŨ 2^rel − 1 thay vì tuyến tính rel: với thang 0/1/2 thì tài liệu …",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gain",
+      "type": "function",
+      "name": "EvaluationMetrics.gain",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        160,
+        162
+      ],
+      "summary": "Implements EvaluationMetrics.gain; returns Math.pow(2, grade) - 1.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.discount",
+      "type": "function",
+      "name": "EvaluationMetrics.discount",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        165,
+        167
+      ],
+      "summary": "Hệ số chiết khấu theo vị trí (i tính từ 0): log2(i + 2) = log2(hạng + 1).",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@177",
+      "type": "function",
+      "name": "EvaluationMetrics.reciprocalRank",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        177,
+        184
+      ],
+      "summary": "Reciprocal Rank — nghịch đảo thứ hạng của tài liệu liên quan ĐẦU TIÊN, trả về 0 nếu không có tài liệu liên quan nào trong danh sách. Đây là độ đo phù hợp nhất cho bài toán known-item search (tìm đúng một tài liệu đã biết trước): người dùng chỉ cần một kết quả đúng, và điều duy nhất quan trọng là nó nằm ở hạng bao nhiêu.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@187",
+      "type": "function",
+      "name": "EvaluationMetrics.reciprocalRank",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        187,
+        190
+      ],
+      "summary": "Reciprocal Rank cho trường hợp chỉ có duy nhất một tài liệu đích.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanReciprocalRank",
+      "type": "function",
+      "name": "EvaluationMetrics.meanReciprocalRank",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        193,
+        195
+      ],
+      "summary": "Mean Reciprocal Rank — trung bình cộng RR trên toàn bộ bộ truy vấn.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.successAtK",
+      "type": "function",
+      "name": "EvaluationMetrics.successAtK",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        202,
+        205
+      ],
+      "summary": "Success@k — tài liệu đích có nằm trong k kết quả đầu không (1 hoặc 0). Trung bình trên bộ truy vấn cho biết tỷ lệ truy vấn mà người dùng tìm thấy thứ mình cần ngay trang đầu.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.f1AtK",
+      "type": "function",
+      "name": "EvaluationMetrics.f1AtK",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        208,
+        212
+      ],
+      "summary": "F1@k — trung bình điều hoà của Precision@k và Recall@k.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.mean",
+      "type": "function",
+      "name": "EvaluationMetrics.mean",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "lineRange": [
+        215,
+        224
+      ],
+      "summary": "Trung bình cộng, trả về 0 cho tập rỗng.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "type": "file",
+      "name": "SignificanceTest.java",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "summary": "Computes paired ranking-quality significance with randomization and Student-t calculations plus confidence intervals.",
+      "tags": [
+        "eval",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "type": "class",
+      "name": "SignificanceTest",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        46,
+        367
+      ],
+      "summary": "Computes paired ranking-quality significance with randomization and Student-t calculations plus confidence intervals.",
+      "tags": [
+        "eval",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.SignificanceTest",
+      "type": "function",
+      "name": "SignificanceTest.SignificanceTest",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        63,
+        64
+      ],
+      "summary": "Initializes SignificanceTest from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "type": "function",
+      "name": "SignificanceTest.pairedTest",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        110,
+        153
+      ],
+      "summary": "Kiểm định theo cặp giữa hai dãy điểm đo trên cùng tập truy vấn. @param a điểm của cấu hình A, phần tử i ứng với truy vấn i @param b điểm của cấu hình B, cùng thứ tự truy vấn @throws IllegalArgumentException nếu hai dãy khác độ dài — đó là dấu hiệu hai cấu hình đã chạy trên hai tập truy vấn khác nhau, và khi đó kiểm định theo cặp là vô nghĩa chứ không chỉ kém chính xác",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.mean",
+      "type": "function",
+      "name": "SignificanceTest.mean",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        155,
+        161
+      ],
+      "summary": "Implements SignificanceTest.mean; returns values.length == 0 ? 0.0 : sum / values.length.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.standardError",
+      "type": "function",
+      "name": "SignificanceTest.standardError",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        164,
+        172
+      ],
+      "summary": "Sai số chuẩn của trung bình: s / sqrt(n) với s là độ lệch chuẩn MẪU (chia n−1).",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.randomizationTwoTailed",
+      "type": "function",
+      "name": "SignificanceTest.randomizationTwoTailed",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        189,
+        215
+      ],
+      "summary": "Randomization test theo cặp, hai phía. Giả thuyết không là \"hai cấu hình không khác nhau\". Nếu đúng vậy thì với mỗi truy vấn, việc hiệu d_i mang dấu dương hay âm là hoàn toàn ngẫu nhiên — nhãn \"A\" và \"B\" có thể tráo cho nhau mà không đổi gì. Nên ta lật dấu ngẫu nhiên từng hiệu {@value #PERMUTATIONS} lần và đếm xem bao nhiêu lần trung bình mô phỏng có độ lớn không thua trung bình thật. Công thức (đếm + 1) / (B + 1) chứ không phải đếm / B: cộng 1 v…",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.DefaultPrioritizer@41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.DefaultPrioritizer@41",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.DefaultPrioritizer@45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.DefaultPrioritizer@45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levelOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levelOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer.levelOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/DefaultPrioritizer.java:DefaultPrioritizer",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector.select",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector.select",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.FrontQueues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.FrontQueues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.add",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.poll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.poll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.isEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.isEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.levels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.levels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.sizeOfLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueues.java:FrontQueues.sizeOfLevel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer.levels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer.levels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer.levelOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/Prioritizer.java:Prioritizer.levelOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java:StrictPrioritySelector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java:StrictPrioritySelector.select",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java:StrictPrioritySelector",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java:StrictPrioritySelector.select",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/StrictPrioritySelector.java:StrictPrioritySelector",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@55",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@55",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@59",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@59",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@63",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.WeightedRandomSelector@63",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.select",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.select",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.weightOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.weightOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.select",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.weightOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.weightOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector.select",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/frontier/WeightedRandomSelector.java:WeightedRandomSelector",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/frontier/FrontQueueSelector.java:FrontQueueSelector",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.EvaluationMetrics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.EvaluationMetrics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gradeOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gradeOf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.precisionAtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.precisionAtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.recallAtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.recallAtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.countRelevant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.countRelevant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.averagePrecision",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.averagePrecision",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanAveragePrecision",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanAveragePrecision",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.ndcgAtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.ndcgAtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gain",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gain",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.discount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.discount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@177",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@177",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@187",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@187",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanReciprocalRank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanReciprocalRank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.successAtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.successAtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.f1AtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.f1AtK",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.mean",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.mean",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gradeOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.precisionAtK",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.recallAtK",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.countRelevant",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.recallAtK",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.averagePrecision",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.countRelevant",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.averagePrecision",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanAveragePrecision",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.mean",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.ndcgAtK",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gain",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.ndcgAtK",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.gradeOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.ndcgAtK",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.discount",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.reciprocalRank@177",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.isRelevant",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.meanReciprocalRank",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.mean",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.f1AtK",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.precisionAtK",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.f1AtK",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/EvaluationMetrics.java:EvaluationMetrics.recallAtK",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.SignificanceTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.SignificanceTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.mean",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.mean",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.standardError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.standardError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.randomizationTwoTailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.randomizationTwoTailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTTwoTailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTTwoTailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,1844 @@
+{
+  "nodes": [
+    {
+      "id": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag.onDoubleClick",
+      "type": "function",
+      "name": "useWindowDrag.onDoubleClick",
+      "filePath": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "lineRange": [
+        249,
+        249
+      ],
+      "summary": "Implements useWindowDrag.onDoubleClick within TabBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "type": "file",
+      "name": "Toolbar.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "summary": "Composes navigation, address bar and browser controls.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/Toolbar.tsx:Toolbar",
+      "type": "function",
+      "name": "Toolbar",
+      "filePath": "desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "lineRange": [
+        18,
+        145
+      ],
+      "summary": "Implements Toolbar within Toolbar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/Toolbar.tsx:PopoverNote",
+      "type": "function",
+      "name": "PopoverNote",
+      "filePath": "desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "lineRange": [
+        147,
+        154
+      ],
+      "summary": "Implements PopoverNote within Toolbar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "file",
+      "name": "icons.tsx",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "summary": "Exports JSX icon primitives used by browser components.",
+      "tags": [
+        "frontend",
+        "typescript",
+        "source"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:Icon",
+      "type": "function",
+      "name": "Icon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        5,
+        21
+      ],
+      "summary": "Implements Icon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ArrowLeftIcon",
+      "type": "function",
+      "name": "ArrowLeftIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        23,
+        29
+      ],
+      "summary": "Implements ArrowLeftIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ArrowRightIcon",
+      "type": "function",
+      "name": "ArrowRightIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        31,
+        37
+      ],
+      "summary": "Implements ArrowRightIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ReloadIcon",
+      "type": "function",
+      "name": "ReloadIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        39,
+        46
+      ],
+      "summary": "Implements ReloadIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:HomeIcon",
+      "type": "function",
+      "name": "HomeIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        48,
+        54
+      ],
+      "summary": "Implements HomeIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:SearchIcon",
+      "type": "function",
+      "name": "SearchIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        56,
+        63
+      ],
+      "summary": "Implements SearchIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:LockIcon",
+      "type": "function",
+      "name": "LockIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        65,
+        72
+      ],
+      "summary": "Implements LockIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:GlobeIcon",
+      "type": "function",
+      "name": "GlobeIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        74,
+        81
+      ],
+      "summary": "Implements GlobeIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:StarIcon",
+      "type": "function",
+      "name": "StarIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        83,
+        89
+      ],
+      "summary": "Implements StarIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:PlusIcon",
+      "type": "function",
+      "name": "PlusIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        91,
+        97
+      ],
+      "summary": "Implements PlusIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:CloseIcon",
+      "type": "function",
+      "name": "CloseIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        99,
+        105
+      ],
+      "summary": "Implements CloseIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:SunIcon",
+      "type": "function",
+      "name": "SunIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        107,
+        114
+      ],
+      "summary": "Implements SunIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:MoonIcon",
+      "type": "function",
+      "name": "MoonIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        116,
+        122
+      ],
+      "summary": "Implements MoonIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ClockIcon",
+      "type": "function",
+      "name": "ClockIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        124,
+        131
+      ],
+      "summary": "Implements ClockIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ChevronLeftIcon",
+      "type": "function",
+      "name": "ChevronLeftIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        133,
+        139
+      ],
+      "summary": "Implements ChevronLeftIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ChevronRightIcon",
+      "type": "function",
+      "name": "ChevronRightIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        141,
+        147
+      ],
+      "summary": "Implements ChevronRightIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:SlidersIcon",
+      "type": "function",
+      "name": "SlidersIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        149,
+        157
+      ],
+      "summary": "Implements SlidersIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:BoltIcon",
+      "type": "function",
+      "name": "BoltIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        159,
+        165
+      ],
+      "summary": "Implements BoltIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:AlertIcon",
+      "type": "function",
+      "name": "AlertIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        167,
+        174
+      ],
+      "summary": "Implements AlertIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:SpinnerIcon",
+      "type": "function",
+      "name": "SpinnerIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        176,
+        190
+      ],
+      "summary": "Implements SpinnerIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:BallIcon",
+      "type": "function",
+      "name": "BallIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        199,
+        207
+      ],
+      "summary": "Implements BallIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:TrophyIcon",
+      "type": "function",
+      "name": "TrophyIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        216,
+        224
+      ],
+      "summary": "Implements TrophyIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:UserCircleIcon",
+      "type": "function",
+      "name": "UserCircleIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        227,
+        235
+      ],
+      "summary": "Implements UserCircleIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ExternalLinkIcon",
+      "type": "function",
+      "name": "ExternalLinkIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        238,
+        246
+      ],
+      "summary": "Implements ExternalLinkIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:PuzzleIcon",
+      "type": "function",
+      "name": "PuzzleIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        248,
+        254
+      ],
+      "summary": "Implements PuzzleIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:SparkleIcon",
+      "type": "function",
+      "name": "SparkleIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        256,
+        263
+      ],
+      "summary": "Implements SparkleIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:SplitScreenIcon",
+      "type": "function",
+      "name": "SplitScreenIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        265,
+        272
+      ],
+      "summary": "Implements SplitScreenIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:DownloadIcon",
+      "type": "function",
+      "name": "DownloadIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        274,
+        281
+      ],
+      "summary": "Implements DownloadIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:MenuIcon",
+      "type": "function",
+      "name": "MenuIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        283,
+        289
+      ],
+      "summary": "Implements MenuIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:GridAppsIcon",
+      "type": "function",
+      "name": "GridAppsIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        291,
+        305
+      ],
+      "summary": "Implements GridAppsIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ChevronsRightIcon",
+      "type": "function",
+      "name": "ChevronsRightIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        307,
+        313
+      ],
+      "summary": "Implements ChevronsRightIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ChevronDownIcon",
+      "type": "function",
+      "name": "ChevronDownIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        315,
+        321
+      ],
+      "summary": "Implements ChevronDownIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:FolderIcon",
+      "type": "function",
+      "name": "FolderIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        323,
+        329
+      ],
+      "summary": "Implements FolderIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:MicIcon",
+      "type": "function",
+      "name": "MicIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        331,
+        338
+      ],
+      "summary": "Implements MicIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:SunCloudIcon",
+      "type": "function",
+      "name": "SunCloudIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        340,
+        348
+      ],
+      "summary": "Implements SunCloudIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:MoonCloudIcon",
+      "type": "function",
+      "name": "MoonCloudIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        350,
+        357
+      ],
+      "summary": "Implements MoonCloudIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:PinIcon",
+      "type": "function",
+      "name": "PinIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        359,
+        365
+      ],
+      "summary": "Implements PinIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:TranslateIcon",
+      "type": "function",
+      "name": "TranslateIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        367,
+        374
+      ],
+      "summary": "Implements TranslateIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:SettingsIcon",
+      "type": "function",
+      "name": "SettingsIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        376,
+        383
+      ],
+      "summary": "Implements SettingsIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:WindowIcon",
+      "type": "function",
+      "name": "WindowIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        385,
+        392
+      ],
+      "summary": "Implements WindowIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:IncognitoIcon",
+      "type": "function",
+      "name": "IncognitoIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        394,
+        403
+      ],
+      "summary": "Implements IncognitoIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:PrintIcon",
+      "type": "function",
+      "name": "PrintIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        405,
+        413
+      ],
+      "summary": "Implements PrintIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:MinusIcon",
+      "type": "function",
+      "name": "MinusIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        415,
+        421
+      ],
+      "summary": "Implements MinusIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:FullscreenIcon",
+      "type": "function",
+      "name": "FullscreenIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        423,
+        429
+      ],
+      "summary": "Implements FullscreenIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:HelpIcon",
+      "type": "function",
+      "name": "HelpIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        431,
+        438
+      ],
+      "summary": "Implements HelpIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ExitIcon",
+      "type": "function",
+      "name": "ExitIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        440,
+        447
+      ],
+      "summary": "Implements ExitIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:DeviceIcon",
+      "type": "function",
+      "name": "DeviceIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        449,
+        456
+      ],
+      "summary": "Implements DeviceIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:TrashIcon",
+      "type": "function",
+      "name": "TrashIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        458,
+        465
+      ],
+      "summary": "Implements TrashIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:WinMinimizeIcon",
+      "type": "function",
+      "name": "WinMinimizeIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        467,
+        473
+      ],
+      "summary": "Implements WinMinimizeIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:WinMaximizeIcon",
+      "type": "function",
+      "name": "WinMaximizeIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        475,
+        481
+      ],
+      "summary": "Implements WinMaximizeIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:WinRestoreIcon",
+      "type": "function",
+      "name": "WinRestoreIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        483,
+        494
+      ],
+      "summary": "Implements WinRestoreIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:WinCloseIcon",
+      "type": "function",
+      "name": "WinCloseIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        496,
+        502
+      ],
+      "summary": "Implements WinCloseIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:VnSearchMark",
+      "type": "function",
+      "name": "VnSearchMark",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        523,
+        576
+      ],
+      "summary": "Implements VnSearchMark within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ShieldIcon",
+      "type": "function",
+      "name": "ShieldIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        579,
+        585
+      ],
+      "summary": "Implements ShieldIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:desktop-app/src/renderer/src/components/icons.tsx:ShieldCheckIcon",
+      "type": "function",
+      "name": "ShieldCheckIcon",
+      "filePath": "desktop-app/src/renderer/src/components/icons.tsx",
+      "lineRange": [
+        588,
+        595
+      ],
+      "summary": "Implements ShieldCheckIcon within icons.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/DownloadIndicator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/apps.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/themeStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SideRail.tsx:SideRail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/SideRail.tsx:RailAppButtonProps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/SideRail.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/SideRail.tsx:RailAppButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SideRail.tsx:RailAppButton",
+      "target": "function:desktop-app/src/renderer/src/lib/apps.tsx:findApp",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SideRail.tsx:RailAppButton",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:hostOf",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SideRail.tsx:RailAppButton",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/SideRail.tsx:RailAppButton",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "file:desktop-app/src/renderer/src/lib/site.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:TabBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/TabBar.tsx:TabProps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:Tab",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:WindowControls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "class:desktop-app/src/renderer/src/components/TabBar.tsx:WindowDragHandlers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag.stop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag.onMouseDown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:onMouseDown.cleanup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:onMouseDown.onMove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/TabBar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag.onDoubleClick",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/TabBar.tsx:TabBar",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:useWindowDrag",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/TabBar.tsx:Tab",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteGradient",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/TabBar.tsx:Tab",
+      "target": "function:desktop-app/src/renderer/src/lib/site.ts:siteInitial",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/components/TabBar.tsx:onMouseDown.onMove",
+      "target": "function:desktop-app/src/renderer/src/components/TabBar.tsx:onMouseDown.cleanup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/AddressBar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/BrowserMenu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/DownloadIndicator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/Popover.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/sidePanelStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "file:desktop-app/src/renderer/src/store/tabStore.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/Toolbar.tsx:Toolbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/Toolbar.tsx:PopoverNote",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:Icon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ArrowLeftIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ArrowRightIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ReloadIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:HomeIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:SearchIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:LockIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:GlobeIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:StarIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:PlusIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:CloseIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:SunIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:MoonIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ClockIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ChevronLeftIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ChevronRightIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:SlidersIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:BoltIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:AlertIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:SpinnerIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:BallIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:TrophyIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:UserCircleIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ExternalLinkIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:PuzzleIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:SparkleIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:SplitScreenIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:DownloadIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:MenuIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:GridAppsIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ChevronsRightIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ChevronDownIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:FolderIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:MicIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:SunCloudIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:MoonCloudIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:PinIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:TranslateIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:SettingsIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:WindowIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:IncognitoIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:PrintIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:MinusIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:FullscreenIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:HelpIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ExitIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:DeviceIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:TrashIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:WinMinimizeIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:WinMaximizeIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:WinRestoreIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:WinCloseIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:VnSearchMark",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ShieldIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ShieldCheckIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:KeyIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:UsersIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:LinkIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:DatabaseIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:ChartIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:UserIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:EyeIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/components/icons.tsx",
+      "target": "function:desktop-app/src/renderer/src/components/icons.tsx:EyeOffIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/apps.tsx",
+      "target": "class:desktop-app/src/renderer/src/lib/apps.tsx:SideApp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/apps.tsx",
+      "target": "function:desktop-app/src/renderer/src/lib/apps.tsx:letter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/apps.tsx",
+      "target": "function:desktop-app/src/renderer/src/lib/apps.tsx:findApp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.test.ts",
+      "target": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:count",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:compact",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:percent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:bytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:millis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:dateTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:relativeTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:dayLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:desktop-app/src/renderer/src/lib/format.ts",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:shortUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:desktop-app/src/renderer/src/lib/format.ts:compact",
+      "target": "function:desktop-app/src/renderer/src/lib/format.ts:count",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

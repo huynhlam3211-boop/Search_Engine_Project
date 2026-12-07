@@ -1,0 +1,845 @@
+{
+  "nodes": [],
+  "edges": [
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.parserBuildsOrTreeFromKeyword",
+      "target": "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.parse",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java:QueryAstTest.parserBuildsOrTreeFromKeyword",
+      "target": "function:backend/src/main/java/com/vnsearch/query/QueryParser.java:QueryParser.buildAst",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfMatchesHandComputedValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfMatchesHandComputedValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfStaysPositiveEvenForTermInEveryDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfStaysPositiveEvenForTermInEveryDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.rarerTermsGetHigherIdf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.rarerTermsGetHigherIdf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfIsZeroForUnknownTerm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.idfIsZeroForUnknownTerm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.termFrequencySaturates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.termFrequencySaturates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.scoreIsZeroWhenTermAbsentFromDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.scoreIsZeroWhenTermAbsentFromDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.emptyIndexScoresZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.emptyIndexScoresZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.shorterDocumentWinsWhenTermFrequencyIsEqual",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.shorterDocumentWinsWhenTermFrequencyIsEqual",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.bParameterZeroDisablesLengthNormalisation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.bParameterZeroDisablesLengthNormalisation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.isUsableAsRelevanceScorerAlongsideTfIdf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.isUsableAsRelevanceScorerAlongsideTfIdf",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.averageDocLengthIsTrackedCorrectly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.averageDocLengthIsTrackedCorrectly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "target": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.termFrequencySaturates",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.scoreIsZeroWhenTermAbsentFromDocument",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.shorterDocumentWinsWhenTermFrequencyIsEqual",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.bParameterZeroDisablesLengthNormalisation",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.isUsableAsRelevanceScorerAlongsideTfIdf",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.averageDocLengthIsTrackedCorrectly",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.averageDocLengthIsTrackedCorrectly",
+      "target": "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getAverageDocLength",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java:BM25ScorerTest.averageDocLengthIsTrackedCorrectly",
+      "target": "function:backend/src/main/java/com/vnsearch/index/InvertedIndex.java:InvertedIndex.getDocLength",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.emptyCorpusReturnsEmptyResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.emptyCorpusReturnsEmptyResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.symmetricCycleConvergesToUniformDistribution",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.symmetricCycleConvergesToUniformDistribution",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.scoresSumToApproximatelyOne",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.scoresSumToApproximatelyOne",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.danglingNodesGetEqualLowScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.danglingNodesGetEqualLowScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.moreIncomingLinksGivesHigherPageRank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.moreIncomingLinksGivesHigherPageRank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.convergesWithinMaxIterations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.convergesWithinMaxIterations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.symmetricCycleConvergesToUniformDistribution",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.scoresSumToApproximatelyOne",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.danglingNodesGetEqualLowScore",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.moreIncomingLinksGivesHigherPageRank",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.convergesWithinMaxIterations",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java:PageRankServiceTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setOutlinks",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.higherPageRankWinsWhenTfIdfIsEqual",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.higherPageRankWinsWhenTfIdfIsEqual",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.topNLimitsResultCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.topNLimitsResultCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.resultsAreSortedDescendingByFinalScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.resultsAreSortedDescendingByFinalScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetHighlightsMatchingKeywords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetHighlightsMatchingKeywords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.emptyBodyProducesEmptySnippet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.emptyBodyProducesEmptySnippet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetDoesNotHighlightWordsDifferingOnlyByDiacritics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetDoesNotHighlightWordsDifferingOnlyByDiacritics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetStillHighlightsWhenUserTypesWithoutDiacritics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetStillHighlightsWhenUserTypesWithoutDiacritics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "target": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "target": "file:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.higherPageRankWinsWhenTfIdfIsEqual",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.topNLimitsResultCount",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.resultsAreSortedDescendingByFinalScore",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetHighlightsMatchingKeywords",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.emptyBodyProducesEmptySnippet",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.doc",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetDoesNotHighlightWordsDifferingOnlyByDiacritics",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetDoesNotHighlightWordsDifferingOnlyByDiacritics",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetDoesNotHighlightWordsDifferingOnlyByDiacritics",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetDoesNotHighlightWordsDifferingOnlyByDiacritics",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetStillHighlightsWhenUserTypesWithoutDiacritics",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setDocId",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetStillHighlightsWhenUserTypesWithoutDiacritics",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetStillHighlightsWhenUserTypesWithoutDiacritics",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java:ResultRankerTest.snippetStillHighlightsWhenUserTypesWithoutDiacritics",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.tfIsZeroForZeroFrequency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.tfIsZeroForZeroFrequency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.tfIsLogNormalized",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.tfIsLogNormalized",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfIsZeroWhenTermInEveryDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfIsZeroWhenTermInEveryDocument",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfIsHigherForRarerTerms",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfIsHigherForRarerTerms",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfWithZeroDocumentFrequencyIsZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java:TfIdfScorerTest.idfWithZeroDocumentFrequencyIsZero",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

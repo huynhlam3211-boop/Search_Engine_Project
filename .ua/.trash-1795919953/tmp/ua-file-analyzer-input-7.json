@@ -1,0 +1,182 @@
+{
+  "batchFiles": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java",
+      "language": "java",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java",
+      "language": "java",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/storage/DocumentStore.java",
+      "language": "java",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java",
+      "language": "java",
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java",
+      "language": "java",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java",
+      "language": "java",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java",
+      "language": "java",
+      "sizeLines": 165,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java",
+      "language": "java",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java",
+      "language": "java",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java",
+      "language": "java",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java",
+      "language": "java",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java",
+      "language": "java",
+      "sizeLines": 169,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java",
+      "language": "java",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java",
+      "language": "java",
+      "sizeLines": 147,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java",
+      "language": "java",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java",
+      "language": "java",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java",
+      "language": "java",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java": [
+      "backend/src/main/java/com/vnsearch/index/SearchIndex.java"
+    ],
+    "backend/src/main/java/com/vnsearch/service/EngineBeansConfig.java": [
+      "backend/src/main/java/com/vnsearch/crawler/modular/ImageStore.java",
+      "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java"
+    ],
+    "backend/src/main/java/com/vnsearch/storage/DocumentStore.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/analytics/CorpusStatsTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/ContentParserTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/crawler/LanguageFilterTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/eval/RankingQualityTest.java": [
+      "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/ranking/PageRankService.java",
+      "backend/src/main/java/com/vnsearch/ranking/TfIdfScorer.java"
+    ],
+    "backend/src/test/java/com/vnsearch/index/CompressedTextTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/index/IndexPersistenceTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/index/InvertedIndexTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/index/MaxWeightSegmenterTest.java": [
+      "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java"
+    ],
+    "backend/src/test/java/com/vnsearch/query/CandidateResolverTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/query/PostingListMergerTest.java": [
+      "backend/src/main/java/com/vnsearch/index/Posting.java"
+    ],
+    "backend/src/test/java/com/vnsearch/query/ast/QueryAstTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "backend/src/main/java/com/vnsearch/query/QueryParser.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/BM25ScorerTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/PageRankServiceTest.java": [
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/ResultRankerTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ],
+    "backend/src/test/java/com/vnsearch/ranking/TfIdfScorerTest.java": [
+      "backend/src/main/java/com/vnsearch/index/InvertedIndex.java",
+      "backend/src/main/java/com/vnsearch/model/WebDocument.java"
+    ]
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus"
+}

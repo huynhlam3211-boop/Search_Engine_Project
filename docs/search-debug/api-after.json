@@ -1,0 +1,1599 @@
+{
+  "capturedAt": "2026-12-07T15:42:49.434Z",
+  "health": {
+    "status": "UP",
+    "indexedDocuments": 11058
+  },
+  "results": [
+    {
+      "url": "http://localhost:8080/api/search?q=b%C3%B3ng+%C4%91%C3%A1&page=1&size=10&debug=true",
+      "response": {
+        "query": "bóng đá",
+        "totalResults": 8410,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 409,
+        "results": [
+          {
+            "title": "Bóng đá",
+            "url": "https://www.vietnamplus.vn/thethao/bongda",
+            "snippet": "Thể thao <mark>Bóng</mark> <mark>đá</mark> Quần vợt U17 Việt Nam chia tay World Cup từ vòng bảng: <mark>Bóng</mark> <mark>đá</mark> Việt Nam đang ở đâu? 27/11/2026 15:50 ...",
+            "score": 11.680737041859379,
+            "pageRankScore": 0.0005339034638983954,
+            "crawledAt": "2026-11-28T14:04:58.602494217Z"
+          },
+          {
+            "title": "Trực tiếp bóng đá - Link xem và tường thuật bóng đá trực tuyến",
+            "url": "https://vietnamnet.vn/the-thao/xem-truc-tiep-bong-da",
+            "snippet": "... V-League 2026/27. Thể thao Trực tiếp <mark>bóng</mark> <mark>đá</mark> Hà Nội 2-1 Hà Tĩnh: Thanh Minh ghi cú đúp (H2) Thể thao Trực tiếp <mark>bóng</mark> <mark>đá</mark> ...",
+            "score": 9.676096310209239,
+            "pageRankScore": 0.00023439588639647841,
+            "crawledAt": "2026-11-28T14:03:47.553744224Z"
+          },
+          {
+            "title": "Bóng đá Việt Nam - Tin tức bóng đá trong nước cập nhật liên tục 24h",
+            "url": "https://vietnamnet.vn/the-thao/bong-da-viet-nam",
+            "snippet": "... đấu vòng 10 V-League mùa giải 2026/27 mới nhất Lịch thi đấu <mark>bóng</mark> <mark>đá</mark> V-League 2026/27 - VietNamNet cung cấp lịch thi đấu <mark>bóng</mark> <mark>đá</mark> ...",
+            "score": 9.658282494301506,
+            "pageRankScore": 0.00023439588639647841,
+            "crawledAt": "2026-11-28T14:03:44.510112534Z"
+          },
+          {
+            "title": "Báo bóng đá - Tin tức bóng đá quốc tế cập nhật liên tục 24h",
+            "url": "https://vietnamnet.vn/the-thao/bong-da-quoc-te",
+            "snippet": "... <mark>bóng</mark> <mark>đá</mark> hôm nay 28/11: Chelsea thua đau Kết quả <mark>bóng</mark> <mark>đá</mark> hôm nay 28/11/2026 - VietNamNet cập nhật kết quả các trận đấu <mark>bóng</mark> ...",
+            "score": 9.65433337242455,
+            "pageRankScore": 0.00023439588639647841,
+            "crawledAt": "2026-11-28T14:03:45.516889676Z"
+          },
+          {
+            "title": "Bóng đá | Báo Dân trí",
+            "url": "https://dantri.com.vn/the-thao/bong-da.htm",
+            "snippet": "... sự kiện: U17 World Cup 2026 <mark>Bóng</mark> <mark>đá</mark> trong nước <mark>Bóng</mark> <mark>đá</mark> quốc tế V-League <mark>Bóng</mark> <mark>đá</mark> Anh <mark>Bóng</mark> <mark>đá</mark> Tây Ban Nha <mark>Bóng</mark> <mark>đá</mark> ...",
+            "score": 9.644442376977766,
+            "pageRankScore": 0.0002182864559839067,
+            "crawledAt": "2026-11-28T14:04:04.055427817Z"
+          },
+          {
+            "title": "Lịch thi đấu bóng đá | VOV.VN",
+            "url": "https://english.vov.vn/the-thao/lich-thi-dau-bong-da",
+            "snippet": "Nhảy đến nội dung THỂ THAO <mark>Bóng</mark> <mark>đá</mark> Việt Nam PICKLEBALL <mark>Bóng</mark> <mark>đá</mark> quốc tế Lịch thi đấu <mark>bóng</mark> <mark>đá</mark> Thế giới thể thao eSports ...",
+            "score": 9.639026254185234,
+            "pageRankScore": 0.00009130667357531226,
+            "crawledAt": "2026-11-28T14:04:04.933177154Z"
+          },
+          {
+            "title": "Cuộc thi tâng bóng - Giải bóng đá công nhân, viện chức Việt Nam 2026",
+            "url": "https://mediahub.tuoitre.vn/su-kien/cuoc-thi-tang-bong-giai-bong-a-cong-nhan-vien-chuc-viet-nam-2026-89",
+            "snippet": "Ban tổ chức Báo điện tử Tuổi Trẻ Đã diễn ra Cuộc thi tâng <mark>bóng</mark> - Giải <mark>bóng</mark> <mark>đá</mark> công nhân, viện chức Việt Nam ...",
+            "score": 9.591723940833942,
+            "pageRankScore": 0.00003348119889696231,
+            "crawledAt": "2026-11-28T14:03:49.394086972Z"
+          },
+          {
+            "title": "Bóng đá quốc tế - Bảng xếp hạng, lịch thi đấu thế giới 24h",
+            "url": "https://thanhnien.vn/the-thao/bong-da-quoc-te.htm",
+            "snippet": "... cáo Premier League V.League Champions League Europa League Serie A LaLiga Bundesliga Ligue 1 Thể thao <mark>Bóng</mark> <mark>đá</mark> sinh viênBóng <mark>đá</mark> Việt Nam <mark>Bóng</mark> <mark>đá</mark> ...",
+            "score": 9.584345780570112,
+            "pageRankScore": 0.00004920253869262058,
+            "crawledAt": "2026-11-28T14:04:43.182547500Z"
+          },
+          {
+            "title": "Tin bóng đá Việt Nam - Lịch thi đấu, bảng xếp hạng hôm nay",
+            "url": "https://thanhnien.vn/the-thao/bong-da-viet-nam.htm",
+            "snippet": "... Premier League V.League Champions League Europa League Serie A LaLiga Bundesliga Ligue 1 Thể thao <mark>Bóng</mark> <mark>đá</mark> sinh viên <mark>Bóng</mark> <mark>đá</mark> Việt Nam <mark>Bóng</mark> <mark>đá</mark> ...",
+            "score": 9.576978787981766,
+            "pageRankScore": 0.00006583503469900578,
+            "crawledAt": "2026-11-28T14:04:42.194119607Z"
+          },
+          {
+            "title": "Bóng đá - Tin tức, đọc báo, tin nhanh - Tuổi Trẻ Online",
+            "url": "https://tuoitre.vn/the-thao/bong-da.htm",
+            "snippet": "... Ẩm thực Giải trí Nghe gì hôm nay Âm nhạc Điện ảnh TV Show Xem thêm... Thời trang Hậu trường Thể thao <mark>Bóng</mark> <mark>đá</mark> <mark>Bóng</mark> ...",
+            "score": 9.574814092146568,
+            "pageRankScore": 0.00033741009223891286,
+            "crawledAt": "2026-11-28T14:04:31.121813737Z"
+          }
+        ],
+        "droppedTerms": [],
+        "diagnostics": {
+          "originalQuery": "bóng đá",
+          "normalizedQuery": "bóng đá",
+          "queryTokens": [
+            "bóng",
+            "đá"
+          ],
+          "dictionaryTokens": [
+            "bóng_đá"
+          ],
+          "scorer": "BM25F (strict tiers v2; 60/20/15/5 configurable fields)",
+          "indexedDocuments": 11058,
+          "fieldIndexMatchCounts": {
+            "title": 282,
+            "description": 1533,
+            "body": 8396,
+            "url": 241
+          },
+          "candidateCountBeforeFiltering": 8410,
+          "candidateCountAfterFiltering": 8410,
+          "candidateLimit": "none; top-K is applied after scoring every candidate",
+          "minimumScoreThreshold": "none",
+          "droppedTerms": [],
+          "page": 1,
+          "pageSize": 10,
+          "documents": [
+            {
+              "docId": 1653,
+              "title": "Bóng đá Việt Nam - Tin tức bóng đá trong nước cập nhật liên tục 24h",
+              "url": "https://vietnamnet.vn/the-thao/bong-da-viet-nam",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.35812339770117657,
+                "description": 0.1560602096611127,
+                "body": 0.13035610577040146,
+                "url": 0.01374278116881503,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6582824943015058,
+                "qualityScore": 0.20811646248552015,
+                "finalScore": 9.658282494301506
+              }
+            },
+            {
+              "docId": 1686,
+              "title": "Báo bóng đá - Tin tức bóng đá quốc tế cập nhật liên tục 24h",
+              "url": "https://vietnamnet.vn/the-thao/bong-da-quoc-te",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.3657703591595137,
+                "description": 0.13218430222248384,
+                "body": 0.1426359298737371,
+                "url": 0.01374278116881503,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6543333724245497,
+                "qualityScore": 0.20811654009977543,
+                "finalScore": 9.65433337242455
+              }
+            },
+            {
+              "docId": 1752,
+              "title": "Trực tiếp bóng đá - Link xem và tường thuật bóng đá trực tuyến",
+              "url": "https://vietnamnet.vn/the-thao/xem-truc-tiep-bong-da",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.37375101506060554,
+                "description": 0.14996098155579188,
+                "body": 0.13906390106583646,
+                "url": 0.013320412527005845,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6760963102092399,
+                "qualityScore": 0.20811669725716198,
+                "finalScore": 9.676096310209239
+              }
+            },
+            {
+              "docId": 1819,
+              "title": "Cuộc thi tâng bóng - Giải bóng đá công nhân, viện chức Việt Nam 2026",
+              "url": "https://mediahub.tuoitre.vn/su-kien/cuoc-thi-tang-bong-giai-bong-a-cong-nhan-vien-chuc-viet-nam-2026-89",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.35215024233052167,
+                "description": 0.08415389290907599,
+                "body": 0.14306863856028854,
+                "url": 0.012351167034056258,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.5917239408339423,
+                "qualityScore": 0.20113938063096243,
+                "finalScore": 9.591723940833942
+              }
+            },
+            {
+              "docId": 2333,
+              "title": "Bóng đá | Báo Dân trí",
+              "url": "https://dantri.com.vn/the-thao/bong-da.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.36357757922053113,
+                "description": 0.12494775140679266,
+                "body": 0.1421742651816269,
+                "url": 0.01374278116881503,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6444423769777656,
+                "qualityScore": 0.20755851462621028,
+                "finalScore": 9.644442376977766
+              }
+            },
+            {
+              "docId": 2357,
+              "title": "Lịch thi đấu bóng đá | VOV.VN",
+              "url": "https://english.vov.vn/the-thao/lich-thi-dau-bong-da",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.3351256058552112,
+                "description": 0.14541130584179243,
+                "body": 0.14556611069157968,
+                "url": 0.012923231796651,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6390262541852343,
+                "qualityScore": 0.20314876945597948,
+                "finalScore": 9.639026254185234
+              }
+            },
+            {
+              "docId": 3233,
+              "title": "Bóng đá - Tin tức, đọc báo, tin nhanh - Tuổi Trẻ Online",
+              "url": "https://tuoitre.vn/the-thao/bong-da.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.28977291270057115,
+                "description": 0.13554881443764338,
+                "body": 0.1352995528217638,
+                "url": 0.014192812186589382,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.5748140921465676,
+                "qualityScore": 0.21169758384491458,
+                "finalScore": 9.574814092146568
+              }
+            },
+            {
+              "docId": 3598,
+              "title": "Tin bóng đá Việt Nam - Lịch thi đấu, bảng xếp hạng hôm nay",
+              "url": "https://thanhnien.vn/the-thao/bong-da-viet-nam.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2714080296907259,
+                "description": 0.14719764126497611,
+                "body": 0.14505270449905816,
+                "url": 0.013320412527005845,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.576978787981766,
+                "qualityScore": 0.20226705331977968,
+                "finalScore": 9.576978787981766
+              }
+            },
+            {
+              "docId": 3629,
+              "title": "Bóng đá quốc tế - Bảng xếp hạng, lịch thi đấu thế giới 24h",
+              "url": "https://thanhnien.vn/the-thao/bong-da-quoc-te.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2714080296907259,
+                "description": 0.1560602096611127,
+                "body": 0.1435571286912675,
+                "url": 0.013320412527005845,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.584345780570112,
+                "qualityScore": 0.20168950849413567,
+                "finalScore": 9.584345780570112
+              }
+            },
+            {
+              "docId": 4145,
+              "title": "Bóng đá",
+              "url": "https://www.vietnamplus.vn/thethao/bongda",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.41663579193920336,
+                "description": 0.1332870932606771,
+                "body": 0.13081415665949817,
+                "url": 0,
+                "tier": 5,
+                "exactAccents": true,
+                "fieldScore": 1.6807370418593786,
+                "qualityScore": 0.21852361724033526,
+                "finalScore": 11.680737041859379
+              }
+            }
+          ],
+          "indexPath": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\data\\index.json",
+          "corpusPath": "data/crawled-multi.json",
+          "indexFormat": 4,
+          "processId": 21416,
+          "cacheBypassed": true,
+          "note": "Page explanations shown here; complete posting IDs and every candidate explanation are in api-after-full.json.gz"
+        }
+      }
+    },
+    {
+      "url": "http://localhost:8080/api/search?q=c%C3%B4ng+ngh%E1%BB%87&page=1&size=10&debug=true",
+      "response": {
+        "query": "công nghệ",
+        "totalResults": 8492,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 231,
+        "results": [
+          {
+            "title": "Công nghệ",
+            "url": "https://www.vietnamplus.vn/congnghe",
+            "snippet": "... việc tạo ra văn bản, âm nhạc và video bằng <mark>công</mark> <mark>nghệ</mark> AI. Ngành <mark>công</mark> nghiệp điện tử Nhật Bản hồi sinh nhờ <mark>công</mark> <mark>nghệ</mark> ...",
+            "score": 11.688420887853566,
+            "pageRankScore": 0.0005339865190800275,
+            "crawledAt": "2026-11-28T14:05:02.579727860Z"
+          },
+          {
+            "title": "Công nghệ",
+            "url": "https://cuoituan.tuoitre.vn/chu-de/cong-nghe-12.htm",
+            "snippet": "Hotline phát hành: (028) 44558686 - 0909545219  Chủ Đề <mark>Công</mark> <mark>nghệ</mark> Dừng cấp sổ hồng do hàng xóm không ký giáp ranh, cơ quan ...",
+            "score": 11.675501051564138,
+            "pageRankScore": 0.0003514601594709535,
+            "crawledAt": "2026-11-27T04:56:53.507060046Z"
+          },
+          {
+            "title": "Công nghệ - Cập nhật tin Công nghệ mới nhất 24/7",
+            "url": "https://vietnamnet.vn/cong-nghe",
+            "snippet": "... Thế giới Thể thao Văn hóa - Giải trí Đời sống Sức khỏe <mark>Công</mark> <mark>nghệ</mark> Xe Bất động sản Du lịch Bạn đọc <mark>Công</mark> <mark>nghệ</mark> ...",
+            "score": 9.674976673683325,
+            "pageRankScore": 0.00028062566233145596,
+            "crawledAt": "2026-11-28T14:04:13.521913579Z"
+          },
+          {
+            "title": "CÔNG NGHỆ | VOV.VN",
+            "url": "https://english.vov.vn/cong-nghe",
+            "snippet": "... với các dự án <mark>công</mark> <mark>nghệ</mark> cao, <mark>công</mark> <mark>nghệ</mark> chiến lược, bán dẫn, trí tuệ nhân tạo và logistics quốc tế. Dự án <mark>công</mark> <mark>nghệ</mark> ...",
+            "score": 9.66513451576936,
+            "pageRankScore": 0.00007060155334619476,
+            "crawledAt": "2026-11-28T14:08:09.383614276Z"
+          },
+          {
+            "title": "Ngành Công nghệ Logistics",
+            "url": "https://tuyensinhso.vn/nhom-nganh-dao-tao/nganh-cong-nghe-logistics-c339801.html",
+            "snippet": "... Tin Tuyển Sinh Hướng Nghiệp Góc Sinh Viên Bí Kíp Ôn Thi Trang chủ <mark>Công</mark> <mark>nghệ</mark> kỹ thuật Ngành <mark>Công</mark> <mark>nghệ</mark> Logistics Ngành <mark>Công</mark> <mark>nghệ</mark> ...",
+            "score": 9.651236297369296,
+            "pageRankScore": 0.000030030506326975514,
+            "crawledAt": "2026-11-28T14:06:37.062360736Z"
+          },
+          {
+            "title": "Khoa học - Công nghệ",
+            "url": "https://nhandan.vn/khoahoc-congnghe",
+            "snippet": "... diễn ra trọng thể với chủ đề “Mạch nguồn văn hiến-Sức bật <mark>công</mark> <mark>nghệ”.</mark> Khoa học - <mark>Công</mark> <mark>nghệ</mark> Khuyến khích áp dụng <mark>công</mark> <mark>nghệ</mark> ...",
+            "score": 9.649927461964948,
+            "pageRankScore": 0.0005316886612204974,
+            "crawledAt": "2026-11-27T04:58:22.648339940Z"
+          },
+          {
+            "title": "Công nghệ - Tuổi Trẻ Online",
+            "url": "https://tuoitre.vn/cong-nghe-e2132.htm",
+            "snippet": "... Thế giới Đời thường Bạn có biết Thể thao Giải trí Hài hước 30S Nóng Góc nhìn trưa nay Camera 360 Sức khỏe <mark>Công</mark> <mark>nghệ</mark> ...",
+            "score": 9.649397621246695,
+            "pageRankScore": 0.000017584811488557885,
+            "crawledAt": "2026-11-28T14:08:16.120537021Z"
+          },
+          {
+            "title": "Bộ Khoa học và Công nghệ",
+            "url": "https://vnexpress.net/khoa-hoc-cong-nghe/bo-khoa-hoc-va-cong-nghe",
+            "snippet": "... học và <mark>Công</mark> <mark>nghệ</mark> bổ nhiệm cán bộ Hưng Yên tìm lời giải bằng <mark>công</mark> <mark>nghệ</mark> cho doanh nghiệp Sở Khoa học và <mark>Công</mark> <mark>nghệ</mark> ...",
+            "score": 9.648863495260333,
+            "pageRankScore": 0.000056537018001654086,
+            "crawledAt": "2026-11-27T04:57:59.307922250Z"
+          },
+          {
+            "title": "Bộ Khoa học và Công nghệ",
+            "url": "https://vnexpress.net/khoa-hoc-cong-nghe/bo-khoa-hoc-va-cong-nghe-p3",
+            "snippet": "... học <mark>công</mark> <mark>nghệ</mark> đợt 7. Rà soát 33 chương trình khoa học, <mark>công</mark> <mark>nghệ</mark> quốc gia trong năm 2026 Bộ Khoa học và <mark>Công</mark> <mark>nghệ</mark> ...",
+            "score": 9.647780584978863,
+            "pageRankScore": 0.00001598849046604891,
+            "crawledAt": "2026-11-28T14:06:24.943870861Z"
+          },
+          {
+            "title": "Bộ Khoa học và Công nghệ",
+            "url": "https://vnexpress.net/khoa-hoc-cong-nghe/bo-khoa-hoc-va-cong-nghe-p2",
+            "snippet": "... 10 <mark>công</mark> <mark>nghệ</mark> chiến lược Việt Nam muốn làm chủ Bộ Khoa học và <mark>Công</mark> <mark>nghệ</mark> đang thúc đẩy phát triển 10 nhóm <mark>công</mark> <mark>nghệ</mark> ...",
+            "score": 9.646804168263374,
+            "pageRankScore": 0.000015543292433279425,
+            "crawledAt": "2026-11-28T14:06:24.215241943Z"
+          }
+        ],
+        "droppedTerms": [],
+        "diagnostics": {
+          "originalQuery": "công nghệ",
+          "normalizedQuery": "công nghệ",
+          "queryTokens": [
+            "công",
+            "nghệ"
+          ],
+          "dictionaryTokens": [
+            "công_nghệ"
+          ],
+          "scorer": "BM25F (strict tiers v2; 60/20/15/5 configurable fields)",
+          "indexedDocuments": 11058,
+          "fieldIndexMatchCounts": {
+            "title": 869,
+            "description": 2230,
+            "body": 8458,
+            "url": 732
+          },
+          "candidateCountBeforeFiltering": 8492,
+          "candidateCountAfterFiltering": 8492,
+          "candidateLimit": "none; top-K is applied after scoring every candidate",
+          "minimumScoreThreshold": "none",
+          "droppedTerms": [],
+          "page": 1,
+          "pageSize": 10,
+          "documents": [
+            {
+              "docId": 148,
+              "title": "Bộ Khoa học và Công nghệ",
+              "url": "https://vnexpress.net/khoa-hoc-cong-nghe/bo-khoa-hoc-va-cong-nghe",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.34877229448565666,
+                "description": 0.13790982294847182,
+                "body": 0.1457872062062048,
+                "url": 0.016394171619999114,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6488634952603323,
+                "qualityScore": 0.19295555262473743,
+                "finalScore": 9.648863495260333
+              }
+            },
+            {
+              "docId": 713,
+              "title": "Công nghệ",
+              "url": "https://cuoituan.tuoitre.vn/chu-de/cong-nghe-12.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.41663579193920336,
+                "description": 0.14813999055251045,
+                "body": 0.09740485654541926,
+                "url": 0.013320412527005847,
+                "tier": 5,
+                "exactAccents": true,
+                "fieldScore": 1.6755010515641389,
+                "qualityScore": 0.20319293214933642,
+                "finalScore": 11.675501051564138
+              }
+            },
+            {
+              "docId": 967,
+              "title": "Khoa học - Công nghệ",
+              "url": "https://nhandan.vn/khoahoc-congnghe",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.37969554724256177,
+                "description": 0.12593265118507085,
+                "body": 0.14429926353731518,
+                "url": 0,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6499274619649478,
+                "qualityScore": 0.20945855965776158,
+                "finalScore": 9.649927461964948
+              }
+            },
+            {
+              "docId": 2659,
+              "title": "Công nghệ - Cập nhật tin Công nghệ mới nhất 24/7",
+              "url": "https://vietnamnet.vn/cong-nghe",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.39080476633671546,
+                "description": 0.12494775140679266,
+                "body": 0.1434851403015109,
+                "url": 0.015739015638306958,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.674976673683326,
+                "qualityScore": 0.20972418988377603,
+                "finalScore": 9.674976673683325
+              }
+            },
+            {
+              "docId": 4280,
+              "title": "Công nghệ",
+              "url": "https://www.vietnamplus.vn/congnghe",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.41663579193920336,
+                "description": 0.1332870932606771,
+                "body": 0.1384980026536849,
+                "url": 0,
+                "tier": 5,
+                "exactAccents": true,
+                "fieldScore": 1.6884208878535654,
+                "qualityScore": 0.2185268084591455,
+                "finalScore": 11.688420887853566
+              }
+            },
+            {
+              "docId": 7033,
+              "title": "Bộ Khoa học và Công nghệ",
+              "url": "https://vnexpress.net/khoa-hoc-cong-nghe/bo-khoa-hoc-va-cong-nghe-p2",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.34877229448565666,
+                "description": 0.13790982294847182,
+                "body": 0.14403218572090973,
+                "url": 0.016089865108336338,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6468041682633745,
+                "qualityScore": 0.20052836970256765,
+                "finalScore": 9.646804168263374
+              }
+            },
+            {
+              "docId": 7055,
+              "title": "Bộ Khoa học và Công nghệ",
+              "url": "https://vnexpress.net/khoa-hoc-cong-nghe/bo-khoa-hoc-va-cong-nghe-p3",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.34877229448565666,
+                "description": 0.13790982294847182,
+                "body": 0.1450086024363978,
+                "url": 0.016089865108336338,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6477805849788627,
+                "qualityScore": 0.20054388691643704,
+                "finalScore": 9.647780584978863
+              }
+            },
+            {
+              "docId": 7456,
+              "title": "Ngành Công nghệ Logistics",
+              "url": "https://tuyensinhso.vn/nhom-nganh-dao-tao/nganh-cong-nghe-logistics-c339801.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.37969554724256177,
+                "description": 0.11424203716213739,
+                "body": 0.14510278415529898,
+                "url": 0.01219592880929802,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6512362973692962,
+                "qualityScore": 0.20103247962769583,
+                "finalScore": 9.651236297369296
+              }
+            },
+            {
+              "docId": 10225,
+              "title": "CÔNG NGHỆ | VOV.VN",
+              "url": "https://english.vov.vn/cong-nghe",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.37969554724256177,
+                "description": 0.1332870932606771,
+                "body": 0.13696438186800047,
+                "url": 0.015187493398119783,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6651345157693591,
+                "qualityScore": 0.20244857309707923,
+                "finalScore": 9.66513451576936
+              }
+            },
+            {
+              "docId": 10423,
+              "title": "Công nghệ - Tuổi Trẻ Online",
+              "url": "https://tuoitre.vn/cong-nghe-e2132.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.363577579220531,
+                "description": 0.14813999055251045,
+                "body": 0.123006736333135,
+                "url": 0.014673315140518069,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6493976212466945,
+                "qualityScore": 0.200607902863506,
+                "finalScore": 9.649397621246695
+              }
+            }
+          ],
+          "indexPath": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\data\\index.json",
+          "corpusPath": "data/crawled-multi.json",
+          "indexFormat": 4,
+          "processId": 21416,
+          "cacheBypassed": true,
+          "note": "Page explanations shown here; complete posting IDs and every candidate explanation are in api-after-full.json.gz"
+        }
+      }
+    },
+    {
+      "url": "http://localhost:8080/api/search?q=tr%C3%AD+tu%E1%BB%87+nh%C3%A2n+t%E1%BA%A1o&page=1&size=10&debug=true",
+      "response": {
+        "query": "trí tuệ nhân tạo",
+        "totalResults": 8676,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 408,
+        "results": [
+          {
+            "title": "Trí tuệ nhân tạo - Tuổi Trẻ Online",
+            "url": "https://tuoitre.vn/tri-tue-nhan-tao-e884.htm",
+            "snippet": "... sắc khi lạm dụng AI trong báo chí Sự phát triển của <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> (AI) đặt ra yêu cầu đổi mới đào <mark>tạo</mark> ...",
+            "score": 9.616041399798211,
+            "pageRankScore": 0.00003245287240363952,
+            "crawledAt": "2026-11-28T14:05:31.157929135Z"
+          },
+          {
+            "title": "Tìm hiểu về ngành Robot và Trí tuệ nhân tạo",
+            "url": "https://tuyensinhso.vn/nhom-nganh-dao-tao/nganh-robot-va-tri-tue-nhan-tao-c19538.html",
+            "snippet": "... <mark>Trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo.</mark> 1. Ngành Robot và <mark>Trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> là gì? Robot và <mark>Trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> là ngành học đào <mark>tạo</mark> ...",
+            "score": 9.593971411996018,
+            "pageRankScore": 0.00003718914479756981,
+            "crawledAt": "2026-11-28T14:06:38.982109901Z"
+          },
+          {
+            "title": "Luật Trí tuệ nhân tạo - Báo VnExpress",
+            "url": "https://vnexpress.net/luat-tri-tue-nhan-tao-4992754.html",
+            "snippet": "... <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo.</mark> Điều 6. Ứng dụng <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> trong các ngành, lĩnh vực 1. Việc ứng dụng <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> ...",
+            "score": 9.582164601470465,
+            "pageRankScore": 0.000016491831849627275,
+            "crawledAt": "2026-11-28T14:06:10.029610707Z"
+          },
+          {
+            "title": "AI Contest 2024 - Cuộc thi trí tuệ nhân tạo năm 2024",
+            "url": "https://vietnamnet.vn/giao-duc/ai-contest",
+            "snippet": "... mềm thích ứng với AI AI CONTEST Tương lai của công việc: Định hình vai trò của con người và AI <mark>Trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> ...",
+            "score": 9.538714777372409,
+            "pageRankScore": 0.00023439588639647841,
+            "crawledAt": "2026-11-28T14:03:33.787342050Z"
+          },
+          {
+            "title": "AI - Cập nhật tin tức về Trí tuệ nhân tạo mới nhất",
+            "url": "https://vietnamnet.vn/cong-nghe/ai",
+            "snippet": "... thế nào để <mark>nhân</mark> viên không ‘mất nghề’ trước khi kịp học nghề? Việc giao phó toàn bộ công việc cho <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> ...",
+            "score": 9.513383683103992,
+            "pageRankScore": 0.00023439588639647841,
+            "crawledAt": "2026-11-28T14:04:19.597010579Z"
+          },
+          {
+            "title": "Danh mục hệ thống Trí tuệ nhân tạo có rủi ro cao - Báo VnExpress",
+            "url": "https://vnexpress.net/cong-bo-danh-muc-46-he-thong-ai-rui-ro-cao-5092772-p2.html",
+            "snippet": "... Thứ năm, 2/7/2026, 19:38 (GMT+7) Danh mục hệ thống <mark>Trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> có rủi ro cao Danh mục hệ thống <mark>Trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> ...",
+            "score": 9.499266867553349,
+            "pageRankScore": 0.000016491831849627275,
+            "crawledAt": "2026-11-28T14:05:56.432023149Z"
+          },
+          {
+            "title": "Tổng hợp Tin tức AI - Trí tuệ nhân tạo mới nhất | VnExpress - Trang 2",
+            "url": "https://vnexpress.net/khoa-hoc-cong-nghe/ai-p2",
+            "snippet": "... thuần túy. Tầm nhìn 'siêu <mark>trí</mark> <mark>tuệ</mark> cá <mark>nhân'</mark> cho hàng tỷ người dùng của Meta Meta đặt tầm nhìn đưa <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> ...",
+            "score": 9.498775409383349,
+            "pageRankScore": 0.000015252523090547935,
+            "crawledAt": "2026-11-28T14:04:48.003485991Z"
+          },
+          {
+            "title": "Tổng hợp Tin tức AI - Trí tuệ nhân tạo mới nhất | VnExpress - Trang 3",
+            "url": "https://vnexpress.net/khoa-hoc-cong-nghe/ai-p3",
+            "snippet": "... bằng câu lệnh đơn giản. Hôm nay khai mạc Ngày hội <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> Việt Nam 2026 Hà NộiNgày hội <mark>Trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> ...",
+            "score": 9.495343081997191,
+            "pageRankScore": 0.000015596245085857805,
+            "crawledAt": "2026-11-28T14:04:49.052333528Z"
+          },
+          {
+            "title": "Tổng hợp Tin tức AI - Trí tuệ nhân tạo mới nhất | VnExpress",
+            "url": "https://vnexpress.net/khoa-hoc-cong-nghe/ai",
+            "snippet": "... AI đến đế chế nghìn tỷ USD Được thành lập với 7 cựu <mark>nhân</mark> viên OpenAI, Anthropic mong muốn phát triển <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> ...",
+            "score": 9.487571748827104,
+            "pageRankScore": 0.000059348036863139855,
+            "crawledAt": "2026-11-27T04:58:08.424367792Z"
+          },
+          {
+            "title": "Mỹ: Khi giới công nghệ lên tiếng về vấn đề trí tuệ nhân tạo | Nội vụ và xã hội",
+            "url": "https://noivuxahoi.dantri.com.vn/the-gioi/my-khi-gioi-cong-nghe-len-tieng-ve-van-de-tri-tue-nhan-tao-20260625102150998.htm",
+            "snippet": "... đề <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> Thứ hai, 29/06/2026 - 08:00 Trong bối cảnh mối quan ngại xung quanh việc sử dụng <mark>trí</mark> <mark>tuệ</mark> <mark>nhân</mark> <mark>tạo</mark> ...",
+            "score": 9.457162267173588,
+            "pageRankScore": 0.000039979154061837084,
+            "crawledAt": "2026-11-28T14:07:19.828934916Z"
+          }
+        ],
+        "droppedTerms": [],
+        "diagnostics": {
+          "originalQuery": "trí tuệ nhân tạo",
+          "normalizedQuery": "trí tuệ nhân tạo",
+          "queryTokens": [
+            "trí",
+            "tuệ",
+            "nhân",
+            "tạo"
+          ],
+          "dictionaryTokens": [
+            "trí_tuệ_nhân_tạo"
+          ],
+          "scorer": "BM25F (strict tiers v2; 60/20/15/5 configurable fields)",
+          "indexedDocuments": 11058,
+          "fieldIndexMatchCounts": {
+            "title": 1470,
+            "description": 2751,
+            "body": 8564,
+            "url": 967
+          },
+          "candidateCountBeforeFiltering": 8676,
+          "candidateCountAfterFiltering": 8676,
+          "candidateLimit": "none; top-K is applied after scoring every candidate",
+          "minimumScoreThreshold": "none",
+          "droppedTerms": [],
+          "page": 1,
+          "pageSize": 10,
+          "documents": [
+            {
+              "docId": 121,
+              "title": "Tổng hợp Tin tức AI - Trí tuệ nhân tạo mới nhất | VnExpress",
+              "url": "https://vnexpress.net/khoa-hoc-cong-nghe/ai",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2802899719248356,
+                "description": 0.1025132968486401,
+                "body": 0.10476848005362956,
+                "url": 0,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.4875717488271052,
+                "qualityScore": 0.19305384678384946,
+                "finalScore": 9.487571748827104
+              }
+            },
+            {
+              "docId": 1296,
+              "title": "AI Contest 2024 - Cuộc thi trí tuệ nhân tạo năm 2024",
+              "url": "https://vietnamnet.vn/giao-duc/ai-contest",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2897729127005711,
+                "description": 0.1269511703788587,
+                "body": 0.12199069429297936,
+                "url": 0,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.5387147773724092,
+                "qualityScore": 0.20811563519349568,
+                "finalScore": 9.538714777372409
+              }
+            },
+            {
+              "docId": 2848,
+              "title": "AI - Cập nhật tin tức về Trí tuệ nhân tạo mới nhất",
+              "url": "https://vietnamnet.vn/cong-nghe/ai",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2802899719248356,
+                "description": 0.10521375825189794,
+                "body": 0.1278799529272591,
+                "url": 0,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.5133836831039926,
+                "qualityScore": 0.2081191695126367,
+                "finalScore": 9.513383683103992
+              }
+            },
+            {
+              "docId": 3787,
+              "title": "Tổng hợp Tin tức AI - Trí tuệ nhân tạo mới nhất | VnExpress - Trang 2",
+              "url": "https://vnexpress.net/khoa-hoc-cong-nghe/ai-p2",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2630717068199592,
+                "description": 0.1025132968486401,
+                "body": 0.13319040571474935,
+                "url": 0,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.4987754093833487,
+                "qualityScore": 0.2005108485260911,
+                "finalScore": 9.498775409383349
+              }
+            },
+            {
+              "docId": 3823,
+              "title": "Tổng hợp Tin tức AI - Trí tuệ nhân tạo mới nhất | VnExpress - Trang 3",
+              "url": "https://vnexpress.net/khoa-hoc-cong-nghe/ai-p3",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2630717068199592,
+                "description": 0.1025132968486401,
+                "body": 0.1297580783285915,
+                "url": 0,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.4953430819971907,
+                "qualityScore": 0.20052286639706868,
+                "finalScore": 9.495343081997191
+              }
+            },
+            {
+              "docId": 5225,
+              "title": "Trí tuệ nhân tạo - Tuổi Trẻ Online",
+              "url": "https://tuoitre.vn/tri-tue-nhan-tao-e884.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.33512560585521123,
+                "description": 0.1428419730021243,
+                "body": 0.12433103977206099,
+                "url": 0.01374278116881503,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6160413997982115,
+                "qualityScore": 0.2011115197504272,
+                "finalScore": 9.616041399798211
+              }
+            },
+            {
+              "docId": 6097,
+              "title": "Danh mục hệ thống Trí tuệ nhân tạo có rủi ro cao - Báo VnExpress",
+              "url": "https://vnexpress.net/cong-bo-danh-muc-46-he-thong-ai-rui-ro-cao-5092772-p2.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2630717068199592,
+                "description": 0.09189905454232711,
+                "body": 0.14429610619106265,
+                "url": 0,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.499266867553349,
+                "qualityScore": 0.20055916740429403,
+                "finalScore": 9.499266867553349
+              }
+            },
+            {
+              "docId": 6560,
+              "title": "Luật Trí tuệ nhân tạo - Báo VnExpress",
+              "url": "https://vnexpress.net/luat-tri-tue-nhan-tao-4992754.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.33512560585521123,
+                "description": 0.08785610586309663,
+                "body": 0.1458624772251513,
+                "url": 0.013320412527005844,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.5821646014704651,
+                "qualityScore": 0.20056021648710265,
+                "finalScore": 9.582164601470465
+              }
+            },
+            {
+              "docId": 7519,
+              "title": "Tìm hiểu về ngành Robot và Trí tuệ nhân tạo",
+              "url": "https://tuyensinhso.vn/nhom-nganh-dao-tao/nganh-robot-va-tri-tue-nhan-tao-c19538.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.29991998812136755,
+                "description": 0.1401036279557608,
+                "body": 0.14188434940013808,
+                "url": 0.012063446518750673,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.593971411996017,
+                "qualityScore": 0.2012812362926466,
+                "finalScore": 9.593971411996018
+              }
+            },
+            {
+              "docId": 8771,
+              "title": "Mỹ: Khi giới công nghệ lên tiếng về vấn đề trí tuệ nhân tạo | Nội vụ và xã hội",
+              "url": "https://noivuxahoi.dantri.com.vn/the-gioi/my-khi-gioi-cong-nghe-len-tieng-ve-van-de-tri-tue-nhan-tao-20260625102150998.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.22804897885801612,
+                "description": 0.08690034619391647,
+                "body": 0.13269523526808577,
+                "url": 0.00951770685356977,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.457162267173588,
+                "qualityScore": 0.20138128059157975,
+                "finalScore": 9.457162267173588
+              }
+            }
+          ],
+          "indexPath": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\data\\index.json",
+          "corpusPath": "data/crawled-multi.json",
+          "indexFormat": 4,
+          "processId": 21416,
+          "cacheBypassed": true,
+          "note": "Page explanations shown here; complete posting IDs and every candidate explanation are in api-after-full.json.gz"
+        }
+      }
+    },
+    {
+      "url": "http://localhost:8080/api/search?q=kinh+t%E1%BA%BF+Vi%E1%BB%87t+Nam&page=1&size=10&debug=true",
+      "response": {
+        "query": "kinh tế Việt Nam",
+        "totalResults": 9088,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 228,
+        "results": [
+          {
+            "title": "Kinh tế Việt Nam 10 tháng: Tăng tốc hướng tới mục tiêu 10%",
+            "url": "https://www.vietnamplus.vn/kinh-te-10-thang-nhieu-dau-an-quan-trong-huong-toi-muc-tieu-tang-truong-2-con-so-post1145546.vnp",
+            "snippet": "... nghiệp, <mark>kinh</mark> <mark>tế</mark> <mark>Việt</mark> <mark>Nam</mark> đang nỗ lực hoàn thành mục tiêu tăng trưởng hai con số <mark>năm</mark> 2026. Bức tranh <mark>kinh</mark> <mark>tế</mark> <mark>Việt</mark> <mark>Nam</mark> ...",
+            "score": 9.44715121924369,
+            "pageRankScore": 0.0000153400386270488,
+            "crawledAt": "2026-11-28T14:06:06.601465407Z"
+          },
+          {
+            "title": "Dưới sự lãnh đạo của Tổng Bí thư Nguyễn Phú Trọng, nền kinh tế Việt Nam phát triển nhanh nhất châu Á",
+            "url": "https://nguyenphutrong.nhandan.vn/duoi-su-lanh-dao-cua-tong-bi-thu-nguyen-phu-trong-nen-kinh-te-viet-nam-phat-trien-nhanh-nhat-chau-a-post828406.html",
+            "snippet": "... Cộng sản <mark>Việt</mark> <mark>Nam</mark> đồng chí Nguyễn Phú Trọng &quot;Đóng vai trò trung tâm trong sự phát triển <mark>kinh</mark> <mark>tế</mark> của <mark>Việt</mark> <mark>Nam.</mark> <mark>Việt</mark> <mark>Nam</mark> ...",
+            "score": 9.417291916104242,
+            "pageRankScore": 0.00004097205944473557,
+            "crawledAt": "2026-11-28T14:03:53.849073275Z"
+          },
+          {
+            "title": "Tin kinh tế - Tin tức, thông tin Việt Nam, thế giới mới nhất",
+            "url": "https://thanhnien.vn/kinh-te.htm",
+            "snippet": "... biết Liên hệ Thông tin toà soạn Liên hệ quảng cáo <mark>Kinh</mark> <mark>tế</mark> <mark>Kinh</mark> <mark>tế</mark> xanhChính sách - Phát triểnNgân hàngChứng khoánDoanh nghiệpKhát vọng <mark>Việt</mark> ...",
+            "score": 7.547306475372097,
+            "pageRankScore": 0.0005961790712996816,
+            "crawledAt": "2026-11-27T04:56:41.181412332Z"
+          },
+          {
+            "title": "Toàn cảnh kinh tế tư nhân Việt Nam | Báo Dân trí",
+            "url": "https://dantri.com.vn/kinh-doanh/toan-canh-kinh-te-tu-nhan.htm",
+            "snippet": "... góp phần tạo nên diện mạo mới cho <mark>kinh</mark> <mark>tế</mark> <mark>Việt</mark> <mark>Nam.</mark> Sếp MB: Dòng vốn tư nhân là động lực kiến tạo <mark>Việt</mark> <mark>Nam</mark> ...",
+            "score": 7.546048658556433,
+            "pageRankScore": 0.00021810510482464095,
+            "crawledAt": "2026-11-28T14:03:56.055310801Z"
+          },
+          {
+            "title": "Nâng cao vị thế Việt Nam, thúc đẩy liên kết kinh tế tại châu Á-Thái Bình Dương",
+            "url": "https://nhandan.vn/chu-de/nang-cao-vi-the-viet-nam-thuc-day-lien-ket-kinh-te-tai-chau-a-thai-binh-duong-705072.html",
+            "snippet": "Nâng cao vị thế <mark>Việt</mark> <mark>Nam,</mark> thúc đẩy liên kết <mark>kinh</mark> <mark>tế</mark> tại châu Á-Thái Bình Dương <mark>Kinh</mark> <mark>tế</mark> Đổi mới quản trị rừng đặc ...",
+            "score": 7.489736172988108,
+            "pageRankScore": 0.00008548680570478334,
+            "crawledAt": "2026-11-28T14:08:34.441589510Z"
+          },
+          {
+            "title": "Kinh tế - Báo Điện tử Chính phủ – Thông tin chính thống của Chính phủ nước CHXHCN Việt Nam trên Internet",
+            "url": "https://baochinhphu.vn/kinh-te.htm",
+            "snippet": "... nền <mark>kinh</mark> <mark>tế.</mark> Viettel cùng các đối tác khởi công tuyến cáp quang biển quốc <mark>tế</mark> đầu tiên do <mark>Việt</mark> <mark>Nam</mark> làm chủ <mark>Kinh</mark> <mark>tế</mark> ...",
+            "score": 7.484242667985611,
+            "pageRankScore": 0.0009103454529894594,
+            "crawledAt": "2026-11-27T04:56:43.170387058Z"
+          },
+          {
+            "title": "Lãnh đạo các nền kinh tế kỳ vọng Năm APEC 2027 tại Việt Nam",
+            "url": "https://vietnamnet.vn/lanh-dao-cac-nen-kinh-te-ky-vong-nam-apec-2027-tai-viet-nam-2576723.html",
+            "snippet": "... thúc đẩy những mô hình <mark>kinh</mark> <mark>tế</mark> mới như <mark>kinh</mark> <mark>tế</mark> số, <mark>kinh</mark> <mark>tế</mark> bạc, <mark>kinh</mark> <mark>tế</mark> chăm sóc, <mark>kinh</mark> <mark>tế</mark> tầm thấp, <mark>kinh</mark> <mark>tế</mark> ...",
+            "score": 7.446439189194067,
+            "pageRankScore": 0.000016038101285463223,
+            "crawledAt": "2026-11-28T14:06:49.545642664Z"
+          },
+          {
+            "title": "Hoàn thiện lý luận về mô hình kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam qua tác phẩm của Tổng Bí thư Nguyễn Phú Trọng",
+            "url": "https://cnxh.nhandan.vn/hoan-thien-ly-luan-ve-mo-hinh-kinh-te-thi-truong-dinh-huong-xa-hoi-chu-nghia-o-viet-nam-qua-tac-pham-cua-tong-bi-thu-nguyen-phu-trong-471.html",
+            "snippet": "... định hướng XHCN trong <mark>kinh</mark> <mark>tế</mark> thị trường ở <mark>Việt</mark> <mark>Nam</mark> là phải gắn <mark>kinh</mark> <mark>tế</mark> với xã hội, thống nhất chính sách <mark>kinh</mark> <mark>tế</mark> ...",
+            "score": 7.434913614615368,
+            "pageRankScore": 0.000025208903374168785,
+            "crawledAt": "2026-11-28T14:03:30.474749043Z"
+          },
+          {
+            "title": "Quan điểm kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam của Tổng Bí thư Nguyễn Phú Trọng",
+            "url": "https://cnxh.nhandan.vn/quan-diem-kinh-te-thi-truong-dinh-huong-xa-hoi-chu-nghia-o-viet-nam-cua-tong-bi-thu-nguyen-phu-trong-472.html",
+            "snippet": "... nghĩa hay mô hình <mark>kinh</mark> <mark>tế</mark> kế hoạch hóa tập trung quan liêu bao cấp. Thay vào đó, <mark>Việt</mark> <mark>Nam</mark> phải phát triển <mark>kinh</mark> <mark>tế</mark> ...",
+            "score": 7.4174940375519745,
+            "pageRankScore": 0.00003060434224328111,
+            "crawledAt": "2026-11-28T14:04:13.706178746Z"
+          },
+          {
+            "title": "Quan điểm kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam của Tổng Bí thư Nguyễn Phú Trọng",
+            "url": "https://nguyenphutrong.nhandan.vn/quan-diem-kinh-te-thi-truong-dinh-huong-xa-hoi-chu-nghia-o-viet-nam-cua-tong-bi-thu-nguyen-phu-trong-post827933.html",
+            "snippet": "... nghĩa hay mô hình <mark>kinh</mark> <mark>tế</mark> kế hoạch hóa tập trung quan liêu bao cấp. Thay vào đó, <mark>Việt</mark> <mark>Nam</mark> phải phát triển <mark>kinh</mark> <mark>tế</mark> ...",
+            "score": 7.417406395264741,
+            "pageRankScore": 0.00004505018106127511,
+            "crawledAt": "2026-11-28T14:05:11.820281078Z"
+          }
+        ],
+        "droppedTerms": [],
+        "diagnostics": {
+          "originalQuery": "kinh tế Việt Nam",
+          "normalizedQuery": "kinh tế việt nam",
+          "queryTokens": [
+            "kinh",
+            "tế",
+            "việt",
+            "nam"
+          ],
+          "dictionaryTokens": [
+            "kinh_tế",
+            "việt_nam"
+          ],
+          "scorer": "BM25F (strict tiers v2; 60/20/15/5 configurable fields)",
+          "indexedDocuments": 11058,
+          "fieldIndexMatchCounts": {
+            "title": 1822,
+            "description": 3461,
+            "body": 9038,
+            "url": 1461
+          },
+          "candidateCountBeforeFiltering": 9088,
+          "candidateCountAfterFiltering": 9088,
+          "candidateLimit": "none; top-K is applied after scoring every candidate",
+          "minimumScoreThreshold": "none",
+          "droppedTerms": [],
+          "page": 1,
+          "pageSize": 10,
+          "documents": [
+            {
+              "docId": 440,
+              "title": "Kinh tế - Báo Điện tử Chính phủ – Thông tin chính thống của Chính phủ nước CHXHCN Việt Nam trên Internet",
+              "url": "https://baochinhphu.vn/kinh-te.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.22213442896538133,
+                "description": 0.103350087435056,
+                "body": 0.1425998918485035,
+                "url": 0.016158259736670337,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.484242667985611,
+                "qualityScore": 0.22260139875531165,
+                "finalScore": 7.484242667985611
+              }
+            },
+            {
+              "docId": 476,
+              "title": "Tin kinh tế - Tin tức, thông tin Việt Nam, thế giới mới nhất",
+              "url": "https://thanhnien.vn/kinh-te.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2714080296907259,
+                "description": 0.11984327108289802,
+                "body": 0.1398969148618031,
+                "url": 0.016158259736670337,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.5473064753720973,
+                "qualityScore": 0.21169073605721708,
+                "finalScore": 7.547306475372097
+              }
+            },
+            {
+              "docId": 1194,
+              "title": "Hoàn thiện lý luận về mô hình kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam qua tác phẩm của Tổng Bí thư Nguyễn Phú Trọng",
+              "url": "https://cnxh.nhandan.vn/hoan-thien-ly-luan-ve-mo-hinh-kinh-te-thi-truong-dinh-huong-xa-hoi-chu-nghia-o-viet-nam-qua-tac-pham-cua-tong-bi-thu-nguyen-phu-trong-471.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.17638754785807317,
+                "description": 0.10341587639229696,
+                "body": 0.14401407089978094,
+                "url": 0.01109611946521697,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.434913614615368,
+                "qualityScore": 0.20085063680606818,
+                "finalScore": 7.434913614615368
+              }
+            },
+            {
+              "docId": 1975,
+              "title": "Dưới sự lãnh đạo của Tổng Bí thư Nguyễn Phú Trọng, nền kinh tế Việt Nam phát triển nhanh nhất châu Á",
+              "url": "https://nguyenphutrong.nhandan.vn/duoi-su-lanh-dao-cua-tong-bi-thu-nguyen-phu-trong-nen-kinh-te-viet-nam-phat-trien-nhanh-nhat-chau-a-post828406.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2111803211918118,
+                "description": 0.05051205694686463,
+                "body": 0.14274691855694552,
+                "url": 0.012852619408619564,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.4172919161042414,
+                "qualityScore": 0.2013998704282957,
+                "finalScore": 9.417291916104242
+              }
+            },
+            {
+              "docId": 2054,
+              "title": "Toàn cảnh kinh tế tư nhân Việt Nam | Báo Dân trí",
+              "url": "https://dantri.com.vn/kinh-doanh/toan-canh-kinh-te-tu-nhan.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2897729127005711,
+                "description": 0.09995922221419141,
+                "body": 0.14026568764582714,
+                "url": 0.016050835995843827,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.5460486585564335,
+                "qualityScore": 0.20755159936449122,
+                "finalScore": 7.546048658556433
+              }
+            },
+            {
+              "docId": 2664,
+              "title": "Quan điểm kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam của Tổng Bí thư Nguyễn Phú Trọng",
+              "url": "https://cnxh.nhandan.vn/quan-diem-kinh-te-thi-truong-dinh-huong-xa-hoi-chu-nghia-o-viet-nam-cua-tong-bi-thu-nguyen-phu-trong-472.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2111803211918118,
+                "description": 0.05258014713425123,
+                "body": 0.14088094981729185,
+                "url": 0.012852619408619564,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.4174940375519745,
+                "qualityScore": 0.2010413475313166,
+                "finalScore": 7.4174940375519745
+              }
+            },
+            {
+              "docId": 4578,
+              "title": "Quan điểm kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam của Tổng Bí thư Nguyễn Phú Trọng",
+              "url": "https://nguyenphutrong.nhandan.vn/quan-diem-kinh-te-thi-truong-dinh-huong-xa-hoi-chu-nghia-o-viet-nam-cua-tong-bi-thu-nguyen-phu-trong-post827933.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2111803211918118,
+                "description": 0.05258014713425123,
+                "body": 0.14079330753005787,
+                "url": 0.012852619408619564,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.4174063952647404,
+                "qualityScore": 0.20154751301017682,
+                "finalScore": 7.417406395264741
+              }
+            },
+            {
+              "docId": 6442,
+              "title": "Kinh tế Việt Nam 10 tháng: Tăng tốc hướng tới mục tiêu 10%",
+              "url": "https://www.vietnamplus.vn/kinh-te-10-thang-nhieu-dau-an-quan-trong-huong-toi-muc-tieu-tang-truong-2-con-so-post1145546.vnp",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2714080296907259,
+                "description": 0.028108918753983792,
+                "body": 0.1377257933916537,
+                "url": 0.009908477407325285,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.4471512192436888,
+                "qualityScore": 0.2005199519872211,
+                "finalScore": 9.44715121924369
+              }
+            },
+            {
+              "docId": 7847,
+              "title": "Lãnh đạo các nền kinh tế kỳ vọng Năm APEC 2027 tại Việt Nam",
+              "url": "https://vietnamnet.vn/lanh-dao-cac-nen-kinh-te-ky-vong-nam-apec-2027-tai-viet-nam-2576723.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.26307170681995923,
+                "description": 0.029845692469830567,
+                "body": 0.13674863682530117,
+                "url": 0.016773153078976193,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.446439189194067,
+                "qualityScore": 0.20054750802760543,
+                "finalScore": 7.446439189194067
+              }
+            },
+            {
+              "docId": 10957,
+              "title": "Nâng cao vị thế Việt Nam, thúc đẩy liên kết kinh tế tại châu Á-Thái Bình Dương",
+              "url": "https://nhandan.vn/chu-de/nang-cao-vi-the-viet-nam-thuc-day-lien-ket-kinh-te-tai-chau-a-thai-binh-duong-705072.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2342871058480249,
+                "description": 0.10316346335207095,
+                "body": 0.13862187878513027,
+                "url": 0.013663725002881495,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.4897361729881076,
+                "qualityScore": 0.20296744852534565,
+                "finalScore": 7.489736172988108
+              }
+            }
+          ],
+          "indexPath": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\data\\index.json",
+          "corpusPath": "data/crawled-multi.json",
+          "indexFormat": 4,
+          "processId": 21416,
+          "cacheBypassed": true,
+          "note": "Page explanations shown here; complete posting IDs and every candidate explanation are in api-after-full.json.gz"
+        }
+      }
+    },
+    {
+      "url": "http://localhost:8080/api/search?q=th%E1%BB%9Di+ti%E1%BA%BFt&page=1&size=10&debug=true",
+      "response": {
+        "query": "thời tiết",
+        "totalResults": 6931,
+        "page": 1,
+        "pageSize": 10,
+        "timeTakenMs": 171,
+        "results": [
+          {
+            "title": "Thời tiết – dự báo thời tiết hôm nay và ngày mai - Tuổi Trẻ Online",
+            "url": "https://tuoitre.vn/thoi-tiet.htm",
+            "snippet": "... xoáy. <mark>Thời</mark> <mark>tiết</mark> hôm nay 28-11: Huế tới Đắk Lắk còn mưa lớn, Nam Bộ mưa diện rộng <mark>Thời</mark> <mark>tiết</mark> Hôm nay 28-11, <mark>thời</mark> <mark>tiết</mark> ...",
+            "score": 9.63161777529169,
+            "pageRankScore": 0.00033741009223891286,
+            "crawledAt": "2026-11-28T14:05:07.153447979Z"
+          },
+          {
+            "title": "Thời tiết hôm nay: Dự báo thời tiết, tin mưa bão mới nhất | Báo Dân trí",
+            "url": "https://dantri.com.vn/thoi-tiet.htm",
+            "snippet": "Tin tức <mark>thời</mark> <mark>tiết</mark> Miền Trung sắp có đợt mưa lớn (Dân trí) - Dự báo miền Trung sắp bước vào cao điểm của đợt ...",
+            "score": 9.6134020334413,
+            "pageRankScore": 0.00021821499985029842,
+            "crawledAt": "2026-11-28T14:05:16.066279846Z"
+          },
+          {
+            "title": "Dự báo thời tiết | VOV.VN",
+            "url": "https://english.vov.vn/du-bao-thoi-tiet",
+            "snippet": "Nhảy đến nội dung XÃ HỘI Tin 24h Dự báo <mark>thời</mark> <mark>tiết</mark> Giáo dục Dấu ấn VOV Biển đảo Việc làm <mark>Thời</mark> <mark>tiết</mark> hôm nay ...",
+            "score": 9.609136640827664,
+            "pageRankScore": 0.000669883397329314,
+            "crawledAt": "2026-11-27T04:56:27.317681110Z"
+          },
+          {
+            "title": "Diễn đạt thời tiết lạnh trong tiếng Anh - VnExpress",
+            "url": "https://video.vnexpress.net/tin-tuc/giao-duc/dien-dat-thoi-tiet-lanh-trong-tieng-anh-3529248.html",
+            "snippet": "Diễn đạt <mark>thời</mark> <mark>tiết</mark> lạnh trong tiếng Anh &quot;I'm cold&quot; là cách đơn giản nhất để diễn tả <mark>thời</mark> <mark>tiết</mark> mùa đông. Xem hướng dẫn ...",
+            "score": 9.547834934744364,
+            "pageRankScore": 0.00001433994469926871,
+            "crawledAt": "2026-11-28T14:07:17.047240817Z"
+          },
+          {
+            "title": "Thời tiết - Dự báo hôm nay, ngày mai, 10 ngày tới ra sao",
+            "url": "https://thanhnien.vn/tien-ich/thoi-tiet.htm",
+            "snippet": "... Nguyên Tiền Giang Trà Vinh Tuyên Quang Tây Ninh Vĩnh Long Vĩnh Phúc Vũng Tàu Yên Bái Nhiệt độ Độ ẩm Dự báo <mark>thời</mark> <mark>tiết</mark> ...",
+            "score": 9.537166353656637,
+            "pageRankScore": 0.0005438307882813108,
+            "crawledAt": "2026-11-27T04:56:24.437830577Z"
+          },
+          {
+            "title": "Nhà vườn chạy đua với thời tiết, lo đầu ra vụ hoa tết | Nội vụ và xã hội",
+            "url": "https://noivuxahoi.dantri.com.vn/doi-song-kinh-te-xa-hoi/nha-vuon-chay-dua-voi-thoi-tiet-lo-dau-ra-vu-hoa-tet-20261118171045565.htm",
+            "snippet": "... Kinh tế - Xã hội Nhà vườn chạy đua với <mark>thời</mark> <mark>tiết,</mark> lo đầu ra vụ hoa tết Thứ ba, 24/11/2026 - 17:15 <mark>Thời</mark> <mark>tiết</mark> ...",
+            "score": 9.482489232600534,
+            "pageRankScore": 0.00007905562570944732,
+            "crawledAt": "2026-11-28T14:04:17.343370504Z"
+          },
+          {
+            "title": "Nhà vườn chạy đua với thời tiết, lo đầu ra vụ hoa tết | Nội vụ và xã hội",
+            "url": "https://noivuxahoi.dantri.com.vn/print/20261118171045565.htm",
+            "snippet": "... bài này (Ctrl + P) Thứ ba, 24/11/2026 - 17:15 Nhà vườn chạy đua với <mark>thời</mark> <mark>tiết,</mark> lo đầu ra vụ hoa tết <mark>Thời</mark> <mark>tiết</mark> ...",
+            "score": 9.47567747731394,
+            "pageRankScore": 0.000016897554646195242,
+            "crawledAt": "2026-11-28T14:08:27.521285569Z"
+          },
+          {
+            "title": "Đường chỉ tay tiết lộ thời điểm bạn kết hôn? - Tuổi Trẻ Online",
+            "url": "https://cuoi.tuoitre.vn/duong-chi-tay-tiet-lo-thoi-diem-ban-ket-hon-100261124053026559.htm",
+            "snippet": "Đường chỉ tay <mark>tiết</mark> lộ <mark>thời</mark> điểm bạn kết hôn? HẢI THU Đăng lúc 07:35 | 24/11/2026 GMT+7 Hãy chọn hình có đường chỉ tay ...",
+            "score": 7.428567387162874,
+            "pageRankScore": 0.00008102352225240038,
+            "crawledAt": "2026-11-28T14:03:50.098370825Z"
+          },
+          {
+            "title": "Vua Charles III tiết lộ tiếc nuối lớn nhất trong thời thơ ấu - Ngôi sao",
+            "url": "https://ngoisao.vnexpress.net/vua-charles-iii-tiet-lo-tiec-nuoi-lon-nhat-trong-thoi-tho-au-5145015.html",
+            "snippet": "... Tiêu dùng Copy link thành công <mark>Thời</mark> cuộc Hoàng gia Thứ ba, 17/11/2026, 00:01 (GMT+7) Vua Charles III <mark>tiết</mark> lộ tiếc nuối lớn nhất <mark>thời</mark> ...",
+            "score": 7.387289041223284,
+            "pageRankScore": 0.00001766196672433386,
+            "crawledAt": "2026-11-28T14:07:39.949439394Z"
+          },
+          {
+            "title": "Bản tin thời sự, pháp luật, vụ án, giải trí và chính trị xã hội - Tuổi Trẻ Online",
+            "url": "https://tuoitre.vn/video/30s-nong.htm",
+            "snippet": "... trong bệnh viện; Tàu hỏa tông cháy xe buýt 30S Nóng 20/11/2026 Bản tin 30s nóng: Cháy lớn nhà tại máy giấy; Trao sổ <mark>tiết</mark> ...",
+            "score": 5.266302481601079,
+            "pageRankScore": 0.0005085533576018869,
+            "crawledAt": "2026-11-28T14:03:32.112475101Z"
+          }
+        ],
+        "droppedTerms": [],
+        "diagnostics": {
+          "originalQuery": "thời tiết",
+          "normalizedQuery": "thời tiết",
+          "queryTokens": [
+            "thời",
+            "tiết"
+          ],
+          "dictionaryTokens": [
+            "thời_tiết"
+          ],
+          "scorer": "BM25F (strict tiers v2; 60/20/15/5 configurable fields)",
+          "indexedDocuments": 11058,
+          "fieldIndexMatchCounts": {
+            "title": 354,
+            "description": 816,
+            "body": 6805,
+            "url": 298
+          },
+          "candidateCountBeforeFiltering": 6931,
+          "candidateCountAfterFiltering": 6931,
+          "candidateLimit": "none; top-K is applied after scoring every candidate",
+          "minimumScoreThreshold": "none",
+          "droppedTerms": [],
+          "page": 1,
+          "pageSize": 10,
+          "documents": [
+            {
+              "docId": 293,
+              "title": "Thời tiết - Dự báo hôm nay, ngày mai, 10 ngày tới ra sao",
+              "url": "https://thanhnien.vn/tien-ich/thoi-tiet.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2714080296907259,
+                "description": 0.14146905557029452,
+                "body": 0.11009645620902712,
+                "url": 0.014192812186589382,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.537166353656637,
+                "qualityScore": 0.2098715268063554,
+                "finalScore": 9.537166353656637
+              }
+            },
+            {
+              "docId": 815,
+              "title": "Dự báo thời tiết | VOV.VN",
+              "url": "https://english.vov.vn/du-bao-thoi-tiet",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.3487722944856567,
+                "description": 0.1025132968486401,
+                "body": 0.14365823730677815,
+                "url": 0.014192812186589382,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6091366408276644,
+                "qualityScore": 0.214249352614323,
+                "finalScore": 9.609136640827664
+              }
+            },
+            {
+              "docId": 1250,
+              "title": "Bản tin thời sự, pháp luật, vụ án, giải trí và chính trị xã hội - Tuổi Trẻ Online",
+              "url": "https://tuoitre.vn/video/30s-nong.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.06534893181941144,
+                "description": 0.11047309779524231,
+                "body": 0.09048045198642449,
+                "url": 0,
+                "tier": 2,
+                "exactAccents": true,
+                "fieldScore": 1.2663024816010782,
+                "qualityScore": 0.217636574066817,
+                "finalScore": 5.266302481601079
+              }
+            },
+            {
+              "docId": 1845,
+              "title": "Đường chỉ tay tiết lộ thời điểm bạn kết hôn? - Tuổi Trẻ Online",
+              "url": "https://cuoi.tuoitre.vn/duong-chi-tay-tiet-lo-thoi-diem-ban-ket-hon-100261124053026559.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2714080296907259,
+                "description": 0.029346927521172756,
+                "body": 0.11656591075570637,
+                "url": 0.011246519195269233,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.4285673871628743,
+                "qualityScore": 0.2027905068509914,
+                "finalScore": 7.428567387162874
+              }
+            },
+            {
+              "docId": 2783,
+              "title": "Nhà vườn chạy đua với thời tiết, lo đầu ra vụ hoa tết | Nội vụ và xã hội",
+              "url": "https://noivuxahoi.dantri.com.vn/doi-song-kinh-te-xa-hoi/nha-vuon-chay-dua-voi-thoi-tiet-lo-dau-ra-vu-hoa-tet-20261118171045565.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.23428710584802487,
+                "description": 0.10384597448818245,
+                "body": 0.13542671580380622,
+                "url": 0.008929436460519942,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.4824892326005334,
+                "qualityScore": 0.2027242668287034,
+                "finalScore": 9.482489232600534
+              }
+            },
+            {
+              "docId": 4427,
+              "title": "Thời tiết – dự báo thời tiết hôm nay và ngày mai - Tuổi Trẻ Online",
+              "url": "https://tuoitre.vn/thoi-tiet.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.3657703591595138,
+                "description": 0.1095421887355884,
+                "body": 0.14111773399846952,
+                "url": 0.015187493398119785,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6316177752916916,
+                "qualityScore": 0.21170036383103139,
+                "finalScore": 9.63161777529169
+              }
+            },
+            {
+              "docId": 4719,
+              "title": "Thời tiết hôm nay: Dự báo thời tiết, tin mưa bão mới nhất | Báo Dân trí",
+              "url": "https://dantri.com.vn/thoi-tiet.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.3507896301752927,
+                "description": 0.12794977764333562,
+                "body": 0.11998931048215429,
+                "url": 0.014673315140518067,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.6134020334413006,
+                "qualityScore": 0.20756158892804213,
+                "finalScore": 9.6134020334413
+              }
+            },
+            {
+              "docId": 8686,
+              "title": "Diễn đạt thời tiết lạnh trong tiếng Anh - VnExpress",
+              "url": "https://video.vnexpress.net/tin-tuc/giao-duc/dien-dat-thoi-tiet-lanh-trong-tieng-anh-3529248.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.3108034986341208,
+                "description": 0.09189905454232712,
+                "body": 0.1344407335163271,
+                "url": 0.010691648051588802,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.5478349347443638,
+                "qualityScore": 0.2004906556349698,
+                "finalScore": 9.547834934744364
+              }
+            },
+            {
+              "docId": 9360,
+              "title": "Vua Charles III tiết lộ tiếc nuối lớn nhất trong thời thơ ấu - Ngôi sao",
+              "url": "https://ngoisao.vnexpress.net/vua-charles-iii-tiet-lo-tiec-nuoi-lon-nhat-trong-thoi-tho-au-5145015.html",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.2552322252857153,
+                "description": 0,
+                "body": 0.1216225659364806,
+                "url": 0.010434250001088566,
+                "tier": 3,
+                "exactAccents": true,
+                "fieldScore": 1.3872890412232843,
+                "qualityScore": 0.20060779143259366,
+                "finalScore": 7.387289041223284
+              }
+            },
+            {
+              "docId": 10755,
+              "title": "Nhà vườn chạy đua với thời tiết, lo đầu ra vụ hoa tết | Nội vụ và xã hội",
+              "url": "https://noivuxahoi.dantri.com.vn/print/20261118171045565.htm",
+              "eligible": true,
+              "returned": true,
+              "excludedReason": null,
+              "scores": {
+                "title": 0.23428710584802487,
+                "description": 0.10384597448818245,
+                "body": 0.13754439697773288,
+                "url": 0,
+                "tier": 4,
+                "exactAccents": true,
+                "fieldScore": 1.47567747731394,
+                "qualityScore": 0.2005849151848654,
+                "finalScore": 9.47567747731394
+              }
+            }
+          ],
+          "indexPath": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\data\\index.json",
+          "corpusPath": "data/crawled-multi.json",
+          "indexFormat": 4,
+          "processId": 21416,
+          "cacheBypassed": true,
+          "note": "Page explanations shown here; complete posting IDs and every candidate explanation are in api-after-full.json.gz"
+        }
+      }
+    }
+  ]
+}

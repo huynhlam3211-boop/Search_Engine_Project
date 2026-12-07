@@ -1,0 +1,115 @@
+{
+  "batches": [
+    {
+      "batch": 1,
+      "files": 28,
+      "nodes": 447,
+      "edges": 966,
+      "skipped": []
+    },
+    {
+      "batch": 8,
+      "files": 12,
+      "nodes": 138,
+      "edges": 299,
+      "skipped": []
+    },
+    {
+      "batch": 10,
+      "files": 4,
+      "nodes": 55,
+      "edges": 128,
+      "skipped": []
+    },
+    {
+      "batch": 11,
+      "files": 2,
+      "nodes": 2,
+      "edges": 1,
+      "skipped": [
+        "backend/.dockerignore"
+      ]
+    },
+    {
+      "batch": 12,
+      "files": 2,
+      "nodes": 2,
+      "edges": 1,
+      "skipped": [
+        "desktop-app/.dockerignore"
+      ]
+    },
+    {
+      "batch": 13,
+      "files": 20,
+      "nodes": 20,
+      "edges": 0,
+      "skipped": [
+        ".archify/architecture-coccoc-plus-20261128-222941/crawling.html",
+        ".archify/architecture-coccoc-plus-20261128-222941/indexing.html",
+        ".archify/architecture-coccoc-plus-20261128-222941/query-processing.html"
+      ]
+    },
+    {
+      "batch": 14,
+      "files": 16,
+      "nodes": 16,
+      "edges": 0,
+      "skipped": [
+        ".archify/architecture-coccoc-plus-20261128-222941/ranking.html",
+        ".archify/architecture-coccoc-plus-20261128-222941/search-request-sequence.html",
+        ".archify/architecture-coccoc-plus-20261128-222941/system-architecture.html"
+      ]
+    },
+    {
+      "batch": 15,
+      "files": 7,
+      "nodes": 28,
+      "edges": 21,
+      "skipped": [
+        "crawl-stats.bat",
+        "crawl-stats.ps1",
+        "crawl.bat",
+        "start.bat",
+        "stop.bat"
+      ]
+    },
+    {
+      "batch": 16,
+      "files": 4,
+      "nodes": 4,
+      "edges": 0,
+      "skipped": [
+        "backend/src/main/resources/application.properties",
+        "backend/src/main/resources/vietnamese-bigrams.txt",
+        "backend/src/main/resources/vietnamese-stopwords.txt",
+        "backend/src/main/resources/vietnamese-words.txt"
+      ]
+    },
+    {
+      "batch": 17,
+      "files": 8,
+      "nodes": 8,
+      "edges": 0,
+      "skipped": []
+    },
+    {
+      "batch": 18,
+      "files": 25,
+      "nodes": 87,
+      "edges": 137,
+      "skipped": [
+        ".archify/architecture-coccoc-plus-20261128-222941/visual-check/indexing/indexing.visual-check.html",
+        ".archify/architecture-coccoc-plus-20261128-222941/visual-check/query-processing/query-processing.visual-check.html",
+        ".archify/architecture-coccoc-plus-20261128-222941/visual-check/system-architecture/system-architecture.visual-check.html",
+        ".gitattributes",
+        "backend/.mvn/wrapper/maven-wrapper.properties",
+        "backend/data/index.json.bak",
+        "backend/mvnw",
+        "backend/mvnw.cmd",
+        "backend/pom.xml"
+      ]
+    }
+  ],
+  "warnings": []
+}

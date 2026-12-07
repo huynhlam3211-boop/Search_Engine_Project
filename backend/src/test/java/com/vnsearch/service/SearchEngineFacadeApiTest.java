@@ -36,7 +36,8 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 @TestPropertySource(properties = {
         "app.index.data-path=target/test-data/index-should-not-exist.json",
-        "app.crawler.data-path=src/test/resources/fixtures/test-crawled-documents.json"
+        "app.crawler.data-path=src/test/resources/fixtures/test-crawled-documents.json",
+        "app.crawler.fallback-data-path=target/test-data/no-multi-corpus.json"
 })
 class SearchEngineFacadeApiTest {
 
@@ -99,5 +100,23 @@ class SearchEngineFacadeApiTest {
                 restTemplate.getForEntity(url("/api/search?q=test"), String.class).getStatusCode());
         assertEquals(HttpStatus.OK,
                 restTemplate.getForEntity(url("/api/health"), String.class).getStatusCode());
+    }
+
+    @Test
+    void diagnosticsBypassCacheAndPreserveResultOrder() throws Exception {
+        var mapper = new com.fasterxml.jackson.databind.ObjectMapper();
+        String plain = restTemplate.getForObject(url("/api/search?q={q}&size=2"), String.class, "máy tính");
+        String debug = restTemplate.getForObject(url("/api/search?q={q}&size=2&debug=true"), String.class, "máy tính");
+        var a = mapper.readTree(plain);
+        var b = mapper.readTree(debug);
+        assertFalse(a.has("diagnostics"));
+        assertEquals(a.get("results"), b.get("results"));
+        assertTrue(b.at("/diagnostics/cacheBypassed").asBoolean());
+        assertEquals("máy tính", b.at("/diagnostics/normalizedQuery").asText());
+        assertTrue(b.at("/diagnostics/fieldIndexMatchCounts/title").asInt() > 0);
+        assertTrue(b.at("/diagnostics/candidateCountAfterFiltering").asInt() >= b.get("results").size());
+        assertTrue(b.at("/diagnostics/documents/0/scores/tier").asInt() > 0);
+        String again = restTemplate.getForObject(url("/api/search?q={q}&size=2"), String.class, "máy tính");
+        assertFalse(mapper.readTree(again).has("diagnostics"));
     }
 }

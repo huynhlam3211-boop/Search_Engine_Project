@@ -58,6 +58,9 @@ public class InvertedIndex implements SearchIndex {
      */
     private final Map<Integer, byte[]> bodyTexts = new LinkedHashMap<>();
     private final Tokenizer tokenizer;
+    private FieldIndex fieldIndex = new FieldIndex();
+
+    @Override public FieldIndex fieldIndex() { return fieldIndex; }
     private final TermDictionary termDictionary = new TermDictionary();
 
     /** Tong so token cua ca corpus, giu san de tinh do dai trung binh trong O(1). */
@@ -122,6 +125,7 @@ public class InvertedIndex implements SearchIndex {
                             + ". Hay sap xep danh sach tai lieu truoc khi index.");
         }
         lastDocId = docId;
+        fieldIndex.add(doc);
 
         // Van ban than bai di duong RIENG, o dang nen. Ban luu trong `documents`
         // khong con truong do — neu giu ca hai thi khong tiet kiem duoc gi.
@@ -331,7 +335,7 @@ public class InvertedIndex implements SearchIndex {
      * trong tài liệu và chiếm phần lớn kích thước tệp chỉ mục.
      * Các định dạng <b>không đọc lẫn nhau được</b>.
      */
-    public static final int FORMAT_VERSION = 3;
+    public static final int FORMAT_VERSION = 4; // v4: separate field postings and lengths
 
     /**
      * Dung boi IndexPersistence de luu/nap toan bo trang thai index ra file.
@@ -371,7 +375,7 @@ public class InvertedIndex implements SearchIndex {
                       Map<String, CompressedPostings> index,
                       Map<Integer, WebDocument> documents,
                       Map<Integer, byte[]> bodyTexts,
-                      Map<Integer, Integer> docLength) {
+                      Map<Integer, Integer> docLength, FieldIndex.Data fields) {
     }
 
     IndexData exportData() {
@@ -382,7 +386,7 @@ public class InvertedIndex implements SearchIndex {
         // bodyTexts da o dang byte[]; Jackson tu ma hoa base64 khi ghi JSON,
         // cung co che dang dung cho posting list da nen.
         return new IndexData(FORMAT_VERSION, tokenizer.name(), compressed, documents,
-                bodyTexts, docLength);
+                bodyTexts, docLength, fieldIndex.exportData());
     }
 
     static InvertedIndex importData(IndexData data, Tokenizer tokenizer) {
@@ -399,6 +403,7 @@ public class InvertedIndex implements SearchIndex {
             result.bodyTexts.putAll(data.bodyTexts());
         }
         result.docLength.putAll(data.docLength());
+        result.fieldIndex = FieldIndex.importData(data.fields());
         // Nap lai tu file KHONG di qua addDocument, nen moi trang thai dan xuat
         // phai duoc tinh lai o day. Quen mot cai la loi im lang: totalTokens = 0
         // -> avgdl = 0 -> BM25 tra ve 0 cho MOI tai lieu.

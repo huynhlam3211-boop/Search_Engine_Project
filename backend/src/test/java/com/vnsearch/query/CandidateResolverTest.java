@@ -47,7 +47,7 @@ class CandidateResolverTest {
     }
 
     private CandidateResolver.ResolvedQuery resolve(String query) {
-        return CandidateResolver.resolve(index, parser.parse(query));
+        return CandidateResolver.resolveConjunctive(index, parser.parse(query), true);
     }
 
     @Test

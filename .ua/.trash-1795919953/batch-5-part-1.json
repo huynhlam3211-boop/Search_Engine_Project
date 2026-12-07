@@ -1,0 +1,1846 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "type": "file",
+      "name": "ContentParser.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "summary": "Extracts document title, description, body text, and declared language from downloaded jsoup HTML.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser",
+      "type": "class",
+      "name": "ContentParser",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "lineRange": [
+        29,
+        85
+      ],
+      "summary": "Extracts document title, description, body text, and declared language from downloaded jsoup HTML.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "type": "function",
+      "name": "ContentParser.parse",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "lineRange": [
+        38,
+        47
+      ],
+      "summary": "Dựng một WebDocument từ cây DOM đã tải. Tài liệu trả về chưa có docId (do CrawlerService gán sau) và chưa có outlink (do LinkExtractor điền sau, nếu trang vượt qua được bước kiểm tra trùng nội dung).",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractDeclaredLanguage",
+      "type": "function",
+      "name": "ContentParser.extractDeclaredLanguage",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "lineRange": [
+        59,
+        70
+      ],
+      "summary": "Ngôn ngữ mà trang tự khai , theo thứ tự ưu tiên → → og:locale. Đây mới chỉ là một gợi ý , không phải kết luận: rất nhiều mã nguồn website để mặc định lang=\"en\" trên toàn bộ site kể cả trang tiếng Việt. LanguageFilter sẽ ghi đè trường này bằng kết quả nhận diện theo nội dung, và chỉ dùng tới giá trị khai báo khi trang quá ngắn để có bằng chứng nội dung.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractMetaDescription",
+      "type": "function",
+      "name": "ContentParser.extractMetaDescription",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "lineRange": [
+        72,
+        78
+      ],
+      "summary": "Implements ContentParser.extractMetaDescription; returns meta != null ? meta.attr(\"content\").trim() : \"\".",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractBodyText",
+      "type": "function",
+      "name": "ContentParser.extractBodyText",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "lineRange": [
+        80,
+        84
+      ],
+      "summary": "Implements ContentParser.extractBodyText; returns clone.body() != null ? clone.body().text().trim() : \"\".",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "type": "file",
+      "name": "ContentStorage.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "summary": "Stores crawled documents by URL, attaches extracted outlinks, and saves or reloads the JSON corpus.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage",
+      "type": "class",
+      "name": "ContentStorage",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "lineRange": [
+        39,
+        138
+      ],
+      "summary": "Stores crawled documents by URL, attaches extracted outlinks, and saves or reloads the JSON corpus.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.save",
+      "type": "function",
+      "name": "ContentStorage.save",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "lineRange": [
+        47,
+        49
+      ],
+      "summary": "Lưu một tài liệu; trả về false nếu URL này đã có bản ghi (khi đó bản cũ được giữ nguyên).",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.applyOutlinks",
+      "type": "function",
+      "name": "ContentStorage.applyOutlinks",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "lineRange": [
+        71,
+        83
+      ],
+      "summary": "Gắn danh sách liên kết ra vào một tài liệu đã lưu. Vì sao outlinks tới SAU nội dung. Từ khi khối URL Extractor tách thành một Modular Service riêng, việc bóc liên kết không còn nằm trên đường chạy của crawler nữa: crawler lưu trang rồi đẩy lên bus, service bóc liên kết xong mới gửi ngược lại qua com.vnsearch.crawler.bus.OutlinksExtracted. Ở chế độ in-process việc gửi ngược đó xảy ra đồng bộ ngay trong cùng lời gọi; ở chế độ Kafka nó tới sau vài c…",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.size",
+      "type": "function",
+      "name": "ContentStorage.size",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "lineRange": [
+        85,
+        87
+      ],
+      "summary": "Implements ContentStorage.size; returns byUrl.size().",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.all",
+      "type": "function",
+      "name": "ContentStorage.all",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "lineRange": [
+        90,
+        92
+      ],
+      "summary": "Bản sao danh sách tài liệu đã lưu.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.saveToJson",
+      "type": "function",
+      "name": "ContentStorage.saveToJson",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "lineRange": [
+        109,
+        131
+      ],
+      "summary": "Ghi danh sách tài liệu ra file JSON (Jackson), tạo thư mục cha nếu chưa có. Ghi qua tệp tạm rồi đổi tên, chứ không ghi thẳng. Corpus thật nặng vài chục MB nên việc ghi kéo dài cả giây. Ghi đè trực tiếp thì trong suốt khoảng đó tệp đích ở trạng thái dở dang, và một lần Ctrl+C hay mất điện đúng lúc sẽ để lại một tệp JSON cụt — mất luôn corpus CŨ vốn đang hoàn chỉnh, đổi lấy corpus mới cũng hỏng. Đổi tên là thao tác nguyên tử ở mức hệ tệp: tệp đích …",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.loadFromJson",
+      "type": "function",
+      "name": "ContentStorage.loadFromJson",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "lineRange": [
+        133,
+        137
+      ],
+      "summary": "Implements ContentStorage.loadFromJson; returns new ArrayList<>(List.of(docs)).",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "type": "file",
+      "name": "LanguageFilter.java",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "summary": "Accepts supported Vietnamese/English content using declared-language and text evidence while recording language counts.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "type": "class",
+      "name": "LanguageFilter",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        76,
+        370
+      ],
+      "summary": "Accepts supported Vietnamese/English content using declared-language and text evidence while recording language counts.",
+      "tags": [
+        "crawler",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "type": "function",
+      "name": "LanguageFilter.accept",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        186,
+        209
+      ],
+      "summary": "Nhánh quyết định của khối: trang này có được vào corpus không? Luôn ghi mã ngôn ngữ đã nhận diện vào tài liệu , kể cả khi loại — tài liệu được giữ thì mang theo nhãn dùng được về sau (lọc kết quả theo ngôn ngữ, chọn bộ tách từ đúng cho tiếng Anh và tiếng Việt). @return true nếu trang là tiếng Việt, tiếng Anh, hoặc quá ngắn để kết luận",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.detect",
+      "type": "function",
+      "name": "LanguageFilter.detect",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        220,
+        299
+      ],
+      "summary": "Nhận diện ngôn ngữ của một đoạn văn bản. @param declaredLang giá trị đã chuẩn hoá (có thể null) — chỉ dùng khi bằng chứng nội dung không đủ @return #VIETNAMESE, #ENGLISH, #UNDETERMINED, #OTHER_LATIN, hoặc mã ngôn ngữ của hệ chữ ngoại lai",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.normalizeLanguageTag",
+      "type": "function",
+      "name": "LanguageFilter.normalizeLanguageTag",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        302,
+        316
+      ],
+      "summary": "Rút thẻ ngôn ngữ chính từ : \"en-US\" -> \"en\".",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.isViOrEn",
+      "type": "function",
+      "name": "LanguageFilter.isViOrEn",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        318,
+        320
+      ],
+      "summary": "Implements LanguageFilter.isViOrEn; returns VIETNAMESE.equals(code) || ENGLISH.equals(code).",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedVietnameseCount",
+      "type": "function",
+      "name": "LanguageFilter.getAcceptedVietnameseCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        322,
+        324
+      ],
+      "summary": "Returns acceptedVietnamese.get() from LanguageFilter.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedEnglishCount",
+      "type": "function",
+      "name": "LanguageFilter.getAcceptedEnglishCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        326,
+        328
+      ],
+      "summary": "Returns acceptedEnglish.get() from LanguageFilter.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedUndeterminedCount",
+      "type": "function",
+      "name": "LanguageFilter.getAcceptedUndeterminedCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        331,
+        333
+      ],
+      "summary": "Số trang được giữ vì quá ngắn để kết luận ngôn ngữ.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getRejectedCount",
+      "type": "function",
+      "name": "LanguageFilter.getRejectedCount",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        335,
+        337
+      ],
+      "summary": "Returns rejected.get() from LanguageFilter.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getRejectedByLanguage",
+      "type": "function",
+      "name": "LanguageFilter.getRejectedByLanguage",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        340,
+        346
+      ],
+      "summary": "Bảng \"ngôn ngữ bị loại -> số trang\", sắp giảm dần khi in ra báo cáo.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.main",
+      "type": "function",
+      "name": "LanguageFilter.main",
+      "filePath": "backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "lineRange": [
+        349,
+        369
+      ],
+      "summary": "Runs the LanguageFilter standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "crawler",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "type": "file",
+      "name": "SparseMatrix.java",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "summary": "Builds sparse rows in adjacency-list form, freezes them to CSR primitive arrays, and multiplies vectors for PageRank.",
+      "tags": [
+        "datastructure",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "type": "class",
+      "name": "SparseMatrix",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        49,
+        246
+      ],
+      "summary": "Builds sparse rows in adjacency-list form, freezes them to CSR primitive arrays, and multiplies vectors for PageRank.",
+      "tags": [
+        "datastructure",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.SparseMatrix",
+      "type": "function",
+      "name": "SparseMatrix.SparseMatrix",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        72,
+        79
+      ],
+      "summary": "Initializes SparseMatrix from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getRows",
+      "type": "function",
+      "name": "SparseMatrix.getRows",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        81,
+        83
+      ],
+      "summary": "Returns rows from SparseMatrix.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getCols",
+      "type": "function",
+      "name": "SparseMatrix.getCols",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        85,
+        87
+      ],
+      "summary": "Returns cols from SparseMatrix.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "type": "function",
+      "name": "SparseMatrix.isFrozen",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        90,
+        92
+      ],
+      "summary": "Đã đông cứng sang CSR chưa.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.set",
+      "type": "function",
+      "name": "SparseMatrix.set",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        104,
+        112
+      ],
+      "summary": "O(1) khấu hao — thêm một phần tử khác 0 vào vị trí (row, col). Lưu ý về ngữ nghĩa: đây là phép THÊM, không phải phép GÁN ĐÈ. Gọi hai lần cùng một (row, col) sẽ tạo HAI mục, và #multiply cộng cả hai. Người gọi (PageRankService) đảm bảo không trùng nhờ LinkExtractor đã khử trùng outlink bằng LinkedHashSet. @throws IllegalStateException nếu ma trận đã bị đông cứng",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.freeze",
+      "type": "function",
+      "name": "SparseMatrix.freeze",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        122,
+        148
+      ],
+      "summary": "Converts mutable row adjacency lists into CSR row-pointer, column-index and value arrays and releases row objects.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiply",
+      "type": "function",
+      "name": "SparseMatrix.multiply",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        157,
+        168
+      ],
+      "summary": "Checks vector dimension and delegates multiplication to CSR or adjacency-list traversal.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyCsr",
+      "type": "function",
+      "name": "SparseMatrix.multiplyCsr",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        174,
+        183
+      ],
+      "summary": "Nhân trên CSR: hai mảng nguyên thuỷ liên tục, không dereference object nào trong vòng lặp nóng.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyAdjacencyList",
+      "type": "function",
+      "name": "SparseMatrix.multiplyAdjacencyList",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        185,
+        193
+      ],
+      "summary": "Implements SparseMatrix.multiplyAdjacencyList; executes the source-defined multiplyAdjacencyList operation.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.nnz",
+      "type": "function",
+      "name": "SparseMatrix.nnz",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        196,
+        205
+      ],
+      "summary": "Tổng số phần tử khác 0 (nnz) — dùng để báo cáo độ thưa trong DSA-REPORT.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.density",
+      "type": "function",
+      "name": "SparseMatrix.density",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        208,
+        211
+      ],
+      "summary": "Độ thưa nnz/(rows*cols) — càng nhỏ thì biểu diễn thưa càng có lợi.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.estimatedBytes",
+      "type": "function",
+      "name": "SparseMatrix.estimatedBytes",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        214,
+        223
+      ],
+      "summary": "Ước lượng bộ nhớ theo chế độ hiện tại, dùng để báo cáo.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "type": "function",
+      "name": "SparseMatrix.main",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "lineRange": [
+        226,
+        245
+      ],
+      "summary": "Runs the SparseMatrix standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "type": "file",
+      "name": "SyllableTrie.java",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "summary": "Interns syllables and stores trie transitions in primitive arrays and an open-addressed long-key hash table for segmentation.",
+      "tags": [
+        "datastructure",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie",
+      "type": "class",
+      "name": "SyllableTrie",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        63,
+        302
+      ],
+      "summary": "Interns syllables and stores trie transitions in primitive arrays and an open-addressed long-key hash table for segmentation.",
+      "tags": [
+        "datastructure",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.SyllableTrie@98",
+      "type": "function",
+      "name": "SyllableTrie.SyllableTrie",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        98,
+        100
+      ],
+      "summary": "Initializes SyllableTrie from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.SyllableTrie@106",
+      "type": "function",
+      "name": "SyllableTrie.SyllableTrie",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        106,
+        113
+      ],
+      "summary": "Initializes SyllableTrie from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.tableSizeFor",
+      "type": "function",
+      "name": "SyllableTrie.tableSizeFor",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        116,
+        122
+      ],
+      "summary": "Luy thua cua 2 nho nhat khong nho hon n (toi thieu 16).",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.hash",
+      "type": "function",
+      "name": "SyllableTrie.hash",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        134,
+        142
+      ],
+      "summary": "Tron bit cua khoa truoc khi lay du. Khoa cua ta la (nutCha 32 bit cao — chinh la nut cha — bi vut di hoan toan : moi canh xuat phat tu cung mot am tiet se do vao cung mot o, bat ke cha la ai. Am tiet pho bien nhu \"cua\" xuat hien duoi hang nghin nut cha khac nhau, va tat ca se xep thanh mot chuoi tham do dai — bien O(1) thanh O(n). Ham tron cua splitmix64 rai anh huong cua ca 64 bit len cac bit thap.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.edgeKey",
+      "type": "function",
+      "name": "SyllableTrie.edgeKey",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        144,
+        146
+      ],
+      "summary": "Implements SyllableTrie.edgeKey; returns ((long) parent << 32) | (syllableId & 0xFFFFFFFFL).",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.intern",
+      "type": "function",
+      "name": "SyllableTrie.intern",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        154,
+        162
+      ],
+      "summary": "Tra id cua mot am tiet, cap id moi neu chua tung gap. Chi dung khi NAP tu dien. Luc tra cuu hay dung #idOf de tranh lam phinh bang bang nhung am tiet chi xuat hien trong van ban dau vao.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.idOf",
+      "type": "function",
+      "name": "SyllableTrie.idOf",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        165,
+        168
+      ],
+      "summary": "Id cua am tiet, hoac #NONE neu tu dien chua bao gio thay am tiet nay.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.insert",
+      "type": "function",
+      "name": "SyllableTrie.insert",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        176,
+        188
+      ],
+      "summary": "Them mot tu vao trie. @param syllables cac am tiet cua tu, theo thu tu @param wordWeight trong so cua tu; phai &gt; 0 vi 0 la dau hieu \"khong phai tu\"",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.childOrCreate",
+      "type": "function",
+      "name": "SyllableTrie.childOrCreate",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        191,
+        208
+      ],
+      "summary": "Tim canh; neu chua co thi tao nut moi.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.allocateNode",
+      "type": "function",
+      "name": "SyllableTrie.allocateNode",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        210,
+        218
+      ],
+      "summary": "Implements SyllableTrie.allocateNode; returns nodeCount++.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.growEdgeTable",
+      "type": "function",
+      "name": "SyllableTrie.growEdgeTable",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        220,
+        239
+      ],
+      "summary": "Implements SyllableTrie.growEdgeTable; executes the source-defined growEdgeTable operation.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.root",
+      "type": "function",
+      "name": "SyllableTrie.root",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        242,
+        244
+      ],
+      "summary": "Nut goc.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.child",
+      "type": "function",
+      "name": "SyllableTrie.child",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        253,
+        269
+      ],
+      "summary": "Con cua node theo canh syllableId, hoac #NONE. Tra ve #NONE co nghia manh hon \"khong phai tu\": khong co tu nao trong tu dien bat dau bang tien to nay , nen ben goi cat nhanh duoc ngay. Do la thong tin ma HashSet khong bao gio cung cap.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.weightAt",
+      "type": "function",
+      "name": "SyllableTrie.weightAt",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        272,
+        274
+      ],
+      "summary": "Trong so cua tu ket thuc tai node; 0 neu nut nay khong ket thuc tu nao.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.isWord",
+      "type": "function",
+      "name": "SyllableTrie.isWord",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        277,
+        279
+      ],
+      "summary": "true neu co mot tu ket thuc dung tai node.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.syllableCount",
+      "type": "function",
+      "name": "SyllableTrie.syllableCount",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        282,
+        284
+      ],
+      "summary": "So am tiet phan biet da noi suy.",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.nodeCount",
+      "type": "function",
+      "name": "SyllableTrie.nodeCount",
+      "filePath": "backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "lineRange": [
+        287,
+        289
+      ],
+      "summary": "So nut cua trie (ke ca nut goc).",
+      "tags": [
+        "method",
+        "datastructure",
+        "implementation"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractDeclaredLanguage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractDeclaredLanguage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractMetaDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractMetaDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractBodyText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractBodyText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentParser.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractMetaDescription",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.extractDeclaredLanguage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setMetaDescription",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setLanguage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentParser.java:ContentParser.parse",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setCrawledAt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.save",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.applyOutlinks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.applyOutlinks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.all",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.all",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.saveToJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.saveToJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.loadFromJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.loadFromJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.save",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/ContentStorage.java:ContentStorage.applyOutlinks",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setOutlinks",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.detect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.detect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.normalizeLanguageTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.normalizeLanguageTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.isViOrEn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.isViOrEn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedVietnameseCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedVietnameseCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedEnglishCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedEnglishCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedUndeterminedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getAcceptedUndeterminedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getRejectedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getRejectedCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getRejectedByLanguage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.getRejectedByLanguage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java",
+      "target": "file:backend/src/main/java/com/vnsearch/model/WebDocument.java",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.detect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.detect",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.normalizeLanguageTag",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.detect",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.isViOrEn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getTitle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getBodyText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.getLanguage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.accept",
+      "target": "function:backend/src/main/java/com/vnsearch/model/WebDocument.java:WebDocument.setLanguage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.main",
+      "target": "function:backend/src/main/java/com/vnsearch/crawler/LanguageFilter.java:LanguageFilter.detect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.SparseMatrix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.SparseMatrix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getRows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getRows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getCols",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getCols",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.set",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.set",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.freeze",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.freeze",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyCsr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyCsr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyAdjacencyList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyAdjacencyList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.nnz",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.nnz",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.density",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.density",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.estimatedBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.estimatedBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.set",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.freeze",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiply",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiply",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyCsr",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiply",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiplyAdjacencyList",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.nnz",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.density",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.nnz",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.estimatedBytes",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.nnz",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.estimatedBytes",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.isFrozen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.set",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.multiply",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.estimatedBytes",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.freeze",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.nnz",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getRows",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.getCols",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.main",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SparseMatrix.java:SparseMatrix.density",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "target": "class:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.SyllableTrie@98",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.SyllableTrie@98",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.SyllableTrie@106",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.SyllableTrie@106",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.tableSizeFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.tableSizeFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.hash",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.hash",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.edgeKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie",
+      "target": "function:backend/src/main/java/com/vnsearch/datastructure/SyllableTrie.java:SyllableTrie.edgeKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,1834 @@
+{
+  "nodes": [
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTTwoTailed",
+      "type": "function",
+      "name": "SignificanceTest.studentTTwoTailed",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        228,
+        237
+      ],
+      "summary": "p-value hai phía của phân phối Student với df bậc tự do. Dùng đồng nhất thức nối phân phối t với hàm beta không hoàn chỉnh: P(|T| &gt;= |t|) = I_x(df/2, 1/2), x = df / (df + t²) Kiểm chứng được bằng dạng đóng ở hai bậc tự do nhỏ: df = 1 cho phân phối Cauchy 1 − (2/π)·arctan|t|, df = 2 cho 1 − |t|/sqrt(2 + t²).",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTQuantile975",
+      "type": "function",
+      "name": "SignificanceTest.studentTQuantile975",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        247,
+        262
+      ],
+      "summary": "Phân vị 97,5 % của phân phối Student — nửa độ rộng khoảng tin cậy 95 %. Không tra bảng mà nghịch đảo số học chính hàm phân phối ở trên bằng chia đôi: #studentTTwoTailed đơn điệu giảm theo t, nên chia đôi hội tụ chắc chắn. Nhờ vậy đúng với MỌI bậc tự do, kể cả những giá trị không có trong bảng in sẵn.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.regularizedIncompleteBeta",
+      "type": "function",
+      "name": "SignificanceTest.regularizedIncompleteBeta",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        272,
+        285
+      ],
+      "summary": "Hàm beta không hoàn chỉnh chính quy hoá I_x(a, b). Cài theo Numerical Recipes: dùng phân số liên tục, và đổi vế khi x nằm ở phía hội tụ chậm nhờ đồng nhất thức I_x(a,b) = 1 − I_{1−x(b,a)}. Không đổi vế thì phân số liên tục cần số vòng lặp tăng vọt ở đuôi phân phối — đúng chỗ ta quan tâm nhất.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.betaContinuedFraction",
+      "type": "function",
+      "name": "SignificanceTest.betaContinuedFraction",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        288,
+        339
+      ],
+      "summary": "Phân số liên tục của hàm beta không hoàn chỉnh, khai triển theo thuật toán Lentz cải biên.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.logGamma",
+      "type": "function",
+      "name": "SignificanceTest.logGamma",
+      "filePath": "backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "lineRange": [
+        349,
+        366
+      ],
+      "summary": "ln Γ(z) theo xấp xỉ Lanczos (g = 7, 9 hệ số). Trả về logarit chứ không phải chính Γ(z): hàm gamma tràn double ngay từ z ≈ 171, trong khi ở đây nó chỉ xuất hiện dưới dạng hiệu của các logarit nên tính thẳng trong miền log vừa an toàn vừa chính xác hơn.",
+      "tags": [
+        "method",
+        "eval",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "type": "file",
+      "name": "ArrayPostingCursor.java",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "summary": "Traverses sorted in-memory postings and skips ahead with exponential search followed by binary search.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "type": "class",
+      "name": "ArrayPostingCursor",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "lineRange": [
+        15,
+        108
+      ],
+      "summary": "Traverses sorted in-memory postings and skips ahead with exponential search followed by binary search.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.ArrayPostingCursor",
+      "type": "function",
+      "name": "ArrayPostingCursor.ArrayPostingCursor",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "lineRange": [
+        20,
+        23
+      ],
+      "summary": "Initializes ArrayPostingCursor from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.docId",
+      "type": "function",
+      "name": "ArrayPostingCursor.docId",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "lineRange": [
+        25,
+        28
+      ],
+      "summary": "Implements ArrayPostingCursor.docId; returns index < postings.size() ? postings.get(index).docId() : NO_MORE.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.termFrequency",
+      "type": "function",
+      "name": "ArrayPostingCursor.termFrequency",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "lineRange": [
+        30,
+        33
+      ],
+      "summary": "Implements ArrayPostingCursor.termFrequency; returns index < postings.size() ? postings.get(index).termFrequency() : 0.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.positions",
+      "type": "function",
+      "name": "ArrayPostingCursor.positions",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "lineRange": [
+        37,
+        40
+      ],
+      "summary": "Implements ArrayPostingCursor.positions; returns index < postings.size() ? postings.get(index).positions() : EMPTY_POSITIONS.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.next",
+      "type": "function",
+      "name": "ArrayPostingCursor.next",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "lineRange": [
+        42,
+        48
+      ],
+      "summary": "Implements ArrayPostingCursor.next; returns index < postings.size().",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.size",
+      "type": "function",
+      "name": "ArrayPostingCursor.size",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "lineRange": [
+        50,
+        53
+      ],
+      "summary": "Implements ArrayPostingCursor.size; returns postings.size().",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.skipTo",
+      "type": "function",
+      "name": "ArrayPostingCursor.skipTo",
+      "filePath": "backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "lineRange": [
+        69,
+        107
+      ],
+      "summary": "Brackets a target by exponentially increasing steps and binary-searches the first posting at or after the target.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "type": "file",
+      "name": "CompressedPostings.java",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "summary": "Encodes posting doc IDs and cumulative position offsets with delta/VByte encoding and position segments separately.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings",
+      "type": "class",
+      "name": "CompressedPostings",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "lineRange": [
+        76,
+        152
+      ],
+      "summary": "Encodes posting doc IDs and cumulative position offsets with delta/VByte encoding and position segments separately.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.of",
+      "type": "function",
+      "name": "CompressedPostings.of",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "lineRange": [
+        87,
+        124
+      ],
+      "summary": "Validates frequency equals position count, builds cumulative offsets, and delta/VByte-encodes doc IDs, offsets and per-document positions.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.toPostings",
+      "type": "function",
+      "name": "CompressedPostings.toPostings",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "lineRange": [
+        127,
+        146
+      ],
+      "summary": "Decodes doc IDs and offsets, derives frequencies by adjacent offset differences, and reconstructs each position segment.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.totalBytes",
+      "type": "function",
+      "name": "CompressedPostings.totalBytes",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "lineRange": [
+        149,
+        151
+      ],
+      "summary": "Tổng số byte của ba mảng — dùng cho thống kê kích thước chỉ mục.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "type": "file",
+      "name": "CompressedText.java",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "summary": "Compresses UTF-8 body text and decompresses it on demand for selected result snippets.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText",
+      "type": "class",
+      "name": "CompressedText",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "lineRange": [
+        43,
+        88
+      ],
+      "summary": "Compresses UTF-8 body text and decompresses it on demand for selected result snippets.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.CompressedText",
+      "type": "function",
+      "name": "CompressedText.CompressedText",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "lineRange": [
+        50,
+        51
+      ],
+      "summary": "Initializes CompressedText from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.compress",
+      "type": "function",
+      "name": "CompressedText.compress",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "lineRange": [
+        54,
+        74
+      ],
+      "summary": "Nen mot chuoi thanh mang byte. null hoac rong cho ra mang rong.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.decompress",
+      "type": "function",
+      "name": "CompressedText.decompress",
+      "filePath": "backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "lineRange": [
+        77,
+        87
+      ],
+      "summary": "Giai nen mang byte do #compress tao ra.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "type": "file",
+      "name": "TermDictionary.java",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "summary": "Interns equal term strings in an index-local map to reuse stored vocabulary keys.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "type": "class",
+      "name": "TermDictionary",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "lineRange": [
+        41,
+        100
+      ],
+      "summary": "Interns equal term strings in an index-local map to reuse stored vocabulary keys.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.TermDictionary@45",
+      "type": "function",
+      "name": "TermDictionary.TermDictionary",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "lineRange": [
+        45,
+        47
+      ],
+      "summary": "Initializes TermDictionary from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.TermDictionary@49",
+      "type": "function",
+      "name": "TermDictionary.TermDictionary",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "lineRange": [
+        49,
+        51
+      ],
+      "summary": "Initializes TermDictionary from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.intern",
+      "type": "function",
+      "name": "TermDictionary.intern",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "lineRange": [
+        61,
+        67
+      ],
+      "summary": "O(L) - tra ve instance CHUAN TAC cua chuoi. Moi lan goi voi noi dung giong nhau deu tra ve CUNG MOT object. putIfAbsent lam ca hai viec trong MOT lan bam: tra cuu va chen neu chua co. Viet bang containsKey roi put se bam hai lan.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.size",
+      "type": "function",
+      "name": "TermDictionary.size",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "lineRange": [
+        70,
+        72
+      ],
+      "summary": "So term phan biet dang giu — dung cho thong ke va bao cao.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.estimatedBytes",
+      "type": "function",
+      "name": "TermDictionary.estimatedBytes",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "lineRange": [
+        75,
+        81
+      ],
+      "summary": "Uoc luong bo nho tiet kiem duoc so voi viec giu rieng moi lan xuat hien.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.clear",
+      "type": "function",
+      "name": "TermDictionary.clear",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "lineRange": [
+        83,
+        85
+      ],
+      "summary": "Implements TermDictionary.clear; executes the source-defined clear operation.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.main",
+      "type": "function",
+      "name": "TermDictionary.main",
+      "filePath": "backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "lineRange": [
+        88,
+        99
+      ],
+      "summary": "Runs the TermDictionary standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "type": "file",
+      "name": "VByteCodec.java",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "summary": "Encodes nonnegative integer deltas with variable bytes and decodes sorted arrays or reset position segments.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "type": "class",
+      "name": "VByteCodec",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        53,
+        241
+      ],
+      "summary": "Encodes nonnegative integer deltas with variable bytes and decodes sorted arrays or reset position segments.",
+      "tags": [
+        "index",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.VByteCodec",
+      "type": "function",
+      "name": "VByteCodec.VByteCodec",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        55,
+        56
+      ],
+      "summary": "Initializes VByteCodec from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSorted",
+      "type": "function",
+      "name": "VByteCodec.encodeSorted",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        66,
+        85
+      ],
+      "summary": "O(n) - nen mot danh sach so nguyen KHONG AM, SAP XEP TANG DAN bang delta + VByte. @param sorted danh sach da sap xep tang dan (khong bi sua doi) @return mang byte da nen @throws IllegalArgumentException neu danh sach khong tang dan hoac co so am",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSorted",
+      "type": "function",
+      "name": "VByteCodec.decodeSorted",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        93,
+        108
+      ],
+      "summary": "O(n) - giai nen danh sach da nen boi #encodeSorted. @param data mang byte da nen @param count so phan tu (phai luu rieng, vi VByte khong tu mo ta do dai)",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSegments",
+      "type": "function",
+      "name": "VByteCodec.encodeSegments",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        126,
+        144
+      ],
+      "summary": "O(tong n) - nen NHIEU danh sach tang dan vao MOT mang byte lien tuc. Vi sao can ham nay. Danh sach vi tri (positions) cua mot term duoc luu RIENG cho tung posting. Neu noi tat ca lai roi delta hoa mot lan, delta se AM tai moi ranh gioi posting (vi tri cua doc sau bat dau lai tu 0), ma VByte chi ma hoa duoc so khong am. Vi vay moi doan phai duoc delta hoa DOC LAP — previous reset ve 0 dau moi doan. Do dai tung doan KHONG duoc luu o day; nguoi goi …",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSegments",
+      "type": "function",
+      "name": "VByteCodec.decodeSegments",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        156,
+        171
+      ],
+      "summary": "O(tong n) - giai nen mang byte do #encodeSegments tao ra. Doc TUAN TU: sau khi doc xong doan i, con tro byte dung o dau doan i+1. Nho vay khong can luu vi tri byte bat dau cua tung doan — chi can biet SO PHAN TU cua tung doan. @param data mang byte da nen @param counts so phan tu cua tung doan, theo dung thu tu luc ma hoa",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.writeVInt",
+      "type": "function",
+      "name": "VByteCodec.writeVInt",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        174,
+        180
+      ],
+      "summary": "Ghi mot so khong am theo VByte: 7 bit du lieu moi byte, bit cao la co \"con nua\".",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.readVInt",
+      "type": "function",
+      "name": "VByteCodec.readVInt",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        189,
+        207
+      ],
+      "summary": "Doc mot so VByte tu data bat dau tai position. Tra ve gia tri dong goi trong mot long: 32 bit thap la gia tri doc duoc, 32 bit cao la vi tri doc tiep theo. Dong goi thay vi tra ve hai gia tri de tranh cap phat object trong vong lap nong.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodedSize",
+      "type": "function",
+      "name": "VByteCodec.encodedSize",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        210,
+        217
+      ],
+      "summary": "So byte ma value chiem khi ma hoa VByte — dung de bao cao ty le nen.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.main",
+      "type": "function",
+      "name": "VByteCodec.main",
+      "filePath": "backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "lineRange": [
+        220,
+        240
+      ],
+      "summary": "Runs the VByteCodec standalone demonstration or evaluation entry point declared in this source file.",
+      "tags": [
+        "method",
+        "index",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "type": "file",
+      "name": "SnippetBuilder.java",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "summary": "Splits body text into words, finds a keyword-dense sliding window, and emits escaped HTML with mark tags.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder",
+      "type": "class",
+      "name": "SnippetBuilder",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "lineRange": [
+        21,
+        134
+      ],
+      "summary": "Splits body text into words, finds a keyword-dense sliding window, and emits escaped HTML with mark tags.",
+      "tags": [
+        "ranking",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.SnippetBuilder@32",
+      "type": "function",
+      "name": "SnippetBuilder.SnippetBuilder",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "lineRange": [
+        32,
+        34
+      ],
+      "summary": "Initializes SnippetBuilder from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.SnippetBuilder@36",
+      "type": "function",
+      "name": "SnippetBuilder.SnippetBuilder",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "lineRange": [
+        36,
+        41
+      ],
+      "summary": "Initializes SnippetBuilder from its declared constructor arguments and validates inputs where required.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.build",
+      "type": "function",
+      "name": "SnippetBuilder.build",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "lineRange": [
+        49,
+        68
+      ],
+      "summary": "Splits body text, computes word matches, locates the best fixed-width window and renders escaped highlighted HTML.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.findBestWindow",
+      "type": "function",
+      "name": "SnippetBuilder.findBestWindow",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "lineRange": [
+        71,
+        94
+      ],
+      "summary": "Maintains the count of matched words while shifting a window one word at a time.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.render",
+      "type": "function",
+      "name": "SnippetBuilder.render",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "lineRange": [
+        96,
+        116
+      ],
+      "summary": "Implements SnippetBuilder.render; returns snippet.toString().",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.escapeHtml",
+      "type": "function",
+      "name": "SnippetBuilder.escapeHtml",
+      "filePath": "backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "lineRange": [
+        128,
+        133
+      ],
+      "summary": "Thoat ky tu HTML truoc khi ghep vao chuoi co the. Truoc day noi dung tai lieu duoc chen THANG vao chuoi HTML. ContentParser da loai the khoi DOM nen ma script khong lot vao bodyText, nhung mot bai viet co VAN BAN alert(1) (vi du bai ve XSS) thi van lot — va client render bang innerHTML se thuc thi no. Day la mot lo hong XSS phan chieu that su, khong phai gia dinh.",
+      "tags": [
+        "method",
+        "ranking",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "type": "file",
+      "name": "CrawlStatus.java",
+      "filePath": "backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "summary": "Defines crawl-job lifecycle states and the allowed next-state/terminal checks.",
+      "tags": [
+        "service",
+        "source-code",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus",
+      "type": "class",
+      "name": "CrawlStatus",
+      "filePath": "backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "lineRange": [
+        36,
+        81
+      ],
+      "summary": "Defines crawl-job lifecycle states and the allowed next-state/terminal checks.",
+      "tags": [
+        "service",
+        "source-code",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus.canTransitionTo",
+      "type": "function",
+      "name": "CrawlStatus.canTransitionTo",
+      "filePath": "backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "lineRange": [
+        71,
+        71
+      ],
+      "summary": "Tu trang thai nay co duoc phep chuyen sang next khong.",
+      "tags": [
+        "method",
+        "service",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus.isTerminal",
+      "type": "function",
+      "name": "CrawlStatus.isTerminal",
+      "filePath": "backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "lineRange": [
+        78,
+        80
+      ],
+      "summary": "Trang thai cuoi (khong con chuyen tiep nao). Tang UI dung de biet khi nao ngung hoi lai — truoc day phai so chuoi voi \"DONE\" va \"FAILED\" rai rac o nhieu noi.",
+      "tags": [
+        "method",
+        "service",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "type": "file",
+      "name": "CheckpointCrawlListenerTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "summary": "Test fixtures and regression assertions for CheckpointCrawlListener.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest",
+      "type": "class",
+      "name": "CheckpointCrawlListenerTest",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "lineRange": [
+        17,
+        73
+      ],
+      "summary": "Test fixtures and regression assertions for CheckpointCrawlListener.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.firstCheckpointIsAlwaysAllowed",
+      "type": "function",
+      "name": "CheckpointCrawlListenerTest.firstCheckpointIsAlwaysAllowed",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "lineRange": [
+        21,
+        27
+      ],
+      "summary": "Tests first checkpoint is always allowed using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.writesEveryNWhileCorpusIsSmall",
+      "type": "function",
+      "name": "CheckpointCrawlListenerTest.writesEveryNWhileCorpusIsSmall",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "lineRange": [
+        29,
+        36
+      ],
+      "summary": "Tests writes every n while corpus is small using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTQuantile975",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTQuantile975",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.regularizedIncompleteBeta",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.regularizedIncompleteBeta",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.betaContinuedFraction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.betaContinuedFraction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.logGamma",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.logGamma",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.mean",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.standardError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTTwoTailed",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTQuantile975",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.pairedTest",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.randomizationTwoTailed",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTTwoTailed",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.regularizedIncompleteBeta",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTQuantile975",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.studentTTwoTailed",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.regularizedIncompleteBeta",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.logGamma",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.regularizedIncompleteBeta",
+      "target": "function:backend/src/main/java/com/vnsearch/eval/SignificanceTest.java:SignificanceTest.betaContinuedFraction",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "target": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.ArrayPostingCursor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.ArrayPostingCursor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.docId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.docId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.termFrequency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.termFrequency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.positions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.positions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.next",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.next",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.skipTo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "target": "function:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor.skipTo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/ArrayPostingCursor.java:ArrayPostingCursor",
+      "target": "class:backend/src/main/java/com/vnsearch/index/PostingCursor.java:PostingCursor",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "target": "class:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.of",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.of",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.toPostings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.toPostings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/CompressedPostings.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.totalBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedPostings.java:CompressedPostings.totalBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "target": "class:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.CompressedText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.CompressedText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.compress",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.compress",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/CompressedText.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.decompress",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText",
+      "target": "function:backend/src/main/java/com/vnsearch/index/CompressedText.java:CompressedText.decompress",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "target": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.TermDictionary@45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.TermDictionary@45",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.TermDictionary@49",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.TermDictionary@49",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.intern",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.intern",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.size",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.estimatedBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.estimatedBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.clear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/TermDictionary.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.intern",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/TermDictionary.java:TermDictionary.size",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.VByteCodec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.VByteCodec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSorted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSorted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSorted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSorted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSegments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSegments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSegments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSegments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.writeVInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.writeVInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.readVInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.readVInt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodedSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodedSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/index/VByteCodec.java",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSorted",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.writeVInt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSorted",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.readVInt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSegments",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.writeVInt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSegments",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.readVInt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.encodeSorted",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.main",
+      "target": "function:backend/src/main/java/com/vnsearch/index/VByteCodec.java:VByteCodec.decodeSorted",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "target": "class:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.SnippetBuilder@32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.SnippetBuilder@32",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.SnippetBuilder@36",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.SnippetBuilder@36",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.build",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.findBestWindow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.findBestWindow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.render",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.render",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.escapeHtml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.escapeHtml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.build",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.findBestWindow",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.build",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.render",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.render",
+      "target": "function:backend/src/main/java/com/vnsearch/ranking/SnippetBuilder.java:SnippetBuilder.escapeHtml",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "target": "class:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "target": "function:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus.canTransitionTo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus",
+      "target": "function:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus.canTransitionTo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/main/java/com/vnsearch/service/CrawlStatus.java",
+      "target": "function:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus.isTerminal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus",
+      "target": "function:backend/src/main/java/com/vnsearch/service/CrawlStatus.java:CrawlStatus.isTerminal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.firstCheckpointIsAlwaysAllowed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.firstCheckpointIsAlwaysAllowed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.writesEveryNWhileCorpusIsSmall",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.writesEveryNWhileCorpusIsSmall",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.thresholdGrowsWithCorpusSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.thresholdGrowsWithCorpusSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.wholeSessionWritesFarFewerTimes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/CheckpointCrawlListenerTest.java:CheckpointCrawlListenerTest.wholeSessionWritesFarFewerTimes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/crawler/ContentSeenFilterTest.java:ContentSeenFilterTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

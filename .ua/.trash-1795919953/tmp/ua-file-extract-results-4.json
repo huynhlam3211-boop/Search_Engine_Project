@@ -1,0 +1,5032 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 18,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 18,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 18,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/HealthController.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 47,
+      "functions": [
+        {
+          "name": "HealthController",
+          "startLine": 38,
+          "endLine": 40,
+          "params": [
+            "facade"
+          ]
+        },
+        {
+          "name": "health",
+          "startLine": 42,
+          "endLine": 54,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HealthController",
+          "startLine": 32,
+          "endLine": 55,
+          "methods": [
+            "HealthController",
+            "health"
+          ],
+          "properties": [
+            "facade"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HealthController",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "health",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "HealthController",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "health",
+          "callee": "facade.getIndexedDocumentCount",
+          "lineNumber": 44
+        },
+        {
+          "caller": "health",
+          "callee": "new LinkedHashMap<>",
+          "lineNumber": 47
+        },
+        {
+          "caller": "health",
+          "callee": "body.put",
+          "lineNumber": 48
+        },
+        {
+          "caller": "health",
+          "callee": "body.put",
+          "lineNumber": 49
+        },
+        {
+          "caller": "health",
+          "callee": "ResponseEntity.ok",
+          "lineNumber": 52
+        },
+        {
+          "caller": "health",
+          "callee": "ResponseEntity.status(503).body",
+          "lineNumber": 53
+        },
+        {
+          "caller": "health",
+          "callee": "ResponseEntity.status",
+          "lineNumber": 53
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/SearchController.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 51,
+      "nonEmptyLines": 44,
+      "functions": [
+        {
+          "name": "SearchController",
+          "startLine": 39,
+          "endLine": 41,
+          "params": [
+            "facade"
+          ]
+        },
+        {
+          "name": "search",
+          "startLine": 43,
+          "endLine": 50,
+          "params": [
+            "q",
+            "page",
+            "size"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SearchController",
+          "startLine": 11,
+          "endLine": 51,
+          "methods": [
+            "SearchController",
+            "search"
+          ],
+          "properties": [
+            "MAX_PAGE",
+            "MAX_SIZE",
+            "DEFAULT_SIZE",
+            "facade"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SearchController",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "search",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "SearchController",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "search",
+          "callee": "Math.min",
+          "lineNumber": 47
+        },
+        {
+          "caller": "search",
+          "callee": "Math.max",
+          "lineNumber": 47
+        },
+        {
+          "caller": "search",
+          "callee": "facade.search",
+          "lineNumber": 49
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/controller/SuggestController.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "SuggestController",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "facade"
+          ]
+        },
+        {
+          "name": "suggest",
+          "startLine": 35,
+          "endLine": 46,
+          "params": [
+            "q",
+            "prefix",
+            "limit"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SuggestController",
+          "startLine": 25,
+          "endLine": 47,
+          "methods": [
+            "SuggestController",
+            "suggest"
+          ],
+          "properties": [
+            "facade"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SuggestController",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "suggest",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "SuggestController",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "suggest",
+          "callee": "q.isBlank",
+          "lineNumber": 40
+        },
+        {
+          "caller": "suggest",
+          "callee": "tuKhoa.isBlank",
+          "lineNumber": 41
+        },
+        {
+          "caller": "suggest",
+          "callee": "Map.of",
+          "lineNumber": 42
+        },
+        {
+          "caller": "suggest",
+          "callee": "List.of",
+          "lineNumber": 42
+        },
+        {
+          "caller": "suggest",
+          "callee": "Map.of",
+          "lineNumber": 45
+        },
+        {
+          "caller": "suggest",
+          "callee": "facade.suggest",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/datastructure/Trie.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 253,
+      "nonEmptyLines": 233,
+      "functions": [
+        {
+          "name": "clear",
+          "startLine": 85,
+          "endLine": 92,
+          "params": []
+        },
+        {
+          "name": "normalize",
+          "startLine": 94,
+          "endLine": 96,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "insert",
+          "startLine": 99,
+          "endLine": 101,
+          "params": [
+            "word"
+          ]
+        },
+        {
+          "name": "insert",
+          "startLine": 119,
+          "endLine": 138,
+          "params": [
+            "key",
+            "display",
+            "frequency"
+          ]
+        },
+        {
+          "name": "search",
+          "startLine": 141,
+          "endLine": 153,
+          "params": [
+            "word"
+          ]
+        },
+        {
+          "name": "startsWith",
+          "startLine": 156,
+          "endLine": 166,
+          "params": [
+            "prefix"
+          ]
+        },
+        {
+          "name": "findNode",
+          "startLine": 168,
+          "endLine": 177,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "getSuggestions",
+          "startLine": 184,
+          "endLine": 227,
+          "params": [
+            "prefix",
+            "limit"
+          ]
+        },
+        {
+          "name": "collectWords",
+          "startLine": 229,
+          "endLine": 239,
+          "params": [
+            "node",
+            "prefix",
+            "out"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 242,
+          "endLine": 252,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "Trie",
+          "startLine": 53,
+          "endLine": 253,
+          "methods": [
+            "clear",
+            "normalize",
+            "insert",
+            "insert",
+            "search",
+            "startsWith",
+            "findNode",
+            "getSuggestions",
+            "collectWords",
+            "main"
+          ],
+          "properties": [
+            "root",
+            "lock"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "clear",
+          "line": 85,
+          "isDefault": false
+        },
+        {
+          "name": "insert",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "insert",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "search",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "startsWith",
+          "line": 156,
+          "isDefault": false
+        },
+        {
+          "name": "getSuggestions",
+          "line": 184,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 242,
+          "isDefault": false
+        },
+        {
+          "name": "Trie",
+          "line": 53,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "clear",
+          "callee": "lock.writeLock().lock",
+          "lineNumber": 86
+        },
+        {
+          "caller": "clear",
+          "callee": "lock.writeLock",
+          "lineNumber": 86
+        },
+        {
+          "caller": "clear",
+          "callee": "new TrieNode",
+          "lineNumber": 88
+        },
+        {
+          "caller": "clear",
+          "callee": "lock.writeLock().unlock",
+          "lineNumber": 90
+        },
+        {
+          "caller": "clear",
+          "callee": "lock.writeLock",
+          "lineNumber": 90
+        },
+        {
+          "caller": "normalize",
+          "callee": "Normalizer.normalize",
+          "lineNumber": 95
+        },
+        {
+          "caller": "insert",
+          "callee": "insert",
+          "lineNumber": 100
+        },
+        {
+          "caller": "insert",
+          "callee": "key.isEmpty",
+          "lineNumber": 120
+        },
+        {
+          "caller": "insert",
+          "callee": "normalize",
+          "lineNumber": 123
+        },
+        {
+          "caller": "insert",
+          "callee": "normalize",
+          "lineNumber": 124
+        },
+        {
+          "caller": "insert",
+          "callee": "lock.writeLock().lock",
+          "lineNumber": 125
+        },
+        {
+          "caller": "insert",
+          "callee": "lock.writeLock",
+          "lineNumber": 125
+        },
+        {
+          "caller": "insert",
+          "callee": "normalized.length",
+          "lineNumber": 128
+        },
+        {
+          "caller": "insert",
+          "callee": "normalized.charAt",
+          "lineNumber": 129
+        },
+        {
+          "caller": "insert",
+          "callee": "node.children.computeIfAbsent",
+          "lineNumber": 130
+        },
+        {
+          "caller": "insert",
+          "callee": "new TrieNode",
+          "lineNumber": 130
+        },
+        {
+          "caller": "insert",
+          "callee": "lock.writeLock().unlock",
+          "lineNumber": 136
+        },
+        {
+          "caller": "insert",
+          "callee": "lock.writeLock",
+          "lineNumber": 136
+        },
+        {
+          "caller": "search",
+          "callee": "word.isEmpty",
+          "lineNumber": 142
+        },
+        {
+          "caller": "search",
+          "callee": "normalize",
+          "lineNumber": 145
+        },
+        {
+          "caller": "search",
+          "callee": "lock.readLock().lock",
+          "lineNumber": 146
+        },
+        {
+          "caller": "search",
+          "callee": "lock.readLock",
+          "lineNumber": 146
+        },
+        {
+          "caller": "search",
+          "callee": "findNode",
+          "lineNumber": 148
+        },
+        {
+          "caller": "search",
+          "callee": "lock.readLock().unlock",
+          "lineNumber": 151
+        },
+        {
+          "caller": "search",
+          "callee": "lock.readLock",
+          "lineNumber": 151
+        },
+        {
+          "caller": "startsWith",
+          "callee": "lock.readLock().lock",
+          "lineNumber": 157
+        },
+        {
+          "caller": "startsWith",
+          "callee": "lock.readLock",
+          "lineNumber": 157
+        },
+        {
+          "caller": "startsWith",
+          "callee": "prefix.isEmpty",
+          "lineNumber": 159
+        },
+        {
+          "caller": "startsWith",
+          "callee": "root.children.isEmpty",
+          "lineNumber": 160
+        },
+        {
+          "caller": "startsWith",
+          "callee": "findNode",
+          "lineNumber": 162
+        },
+        {
+          "caller": "startsWith",
+          "callee": "normalize",
+          "lineNumber": 162
+        },
+        {
+          "caller": "startsWith",
+          "callee": "lock.readLock().unlock",
+          "lineNumber": 164
+        },
+        {
+          "caller": "startsWith",
+          "callee": "lock.readLock",
+          "lineNumber": 164
+        },
+        {
+          "caller": "findNode",
+          "callee": "s.length",
+          "lineNumber": 170
+        },
+        {
+          "caller": "findNode",
+          "callee": "node.children.get",
+          "lineNumber": 171
+        },
+        {
+          "caller": "findNode",
+          "callee": "s.charAt",
+          "lineNumber": 171
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "new ArrayList<>",
+          "lineNumber": 185
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "normalize",
+          "lineNumber": 189
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "new ArrayList<>",
+          "lineNumber": 194
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "lock.readLock().lock",
+          "lineNumber": 195
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "lock.readLock",
+          "lineNumber": 195
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "findNode",
+          "lineNumber": 197
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "collectWords",
+          "lineNumber": 201
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "new StringBuilder",
+          "lineNumber": 201
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "lock.readLock().unlock",
+          "lineNumber": 203
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "lock.readLock",
+          "lineNumber": 203
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "new LinkedHashMap<>",
+          "lineNumber": 209
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "bestFrequency.merge",
+          "lineNumber": 211
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "new ArrayList<>",
+          "lineNumber": 213
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "bestFrequency.size",
+          "lineNumber": 213
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "bestFrequency.entrySet",
+          "lineNumber": 214
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "deduplicated.add",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "new WordFrequency",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "entry.getKey",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "entry.getValue",
+          "lineNumber": 215
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "MinHeap.topK",
+          "lineNumber": 218
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "Comparator.comparingInt",
+          "lineNumber": 221
+        },
+        {
+          "caller": "getSuggestions",
+          "callee": "result.add",
+          "lineNumber": 224
+        },
+        {
+          "caller": "collectWords",
+          "callee": "out.add",
+          "lineNumber": 231
+        },
+        {
+          "caller": "collectWords",
+          "callee": "new WordFrequency",
+          "lineNumber": 231
+        },
+        {
+          "caller": "collectWords",
+          "callee": "prefix.toString",
+          "lineNumber": 232
+        },
+        {
+          "caller": "collectWords",
+          "callee": "node.children.entrySet",
+          "lineNumber": 234
+        },
+        {
+          "caller": "collectWords",
+          "callee": "prefix.append",
+          "lineNumber": 235
+        },
+        {
+          "caller": "collectWords",
+          "callee": "entry.getKey",
+          "lineNumber": 235
+        },
+        {
+          "caller": "collectWords",
+          "callee": "collectWords",
+          "lineNumber": 236
+        },
+        {
+          "caller": "collectWords",
+          "callee": "entry.getValue",
+          "lineNumber": 236
+        },
+        {
+          "caller": "collectWords",
+          "callee": "prefix.deleteCharAt",
+          "lineNumber": 237
+        },
+        {
+          "caller": "collectWords",
+          "callee": "prefix.length",
+          "lineNumber": 237
+        },
+        {
+          "caller": "main",
+          "callee": "new Trie",
+          "lineNumber": 243
+        },
+        {
+          "caller": "main",
+          "callee": "trie.insert",
+          "lineNumber": 246
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 248
+        },
+        {
+          "caller": "main",
+          "callee": "trie.search",
+          "lineNumber": 248
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 249
+        },
+        {
+          "caller": "main",
+          "callee": "trie.search",
+          "lineNumber": 249
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 250
+        },
+        {
+          "caller": "main",
+          "callee": "trie.getSuggestions",
+          "lineNumber": 250
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 251
+        },
+        {
+          "caller": "main",
+          "callee": "trie.getSuggestions",
+          "lineNumber": 251
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 10,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/EvaluationHarness.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 111,
+      "nonEmptyLines": 99,
+      "functions": [
+        {
+          "name": "EvaluationHarness",
+          "startLine": 71,
+          "endLine": 73,
+          "params": [
+            "index",
+            "pageRankScores"
+          ]
+        },
+        {
+          "name": "EvaluationHarness",
+          "startLine": 75,
+          "endLine": 80,
+          "params": [
+            "index",
+            "pageRankScores",
+            "tokenizer"
+          ]
+        },
+        {
+          "name": "search",
+          "startLine": 88,
+          "endLine": 104,
+          "params": [
+            "queryText",
+            "config",
+            "topN"
+          ]
+        },
+        {
+          "name": "candidateCount",
+          "startLine": 107,
+          "endLine": 110,
+          "params": [
+            "queryText"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "EvaluationHarness",
+          "startLine": 31,
+          "endLine": 111,
+          "methods": [
+            "EvaluationHarness",
+            "EvaluationHarness",
+            "search",
+            "candidateCount"
+          ],
+          "properties": [
+            "index",
+            "pageRankScores",
+            "queryParser",
+            "ranker"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "EvaluationHarness",
+          "line": 71,
+          "isDefault": false
+        },
+        {
+          "name": "EvaluationHarness",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "search",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "candidateCount",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "EvaluationHarness",
+          "line": 31,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "of",
+          "callee": "pageRankScores.isEmpty",
+          "lineNumber": 55
+        },
+        {
+          "caller": "of",
+          "callee": "new com.vnsearch.ranking.decorator.PageRankBoostScorer",
+          "lineNumber": 56
+        },
+        {
+          "caller": "of",
+          "callee": "new com.vnsearch.ranking.decorator.TitleBoostScorer",
+          "lineNumber": 60
+        },
+        {
+          "caller": "of",
+          "callee": "new RankingConfig",
+          "lineNumber": 62
+        },
+        {
+          "caller": "EvaluationHarness",
+          "callee": "new VietnameseTokenizer",
+          "lineNumber": 72
+        },
+        {
+          "caller": "EvaluationHarness",
+          "callee": "new QueryParser",
+          "lineNumber": 79
+        },
+        {
+          "caller": "search",
+          "callee": "queryParser.parse",
+          "lineNumber": 89
+        },
+        {
+          "caller": "search",
+          "callee": "CandidateResolver.resolve",
+          "lineNumber": 90
+        },
+        {
+          "caller": "search",
+          "callee": "resolved.candidateDocIds().isEmpty",
+          "lineNumber": 91
+        },
+        {
+          "caller": "search",
+          "callee": "resolved.candidateDocIds",
+          "lineNumber": 91
+        },
+        {
+          "caller": "search",
+          "callee": "List.of",
+          "lineNumber": 92
+        },
+        {
+          "caller": "search",
+          "callee": "ranker.rank",
+          "lineNumber": 95
+        },
+        {
+          "caller": "search",
+          "callee": "resolved.candidateDocIds",
+          "lineNumber": 96
+        },
+        {
+          "caller": "search",
+          "callee": "resolved.queryTermFrequency",
+          "lineNumber": 96
+        },
+        {
+          "caller": "search",
+          "callee": "config.scorer",
+          "lineNumber": 97
+        },
+        {
+          "caller": "search",
+          "callee": "new ArrayList<>",
+          "lineNumber": 99
+        },
+        {
+          "caller": "search",
+          "callee": "ranked.size",
+          "lineNumber": 99
+        },
+        {
+          "caller": "search",
+          "callee": "urls.add",
+          "lineNumber": 101
+        },
+        {
+          "caller": "search",
+          "callee": "result.document().getUrl",
+          "lineNumber": 101
+        },
+        {
+          "caller": "search",
+          "callee": "result.document",
+          "lineNumber": 101
+        },
+        {
+          "caller": "candidateCount",
+          "callee": "queryParser.parse",
+          "lineNumber": 108
+        },
+        {
+          "caller": "candidateCount",
+          "callee": "CandidateResolver.resolve(index, parsed).candidateDocIds().size",
+          "lineNumber": 109
+        },
+        {
+          "caller": "candidateCount",
+          "callee": "CandidateResolver.resolve(index, parsed).candidateDocIds",
+          "lineNumber": 109
+        },
+        {
+          "caller": "candidateCount",
+          "callee": "CandidateResolver.resolve",
+          "lineNumber": 109
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/eval/MemoryBreakdown.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 174,
+      "nonEmptyLines": 155,
+      "functions": [
+        {
+          "name": "MemoryBreakdown",
+          "startLine": 37,
+          "endLine": 38,
+          "params": []
+        },
+        {
+          "name": "usedBytes",
+          "startLine": 41,
+          "endLine": 44,
+          "params": []
+        },
+        {
+          "name": "settle",
+          "startLine": 53,
+          "endLine": 63,
+          "params": []
+        },
+        {
+          "name": "mb",
+          "startLine": 65,
+          "endLine": 67,
+          "params": [
+            "bytes"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 69,
+          "endLine": 173,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MemoryBreakdown",
+          "startLine": 35,
+          "endLine": 174,
+          "methods": [
+            "MemoryBreakdown",
+            "usedBytes",
+            "settle",
+            "mb",
+            "main"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryBreakdown",
+          "line": 35,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "usedBytes",
+          "callee": "Runtime.getRuntime",
+          "lineNumber": 42
+        },
+        {
+          "caller": "usedBytes",
+          "callee": "runtime.totalMemory",
+          "lineNumber": 43
+        },
+        {
+          "caller": "usedBytes",
+          "callee": "runtime.freeMemory",
+          "lineNumber": 43
+        },
+        {
+          "caller": "settle",
+          "callee": "System.gc",
+          "lineNumber": 55
+        },
+        {
+          "caller": "settle",
+          "callee": "Thread.sleep",
+          "lineNumber": 57
+        },
+        {
+          "caller": "settle",
+          "callee": "Thread.currentThread().interrupt",
+          "lineNumber": 59
+        },
+        {
+          "caller": "settle",
+          "callee": "Thread.currentThread",
+          "lineNumber": 59
+        },
+        {
+          "caller": "mb",
+          "callee": "String.format",
+          "lineNumber": 66
+        },
+        {
+          "caller": "main",
+          "callee": "new JsonDocumentStore",
+          "lineNumber": 72
+        },
+        {
+          "caller": "main",
+          "callee": "store.isAvailable",
+          "lineNumber": 73
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 74
+        },
+        {
+          "caller": "main",
+          "callee": "settle",
+          "lineNumber": 78
+        },
+        {
+          "caller": "main",
+          "callee": "usedBytes",
+          "lineNumber": 79
+        },
+        {
+          "caller": "main",
+          "callee": "store.loadAll",
+          "lineNumber": 83
+        },
+        {
+          "caller": "main",
+          "callee": "settle",
+          "lineNumber": 84
+        },
+        {
+          "caller": "main",
+          "callee": "usedBytes",
+          "lineNumber": 85
+        },
+        {
+          "caller": "main",
+          "callee": "documents.size",
+          "lineNumber": 90
+        },
+        {
+          "caller": "main",
+          "callee": "doc.getBodyText",
+          "lineNumber": 94
+        },
+        {
+          "caller": "main",
+          "callee": "doc.getBodyText().length",
+          "lineNumber": 95
+        },
+        {
+          "caller": "main",
+          "callee": "doc.getBodyText",
+          "lineNumber": 95
+        },
+        {
+          "caller": "main",
+          "callee": "doc.getTitle",
+          "lineNumber": 97
+        },
+        {
+          "caller": "main",
+          "callee": "doc.getTitle().length",
+          "lineNumber": 98
+        },
+        {
+          "caller": "main",
+          "callee": "doc.getTitle",
+          "lineNumber": 98
+        },
+        {
+          "caller": "main",
+          "callee": "new IndexBuilder(new VietnameseTokenizer()).build",
+          "lineNumber": 103
+        },
+        {
+          "caller": "main",
+          "callee": "new IndexBuilder",
+          "lineNumber": 103
+        },
+        {
+          "caller": "main",
+          "callee": "new VietnameseTokenizer",
+          "lineNumber": 103
+        },
+        {
+          "caller": "main",
+          "callee": "settle",
+          "lineNumber": 104
+        },
+        {
+          "caller": "main",
+          "callee": "usedBytes",
+          "lineNumber": 105
+        },
+        {
+          "caller": "main",
+          "callee": "settle",
+          "lineNumber": 115
+        },
+        {
+          "caller": "main",
+          "callee": "usedBytes",
+          "lineNumber": 116
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 123
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 124
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 125
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 126
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 127
+        },
+        {
+          "caller": "main",
+          "callee": "index.getTermCount",
+          "lineNumber": 127
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 128
+        },
+        {
+          "caller": "main",
+          "callee": "index.getAverageDocLength",
+          "lineNumber": 128
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 129
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 130
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 131
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 132
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 133
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 134
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 134
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 135
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 136
+        },
+        {
+          "caller": "main",
+          "callee": "index.getAllTerms",
+          "lineNumber": 144
+        },
+        {
+          "caller": "main",
+          "callee": "index.getPostings",
+          "lineNumber": 145
+        },
+        {
+          "caller": "main",
+          "callee": "posting.positionCount",
+          "lineNumber": 147
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 153
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 154
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 155
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 156
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 157
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 158
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 158
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "\"-\".repeat",
+          "lineNumber": 159
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 160
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 161
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 162
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 163
+        },
+        {
+          "caller": "main",
+          "callee": "mb",
+          "lineNumber": 163
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 164
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 166
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 167
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 168
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 169
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 172
+        },
+        {
+          "caller": "main",
+          "callee": "index.getTotalDocs",
+          "lineNumber": 172
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/IndexPersistence.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 223,
+      "nonEmptyLines": 203,
+      "functions": [
+        {
+          "name": "createMapper",
+          "startLine": 45,
+          "endLine": 49,
+          "params": []
+        },
+        {
+          "name": "save",
+          "startLine": 51,
+          "endLine": 58,
+          "params": [
+            "index",
+            "path"
+          ]
+        },
+        {
+          "name": "load",
+          "startLine": 74,
+          "endLine": 86,
+          "params": [
+            "path",
+            "tokenizer"
+          ]
+        },
+        {
+          "name": "checkTokenizerMatches",
+          "startLine": 104,
+          "endLine": 126,
+          "params": [
+            "path",
+            "stored",
+            "current"
+          ]
+        },
+        {
+          "name": "formatMismatchMessage",
+          "startLine": 128,
+          "endLine": 135,
+          "params": [
+            "path",
+            "foundVersion"
+          ]
+        },
+        {
+          "name": "load",
+          "startLine": 137,
+          "endLine": 139,
+          "params": [
+            "path"
+          ]
+        },
+        {
+          "name": "saveRaw",
+          "startLine": 152,
+          "endLine": 164,
+          "params": [
+            "index",
+            "path",
+            "indent"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 175,
+          "endLine": 222,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "IndexPersistence",
+          "startLine": 43,
+          "endLine": 223,
+          "methods": [
+            "createMapper",
+            "save",
+            "load",
+            "checkTokenizerMatches",
+            "formatMismatchMessage",
+            "load",
+            "saveRaw",
+            "main"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "save",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "load",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "load",
+          "line": 137,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 175,
+          "isDefault": false
+        },
+        {
+          "name": "IndexPersistence",
+          "line": 43,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createMapper",
+          "callee": "new ObjectMapper()\n                .registerModule(new JavaTimeModule()).disable",
+          "lineNumber": 46
+        },
+        {
+          "caller": "createMapper",
+          "callee": "new ObjectMapper().registerModule",
+          "lineNumber": 46
+        },
+        {
+          "caller": "createMapper",
+          "callee": "new ObjectMapper",
+          "lineNumber": 46
+        },
+        {
+          "caller": "createMapper",
+          "callee": "new JavaTimeModule",
+          "lineNumber": 47
+        },
+        {
+          "caller": "save",
+          "callee": "Path.of",
+          "lineNumber": 52
+        },
+        {
+          "caller": "save",
+          "callee": "filePath.getParent",
+          "lineNumber": 53
+        },
+        {
+          "caller": "save",
+          "callee": "Files.createDirectories",
+          "lineNumber": 55
+        },
+        {
+          "caller": "save",
+          "callee": "createMapper().writeValue",
+          "lineNumber": 57
+        },
+        {
+          "caller": "save",
+          "callee": "createMapper",
+          "lineNumber": 57
+        },
+        {
+          "caller": "save",
+          "callee": "new File",
+          "lineNumber": 57
+        },
+        {
+          "caller": "save",
+          "callee": "index.exportData",
+          "lineNumber": 57
+        },
+        {
+          "caller": "load",
+          "callee": "createMapper().readValue",
+          "lineNumber": 77
+        },
+        {
+          "caller": "load",
+          "callee": "createMapper",
+          "lineNumber": 77
+        },
+        {
+          "caller": "load",
+          "callee": "new File",
+          "lineNumber": 77
+        },
+        {
+          "caller": "load",
+          "callee": "new IOException",
+          "lineNumber": 79
+        },
+        {
+          "caller": "load",
+          "callee": "formatMismatchMessage",
+          "lineNumber": 79
+        },
+        {
+          "caller": "load",
+          "callee": "data.version",
+          "lineNumber": 81
+        },
+        {
+          "caller": "load",
+          "callee": "new IOException",
+          "lineNumber": 82
+        },
+        {
+          "caller": "load",
+          "callee": "formatMismatchMessage",
+          "lineNumber": 82
+        },
+        {
+          "caller": "load",
+          "callee": "data.version",
+          "lineNumber": 82
+        },
+        {
+          "caller": "load",
+          "callee": "checkTokenizerMatches",
+          "lineNumber": 84
+        },
+        {
+          "caller": "load",
+          "callee": "data.tokenizer",
+          "lineNumber": 84
+        },
+        {
+          "caller": "load",
+          "callee": "InvertedIndex.importData",
+          "lineNumber": 85
+        },
+        {
+          "caller": "checkTokenizerMatches",
+          "callee": "System.err.println",
+          "lineNumber": 110
+        },
+        {
+          "caller": "checkTokenizerMatches",
+          "callee": "current.name",
+          "lineNumber": 116
+        },
+        {
+          "caller": "checkTokenizerMatches",
+          "callee": "stored.equals",
+          "lineNumber": 117
+        },
+        {
+          "caller": "checkTokenizerMatches",
+          "callee": "new IOException",
+          "lineNumber": 118
+        },
+        {
+          "caller": "load",
+          "callee": "load",
+          "lineNumber": 138
+        },
+        {
+          "caller": "load",
+          "callee": "new VietnameseTokenizer",
+          "lineNumber": 138
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "index.exportData",
+          "lineNumber": 153
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "new LinkedHashMap<>",
+          "lineNumber": 154
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "compressed.index().size",
+          "lineNumber": 154
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "compressed.index",
+          "lineNumber": 154
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "compressed.index().entrySet",
+          "lineNumber": 155
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "compressed.index",
+          "lineNumber": 155
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "raw.put",
+          "lineNumber": 156
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "entry.getKey",
+          "lineNumber": 156
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "entry.getValue().toPostings",
+          "lineNumber": 156
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "entry.getValue",
+          "lineNumber": 156
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "createMapper",
+          "lineNumber": 158
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "mapper.enable",
+          "lineNumber": 160
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "mapper.writeValue",
+          "lineNumber": 162
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "new File",
+          "lineNumber": 162
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "new RawIndexData",
+          "lineNumber": 163
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "compressed.documents",
+          "lineNumber": 163
+        },
+        {
+          "caller": "saveRaw",
+          "callee": "compressed.docLength",
+          "lineNumber": 163
+        },
+        {
+          "caller": "main",
+          "callee": "new JsonDocumentStore",
+          "lineNumber": 178
+        },
+        {
+          "caller": "main",
+          "callee": "store.isAvailable",
+          "lineNumber": 179
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 180
+        },
+        {
+          "caller": "main",
+          "callee": "store.loadAll",
+          "lineNumber": 183
+        },
+        {
+          "caller": "main",
+          "callee": "documents.sort",
+          "lineNumber": 184
+        },
+        {
+          "caller": "main",
+          "callee": "Comparator.comparingInt",
+          "lineNumber": 184
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 185
+        },
+        {
+          "caller": "main",
+          "callee": "documents.size",
+          "lineNumber": 185
+        },
+        {
+          "caller": "main",
+          "callee": "new IndexBuilder(new VietnameseTokenizer()).build",
+          "lineNumber": 187
+        },
+        {
+          "caller": "main",
+          "callee": "new IndexBuilder",
+          "lineNumber": 187
+        },
+        {
+          "caller": "main",
+          "callee": "new VietnameseTokenizer",
+          "lineNumber": 187
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 188
+        },
+        {
+          "caller": "main",
+          "callee": "index.getTermCount",
+          "lineNumber": 188
+        },
+        {
+          "caller": "main",
+          "callee": "Files.createTempDirectory",
+          "lineNumber": 190
+        },
+        {
+          "caller": "main",
+          "callee": "directory.resolve(\"a-thutdong-khongnen.json\").toString",
+          "lineNumber": 191
+        },
+        {
+          "caller": "main",
+          "callee": "directory.resolve",
+          "lineNumber": 191
+        },
+        {
+          "caller": "main",
+          "callee": "directory.resolve(\"b-goi-khongnen.json\").toString",
+          "lineNumber": 192
+        },
+        {
+          "caller": "main",
+          "callee": "directory.resolve",
+          "lineNumber": 192
+        },
+        {
+          "caller": "main",
+          "callee": "directory.resolve(\"c-goi-nen.json\").toString",
+          "lineNumber": 193
+        },
+        {
+          "caller": "main",
+          "callee": "directory.resolve",
+          "lineNumber": 193
+        },
+        {
+          "caller": "main",
+          "callee": "saveRaw",
+          "lineNumber": 195
+        },
+        {
+          "caller": "main",
+          "callee": "saveRaw",
+          "lineNumber": 196
+        },
+        {
+          "caller": "main",
+          "callee": "save",
+          "lineNumber": 197
+        },
+        {
+          "caller": "main",
+          "callee": "Files.size",
+          "lineNumber": 199
+        },
+        {
+          "caller": "main",
+          "callee": "Path.of",
+          "lineNumber": 199
+        },
+        {
+          "caller": "main",
+          "callee": "Files.size",
+          "lineNumber": 200
+        },
+        {
+          "caller": "main",
+          "callee": "Path.of",
+          "lineNumber": 200
+        },
+        {
+          "caller": "main",
+          "callee": "Files.size",
+          "lineNumber": 201
+        },
+        {
+          "caller": "main",
+          "callee": "Path.of",
+          "lineNumber": 201
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 203
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 204
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 205
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 207
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 209
+        },
+        {
+          "caller": "main",
+          "callee": "load",
+          "lineNumber": 213
+        },
+        {
+          "caller": "main",
+          "callee": "reloaded.getTermCount",
+          "lineNumber": 214
+        },
+        {
+          "caller": "main",
+          "callee": "index.getTermCount",
+          "lineNumber": 214
+        },
+        {
+          "caller": "main",
+          "callee": "reloaded.getTotalDocs",
+          "lineNumber": 215
+        },
+        {
+          "caller": "main",
+          "callee": "index.getTotalDocs",
+          "lineNumber": 215
+        },
+        {
+          "caller": "main",
+          "callee": "Math.abs",
+          "lineNumber": 216
+        },
+        {
+          "caller": "main",
+          "callee": "reloaded.getAverageDocLength",
+          "lineNumber": 216
+        },
+        {
+          "caller": "main",
+          "callee": "index.getAverageDocLength",
+          "lineNumber": 216
+        },
+        {
+          "caller": "main",
+          "callee": "index.getPostings(\"công_nghệ\").isEmpty",
+          "lineNumber": 217
+        },
+        {
+          "caller": "main",
+          "callee": "index.getPostings",
+          "lineNumber": 217
+        },
+        {
+          "caller": "main",
+          "callee": "reloaded.getPostings(sampleTerm).equals",
+          "lineNumber": 219
+        },
+        {
+          "caller": "main",
+          "callee": "reloaded.getPostings",
+          "lineNumber": 219
+        },
+        {
+          "caller": "main",
+          "callee": "index.getPostings",
+          "lineNumber": 219
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 221
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 5,
+        "functionCount": 8,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/PostingCursor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 62,
+      "classes": [
+        {
+          "name": "PostingCursor",
+          "startLine": 40,
+          "endLine": 72,
+          "methods": [
+            "docId",
+            "termFrequency",
+            "positions",
+            "next",
+            "skipTo",
+            "size",
+            "of"
+          ],
+          "properties": [
+            "NO_MORE"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PostingCursor",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "of",
+          "callee": "new ArrayPostingCursor",
+          "lineNumber": 70
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/SearchIndex.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 72,
+      "classes": [
+        {
+          "name": "SearchIndex",
+          "startLine": 42,
+          "endLine": 87,
+          "methods": [
+            "getPostings",
+            "getDocumentFrequency",
+            "getTermFrequency",
+            "getPositions",
+            "getBodyText",
+            "cursor",
+            "getDocument",
+            "getTermCount",
+            "getDocLength",
+            "getAverageDocLength",
+            "getTotalDocs",
+            "getAllDocuments"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SearchIndex",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/Tokenizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 34,
+      "classes": [
+        {
+          "name": "Tokenizer",
+          "startLine": 26,
+          "endLine": 38,
+          "methods": [
+            "tokenize",
+            "name"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Tokenizer",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/index/VietnameseTokenizer.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 314,
+      "nonEmptyLines": 289,
+      "functions": [
+        {
+          "name": "sharedDictionary",
+          "startLine": 112,
+          "endLine": 114,
+          "params": []
+        },
+        {
+          "name": "VietnameseTokenizer",
+          "startLine": 120,
+          "endLine": 122,
+          "params": []
+        },
+        {
+          "name": "VietnameseTokenizer",
+          "startLine": 129,
+          "endLine": 133,
+          "params": [
+            "dictionary"
+          ]
+        },
+        {
+          "name": "loadResourceLines",
+          "startLine": 135,
+          "endLine": 155,
+          "params": [
+            "resourcePath"
+          ]
+        },
+        {
+          "name": "normalizeForLookup",
+          "startLine": 157,
+          "endLine": 159,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "splitIntoSyllables",
+          "startLine": 162,
+          "endLine": 170,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "stripDiacritics",
+          "startLine": 177,
+          "endLine": 201,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "indexOfMark",
+          "startLine": 204,
+          "endLine": 211,
+          "params": [
+            "s"
+          ]
+        },
+        {
+          "name": "isCombiningMark",
+          "startLine": 214,
+          "endLine": 219,
+          "params": [
+            "c"
+          ]
+        },
+        {
+          "name": "name",
+          "startLine": 225,
+          "endLine": 232,
+          "params": []
+        },
+        {
+          "name": "tokenize",
+          "startLine": 234,
+          "endLine": 267,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "joinWithUnderscore",
+          "startLine": 270,
+          "endLine": 281,
+          "params": [
+            "syllables",
+            "from",
+            "to"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 284,
+          "endLine": 313,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VietnameseTokenizer",
+          "startLine": 73,
+          "endLine": 314,
+          "methods": [
+            "sharedDictionary",
+            "VietnameseTokenizer",
+            "VietnameseTokenizer",
+            "loadResourceLines",
+            "normalizeForLookup",
+            "splitIntoSyllables",
+            "stripDiacritics",
+            "indexOfMark",
+            "isCombiningMark",
+            "name",
+            "tokenize",
+            "joinWithUnderscore",
+            "main"
+          ],
+          "properties": [
+            "NON_WORD",
+            "WHITESPACE_RUN",
+            "stopwords",
+            "dictionary",
+            "segmenter"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "sharedDictionary",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "VietnameseTokenizer",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "VietnameseTokenizer",
+          "line": 129,
+          "isDefault": false
+        },
+        {
+          "name": "stripDiacritics",
+          "line": 177,
+          "isDefault": false
+        },
+        {
+          "name": "name",
+          "line": 225,
+          "isDefault": false
+        },
+        {
+          "name": "tokenize",
+          "line": 234,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 284,
+          "isDefault": false
+        },
+        {
+          "name": "VietnameseTokenizer",
+          "line": 73,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VietnameseTokenizer",
+          "callee": "sharedDictionary",
+          "lineNumber": 121
+        },
+        {
+          "caller": "VietnameseTokenizer",
+          "callee": "loadResourceLines",
+          "lineNumber": 130
+        },
+        {
+          "caller": "VietnameseTokenizer",
+          "callee": "new MaxWeightSegmenter",
+          "lineNumber": 132
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "new HashSet<>",
+          "lineNumber": 136
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "VietnameseTokenizer.class.getResourceAsStream",
+          "lineNumber": 137
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "new IllegalStateException",
+          "lineNumber": 139
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "new BufferedReader",
+          "lineNumber": 141
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "new InputStreamReader",
+          "lineNumber": 141
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "reader.readLine",
+          "lineNumber": 143
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "normalizeForLookup",
+          "lineNumber": 144
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "line.trim",
+          "lineNumber": 144
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "trimmed.isEmpty",
+          "lineNumber": 145
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "trimmed.startsWith",
+          "lineNumber": 145
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "lines.add",
+          "lineNumber": 148
+        },
+        {
+          "caller": "loadResourceLines",
+          "callee": "new UncheckedIOException",
+          "lineNumber": 152
+        },
+        {
+          "caller": "normalizeForLookup",
+          "callee": "Normalizer.normalize(s, Normalizer.Form.NFC).toLowerCase",
+          "lineNumber": 158
+        },
+        {
+          "caller": "normalizeForLookup",
+          "callee": "Normalizer.normalize",
+          "lineNumber": 158
+        },
+        {
+          "caller": "normalizeForLookup",
+          "callee": "Locale.forLanguageTag",
+          "lineNumber": 158
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "Normalizer.normalize(text, Normalizer.Form.NFC).toLowerCase",
+          "lineNumber": 163
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "Normalizer.normalize",
+          "lineNumber": 163
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "Locale.forLanguageTag",
+          "lineNumber": 163
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "WHITESPACE_RUN.matcher(NON_WORD.matcher(nfc).replaceAll(\" \"))\n                .replaceAll(\" \").trim",
+          "lineNumber": 164
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "WHITESPACE_RUN.matcher(NON_WORD.matcher(nfc).replaceAll(\" \")).replaceAll",
+          "lineNumber": 164
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "WHITESPACE_RUN.matcher",
+          "lineNumber": 164
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "NON_WORD.matcher(nfc).replaceAll",
+          "lineNumber": 164
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "NON_WORD.matcher",
+          "lineNumber": 164
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "cleaned.isEmpty",
+          "lineNumber": 166
+        },
+        {
+          "caller": "splitIntoSyllables",
+          "callee": "cleaned.split",
+          "lineNumber": 169
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "s.replace('đ', 'd').replace",
+          "lineNumber": 178
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "s.replace",
+          "lineNumber": 178
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "Normalizer.normalize",
+          "lineNumber": 179
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "indexOfMark",
+          "lineNumber": 188
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "new StringBuilder",
+          "lineNumber": 192
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "nfd.length",
+          "lineNumber": 192
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "stripped.append",
+          "lineNumber": 193
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "nfd.length",
+          "lineNumber": 194
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "nfd.charAt",
+          "lineNumber": 195
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "isCombiningMark",
+          "lineNumber": 196
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "stripped.append",
+          "lineNumber": 197
+        },
+        {
+          "caller": "stripDiacritics",
+          "callee": "stripped.toString",
+          "lineNumber": 200
+        },
+        {
+          "caller": "indexOfMark",
+          "callee": "s.length",
+          "lineNumber": 205
+        },
+        {
+          "caller": "indexOfMark",
+          "callee": "isCombiningMark",
+          "lineNumber": 206
+        },
+        {
+          "caller": "indexOfMark",
+          "callee": "s.charAt",
+          "lineNumber": 206
+        },
+        {
+          "caller": "isCombiningMark",
+          "callee": "Character.getType",
+          "lineNumber": 215
+        },
+        {
+          "caller": "name",
+          "callee": "dictionary.wordCount",
+          "lineNumber": 229
+        },
+        {
+          "caller": "name",
+          "callee": "dictionary.compoundCount",
+          "lineNumber": 230
+        },
+        {
+          "caller": "name",
+          "callee": "stopwords.size",
+          "lineNumber": 231
+        },
+        {
+          "caller": "tokenize",
+          "callee": "new ArrayList<>",
+          "lineNumber": 236
+        },
+        {
+          "caller": "tokenize",
+          "callee": "text.isBlank",
+          "lineNumber": 237
+        },
+        {
+          "caller": "tokenize",
+          "callee": "splitIntoSyllables",
+          "lineNumber": 240
+        },
+        {
+          "caller": "tokenize",
+          "callee": "segmenter.segment",
+          "lineNumber": 241
+        },
+        {
+          "caller": "tokenize",
+          "callee": "joinWithUnderscore",
+          "lineNumber": 251
+        },
+        {
+          "caller": "tokenize",
+          "callee": "stopwords.contains",
+          "lineNumber": 258
+        },
+        {
+          "caller": "tokenize",
+          "callee": "tokens.add",
+          "lineNumber": 262
+        },
+        {
+          "caller": "tokenize",
+          "callee": "new Token",
+          "lineNumber": 262
+        },
+        {
+          "caller": "tokenize",
+          "callee": "stripDiacritics",
+          "lineNumber": 262
+        },
+        {
+          "caller": "joinWithUnderscore",
+          "callee": "syllables[i].length",
+          "lineNumber": 273
+        },
+        {
+          "caller": "joinWithUnderscore",
+          "callee": "new StringBuilder",
+          "lineNumber": 275
+        },
+        {
+          "caller": "joinWithUnderscore",
+          "callee": "joined.append",
+          "lineNumber": 276
+        },
+        {
+          "caller": "joinWithUnderscore",
+          "callee": "joined.append('_').append",
+          "lineNumber": 278
+        },
+        {
+          "caller": "joinWithUnderscore",
+          "callee": "joined.append",
+          "lineNumber": 278
+        },
+        {
+          "caller": "joinWithUnderscore",
+          "callee": "joined.toString",
+          "lineNumber": 280
+        },
+        {
+          "caller": "main",
+          "callee": "new VietnameseTokenizer",
+          "lineNumber": 285
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 286
+        },
+        {
+          "caller": "main",
+          "callee": "tokenizer.name",
+          "lineNumber": 286
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 287
+        },
+        {
+          "caller": "main",
+          "callee": "tokenizer.tokenize",
+          "lineNumber": 290
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 291
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 293
+        },
+        {
+          "caller": "main",
+          "callee": "t.position",
+          "lineNumber": 293
+        },
+        {
+          "caller": "main",
+          "callee": "t.term",
+          "lineNumber": 293
+        },
+        {
+          "caller": "main",
+          "callee": "t.noDiacriticTerm",
+          "lineNumber": 293
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 298
+        },
+        {
+          "caller": "main",
+          "callee": "new StringBuilder",
+          "lineNumber": 307
+        },
+        {
+          "caller": "main",
+          "callee": "tokenizer.tokenize",
+          "lineNumber": 308
+        },
+        {
+          "caller": "main",
+          "callee": "line.append('[').append(t.term()).append",
+          "lineNumber": 309
+        },
+        {
+          "caller": "main",
+          "callee": "line.append('[').append",
+          "lineNumber": 309
+        },
+        {
+          "caller": "main",
+          "callee": "line.append",
+          "lineNumber": 309
+        },
+        {
+          "caller": "main",
+          "callee": "t.term",
+          "lineNumber": 309
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.printf",
+          "lineNumber": 311
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 13,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/model/SearchResponse.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 34,
+      "classes": [
+        {
+          "name": "SearchResponse",
+          "startLine": 33,
+          "endLine": 36,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SearchResponse",
+          "line": 33,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/CandidateResolver.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 282,
+      "nonEmptyLines": 257,
+      "functions": [
+        {
+          "name": "CandidateResolver",
+          "startLine": 63,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "resolve",
+          "startLine": 90,
+          "endLine": 106,
+          "params": [
+            "index",
+            "parsed"
+          ]
+        },
+        {
+          "name": "applyFilters",
+          "startLine": 113,
+          "endLine": 126,
+          "params": [
+            "candidates",
+            "index",
+            "parsed"
+          ]
+        },
+        {
+          "name": "relaxAndRetry",
+          "startLine": 156,
+          "endLine": 199,
+          "params": [
+            "index",
+            "parsed",
+            "queryTermFrequency"
+          ]
+        },
+        {
+          "name": "attempt",
+          "startLine": 206,
+          "endLine": 223,
+          "params": [
+            "index",
+            "parsed",
+            "queryTermFrequency",
+            "remainingTerms",
+            "dropped"
+          ]
+        },
+        {
+          "name": "isUnmatchable",
+          "startLine": 232,
+          "endLine": 253,
+          "params": [
+            "index",
+            "parsed"
+          ]
+        },
+        {
+          "name": "buildQueryTermFrequency",
+          "startLine": 265,
+          "endLine": 281,
+          "params": [
+            "parsed"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "CandidateResolver",
+          "startLine": 47,
+          "endLine": 282,
+          "methods": [
+            "CandidateResolver",
+            "resolve",
+            "applyFilters",
+            "relaxAndRetry",
+            "attempt",
+            "isUnmatchable",
+            "buildQueryTermFrequency"
+          ],
+          "properties": [
+            "FILTERS",
+            "AST_BUILDER"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "resolve",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "CandidateResolver",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ResolvedQuery",
+          "callee": "List.of",
+          "lineNumber": 82
+        },
+        {
+          "caller": "wasRelaxed",
+          "callee": "droppedTerms.isEmpty",
+          "lineNumber": 86
+        },
+        {
+          "caller": "resolve",
+          "callee": "buildQueryTermFrequency",
+          "lineNumber": 91
+        },
+        {
+          "caller": "resolve",
+          "callee": "AST_BUILDER.buildAst",
+          "lineNumber": 94
+        },
+        {
+          "caller": "resolve",
+          "callee": "new ResolvedQuery",
+          "lineNumber": 96
+        },
+        {
+          "caller": "resolve",
+          "callee": "List.of",
+          "lineNumber": 96
+        },
+        {
+          "caller": "resolve",
+          "callee": "applyFilters",
+          "lineNumber": 99
+        },
+        {
+          "caller": "resolve",
+          "callee": "ast.evaluate",
+          "lineNumber": 99
+        },
+        {
+          "caller": "resolve",
+          "callee": "candidates.isEmpty",
+          "lineNumber": 100
+        },
+        {
+          "caller": "resolve",
+          "callee": "new ResolvedQuery",
+          "lineNumber": 101
+        },
+        {
+          "caller": "resolve",
+          "callee": "relaxAndRetry",
+          "lineNumber": 105
+        },
+        {
+          "caller": "applyFilters",
+          "callee": "new CandidateFilter.FilterContext",
+          "lineNumber": 115
+        },
+        {
+          "caller": "applyFilters",
+          "callee": "candidates.isEmpty",
+          "lineNumber": 117
+        },
+        {
+          "caller": "applyFilters",
+          "callee": "filter.isApplicable",
+          "lineNumber": 120
+        },
+        {
+          "caller": "applyFilters",
+          "callee": "filter.apply",
+          "lineNumber": 123
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "parsed.mustTerms",
+          "lineNumber": 158
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "mustTerms.isEmpty",
+          "lineNumber": 159
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "new ResolvedQuery",
+          "lineNumber": 160
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "List.of",
+          "lineNumber": 160
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "isUnmatchable",
+          "lineNumber": 165
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "new ResolvedQuery",
+          "lineNumber": 166
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "List.of",
+          "lineNumber": 166
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "new ArrayList<>",
+          "lineNumber": 169
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "new ArrayList<>",
+          "lineNumber": 170
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "remaining.removeIf",
+          "lineNumber": 173
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "index.getDocumentFrequency",
+          "lineNumber": 174
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "dropped.add",
+          "lineNumber": 175
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "dropped.isEmpty",
+          "lineNumber": 181
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "attempt",
+          "lineNumber": 182
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "remaining.sort",
+          "lineNumber": 189
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "Comparator.comparingInt(index::getDocumentFrequency).reversed",
+          "lineNumber": 189
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "Comparator.comparingInt",
+          "lineNumber": 189
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "remaining.size",
+          "lineNumber": 190
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "dropped.add",
+          "lineNumber": 191
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "remaining.remove",
+          "lineNumber": 191
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "attempt",
+          "lineNumber": 192
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "new ResolvedQuery",
+          "lineNumber": 198
+        },
+        {
+          "caller": "relaxAndRetry",
+          "callee": "List.of",
+          "lineNumber": 198
+        },
+        {
+          "caller": "attempt",
+          "callee": "new QueryParser.ParsedQuery",
+          "lineNumber": 209
+        },
+        {
+          "caller": "attempt",
+          "callee": "List.copyOf",
+          "lineNumber": 210
+        },
+        {
+          "caller": "attempt",
+          "callee": "parsed.phrases",
+          "lineNumber": 210
+        },
+        {
+          "caller": "attempt",
+          "callee": "parsed.excludedTerms",
+          "lineNumber": 210
+        },
+        {
+          "caller": "attempt",
+          "callee": "parsed.orGroups",
+          "lineNumber": 211
+        },
+        {
+          "caller": "attempt",
+          "callee": "parsed.siteFilter",
+          "lineNumber": 211
+        },
+        {
+          "caller": "attempt",
+          "callee": "AST_BUILDER.buildAst",
+          "lineNumber": 213
+        },
+        {
+          "caller": "attempt",
+          "callee": "applyFilters",
+          "lineNumber": 217
+        },
+        {
+          "caller": "attempt",
+          "callee": "ast.evaluate",
+          "lineNumber": 217
+        },
+        {
+          "caller": "attempt",
+          "callee": "candidates.isEmpty",
+          "lineNumber": 218
+        },
+        {
+          "caller": "attempt",
+          "callee": "new ResolvedQuery",
+          "lineNumber": 222
+        },
+        {
+          "caller": "attempt",
+          "callee": "List.copyOf",
+          "lineNumber": 222
+        },
+        {
+          "caller": "isUnmatchable",
+          "callee": "parsed.phrases",
+          "lineNumber": 233
+        },
+        {
+          "caller": "isUnmatchable",
+          "callee": "index.getDocumentFrequency",
+          "lineNumber": 235
+        },
+        {
+          "caller": "isUnmatchable",
+          "callee": "parsed.orGroups",
+          "lineNumber": 240
+        },
+        {
+          "caller": "isUnmatchable",
+          "callee": "index.getDocumentFrequency",
+          "lineNumber": 243
+        },
+        {
+          "caller": "buildQueryTermFrequency",
+          "callee": "new HashMap<>",
+          "lineNumber": 266
+        },
+        {
+          "caller": "buildQueryTermFrequency",
+          "callee": "parsed.mustTerms",
+          "lineNumber": 267
+        },
+        {
+          "caller": "buildQueryTermFrequency",
+          "callee": "frequency.merge",
+          "lineNumber": 268
+        },
+        {
+          "caller": "buildQueryTermFrequency",
+          "callee": "parsed.phrases",
+          "lineNumber": 270
+        },
+        {
+          "caller": "buildQueryTermFrequency",
+          "callee": "frequency.merge",
+          "lineNumber": 272
+        },
+        {
+          "caller": "buildQueryTermFrequency",
+          "callee": "parsed.orGroups",
+          "lineNumber": 275
+        },
+        {
+          "caller": "buildQueryTermFrequency",
+          "callee": "frequency.merge",
+          "lineNumber": 277
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 2,
+        "functionCount": 7,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/PostingListMerger.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 259,
+      "nonEmptyLines": 242,
+      "functions": [
+        {
+          "name": "PostingListMerger",
+          "startLine": 50,
+          "endLine": 51,
+          "params": []
+        },
+        {
+          "name": "docIdsOf",
+          "startLine": 54,
+          "endLine": 60,
+          "params": [
+            "postings"
+          ]
+        },
+        {
+          "name": "intersect",
+          "startLine": 63,
+          "endLine": 83,
+          "params": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "name": "union",
+          "startLine": 86,
+          "endLine": 112,
+          "params": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "name": "intersectCursors",
+          "startLine": 123,
+          "endLine": 139,
+          "params": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "name": "intersectAll",
+          "startLine": 148,
+          "endLine": 169,
+          "params": [
+            "postingLists"
+          ]
+        },
+        {
+          "name": "intersectCursorWithList",
+          "startLine": 172,
+          "endLine": 189,
+          "params": [
+            "cursor",
+            "docIds"
+          ]
+        },
+        {
+          "name": "matchesPhrase",
+          "startLine": 207,
+          "endLine": 239,
+          "params": [
+            "index",
+            "phraseTerms",
+            "docId"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 242,
+          "endLine": 258,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "PostingListMerger",
+          "startLine": 48,
+          "endLine": 259,
+          "methods": [
+            "PostingListMerger",
+            "docIdsOf",
+            "intersect",
+            "union",
+            "intersectCursors",
+            "intersectAll",
+            "intersectCursorWithList",
+            "matchesPhrase",
+            "main"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "docIdsOf",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "intersect",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "union",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "intersectCursors",
+          "line": 123,
+          "isDefault": false
+        },
+        {
+          "name": "intersectAll",
+          "line": 148,
+          "isDefault": false
+        },
+        {
+          "name": "matchesPhrase",
+          "line": 207,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 242,
+          "isDefault": false
+        },
+        {
+          "name": "PostingListMerger",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "docIdsOf",
+          "callee": "new ArrayList<>",
+          "lineNumber": 55
+        },
+        {
+          "caller": "docIdsOf",
+          "callee": "postings.size",
+          "lineNumber": 55
+        },
+        {
+          "caller": "docIdsOf",
+          "callee": "ids.add",
+          "lineNumber": 57
+        },
+        {
+          "caller": "docIdsOf",
+          "callee": "p.docId",
+          "lineNumber": 57
+        },
+        {
+          "caller": "intersect",
+          "callee": "new ArrayList<>",
+          "lineNumber": 64
+        },
+        {
+          "caller": "intersect",
+          "callee": "a.size",
+          "lineNumber": 67
+        },
+        {
+          "caller": "intersect",
+          "callee": "b.size",
+          "lineNumber": 67
+        },
+        {
+          "caller": "intersect",
+          "callee": "a.get",
+          "lineNumber": 68
+        },
+        {
+          "caller": "intersect",
+          "callee": "b.get",
+          "lineNumber": 69
+        },
+        {
+          "caller": "intersect",
+          "callee": "result.add",
+          "lineNumber": 71
+        },
+        {
+          "caller": "union",
+          "callee": "new ArrayList<>",
+          "lineNumber": 87
+        },
+        {
+          "caller": "union",
+          "callee": "a.size",
+          "lineNumber": 90
+        },
+        {
+          "caller": "union",
+          "callee": "b.size",
+          "lineNumber": 90
+        },
+        {
+          "caller": "union",
+          "callee": "a.get",
+          "lineNumber": 91
+        },
+        {
+          "caller": "union",
+          "callee": "b.get",
+          "lineNumber": 92
+        },
+        {
+          "caller": "union",
+          "callee": "result.add",
+          "lineNumber": 94
+        },
+        {
+          "caller": "union",
+          "callee": "result.add",
+          "lineNumber": 98
+        },
+        {
+          "caller": "union",
+          "callee": "result.add",
+          "lineNumber": 101
+        },
+        {
+          "caller": "union",
+          "callee": "a.size",
+          "lineNumber": 105
+        },
+        {
+          "caller": "union",
+          "callee": "result.add",
+          "lineNumber": 106
+        },
+        {
+          "caller": "union",
+          "callee": "a.get",
+          "lineNumber": 106
+        },
+        {
+          "caller": "union",
+          "callee": "b.size",
+          "lineNumber": 108
+        },
+        {
+          "caller": "union",
+          "callee": "result.add",
+          "lineNumber": 109
+        },
+        {
+          "caller": "union",
+          "callee": "b.get",
+          "lineNumber": 109
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "new ArrayList<>",
+          "lineNumber": 124
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "a.docId",
+          "lineNumber": 125
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "b.docId",
+          "lineNumber": 125
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "a.docId",
+          "lineNumber": 126
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "b.docId",
+          "lineNumber": 127
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "result.add",
+          "lineNumber": 129
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "a.next",
+          "lineNumber": 130
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "b.next",
+          "lineNumber": 131
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "a.skipTo",
+          "lineNumber": 133
+        },
+        {
+          "caller": "intersectCursors",
+          "callee": "b.skipTo",
+          "lineNumber": 135
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "postingLists.isEmpty",
+          "lineNumber": 149
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "new ArrayList<>",
+          "lineNumber": 150
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "new ArrayList<>",
+          "lineNumber": 152
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "sorted.sort",
+          "lineNumber": 153
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "Comparator.comparingInt",
+          "lineNumber": 153
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "sorted.size",
+          "lineNumber": 155
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "docIdsOf",
+          "lineNumber": 156
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "sorted.get",
+          "lineNumber": 156
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "intersectCursors",
+          "lineNumber": 161
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "PostingCursor.of",
+          "lineNumber": 162
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "sorted.get",
+          "lineNumber": 162
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "PostingCursor.of",
+          "lineNumber": 162
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "sorted.get",
+          "lineNumber": 162
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "sorted.size",
+          "lineNumber": 164
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "result.isEmpty",
+          "lineNumber": 164
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "intersectCursorWithList",
+          "lineNumber": 166
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "PostingCursor.of",
+          "lineNumber": 166
+        },
+        {
+          "caller": "intersectAll",
+          "callee": "sorted.get",
+          "lineNumber": 166
+        },
+        {
+          "caller": "intersectCursorWithList",
+          "callee": "new ArrayList<>",
+          "lineNumber": 173
+        },
+        {
+          "caller": "intersectCursorWithList",
+          "callee": "cursor.docId",
+          "lineNumber": 175
+        },
+        {
+          "caller": "intersectCursorWithList",
+          "callee": "docIds.size",
+          "lineNumber": 175
+        },
+        {
+          "caller": "intersectCursorWithList",
+          "callee": "cursor.docId",
+          "lineNumber": 176
+        },
+        {
+          "caller": "intersectCursorWithList",
+          "callee": "docIds.get",
+          "lineNumber": 177
+        },
+        {
+          "caller": "intersectCursorWithList",
+          "callee": "result.add",
+          "lineNumber": 179
+        },
+        {
+          "caller": "intersectCursorWithList",
+          "callee": "cursor.next",
+          "lineNumber": 180
+        },
+        {
+          "caller": "intersectCursorWithList",
+          "callee": "cursor.skipTo",
+          "lineNumber": 183
+        },
+        {
+          "caller": "matchesPhrase",
+          "callee": "phraseTerms.isEmpty",
+          "lineNumber": 208
+        },
+        {
+          "caller": "matchesPhrase",
+          "callee": "phraseTerms.size",
+          "lineNumber": 212
+        },
+        {
+          "caller": "matchesPhrase",
+          "callee": "phraseTerms.size",
+          "lineNumber": 213
+        },
+        {
+          "caller": "matchesPhrase",
+          "callee": "index.getPositions",
+          "lineNumber": 214
+        },
+        {
+          "caller": "matchesPhrase",
+          "callee": "phraseTerms.get",
+          "lineNumber": 214
+        },
+        {
+          "caller": "matchesPhrase",
+          "callee": "phraseTerms.size",
+          "lineNumber": 223
+        },
+        {
+          "caller": "matchesPhrase",
+          "callee": "Arrays.binarySearch",
+          "lineNumber": 229
+        },
+        {
+          "caller": "main",
+          "callee": "List.of",
+          "lineNumber": 243
+        },
+        {
+          "caller": "main",
+          "callee": "new Posting",
+          "lineNumber": 244
+        },
+        {
+          "caller": "main",
+          "callee": "new Posting",
+          "lineNumber": 245
+        },
+        {
+          "caller": "main",
+          "callee": "new Posting",
+          "lineNumber": 246
+        },
+        {
+          "caller": "main",
+          "callee": "new Posting",
+          "lineNumber": 247
+        },
+        {
+          "caller": "main",
+          "callee": "List.of",
+          "lineNumber": 248
+        },
+        {
+          "caller": "main",
+          "callee": "new Posting",
+          "lineNumber": 249
+        },
+        {
+          "caller": "main",
+          "callee": "new Posting",
+          "lineNumber": 250
+        },
+        {
+          "caller": "main",
+          "callee": "new Posting",
+          "lineNumber": 251
+        },
+        {
+          "caller": "main",
+          "callee": "new Posting",
+          "lineNumber": 252
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 254
+        },
+        {
+          "caller": "main",
+          "callee": "intersect",
+          "lineNumber": 254
+        },
+        {
+          "caller": "main",
+          "callee": "docIdsOf",
+          "lineNumber": 254
+        },
+        {
+          "caller": "main",
+          "callee": "docIdsOf",
+          "lineNumber": 254
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 255
+        },
+        {
+          "caller": "main",
+          "callee": "union",
+          "lineNumber": 255
+        },
+        {
+          "caller": "main",
+          "callee": "docIdsOf",
+          "lineNumber": 255
+        },
+        {
+          "caller": "main",
+          "callee": "docIdsOf",
+          "lineNumber": 255
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 256
+        },
+        {
+          "caller": "main",
+          "callee": "intersectCursors",
+          "lineNumber": 257
+        },
+        {
+          "caller": "main",
+          "callee": "PostingCursor.of",
+          "lineNumber": 257
+        },
+        {
+          "caller": "main",
+          "callee": "PostingCursor.of",
+          "lineNumber": 257
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 8,
+        "functionCount": 9,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/QueryParser.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 248,
+      "nonEmptyLines": 223,
+      "functions": [
+        {
+          "name": "QueryParser",
+          "startLine": 48,
+          "endLine": 50,
+          "params": [
+            "tokenizer"
+          ]
+        },
+        {
+          "name": "QueryParser",
+          "startLine": 52,
+          "endLine": 54,
+          "params": []
+        },
+        {
+          "name": "parse",
+          "startLine": 79,
+          "endLine": 178,
+          "params": [
+            "rawQuery"
+          ]
+        },
+        {
+          "name": "buildAst",
+          "startLine": 194,
+          "endLine": 217,
+          "params": [
+            "parsed"
+          ]
+        },
+        {
+          "name": "tokenizeToTerms",
+          "startLine": 219,
+          "endLine": 225,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "main",
+          "startLine": 228,
+          "endLine": 247,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "QueryParser",
+          "startLine": 40,
+          "endLine": 248,
+          "methods": [
+            "QueryParser",
+            "QueryParser",
+            "parse",
+            "buildAst",
+            "tokenizeToTerms",
+            "main"
+          ],
+          "properties": [
+            "PHRASE_PATTERN",
+            "OR_KEYWORD",
+            "SITE_PREFIX",
+            "tokenizer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "QueryParser",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "QueryParser",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "parse",
+          "line": 79,
+          "isDefault": false
+        },
+        {
+          "name": "buildAst",
+          "line": 194,
+          "isDefault": false
+        },
+        {
+          "name": "main",
+          "line": 228,
+          "isDefault": false
+        },
+        {
+          "name": "QueryParser",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "QueryParser",
+          "callee": "new VietnameseTokenizer",
+          "lineNumber": 53
+        },
+        {
+          "caller": "ParsedQuery",
+          "callee": "List.of",
+          "lineNumber": 71
+        },
+        {
+          "caller": "isEmpty",
+          "callee": "mustTerms.isEmpty",
+          "lineNumber": 75
+        },
+        {
+          "caller": "isEmpty",
+          "callee": "phrases.isEmpty",
+          "lineNumber": 75
+        },
+        {
+          "caller": "isEmpty",
+          "callee": "orGroups.isEmpty",
+          "lineNumber": 75
+        },
+        {
+          "caller": "parse",
+          "callee": "rawQuery.isBlank",
+          "lineNumber": 80
+        },
+        {
+          "caller": "parse",
+          "callee": "new ParsedQuery",
+          "lineNumber": 81
+        },
+        {
+          "caller": "parse",
+          "callee": "List.of",
+          "lineNumber": 81
+        },
+        {
+          "caller": "parse",
+          "callee": "List.of",
+          "lineNumber": 81
+        },
+        {
+          "caller": "parse",
+          "callee": "List.of",
+          "lineNumber": 81
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 88
+        },
+        {
+          "caller": "parse",
+          "callee": "PHRASE_PATTERN.matcher",
+          "lineNumber": 89
+        },
+        {
+          "caller": "parse",
+          "callee": "new StringBuilder",
+          "lineNumber": 90
+        },
+        {
+          "caller": "parse",
+          "callee": "matcher.find",
+          "lineNumber": 92
+        },
+        {
+          "caller": "parse",
+          "callee": "remaining.append",
+          "lineNumber": 93
+        },
+        {
+          "caller": "parse",
+          "callee": "matcher.start",
+          "lineNumber": 93
+        },
+        {
+          "caller": "parse",
+          "callee": "matcher.group(1).isBlank",
+          "lineNumber": 94
+        },
+        {
+          "caller": "parse",
+          "callee": "matcher.group",
+          "lineNumber": 94
+        },
+        {
+          "caller": "parse",
+          "callee": "phrasesRaw.add",
+          "lineNumber": 95
+        },
+        {
+          "caller": "parse",
+          "callee": "matcher.group",
+          "lineNumber": 95
+        },
+        {
+          "caller": "parse",
+          "callee": "matcher.end",
+          "lineNumber": 97
+        },
+        {
+          "caller": "parse",
+          "callee": "remaining.append",
+          "lineNumber": 99
+        },
+        {
+          "caller": "parse",
+          "callee": "rawQuery.substring",
+          "lineNumber": 99
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 102
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 103
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 104
+        },
+        {
+          "caller": "parse",
+          "callee": "remaining.toString().trim().split",
+          "lineNumber": 107
+        },
+        {
+          "caller": "parse",
+          "callee": "remaining.toString().trim",
+          "lineNumber": 107
+        },
+        {
+          "caller": "parse",
+          "callee": "remaining.toString",
+          "lineNumber": 107
+        },
+        {
+          "caller": "parse",
+          "callee": "word.isEmpty",
+          "lineNumber": 110
+        },
+        {
+          "caller": "parse",
+          "callee": "word.toLowerCase(Locale.ROOT).startsWith",
+          "lineNumber": 114
+        },
+        {
+          "caller": "parse",
+          "callee": "word.toLowerCase",
+          "lineNumber": 114
+        },
+        {
+          "caller": "parse",
+          "callee": "word.substring(SITE_PREFIX.length()).trim().toLowerCase",
+          "lineNumber": 115
+        },
+        {
+          "caller": "parse",
+          "callee": "word.substring(SITE_PREFIX.length()).trim",
+          "lineNumber": 115
+        },
+        {
+          "caller": "parse",
+          "callee": "word.substring",
+          "lineNumber": 115
+        },
+        {
+          "caller": "parse",
+          "callee": "SITE_PREFIX.length",
+          "lineNumber": 115
+        },
+        {
+          "caller": "parse",
+          "callee": "host.isEmpty",
+          "lineNumber": 116
+        },
+        {
+          "caller": "parse",
+          "callee": "OR_KEYWORD.equals",
+          "lineNumber": 123
+        },
+        {
+          "caller": "parse",
+          "callee": "mustRaw.isEmpty",
+          "lineNumber": 123
+        },
+        {
+          "caller": "parse",
+          "callee": "mustRaw.remove",
+          "lineNumber": 124
+        },
+        {
+          "caller": "parse",
+          "callee": "mustRaw.size",
+          "lineNumber": 124
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 125
+        },
+        {
+          "caller": "parse",
+          "callee": "group.add",
+          "lineNumber": 126
+        },
+        {
+          "caller": "parse",
+          "callee": "group.add",
+          "lineNumber": 129
+        },
+        {
+          "caller": "parse",
+          "callee": "OR_KEYWORD.equals",
+          "lineNumber": 131
+        },
+        {
+          "caller": "parse",
+          "callee": "orGroupsRaw.add",
+          "lineNumber": 137
+        },
+        {
+          "caller": "parse",
+          "callee": "word.startsWith",
+          "lineNumber": 141
+        },
+        {
+          "caller": "parse",
+          "callee": "word.length",
+          "lineNumber": 141
+        },
+        {
+          "caller": "parse",
+          "callee": "excludedRaw.add",
+          "lineNumber": 142
+        },
+        {
+          "caller": "parse",
+          "callee": "word.substring",
+          "lineNumber": 142
+        },
+        {
+          "caller": "parse",
+          "callee": "word.equals",
+          "lineNumber": 143
+        },
+        {
+          "caller": "parse",
+          "callee": "mustRaw.add",
+          "lineNumber": 144
+        },
+        {
+          "caller": "parse",
+          "callee": "tokenizeToTerms",
+          "lineNumber": 152
+        },
+        {
+          "caller": "parse",
+          "callee": "String.join",
+          "lineNumber": 152
+        },
+        {
+          "caller": "parse",
+          "callee": "tokenizeToTerms",
+          "lineNumber": 153
+        },
+        {
+          "caller": "parse",
+          "callee": "String.join",
+          "lineNumber": 153
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 155
+        },
+        {
+          "caller": "parse",
+          "callee": "tokenizeToTerms",
+          "lineNumber": 157
+        },
+        {
+          "caller": "parse",
+          "callee": "phraseTerms.isEmpty",
+          "lineNumber": 158
+        },
+        {
+          "caller": "parse",
+          "callee": "phrases.add",
+          "lineNumber": 159
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 163
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 165
+        },
+        {
+          "caller": "parse",
+          "callee": "alternatives.addAll",
+          "lineNumber": 167
+        },
+        {
+          "caller": "parse",
+          "callee": "tokenizeToTerms",
+          "lineNumber": 167
+        },
+        {
+          "caller": "parse",
+          "callee": "alternatives.size",
+          "lineNumber": 169
+        },
+        {
+          "caller": "parse",
+          "callee": "orGroups.add",
+          "lineNumber": 170
+        },
+        {
+          "caller": "parse",
+          "callee": "alternatives.size",
+          "lineNumber": 171
+        },
+        {
+          "caller": "parse",
+          "callee": "new ArrayList<>",
+          "lineNumber": 172
+        },
+        {
+          "caller": "parse",
+          "callee": "mustTerms.add",
+          "lineNumber": 173
+        },
+        {
+          "caller": "parse",
+          "callee": "alternatives.get",
+          "lineNumber": 173
+        },
+        {
+          "caller": "parse",
+          "callee": "new ParsedQuery",
+          "lineNumber": 177
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new ArrayList<>",
+          "lineNumber": 195
+        },
+        {
+          "caller": "buildAst",
+          "callee": "parsed.mustTerms",
+          "lineNumber": 197
+        },
+        {
+          "caller": "buildAst",
+          "callee": "children.add",
+          "lineNumber": 198
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new TermNode",
+          "lineNumber": 198
+        },
+        {
+          "caller": "buildAst",
+          "callee": "parsed.phrases",
+          "lineNumber": 200
+        },
+        {
+          "caller": "buildAst",
+          "callee": "children.add",
+          "lineNumber": 201
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new PhraseNode",
+          "lineNumber": 201
+        },
+        {
+          "caller": "buildAst",
+          "callee": "parsed.orGroups",
+          "lineNumber": 203
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new ArrayList<>",
+          "lineNumber": 204
+        },
+        {
+          "caller": "buildAst",
+          "callee": "group.size",
+          "lineNumber": 204
+        },
+        {
+          "caller": "buildAst",
+          "callee": "alternatives.add",
+          "lineNumber": 206
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new TermNode",
+          "lineNumber": 206
+        },
+        {
+          "caller": "buildAst",
+          "callee": "children.add",
+          "lineNumber": 208
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new OrNode",
+          "lineNumber": 208
+        },
+        {
+          "caller": "buildAst",
+          "callee": "children.isEmpty",
+          "lineNumber": 210
+        },
+        {
+          "caller": "buildAst",
+          "callee": "parsed.excludedTerms",
+          "lineNumber": 213
+        },
+        {
+          "caller": "buildAst",
+          "callee": "children.add",
+          "lineNumber": 214
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new NotNode",
+          "lineNumber": 214
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new TermNode",
+          "lineNumber": 214
+        },
+        {
+          "caller": "buildAst",
+          "callee": "new AndNode",
+          "lineNumber": 216
+        },
+        {
+          "caller": "tokenizeToTerms",
+          "callee": "new ArrayList<>",
+          "lineNumber": 220
+        },
+        {
+          "caller": "tokenizeToTerms",
+          "callee": "tokenizer.tokenize",
+          "lineNumber": 221
+        },
+        {
+          "caller": "tokenizeToTerms",
+          "callee": "terms.add",
+          "lineNumber": 222
+        },
+        {
+          "caller": "tokenizeToTerms",
+          "callee": "token.term",
+          "lineNumber": 222
+        },
+        {
+          "caller": "main",
+          "callee": "new QueryParser",
+          "lineNumber": 229
+        },
+        {
+          "caller": "main",
+          "callee": "parser.parse",
+          "lineNumber": 236
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 237
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 238
+        },
+        {
+          "caller": "main",
+          "callee": "parsed.mustTerms",
+          "lineNumber": 238
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 239
+        },
+        {
+          "caller": "main",
+          "callee": "parsed.phrases",
+          "lineNumber": 239
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 240
+        },
+        {
+          "caller": "main",
+          "callee": "parsed.excludedTerms",
+          "lineNumber": 240
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 241
+        },
+        {
+          "caller": "main",
+          "callee": "parsed.orGroups",
+          "lineNumber": 241
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 242
+        },
+        {
+          "caller": "main",
+          "callee": "parsed.siteFilter",
+          "lineNumber": 242
+        },
+        {
+          "caller": "main",
+          "callee": "parser.buildAst",
+          "lineNumber": 243
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 244
+        },
+        {
+          "caller": "main",
+          "callee": "ast.describe",
+          "lineNumber": 244
+        },
+        {
+          "caller": "main",
+          "callee": "System.out.println",
+          "lineNumber": 245
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/AndNode.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 89,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "evaluate",
+          "startLine": 29,
+          "endLine": 67,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "estimatedSize",
+          "startLine": 69,
+          "endLine": 79,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "describe",
+          "startLine": 81,
+          "endLine": 88,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "AndNode",
+          "startLine": 27,
+          "endLine": 89,
+          "methods": [
+            "evaluate",
+            "estimatedSize",
+            "describe"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "evaluate",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "estimatedSize",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "describe",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "AndNode",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "evaluate",
+          "callee": "children.isEmpty",
+          "lineNumber": 31
+        },
+        {
+          "caller": "evaluate",
+          "callee": "List.of",
+          "lineNumber": 32
+        },
+        {
+          "caller": "evaluate",
+          "callee": "new ArrayList<>",
+          "lineNumber": 35
+        },
+        {
+          "caller": "evaluate",
+          "callee": "children.size",
+          "lineNumber": 35
+        },
+        {
+          "caller": "evaluate",
+          "callee": "new ArrayList<>",
+          "lineNumber": 36
+        },
+        {
+          "caller": "evaluate",
+          "callee": "negatives.add",
+          "lineNumber": 39
+        },
+        {
+          "caller": "evaluate",
+          "callee": "positives.add",
+          "lineNumber": 41
+        },
+        {
+          "caller": "evaluate",
+          "callee": "positives.isEmpty",
+          "lineNumber": 44
+        },
+        {
+          "caller": "evaluate",
+          "callee": "new UnsupportedOperationException",
+          "lineNumber": 45
+        },
+        {
+          "caller": "evaluate",
+          "callee": "positives.sort",
+          "lineNumber": 50
+        },
+        {
+          "caller": "evaluate",
+          "callee": "Comparator.comparingInt",
+          "lineNumber": 50
+        },
+        {
+          "caller": "evaluate",
+          "callee": "node.estimatedSize",
+          "lineNumber": 50
+        },
+        {
+          "caller": "evaluate",
+          "callee": "positives.get(0).evaluate",
+          "lineNumber": 52
+        },
+        {
+          "caller": "evaluate",
+          "callee": "positives.get",
+          "lineNumber": 52
+        },
+        {
+          "caller": "evaluate",
+          "callee": "positives.size",
+          "lineNumber": 53
+        },
+        {
+          "caller": "evaluate",
+          "callee": "accumulator.isEmpty",
+          "lineNumber": 54
+        },
+        {
+          "caller": "evaluate",
+          "callee": "List.of",
+          "lineNumber": 55
+        },
+        {
+          "caller": "evaluate",
+          "callee": "PostingListMerger.intersect",
+          "lineNumber": 57
+        },
+        {
+          "caller": "evaluate",
+          "callee": "positives.get(i).evaluate",
+          "lineNumber": 57
+        },
+        {
+          "caller": "evaluate",
+          "callee": "positives.get",
+          "lineNumber": 57
+        },
+        {
+          "caller": "evaluate",
+          "callee": "accumulator.isEmpty",
+          "lineNumber": 61
+        },
+        {
+          "caller": "evaluate",
+          "callee": "negative.evaluateAgainst",
+          "lineNumber": 64
+        },
+        {
+          "caller": "estimatedSize",
+          "callee": "Math.min",
+          "lineNumber": 76
+        },
+        {
+          "caller": "estimatedSize",
+          "callee": "child.estimatedSize",
+          "lineNumber": 76
+        },
+        {
+          "caller": "describe",
+          "callee": "new ArrayList<>",
+          "lineNumber": 83
+        },
+        {
+          "caller": "describe",
+          "callee": "children.size",
+          "lineNumber": 83
+        },
+        {
+          "caller": "describe",
+          "callee": "parts.add",
+          "lineNumber": 85
+        },
+        {
+          "caller": "describe",
+          "callee": "child.describe",
+          "lineNumber": 85
+        },
+        {
+          "caller": "describe",
+          "callee": "String.join",
+          "lineNumber": 87
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/NotNode.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 62,
+      "functions": [
+        {
+          "name": "evaluate",
+          "startLine": 24,
+          "endLine": 29,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "evaluateAgainst",
+          "startLine": 40,
+          "endLine": 58,
+          "params": [
+            "candidates",
+            "index"
+          ]
+        },
+        {
+          "name": "estimatedSize",
+          "startLine": 60,
+          "endLine": 63,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "describe",
+          "startLine": 65,
+          "endLine": 68,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "NotNode",
+          "startLine": 22,
+          "endLine": 69,
+          "methods": [
+            "evaluate",
+            "evaluateAgainst",
+            "estimatedSize",
+            "describe"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "evaluate",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "evaluateAgainst",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "estimatedSize",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "describe",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "NotNode",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "evaluate",
+          "callee": "new UnsupportedOperationException",
+          "lineNumber": 26
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "inner.evaluate",
+          "lineNumber": 41
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "excluded.isEmpty",
+          "lineNumber": 42
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "new ArrayList<>",
+          "lineNumber": 45
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "candidates.size",
+          "lineNumber": 45
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "excluded.size",
+          "lineNumber": 50
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "excluded.get",
+          "lineNumber": 50
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "excluded.size",
+          "lineNumber": 53
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "excluded.get",
+          "lineNumber": 53
+        },
+        {
+          "caller": "evaluateAgainst",
+          "callee": "result.add",
+          "lineNumber": 54
+        },
+        {
+          "caller": "estimatedSize",
+          "callee": "index.getTotalDocs",
+          "lineNumber": 62
+        },
+        {
+          "caller": "describe",
+          "callee": "inner.describe",
+          "lineNumber": 67
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/src/main/java/com/vnsearch/query/ast/OrNode.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 44,
+      "functions": [
+        {
+          "name": "evaluate",
+          "startLine": 22,
+          "endLine": 29,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "estimatedSize",
+          "startLine": 31,
+          "endLine": 40,
+          "params": [
+            "index"
+          ]
+        },
+        {
+          "name": "describe",
+          "startLine": 42,
+          "endLine": 49,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "OrNode",
+          "startLine": 20,
+          "endLine": 50,
+          "methods": [
+            "evaluate",
+            "estimatedSize",
+            "describe"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "evaluate",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "estimatedSize",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "describe",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "OrNode",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "evaluate",
+          "callee": "List.of",
+          "lineNumber": 24
+        },
+        {
+          "caller": "evaluate",
+          "callee": "PostingListMerger.union",
+          "lineNumber": 26
+        },
+        {
+          "caller": "evaluate",
+          "callee": "child.evaluate",
+          "lineNumber": 26
+        },
+        {
+          "caller": "estimatedSize",
+          "callee": "child.estimatedSize",
+          "lineNumber": 37
+        },
+        {
+          "caller": "estimatedSize",
+          "callee": "Math.min",
+          "lineNumber": 39
+        },
+        {
+          "caller": "describe",
+          "callee": "new ArrayList<>",
+          "lineNumber": 44
+        },
+        {
+          "caller": "describe",
+          "callee": "children.size",
+          "lineNumber": 44
+        },
+        {
+          "caller": "describe",
+          "callee": "parts.add",
+          "lineNumber": 46
+        },
+        {
+          "caller": "describe",
+          "callee": "child.describe",
+          "lineNumber": 46
+        },
+        {
+          "caller": "describe",
+          "callee": "String.join",
+          "lineNumber": 48
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    }
+  ]
+}

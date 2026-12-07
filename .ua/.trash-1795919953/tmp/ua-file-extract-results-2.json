@@ -1,0 +1,6032 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 24,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 24,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 24,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "desktop-app/src/renderer/src/App.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 92,
+      "nonEmptyLines": 80,
+      "functions": [
+        {
+          "name": "App",
+          "startLine": 21,
+          "endLine": 90,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "App",
+          "callee": "useTabStore",
+          "lineNumber": 22
+        },
+        {
+          "caller": "App",
+          "callee": "useTabStore",
+          "lineNumber": 23
+        },
+        {
+          "caller": "App",
+          "callee": "useTabStore",
+          "lineNumber": 24
+        },
+        {
+          "caller": "App",
+          "callee": "useSearchViewStore",
+          "lineNumber": 25
+        },
+        {
+          "caller": "App",
+          "callee": "useOverlayStore",
+          "lineNumber": 26
+        },
+        {
+          "caller": "App",
+          "callee": "useSidePanelStore",
+          "lineNumber": 27
+        },
+        {
+          "caller": "App",
+          "callee": "useSettingsStore",
+          "lineNumber": 28
+        },
+        {
+          "caller": "App",
+          "callee": "useFindStore",
+          "lineNumber": 29
+        },
+        {
+          "caller": "App",
+          "callee": "useDownloadStore",
+          "lineNumber": 30
+        },
+        {
+          "caller": "App",
+          "callee": "useBrowserShortcuts",
+          "lineNumber": 32
+        },
+        {
+          "caller": "App",
+          "callee": "useEffect",
+          "lineNumber": 37
+        },
+        {
+          "caller": "App",
+          "callee": "initDownloads",
+          "lineNumber": 38
+        },
+        {
+          "caller": "App",
+          "callee": "useEffect",
+          "lineNumber": 44
+        },
+        {
+          "caller": "App",
+          "callee": "window.browser.onFoundInPage",
+          "lineNumber": 46
+        },
+        {
+          "caller": "App",
+          "callee": "nhanKetQuaTim",
+          "lineNumber": 47
+        },
+        {
+          "caller": "App",
+          "callee": "useEffect",
+          "lineNumber": 52
+        },
+        {
+          "caller": "App",
+          "callee": "init",
+          "lineNumber": 53
+        },
+        {
+          "caller": "App",
+          "callee": "napTuyChon",
+          "lineNumber": 54
+        },
+        {
+          "caller": "App",
+          "callee": "useEffect",
+          "lineNumber": 57
+        },
+        {
+          "caller": "App",
+          "callee": "window.browser.setPanelWidth",
+          "lineNumber": 58
+        },
+        {
+          "caller": "App",
+          "callee": "useEffect",
+          "lineNumber": 61
+        },
+        {
+          "caller": "App",
+          "callee": "window.browser.setOverlay",
+          "lineNumber": 62
+        },
+        {
+          "caller": "App",
+          "callee": "tabs.find",
+          "lineNumber": 65
+        }
+      ],
+      "metrics": {
+        "importCount": 18,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/AddressBar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 230,
+      "nonEmptyLines": 206,
+      "functions": [
+        {
+          "name": "looksLikeUrl",
+          "startLine": 21,
+          "endLine": 27,
+          "params": [
+            "text"
+          ]
+        },
+        {
+          "name": "AddressBar",
+          "startLine": 29,
+          "endLine": 228,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "looksLikeUrl",
+          "callee": "text.trim",
+          "lineNumber": 22
+        },
+        {
+          "caller": "looksLikeUrl",
+          "callee": "/^https?:\\/\\//i.test",
+          "lineNumber": 23
+        },
+        {
+          "caller": "looksLikeUrl",
+          "callee": "trimmed.includes",
+          "lineNumber": 26
+        },
+        {
+          "caller": "looksLikeUrl",
+          "callee": "/\\.[a-z]{2,}(\\/.*)?$/i.test",
+          "lineNumber": 26
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useTabStore",
+          "lineNumber": 30
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useTabStore",
+          "lineNumber": 31
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useTabStore",
+          "lineNumber": 32
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useSearchViewStore",
+          "lineNumber": 33
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useSearchViewStore",
+          "lineNumber": 34
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useSearchViewStore",
+          "lineNumber": 35
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useBookmarkStore",
+          "lineNumber": 36
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useBookmarkStore",
+          "lineNumber": 37
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "tabs.find",
+          "lineNumber": 39
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useState",
+          "lineNumber": 43
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useState",
+          "lineNumber": 44
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useState",
+          "lineNumber": 45
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useState",
+          "lineNumber": 46
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useRef",
+          "lineNumber": 47
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "typedValue.trim",
+          "lineNumber": 50
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "looksLikeUrl",
+          "lineNumber": 50
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useSettingsStore",
+          "lineNumber": 52
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useEffect",
+          "lineNumber": 54
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "window.setTimeout",
+          "lineNumber": 59
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "suggest(typedValue).catch",
+          "lineNumber": 60
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "suggest",
+          "lineNumber": 60
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "historyApi\n            .suggest(typedValue, 4)\n            .then((items) => items.map((item) => item.query))\n            .catch",
+          "lineNumber": 62
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "historyApi\n            .suggest(typedValue, 4)\n            .then",
+          "lineNumber": 62
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "historyApi\n            .suggest",
+          "lineNumber": 62
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "items.map",
+          "lineNumber": 64
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "Promise.resolve",
+          "lineNumber": 66
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "Promise.all([tuLichSu, tuChiMuc]).then",
+          "lineNumber": 68
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "Promise.all",
+          "lineNumber": 68
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "item.trim().toLowerCase",
+          "lineNumber": 72
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "item.trim",
+          "lineNumber": 72
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "daCo.has",
+          "lineNumber": 73
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "daCo.add",
+          "lineNumber": 74
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "merge.push",
+          "lineNumber": 75
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setSuggestions",
+          "lineNumber": 78
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "merge.slice",
+          "lineNumber": 78
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "window.clearTimeout",
+          "lineNumber": 82
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "useMemo",
+          "lineNumber": 85
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "collectBookmarks(bookmarkRoot).some",
+          "lineNumber": 89
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "collectBookmarks",
+          "lineNumber": 89
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "/^https:\\/\\//i.test",
+          "lineNumber": 92
+        },
+        {
+          "caller": "submitValue",
+          "callee": "text.trim",
+          "lineNumber": 96
+        },
+        {
+          "caller": "submitValue",
+          "callee": "setSuggestions",
+          "lineNumber": 101
+        },
+        {
+          "caller": "submitValue",
+          "callee": "setHighlighted",
+          "lineNumber": 102
+        },
+        {
+          "caller": "submitValue",
+          "callee": "looksLikeUrl",
+          "lineNumber": 104
+        },
+        {
+          "caller": "submitValue",
+          "callee": "clearSearch",
+          "lineNumber": 105
+        },
+        {
+          "caller": "submitValue",
+          "callee": "navigate",
+          "lineNumber": 106
+        },
+        {
+          "caller": "submitValue",
+          "callee": "/^https?:\\/\\//i.test",
+          "lineNumber": 106
+        },
+        {
+          "caller": "submitValue",
+          "callee": "navigate",
+          "lineNumber": 108
+        },
+        {
+          "caller": "submitValue",
+          "callee": "runSearch",
+          "lineNumber": 109
+        },
+        {
+          "caller": "submitValue",
+          "callee": "inputRef.current?.blur",
+          "lineNumber": 111
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 116
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setHighlighted",
+          "lineNumber": 117
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 119
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setHighlighted",
+          "lineNumber": 120
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setSuggestions",
+          "lineNumber": 122
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setHighlighted",
+          "lineNumber": 123
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setTypedValue",
+          "lineNumber": 124
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "event.preventDefault",
+          "lineNumber": 129
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "submitValue",
+          "lineNumber": 130
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setTypedValue",
+          "lineNumber": 164
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setHighlighted",
+          "lineNumber": 165
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setTypedValue",
+          "lineNumber": 169
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setFocused",
+          "lineNumber": 170
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "event.target.select",
+          "lineNumber": 171
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setFocused",
+          "lineNumber": 174
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setHighlighted",
+          "lineNumber": 175
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setTypedValue",
+          "lineNumber": 187
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setSuggestions",
+          "lineNumber": 188
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "inputRef.current?.focus",
+          "lineNumber": 189
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "toggleBookmark",
+          "lineNumber": 205
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "setTypedValue",
+          "lineNumber": 221
+        },
+        {
+          "caller": "AddressBar",
+          "callee": "submitValue",
+          "lineNumber": 222
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/AppTile.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "AppTile",
+          "startLine": 9,
+          "endLine": 33,
+          "params": [
+            "{ app, size = 32 }"
+          ]
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/AutocompleteDropdown.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 85,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "AutocompleteDropdown",
+          "startLine": 12,
+          "endLine": 83,
+          "params": [
+            "{\n  suggestions,\n  highlightedIndex,\n  query = '',\n  onSelect,\n  onHighlight\n}"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "query.trim().toLowerCase",
+          "lineNumber": 23
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "query.trim",
+          "lineNumber": 23
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "suggestions.map",
+          "lineNumber": 30
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "suggestion.toLowerCase().startsWith",
+          "lineNumber": 31
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "suggestion.toLowerCase",
+          "lineNumber": 31
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "suggestion.slice",
+          "lineNumber": 32
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "suggestion.slice",
+          "lineNumber": 33
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "onHighlight",
+          "lineNumber": 48
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "event.preventDefault",
+          "lineNumber": 50
+        },
+        {
+          "caller": "AutocompleteDropdown",
+          "callee": "onSelect",
+          "lineNumber": 51
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/BookmarksBar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 245,
+      "nonEmptyLines": 221,
+      "functions": [
+        {
+          "name": "BookmarksBar",
+          "startLine": 11,
+          "endLine": 147,
+          "params": []
+        },
+        {
+          "name": "BookmarkChip",
+          "startLine": 149,
+          "endLine": 208,
+          "params": [
+            "{\n  node,\n  measuring\n}"
+          ]
+        },
+        {
+          "name": "BookmarkRow",
+          "startLine": 210,
+          "endLine": 243,
+          "params": [
+            "{ node, onDone }"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BookmarksBar",
+          "callee": "useBookmarkStore",
+          "lineNumber": 12
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "useSidePanelStore",
+          "lineNumber": 13
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "useSidePanelStore",
+          "lineNumber": 14
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "useMemo",
+          "lineNumber": 16
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "useState",
+          "lineNumber": 17
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "useState",
+          "lineNumber": 18
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "useRef",
+          "lineNumber": 20
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "useRef",
+          "lineNumber": 21
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "useLayoutEffect",
+          "lineNumber": 23
+        },
+        {
+          "caller": "recompute",
+          "callee": "Array.from",
+          "lineNumber": 32
+        },
+        {
+          "caller": "recompute",
+          "callee": "setVisibleCount",
+          "lineNumber": 55
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "recompute",
+          "lineNumber": 58
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "observer.observe",
+          "lineNumber": 60
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "observer.disconnect",
+          "lineNumber": 61
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "nodes.slice",
+          "lineNumber": 64
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "nodes.slice",
+          "lineNumber": 65
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "visible.map",
+          "lineNumber": 87
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "nodes.map",
+          "lineNumber": 95
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "setOverflowOpen",
+          "lineNumber": 104
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "setOverflowOpen",
+          "lineNumber": 119
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "hidden.map",
+          "lineNumber": 123
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "setOverflowOpen",
+          "lineNumber": 124
+        },
+        {
+          "caller": "BookmarksBar",
+          "callee": "openPanel",
+          "lineNumber": 133
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "useTabStore",
+          "lineNumber": 156
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "useState",
+          "lineNumber": 157
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "setFolderOpen",
+          "lineNumber": 162
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "navigate",
+          "lineNumber": 162
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "siteGradient",
+          "lineNumber": 175
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "siteInitial",
+          "lineNumber": 177
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "setFolderOpen",
+          "lineNumber": 193
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "(node.children ?? []).map",
+          "lineNumber": 201
+        },
+        {
+          "caller": "BookmarkChip",
+          "callee": "setFolderOpen",
+          "lineNumber": 202
+        },
+        {
+          "caller": "BookmarkRow",
+          "callee": "useTabStore",
+          "lineNumber": 211
+        },
+        {
+          "caller": "BookmarkRow",
+          "callee": "navigate",
+          "lineNumber": 218
+        },
+        {
+          "caller": "BookmarkRow",
+          "callee": "onDone",
+          "lineNumber": 220
+        },
+        {
+          "caller": "BookmarkRow",
+          "callee": "siteGradient",
+          "lineNumber": 232
+        },
+        {
+          "caller": "BookmarkRow",
+          "callee": "siteInitial",
+          "lineNumber": 234
+        },
+        {
+          "caller": "BookmarkRow",
+          "callee": "hostOf",
+          "lineNumber": 239
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/BrowserMenu.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 340,
+      "nonEmptyLines": 309,
+      "functions": [
+        {
+          "name": "BrowserMenu",
+          "startLine": 38,
+          "endLine": 172,
+          "params": [
+            "{ open, onClose }"
+          ]
+        },
+        {
+          "name": "MenuItem",
+          "startLine": 183,
+          "endLine": 191,
+          "params": [
+            "{ icon, label, shortcut, onClick, disabled, title }"
+          ]
+        },
+        {
+          "name": "ZoomRow",
+          "startLine": 193,
+          "endLine": 241,
+          "params": [
+            "{ onClose, enabled }"
+          ]
+        },
+        {
+          "name": "HistoryItem",
+          "startLine": 243,
+          "endLine": 338,
+          "params": [
+            "{ onClose }"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "BrowserMenu",
+          "callee": "useTabStore",
+          "lineNumber": 39
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "useTabStore",
+          "lineNumber": 40
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "useTabStore",
+          "lineNumber": 41
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "useSidePanelStore",
+          "lineNumber": 42
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "useSidePanelStore",
+          "lineNumber": 43
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "usePagesStore",
+          "lineNumber": 44
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "useFindStore",
+          "lineNumber": 45
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "useHistoryStore",
+          "lineNumber": 46
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "tabs.find",
+          "lineNumber": 48
+        },
+        {
+          "caller": "run",
+          "callee": "action",
+          "lineNumber": 52
+        },
+        {
+          "caller": "run",
+          "callee": "onClose",
+          "lineNumber": 53
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 62
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "newTab",
+          "lineNumber": 62
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 68
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "window.win.newWindow",
+          "lineNumber": 68
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 74
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "newTab",
+          "lineNumber": 74
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 85
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "openPanel",
+          "lineNumber": 85
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 90
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "openPanel",
+          "lineNumber": 90
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 106
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "clearAll",
+          "lineNumber": 110
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "closePanel",
+          "lineNumber": 111
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "moTrang",
+          "lineNumber": 112
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 130
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "window.browser.print",
+          "lineNumber": 130
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 144
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "run",
+          "lineNumber": 159
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "closePanel",
+          "lineNumber": 160
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "moTrang",
+          "lineNumber": 161
+        },
+        {
+          "caller": "BrowserMenu",
+          "callee": "window.win.close",
+          "lineNumber": 168
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "useTabStore",
+          "lineNumber": 194
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "useZoomStore",
+          "lineNumber": 195
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "zoomFactorOf",
+          "lineNumber": 195
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "useZoomStore",
+          "lineNumber": 196
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "useZoomStore",
+          "lineNumber": 197
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "useZoomStore",
+          "lineNumber": 198
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "Math.round",
+          "lineNumber": 223
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "window.win.toggleFullScreen",
+          "lineNumber": 230
+        },
+        {
+          "caller": "ZoomRow",
+          "callee": "onClose",
+          "lineNumber": 231
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "useState",
+          "lineNumber": 244
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "useRef",
+          "lineNumber": 245
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "useTabStore",
+          "lineNumber": 247
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "useHistoryStore",
+          "lineNumber": 248
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "useShallow",
+          "lineNumber": 249
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "state.recentUrls(8).filter",
+          "lineNumber": 249
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "state.recentUrls",
+          "lineNumber": 249
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "useEffect",
+          "lineNumber": 252
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "window.clearTimeout",
+          "lineNumber": 252
+        },
+        {
+          "caller": "show",
+          "callee": "window.clearTimeout",
+          "lineNumber": 255
+        },
+        {
+          "caller": "show",
+          "callee": "setOpen",
+          "lineNumber": 256
+        },
+        {
+          "caller": "hideSoon",
+          "callee": "window.clearTimeout",
+          "lineNumber": 260
+        },
+        {
+          "caller": "hideSoon",
+          "callee": "window.setTimeout",
+          "lineNumber": 261
+        },
+        {
+          "caller": "hideSoon",
+          "callee": "setOpen",
+          "lineNumber": 261
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "usePagesStore.getState().mo",
+          "lineNumber": 271
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "usePagesStore.getState",
+          "lineNumber": 271
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "onClose",
+          "lineNumber": 272
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "recent.map",
+          "lineNumber": 300
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "navigate",
+          "lineNumber": 304
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "onClose",
+          "lineNumber": 305
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "siteGradient",
+          "lineNumber": 313
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "siteInitial",
+          "lineNumber": 315
+        },
+        {
+          "caller": "HistoryItem",
+          "callee": "hostOf",
+          "lineNumber": 317
+        }
+      ],
+      "metrics": {
+        "importCount": 9,
+        "exportCount": 0,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/DownloadIndicator.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 95,
+      "nonEmptyLines": 84,
+      "functions": [
+        {
+          "name": "countCompleted",
+          "startLine": 6,
+          "endLine": 8,
+          "params": [
+            "items"
+          ]
+        },
+        {
+          "name": "DownloadButton",
+          "startLine": 27,
+          "endLine": 95,
+          "params": [
+            "{\n  buttonClass,\n  label,\n  description,\n  active,\n  onClick,\n  announce = false,\n  children\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DownloadButton",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "countCompleted",
+          "callee": "items.filter",
+          "lineNumber": 7
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "useDownloadStore",
+          "lineNumber": 36
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "useState",
+          "lineNumber": 37
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "useEffect",
+          "lineNumber": 39
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "countCompleted",
+          "lineNumber": 40
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "useDownloadStore.getState",
+          "lineNumber": 40
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "useDownloadStore.subscribe",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "countCompleted",
+          "lineNumber": 44
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "setVuaXong",
+          "lineNumber": 46
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "clearTimeout",
+          "lineNumber": 47
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "setTimeout",
+          "lineNumber": 48
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "setVuaXong",
+          "lineNumber": 48
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "huyDangKy",
+          "lineNumber": 54
+        },
+        {
+          "caller": "DownloadButton",
+          "callee": "clearTimeout",
+          "lineNumber": 55
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/DownloadsPanel.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 209,
+      "nonEmptyLines": 191,
+      "functions": [
+        {
+          "name": "DownloadsPanel",
+          "startLine": 18,
+          "endLine": 73,
+          "params": []
+        },
+        {
+          "name": "DownloadRow",
+          "startLine": 75,
+          "endLine": 189,
+          "params": [
+            "{ item }"
+          ]
+        },
+        {
+          "name": "SmallButton",
+          "startLine": 191,
+          "endLine": 207,
+          "params": [
+            "{\n  onClick,\n  children\n}"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DownloadsPanel",
+          "callee": "useDownloadStore",
+          "lineNumber": 19
+        },
+        {
+          "caller": "DownloadsPanel",
+          "callee": "useDownloadStore",
+          "lineNumber": 20
+        },
+        {
+          "caller": "DownloadsPanel",
+          "callee": "useDownloadStore",
+          "lineNumber": 21
+        },
+        {
+          "caller": "DownloadsPanel",
+          "callee": "useDownloadStore",
+          "lineNumber": 22
+        },
+        {
+          "caller": "DownloadsPanel",
+          "callee": "useEffect",
+          "lineNumber": 24
+        },
+        {
+          "caller": "DownloadsPanel",
+          "callee": "init",
+          "lineNumber": 25
+        },
+        {
+          "caller": "DownloadsPanel",
+          "callee": "items.some",
+          "lineNumber": 28
+        },
+        {
+          "caller": "DownloadsPanel",
+          "callee": "items.map",
+          "lineNumber": 56
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "useDownloadStore",
+          "lineNumber": 76
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "useDownloadStore",
+          "lineNumber": 77
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "useDownloadStore",
+          "lineNumber": 78
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "useDownloadStore",
+          "lineNumber": 79
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "useDownloadStore",
+          "lineNumber": 80
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "useDownloadStore",
+          "lineNumber": 81
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "Math.min",
+          "lineNumber": 91
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "Math.round",
+          "lineNumber": 91
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "hostOf",
+          "lineNumber": 108
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "formatBytes",
+          "lineNumber": 132
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "formatBytes",
+          "lineNumber": 133
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "formatBytes",
+          "lineNumber": 137
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "timeRemaining",
+          "lineNumber": 138
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "timeRemaining",
+          "lineNumber": 138
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "formatBytes",
+          "lineNumber": 145
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "tamDung",
+          "lineNumber": 153
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "tiepTuc",
+          "lineNumber": 156
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "huy",
+          "lineNumber": 158
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "moTep",
+          "lineNumber": 164
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "moThuMuc",
+          "lineNumber": 165
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "tiepTuc",
+          "lineNumber": 169
+        },
+        {
+          "caller": "DownloadRow",
+          "callee": "deleteVisit",
+          "lineNumber": 175
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/FindBar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 154,
+      "nonEmptyLines": 142,
+      "functions": [
+        {
+          "name": "FindBar",
+          "startLine": 20,
+          "endLine": 125,
+          "params": []
+        },
+        {
+          "name": "NavButton",
+          "startLine": 127,
+          "endLine": 152,
+          "params": [
+            "{\n  onClick,\n  disabled,\n  label,\n  children\n}"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FindBar",
+          "callee": "useFindStore",
+          "lineNumber": 21
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useFindStore",
+          "lineNumber": 22
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useFindStore",
+          "lineNumber": 23
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useFindStore",
+          "lineNumber": 24
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useFindStore",
+          "lineNumber": 25
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useFindStore",
+          "lineNumber": 26
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useFindStore",
+          "lineNumber": 27
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useFindStore",
+          "lineNumber": 28
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useTabStore",
+          "lineNumber": 30
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useRef",
+          "lineNumber": 31
+        },
+        {
+          "caller": "FindBar",
+          "callee": "useEffect",
+          "lineNumber": 36
+        },
+        {
+          "caller": "FindBar",
+          "callee": "inputRef.current?.focus",
+          "lineNumber": 38
+        },
+        {
+          "caller": "FindBar",
+          "callee": "inputRef.current?.select",
+          "lineNumber": 39
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 49
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "ketQuaTruocDo",
+          "lineNumber": 52
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "ketQuaTiepTheo",
+          "lineNumber": 54
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 58
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "dongO",
+          "lineNumber": 59
+        },
+        {
+          "caller": "FindBar",
+          "callee": "datTuKhoa",
+          "lineNumber": 75
+        },
+        {
+          "caller": "FindBar",
+          "callee": "ketQuaTruocDo",
+          "lineNumber": 99
+        },
+        {
+          "caller": "FindBar",
+          "callee": "ketQuaTiepTheo",
+          "lineNumber": 106
+        },
+        {
+          "caller": "FindBar",
+          "callee": "dongO",
+          "lineNumber": 114
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/HistoryPage.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 310,
+      "nonEmptyLines": 287,
+      "functions": [
+        {
+          "name": "HistoryPage",
+          "startLine": 23,
+          "endLine": 189,
+          "params": []
+        },
+        {
+          "name": "ClearDataButton",
+          "startLine": 201,
+          "endLine": 296,
+          "params": []
+        },
+        {
+          "name": "EmptyState",
+          "startLine": 298,
+          "endLine": 308,
+          "params": [
+            "{ tieuDe, moTa }"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HistoryPage",
+          "callee": "usePagesStore",
+          "lineNumber": 24
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "usePagesStore",
+          "lineNumber": 25
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useBrowsingStore",
+          "lineNumber": 27
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useBrowsingStore",
+          "lineNumber": 28
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useBrowsingStore",
+          "lineNumber": 29
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useBrowsingStore",
+          "lineNumber": 30
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useBrowsingStore",
+          "lineNumber": 31
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useBrowsingStore",
+          "lineNumber": 32
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useBrowsingStore",
+          "lineNumber": 33
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useTabStore",
+          "lineNumber": 35
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useOverlayStore",
+          "lineNumber": 36
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useOverlayStore",
+          "lineNumber": 37
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useState",
+          "lineNumber": 39
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useEffect",
+          "lineNumber": 45
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "acquire",
+          "lineNumber": 49
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "nap",
+          "lineNumber": 50
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "release",
+          "lineNumber": 51
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "useEffect",
+          "lineNumber": 56
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "window.setTimeout",
+          "lineNumber": 60
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "nap",
+          "lineNumber": 60
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "window.clearTimeout",
+          "lineNumber": 61
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "groupByDay",
+          "lineNumber": 68
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "setOTim",
+          "lineNumber": 80
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "tong.toLocaleString",
+          "lineNumber": 91
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "nhom.map",
+          "lineNumber": 126
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "list.map",
+          "lineNumber": 135
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "timeOfDay",
+          "lineNumber": 141
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "navigate",
+          "lineNumber": 145
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "dong",
+          "lineNumber": 146
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "siteGradient",
+          "lineNumber": 155
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "siteInitial",
+          "lineNumber": 157
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "hostOf",
+          "lineNumber": 164
+        },
+        {
+          "caller": "HistoryPage",
+          "callee": "deleteVisit",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "useState",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "useState",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "useState",
+          "lineNumber": 204
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "useBrowsingStore",
+          "lineNumber": 205
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "useBrowsingStore",
+          "lineNumber": 206
+        },
+        {
+          "caller": "confirmDelete",
+          "callee": "setDangXoa",
+          "lineNumber": 209
+        },
+        {
+          "caller": "confirmDelete",
+          "callee": "deleteVisitRange",
+          "lineNumber": 211
+        },
+        {
+          "caller": "confirmDelete",
+          "callee": "setMoHop",
+          "lineNumber": 212
+        },
+        {
+          "caller": "confirmDelete",
+          "callee": "setDangXoa",
+          "lineNumber": 214
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "setMoHop",
+          "lineNumber": 221
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "(\n                [\n                  ['gio-qua', 'Một giờ qua'],\n                  ['hom-nay', 'Hôm nay'],\n                  ['tuan-qua', 'Bảy ngày qua'],\n                  ['tat-ca', `Toàn bộ (${tong.toLocaleString('vi-VN')} mục)`]\n                ] as Array<[Khoang, string]>\n              ).map",
+          "lineNumber": 247
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "tong.toLocaleString",
+          "lineNumber": 252
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "setKhoang",
+          "lineNumber": 264
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "setMoHop",
+          "lineNumber": 274
+        },
+        {
+          "caller": "ClearDataButton",
+          "callee": "confirmDelete",
+          "lineNumber": 282
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/ImageResultGrid.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 960,
+      "nonEmptyLines": 887,
+      "functions": [
+        {
+          "name": "buildRows",
+          "startLine": 165,
+          "endLine": 255,
+          "params": [
+            "images",
+            "ratioOf",
+            "width",
+            "target",
+            "gap"
+          ]
+        },
+        {
+          "name": "useContainerWidth",
+          "startLine": 268,
+          "endLine": 291,
+          "params": []
+        },
+        {
+          "name": "ImageResultGrid",
+          "startLine": 338,
+          "endLine": 626,
+          "params": [
+            "{ onMeta }"
+          ]
+        },
+        {
+          "name": "ImageCell",
+          "startLine": 652,
+          "endLine": 729,
+          "params": [
+            "{\n  placed,\n  rowHeight,\n  active,\n  broken,\n  onSelect,\n  onLoad,\n  onBroken\n}"
+          ]
+        },
+        {
+          "name": "ImagePreview",
+          "startLine": 758,
+          "endLine": 910,
+          "params": [
+            "{\n  image,\n  position,\n  rowLength,\n  broken,\n  hasPrev,\n  hasNext,\n  onPrev,\n  onNext,\n  onClose,\n  onOpen\n}"
+          ]
+        },
+        {
+          "name": "EmptyState",
+          "startLine": 912,
+          "endLine": 923,
+          "params": []
+        },
+        {
+          "name": "GridSkeleton",
+          "startLine": 932,
+          "endLine": 958,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "flush",
+          "callee": "rows.push",
+          "lineNumber": 187
+        },
+        {
+          "caller": "flush",
+          "callee": "current.map",
+          "lineNumber": 188
+        },
+        {
+          "caller": "flush",
+          "callee": "ratioOf",
+          "lineNumber": 191
+        },
+        {
+          "caller": "buildRows",
+          "callee": "ratioOf",
+          "lineNumber": 201
+        },
+        {
+          "caller": "buildRows",
+          "callee": "current.push",
+          "lineNumber": 208
+        },
+        {
+          "caller": "buildRows",
+          "callee": "current.pop",
+          "lineNumber": 237
+        },
+        {
+          "caller": "buildRows",
+          "callee": "flush",
+          "lineNumber": 239
+        },
+        {
+          "caller": "buildRows",
+          "callee": "current.push",
+          "lineNumber": 240
+        },
+        {
+          "caller": "buildRows",
+          "callee": "flush",
+          "lineNumber": 243
+        },
+        {
+          "caller": "buildRows",
+          "callee": "flush",
+          "lineNumber": 251
+        },
+        {
+          "caller": "buildRows",
+          "callee": "Math.min",
+          "lineNumber": 251
+        },
+        {
+          "caller": "useContainerWidth",
+          "callee": "useRef",
+          "lineNumber": 269
+        },
+        {
+          "caller": "useContainerWidth",
+          "callee": "useState",
+          "lineNumber": 270
+        },
+        {
+          "caller": "useContainerWidth",
+          "callee": "useLayoutEffect",
+          "lineNumber": 272
+        },
+        {
+          "caller": "useContainerWidth",
+          "callee": "setWidth",
+          "lineNumber": 277
+        },
+        {
+          "caller": "useContainerWidth",
+          "callee": "setWidth",
+          "lineNumber": 284
+        },
+        {
+          "caller": "useContainerWidth",
+          "callee": "Math.abs",
+          "lineNumber": 284
+        },
+        {
+          "caller": "useContainerWidth",
+          "callee": "observer.observe",
+          "lineNumber": 286
+        },
+        {
+          "caller": "useContainerWidth",
+          "callee": "observer.disconnect",
+          "lineNumber": 287
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useSearchViewStore",
+          "lineNumber": 339
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useSearchViewStore",
+          "lineNumber": 340
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useTabStore",
+          "lineNumber": 341
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useState",
+          "lineNumber": 343
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useState",
+          "lineNumber": 344
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useState",
+          "lineNumber": 345
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useState",
+          "lineNumber": 346
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useState",
+          "lineNumber": 347
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useState",
+          "lineNumber": 348
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useState",
+          "lineNumber": 357
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useState",
+          "lineNumber": 360
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useContainerWidth",
+          "lineNumber": 362
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useRef",
+          "lineNumber": 363
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useRef",
+          "lineNumber": 369
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useCallback",
+          "lineNumber": 371
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setLoading",
+          "lineNumber": 376
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "searchImages",
+          "lineNumber": 380
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setImages",
+          "lineNumber": 381
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "prev.map",
+          "lineNumber": 386
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "response.results.filter",
+          "lineNumber": 387
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "seen.has",
+          "lineNumber": 387
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setHasMore",
+          "lineNumber": 389
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setPage",
+          "lineNumber": 390
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setError",
+          "lineNumber": 391
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "onMeta",
+          "lineNumber": 392
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setError",
+          "lineNumber": 394
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setHasMore",
+          "lineNumber": 397
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "onMeta",
+          "lineNumber": 398
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setLoading",
+          "lineNumber": 401
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useEffect",
+          "lineNumber": 422
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "loadNext",
+          "lineNumber": 430
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "observer.observe",
+          "lineNumber": 435
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "observer.disconnect",
+          "lineNumber": 436
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useCallback",
+          "lineNumber": 439
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "navigate",
+          "lineNumber": 441
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "clearSearch",
+          "lineNumber": 442
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useCallback",
+          "lineNumber": 451
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "measured.get",
+          "lineNumber": 453
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "Math.min",
+          "lineNumber": 457
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "Math.max",
+          "lineNumber": 457
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useMemo",
+          "lineNumber": 462
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "buildRows",
+          "lineNumber": 463
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useCallback",
+          "lineNumber": 475
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setMeasured",
+          "lineNumber": 481
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "prev.get",
+          "lineNumber": 482
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "Math.abs",
+          "lineNumber": 483
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "next.set",
+          "lineNumber": 487
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "useEffect",
+          "lineNumber": 495
+        },
+        {
+          "caller": "onKey",
+          "callee": "setSelected",
+          "lineNumber": 501
+        },
+        {
+          "caller": "onKey",
+          "callee": "event.preventDefault",
+          "lineNumber": 503
+        },
+        {
+          "caller": "onKey",
+          "callee": "setSelected",
+          "lineNumber": 504
+        },
+        {
+          "caller": "onKey",
+          "callee": "Math.min",
+          "lineNumber": 504
+        },
+        {
+          "caller": "onKey",
+          "callee": "event.preventDefault",
+          "lineNumber": 506
+        },
+        {
+          "caller": "onKey",
+          "callee": "setSelected",
+          "lineNumber": 507
+        },
+        {
+          "caller": "onKey",
+          "callee": "Math.max",
+          "lineNumber": 507
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "window.addEventListener",
+          "lineNumber": 510
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "window.removeEventListener",
+          "lineNumber": 511
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "rows.map",
+          "lineNumber": 541
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "row.items.map",
+          "lineNumber": 551
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "broken.has",
+          "lineNumber": 557
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setSelected",
+          "lineNumber": 559
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setBroken",
+          "lineNumber": 563
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "next.add",
+          "lineNumber": 565
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "broken.has",
+          "lineNumber": 586
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setSelected",
+          "lineNumber": 589
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setSelected",
+          "lineNumber": 590
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "setSelected",
+          "lineNumber": 591
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "open",
+          "lineNumber": 592
+        },
+        {
+          "caller": "ImageResultGrid",
+          "callee": "images.length.toLocaleString",
+          "lineNumber": 612
+        },
+        {
+          "caller": "ImageCell",
+          "callee": "onLoad",
+          "lineNumber": 689
+        },
+        {
+          "caller": "ImageCell",
+          "callee": "siteGradient",
+          "lineNumber": 719
+        },
+        {
+          "caller": "ImageCell",
+          "callee": "siteInitial",
+          "lineNumber": 721
+        },
+        {
+          "caller": "ImageCell",
+          "callee": "hostOf",
+          "lineNumber": 724
+        },
+        {
+          "caller": "ImagePreview",
+          "callee": "useRef",
+          "lineNumber": 770
+        },
+        {
+          "caller": "ImagePreview",
+          "callee": "useEffect",
+          "lineNumber": 778
+        },
+        {
+          "caller": "ImagePreview",
+          "callee": "ref.current?.scrollIntoView",
+          "lineNumber": 779
+        },
+        {
+          "caller": "ImagePreview",
+          "callee": "hostOf",
+          "lineNumber": 782
+        },
+        {
+          "caller": "ImagePreview",
+          "callee": "siteGradient",
+          "lineNumber": 833
+        },
+        {
+          "caller": "ImagePreview",
+          "callee": "siteInitial",
+          "lineNumber": 835
+        },
+        {
+          "caller": "GridSkeleton",
+          "callee": "rows.map",
+          "lineNumber": 940
+        },
+        {
+          "caller": "GridSkeleton",
+          "callee": "row.map",
+          "lineNumber": 942
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/NavigationButtons.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "NavigationButtons",
+          "startLine": 6,
+          "endLine": 56,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NavigationButtons",
+          "callee": "useTabStore",
+          "lineNumber": 7
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "useTabStore",
+          "lineNumber": 8
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "useTabStore",
+          "lineNumber": 9
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "useTabStore",
+          "lineNumber": 10
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "useTabStore",
+          "lineNumber": 11
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "state.canGoBack",
+          "lineNumber": 11
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "useTabStore",
+          "lineNumber": 12
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "state.canGoForward",
+          "lineNumber": 12
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "useSearchViewStore",
+          "lineNumber": 13
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "goBack",
+          "lineNumber": 18
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "goForward",
+          "lineNumber": 27
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "reload",
+          "lineNumber": 36
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "clearSearch",
+          "lineNumber": 45
+        },
+        {
+          "caller": "NavigationButtons",
+          "callee": "navigate",
+          "lineNumber": 46
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/NewTabPage.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 923,
+      "nonEmptyLines": 852,
+      "functions": [
+        {
+          "name": "NewTabPage",
+          "startLine": 69,
+          "endLine": 118,
+          "params": []
+        },
+        {
+          "name": "HeroBackdrop",
+          "startLine": 142,
+          "endLine": 237,
+          "params": []
+        },
+        {
+          "name": "WeatherOverlay",
+          "startLine": 239,
+          "endLine": 282,
+          "params": []
+        },
+        {
+          "name": "ShortcutRow",
+          "startLine": 284,
+          "endLine": 369,
+          "params": []
+        },
+        {
+          "name": "AddShortcutDialog",
+          "startLine": 371,
+          "endLine": 463,
+          "params": [
+            "{ onClose }"
+          ]
+        },
+        {
+          "name": "useTypedPlaceholder",
+          "startLine": 475,
+          "endLine": 507,
+          "params": [
+            "active"
+          ]
+        },
+        {
+          "name": "HeroSearchBox",
+          "startLine": 509,
+          "endLine": 683,
+          "params": []
+        },
+        {
+          "name": "HotNews",
+          "startLine": 697,
+          "endLine": 921,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HeroBackdrop",
+          "callee": "PARTICLES.map",
+          "lineNumber": 159
+        },
+        {
+          "caller": "WeatherOverlay",
+          "callee": "useState",
+          "lineNumber": 240
+        },
+        {
+          "caller": "WeatherOverlay",
+          "callee": "useEffect",
+          "lineNumber": 242
+        },
+        {
+          "caller": "WeatherOverlay",
+          "callee": "window.setInterval",
+          "lineNumber": 243
+        },
+        {
+          "caller": "WeatherOverlay",
+          "callee": "setNow",
+          "lineNumber": 243
+        },
+        {
+          "caller": "WeatherOverlay",
+          "callee": "window.clearInterval",
+          "lineNumber": 244
+        },
+        {
+          "caller": "WeatherOverlay",
+          "callee": "now.getHours",
+          "lineNumber": 247
+        },
+        {
+          "caller": "WeatherOverlay",
+          "callee": "new Intl.DateTimeFormat('vi-VN', {\n    weekday: 'long',\n    day: 'numeric',\n    month: 'long'\n  }).format",
+          "lineNumber": 249
+        },
+        {
+          "caller": "WeatherOverlay",
+          "callee": "new Intl.DateTimeFormat('vi-VN', {\n    hour: '2-digit',\n    minute: '2-digit'\n  }).format",
+          "lineNumber": 254
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "useShortcutStore",
+          "lineNumber": 285
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "useShortcutStore",
+          "lineNumber": 286
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "useTabStore",
+          "lineNumber": 287
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "useState",
+          "lineNumber": 288
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "setAdding",
+          "lineNumber": 294
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "shortcuts.map",
+          "lineNumber": 310
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "Math.min",
+          "lineNumber": 317
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "navigate",
+          "lineNumber": 320
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "siteGradient",
+          "lineNumber": 339
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "siteInitial",
+          "lineNumber": 344
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "remove",
+          "lineNumber": 353
+        },
+        {
+          "caller": "ShortcutRow",
+          "callee": "setAdding",
+          "lineNumber": 366
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "useShortcutStore",
+          "lineNumber": 372
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "useState",
+          "lineNumber": 373
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "useState",
+          "lineNumber": 374
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "useState",
+          "lineNumber": 375
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "useEffect",
+          "lineNumber": 377
+        },
+        {
+          "caller": "onKeyDown",
+          "callee": "onClose",
+          "lineNumber": 380
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "window.addEventListener",
+          "lineNumber": 383
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "window.removeEventListener",
+          "lineNumber": 384
+        },
+        {
+          "caller": "submit",
+          "callee": "e.preventDefault",
+          "lineNumber": 388
+        },
+        {
+          "caller": "submit",
+          "callee": "add",
+          "lineNumber": 389
+        },
+        {
+          "caller": "submit",
+          "callee": "onClose",
+          "lineNumber": 390
+        },
+        {
+          "caller": "submit",
+          "callee": "setError",
+          "lineNumber": 392
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "setName",
+          "lineNumber": 418
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "setUrl",
+          "lineNumber": 432
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "setError",
+          "lineNumber": 433
+        },
+        {
+          "caller": "AddShortcutDialog",
+          "callee": "url.trim",
+          "lineNumber": 452
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "useState",
+          "lineNumber": 476
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "useState",
+          "lineNumber": 477
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "useState",
+          "lineNumber": 478
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "useEffect",
+          "lineNumber": 480
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "window.setTimeout",
+          "lineNumber": 487
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "setErasing",
+          "lineNumber": 487
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "window.clearTimeout",
+          "lineNumber": 488
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "window.setTimeout",
+          "lineNumber": 492
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "setErasing",
+          "lineNumber": 493
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "setIndex",
+          "lineNumber": 494
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "window.clearTimeout",
+          "lineNumber": 496
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "window.setTimeout",
+          "lineNumber": 499
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "setLength",
+          "lineNumber": 500
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "window.clearTimeout",
+          "lineNumber": 503
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "SAMPLE_QUERIES[index].slice",
+          "lineNumber": 506
+        },
+        {
+          "caller": "useTypedPlaceholder",
+          "callee": "Math.max",
+          "lineNumber": 506
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "useState",
+          "lineNumber": 510
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "useState",
+          "lineNumber": 511
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "useState",
+          "lineNumber": 512
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "useState",
+          "lineNumber": 513
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "useState",
+          "lineNumber": 514
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "useSearchViewStore",
+          "lineNumber": 515
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "text.trim",
+          "lineNumber": 517
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "useTypedPlaceholder",
+          "lineNumber": 518
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "useEffect",
+          "lineNumber": 520
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "window.setTimeout",
+          "lineNumber": 524
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "suggest(text, 8).then",
+          "lineNumber": 525
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "suggest",
+          "lineNumber": 525
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "window.clearTimeout",
+          "lineNumber": 527
+        },
+        {
+          "caller": "runSearch",
+          "callee": "q.trim",
+          "lineNumber": 531
+        },
+        {
+          "caller": "runSearch",
+          "callee": "setSuggestions",
+          "lineNumber": 535
+        },
+        {
+          "caller": "runSearch",
+          "callee": "setHighlighted",
+          "lineNumber": 536
+        },
+        {
+          "caller": "runSearch",
+          "callee": "runQuery",
+          "lineNumber": 537
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "e.preventDefault",
+          "lineNumber": 542
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setHighlighted",
+          "lineNumber": 543
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "Math.min",
+          "lineNumber": 543
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "e.preventDefault",
+          "lineNumber": 545
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setHighlighted",
+          "lineNumber": 546
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "Math.max",
+          "lineNumber": 546
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "e.preventDefault",
+          "lineNumber": 548
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "runSearch",
+          "lineNumber": 549
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setSuggestions",
+          "lineNumber": 551
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setHighlighted",
+          "lineNumber": 552
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "setText",
+          "lineNumber": 582
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "setHighlighted",
+          "lineNumber": 583
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "setFocused",
+          "lineNumber": 586
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "setFocused",
+          "lineNumber": 587
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "setMicNote",
+          "lineNumber": 614
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "runSearch",
+          "lineNumber": 630
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "setText",
+          "lineNumber": 650
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "runSearch",
+          "lineNumber": 651
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "SAMPLE_QUERIES.map",
+          "lineNumber": 664
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "setText",
+          "lineNumber": 668
+        },
+        {
+          "caller": "HeroSearchBox",
+          "callee": "runSearch",
+          "lineNumber": 669
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useTabStore",
+          "lineNumber": 698
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useState",
+          "lineNumber": 700
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useState",
+          "lineNumber": 701
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useState",
+          "lineNumber": 702
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useState",
+          "lineNumber": 703
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useState",
+          "lineNumber": 704
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useState",
+          "lineNumber": 705
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useState",
+          "lineNumber": 706
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useRef",
+          "lineNumber": 708
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useRef",
+          "lineNumber": 712
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useCallback",
+          "lineNumber": 714
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setLoading",
+          "lineNumber": 719
+        },
+        {
+          "caller": "HotNews",
+          "callee": "fetchFeed",
+          "lineNumber": 722
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setCards",
+          "lineNumber": 723
+        },
+        {
+          "caller": "HotNews",
+          "callee": "prev.map",
+          "lineNumber": 724
+        },
+        {
+          "caller": "HotNews",
+          "callee": "response.results.filter",
+          "lineNumber": 725
+        },
+        {
+          "caller": "HotNews",
+          "callee": "seen.has",
+          "lineNumber": 725
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setHasMore",
+          "lineNumber": 727
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setIndexed",
+          "lineNumber": 728
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setPage",
+          "lineNumber": 729
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setFailed",
+          "lineNumber": 730
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setFailed",
+          "lineNumber": 732
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setHasMore",
+          "lineNumber": 733
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setLoading",
+          "lineNumber": 736
+        },
+        {
+          "caller": "HotNews",
+          "callee": "useEffect",
+          "lineNumber": 744
+        },
+        {
+          "caller": "HotNews",
+          "callee": "loadNext",
+          "lineNumber": 752
+        },
+        {
+          "caller": "HotNews",
+          "callee": "observer.observe",
+          "lineNumber": 757
+        },
+        {
+          "caller": "HotNews",
+          "callee": "observer.disconnect",
+          "lineNumber": 758
+        },
+        {
+          "caller": "HotNews",
+          "callee": "Array.from({ length: 8 }).map",
+          "lineNumber": 785
+        },
+        {
+          "caller": "HotNews",
+          "callee": "Array.from",
+          "lineNumber": 785
+        },
+        {
+          "caller": "HotNews",
+          "callee": "indexed.toLocaleString",
+          "lineNumber": 803
+        },
+        {
+          "caller": "HotNews",
+          "callee": "cards.map",
+          "lineNumber": 819
+        },
+        {
+          "caller": "HotNews",
+          "callee": "broken.has",
+          "lineNumber": 820
+        },
+        {
+          "caller": "HotNews",
+          "callee": "navigate",
+          "lineNumber": 824
+        },
+        {
+          "caller": "HotNews",
+          "callee": "siteGradient",
+          "lineNumber": 840
+        },
+        {
+          "caller": "HotNews",
+          "callee": "siteInitial",
+          "lineNumber": 842
+        },
+        {
+          "caller": "HotNews",
+          "callee": "setBroken",
+          "lineNumber": 852
+        },
+        {
+          "caller": "HotNews",
+          "callee": "next.add",
+          "lineNumber": 854
+        },
+        {
+          "caller": "HotNews",
+          "callee": "hostOf",
+          "lineNumber": 874
+        },
+        {
+          "caller": "HotNews",
+          "callee": "relativeTime",
+          "lineNumber": 876
+        },
+        {
+          "caller": "HotNews",
+          "callee": "relativeTime",
+          "lineNumber": 878
+        },
+        {
+          "caller": "HotNews",
+          "callee": "cards.length.toLocaleString",
+          "lineNumber": 909
+        }
+      ],
+      "metrics": {
+        "importCount": 9,
+        "exportCount": 0,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/Popover.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 59,
+      "functions": [
+        {
+          "name": "Popover",
+          "startLine": 13,
+          "endLine": 66,
+          "params": [
+            "{\n  open,\n  onClose,\n  align = 'right',\n  width = 260,\n  children,\n  label\n}"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Popover",
+          "callee": "useOverlayStore",
+          "lineNumber": 21
+        },
+        {
+          "caller": "Popover",
+          "callee": "useOverlayStore",
+          "lineNumber": 22
+        },
+        {
+          "caller": "Popover",
+          "callee": "useEffect",
+          "lineNumber": 24
+        },
+        {
+          "caller": "Popover",
+          "callee": "acquire",
+          "lineNumber": 28
+        },
+        {
+          "caller": "onKeyDown",
+          "callee": "event.stopPropagation",
+          "lineNumber": 32
+        },
+        {
+          "caller": "onKeyDown",
+          "callee": "onClose",
+          "lineNumber": 33
+        },
+        {
+          "caller": "Popover",
+          "callee": "window.addEventListener",
+          "lineNumber": 36
+        },
+        {
+          "caller": "Popover",
+          "callee": "window.removeEventListener",
+          "lineNumber": 39
+        },
+        {
+          "caller": "Popover",
+          "callee": "release",
+          "lineNumber": 40
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/SearchResultList.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 457,
+      "nonEmptyLines": 422,
+      "functions": [
+        {
+          "name": "ModeTab",
+          "startLine": 40,
+          "endLine": 81,
+          "params": [
+            "{\n  active,\n  onClick,\n  icon,\n  label\n}"
+          ]
+        },
+        {
+          "name": "SearchResultList",
+          "startLine": 83,
+          "endLine": 371,
+          "params": []
+        },
+        {
+          "name": "ScoreChip",
+          "startLine": 373,
+          "endLine": 382,
+          "params": [
+            "{ label, value }"
+          ]
+        },
+        {
+          "name": "ResultSkeletons",
+          "startLine": 384,
+          "endLine": 400,
+          "params": []
+        },
+        {
+          "name": "Pagination",
+          "startLine": 402,
+          "endLine": 455,
+          "params": [
+            "{\n  page,\n  totalPages,\n  onChange\n}"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SearchResultList",
+          "callee": "useSearchViewStore",
+          "lineNumber": 84
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useSearchViewStore",
+          "lineNumber": 85
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useSearchViewStore",
+          "lineNumber": 86
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useSearchViewStore",
+          "lineNumber": 87
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useTabStore",
+          "lineNumber": 88
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useState",
+          "lineNumber": 90
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useState",
+          "lineNumber": 91
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useState",
+          "lineNumber": 92
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useState",
+          "lineNumber": 93
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useRef",
+          "lineNumber": 94
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useCallback",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "setImageMeta",
+          "lineNumber": 100
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "useEffect",
+          "lineNumber": 102
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "scrollRef.current?.scrollTo",
+          "lineNumber": 110
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "search(query, page, PAGE_SIZE)\n      .then((response) => {\n        if (!cancelled) {\n          setOutcome({ key: requestKey, response, error: null })\n        }\n      })\n      .catch",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "search(query, page, PAGE_SIZE)\n      .then",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "search",
+          "lineNumber": 112
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "setOutcome",
+          "lineNumber": 115
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "setOutcome",
+          "lineNumber": 120
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "Math.max",
+          "lineNumber": 146
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "Math.ceil",
+          "lineNumber": 146
+        },
+        {
+          "caller": "metaLine",
+          "callee": "imageSettled.total.toLocaleString",
+          "lineNumber": 156
+        },
+        {
+          "caller": "metaLine",
+          "callee": "(\n        imageSettled.timeTakenMs / 1000\n      ).toFixed",
+          "lineNumber": 156
+        },
+        {
+          "caller": "metaLine",
+          "callee": "response.totalResults.toLocaleString",
+          "lineNumber": 161
+        },
+        {
+          "caller": "metaLine",
+          "callee": "(\n      response.timeTakenMs / 1000\n    ).toFixed",
+          "lineNumber": 161
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "metaLine",
+          "lineNumber": 181
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "setDebugMode",
+          "lineNumber": 185
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "setMode",
+          "lineNumber": 210
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "setMode",
+          "lineNumber": 216
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "response.droppedTerms.map((term) => term.replace(/_/g, ' ')).join",
+          "lineNumber": 252
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "response.droppedTerms.map",
+          "lineNumber": 252
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "term.replace",
+          "lineNumber": 252
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "response?.results.map",
+          "lineNumber": 266
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "Math.min",
+          "lineNumber": 271
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "siteGradient",
+          "lineNumber": 287
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "siteInitial",
+          "lineNumber": 289
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "hostOf",
+          "lineNumber": 292
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "prettyUrl",
+          "lineNumber": 293
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "relativeTime",
+          "lineNumber": 295
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "relativeTime",
+          "lineNumber": 300
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "navigate",
+          "lineNumber": 307
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "clearSearch",
+          "lineNumber": 308
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "result.score.toFixed",
+          "lineNumber": 341
+        },
+        {
+          "caller": "SearchResultList",
+          "callee": "result.pageRankScore.toFixed",
+          "lineNumber": 342
+        },
+        {
+          "caller": "ResultSkeletons",
+          "callee": "Array.from({ length: 5 }).map",
+          "lineNumber": 387
+        },
+        {
+          "caller": "ResultSkeletons",
+          "callee": "Array.from",
+          "lineNumber": 387
+        },
+        {
+          "caller": "Pagination",
+          "callee": "Math.max",
+          "lineNumber": 411
+        },
+        {
+          "caller": "Pagination",
+          "callee": "Math.min",
+          "lineNumber": 411
+        },
+        {
+          "caller": "Pagination",
+          "callee": "Math.min",
+          "lineNumber": 412
+        },
+        {
+          "caller": "Pagination",
+          "callee": "pages.push",
+          "lineNumber": 415
+        },
+        {
+          "caller": "Pagination",
+          "callee": "onChange",
+          "lineNumber": 424
+        },
+        {
+          "caller": "Pagination",
+          "callee": "pages.map",
+          "lineNumber": 429
+        },
+        {
+          "caller": "Pagination",
+          "callee": "onChange",
+          "lineNumber": 432
+        },
+        {
+          "caller": "Pagination",
+          "callee": "onChange",
+          "lineNumber": 447
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 0,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/SettingsPage.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 270,
+      "nonEmptyLines": 251,
+      "functions": [
+        {
+          "name": "SettingsPage",
+          "startLine": 14,
+          "endLine": 136,
+          "params": []
+        },
+        {
+          "name": "Section",
+          "startLine": 138,
+          "endLine": 147,
+          "params": [
+            "{ tieuDe, children }"
+          ]
+        },
+        {
+          "name": "ToggleRow",
+          "startLine": 149,
+          "endLine": 177,
+          "params": [
+            "{\n  nhan,\n  moTa,\n  bat,\n  onChange\n}"
+          ]
+        },
+        {
+          "name": "RadioGroup",
+          "startLine": 179,
+          "endLine": 213,
+          "params": [
+            "{\n  nhan,\n  moTa,\n  giaTri,\n  luaChon,\n  onChange\n}"
+          ]
+        },
+        {
+          "name": "TextField",
+          "startLine": 215,
+          "endLine": 268,
+          "params": [
+            "{\n  nhan,\n  moTa,\n  giaTri,\n  onChange\n}"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SettingsPage",
+          "callee": "usePagesStore",
+          "lineNumber": 15
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "usePagesStore",
+          "lineNumber": 16
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "useSettingsStore",
+          "lineNumber": 18
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "useSettingsStore",
+          "lineNumber": 19
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "useSettingsStore",
+          "lineNumber": 20
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "useSettingsStore",
+          "lineNumber": 21
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "useOverlayStore",
+          "lineNumber": 23
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "useOverlayStore",
+          "lineNumber": 24
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "useState",
+          "lineNumber": 26
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "useEffect",
+          "lineNumber": 28
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "acquire",
+          "lineNumber": 32
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "nap",
+          "lineNumber": 33
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "window.downloads.defaultDirectory().then",
+          "lineNumber": 34
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "window.downloads.defaultDirectory",
+          "lineNumber": 34
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "release",
+          "lineNumber": 35
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "dat",
+          "lineNumber": 64
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "dat",
+          "lineNumber": 70
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "dat",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "dat",
+          "lineNumber": 85
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "dat",
+          "lineNumber": 95
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "dat",
+          "lineNumber": 108
+        },
+        {
+          "caller": "SettingsPage",
+          "callee": "resetToDefaults",
+          "lineNumber": 120
+        },
+        {
+          "caller": "ToggleRow",
+          "callee": "onChange",
+          "lineNumber": 172
+        },
+        {
+          "caller": "RadioGroup",
+          "callee": "onChange",
+          "lineNumber": 200
+        },
+        {
+          "caller": "RadioGroup",
+          "callee": "luaChon.map",
+          "lineNumber": 205
+        },
+        {
+          "caller": "TextField",
+          "callee": "useState",
+          "lineNumber": 226
+        },
+        {
+          "caller": "TextField",
+          "callee": "useState",
+          "lineNumber": 227
+        },
+        {
+          "caller": "TextField",
+          "callee": "setGiaTriTruoc",
+          "lineNumber": 240
+        },
+        {
+          "caller": "TextField",
+          "callee": "setNhap",
+          "lineNumber": 241
+        },
+        {
+          "caller": "TextField",
+          "callee": "setNhap",
+          "lineNumber": 252
+        },
+        {
+          "caller": "TextField",
+          "callee": "onChange",
+          "lineNumber": 255
+        },
+        {
+          "caller": "TextField",
+          "callee": "nhap.trim",
+          "lineNumber": 255
+        },
+        {
+          "caller": "TextField",
+          "callee": "event.currentTarget.blur",
+          "lineNumber": 258
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/SidePanel.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 312,
+      "nonEmptyLines": 287,
+      "functions": [
+        {
+          "name": "SidePanel",
+          "startLine": 24,
+          "endLine": 67,
+          "params": []
+        },
+        {
+          "name": "AddSiteBody",
+          "startLine": 69,
+          "endLine": 141,
+          "params": []
+        },
+        {
+          "name": "AppBody",
+          "startLine": 143,
+          "endLine": 192,
+          "params": []
+        },
+        {
+          "name": "BookmarksBody",
+          "startLine": 194,
+          "endLine": 278,
+          "params": []
+        },
+        {
+          "name": "AskAiBody",
+          "startLine": 280,
+          "endLine": 288,
+          "params": []
+        },
+        {
+          "name": "EmptyState",
+          "startLine": 290,
+          "endLine": 310,
+          "params": [
+            "{\n  icon,\n  text,\n  hint\n}"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SidePanel",
+          "callee": "useSidePanelStore",
+          "lineNumber": 25
+        },
+        {
+          "caller": "SidePanel",
+          "callee": "useSidePanelStore",
+          "lineNumber": 26
+        },
+        {
+          "caller": "SidePanel",
+          "callee": "useSidePanelStore",
+          "lineNumber": 27
+        },
+        {
+          "caller": "SidePanel",
+          "callee": "useSidePanelStore",
+          "lineNumber": 28
+        },
+        {
+          "caller": "SidePanel",
+          "callee": "setPinned",
+          "lineNumber": 45
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "useState",
+          "lineNumber": 70
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 71
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 72
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 73
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "normalizeUrl",
+          "lineNumber": 75
+        },
+        {
+          "caller": "submit",
+          "callee": "e.preventDefault",
+          "lineNumber": 78
+        },
+        {
+          "caller": "submit",
+          "callee": "addSite",
+          "lineNumber": 82
+        },
+        {
+          "caller": "submit",
+          "callee": "setUrl",
+          "lineNumber": 83
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "setUrl",
+          "lineNumber": 91
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "APP_GROUPS.map",
+          "lineNumber": 111
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "group.apps.map",
+          "lineNumber": 117
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "items.some",
+          "lineNumber": 118
+        },
+        {
+          "caller": "AddSiteBody",
+          "callee": "addApp",
+          "lineNumber": 122
+        },
+        {
+          "caller": "AppBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 144
+        },
+        {
+          "caller": "AppBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 145
+        },
+        {
+          "caller": "AppBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 146
+        },
+        {
+          "caller": "AppBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 147
+        },
+        {
+          "caller": "AppBody",
+          "callee": "useTabStore",
+          "lineNumber": 148
+        },
+        {
+          "caller": "AppBody",
+          "callee": "items.find",
+          "lineNumber": 150
+        },
+        {
+          "caller": "AppBody",
+          "callee": "findApp",
+          "lineNumber": 155
+        },
+        {
+          "caller": "AppBody",
+          "callee": "hostOf",
+          "lineNumber": 157
+        },
+        {
+          "caller": "open",
+          "callee": "newTab",
+          "lineNumber": 160
+        },
+        {
+          "caller": "open",
+          "callee": "closePanel",
+          "lineNumber": 162
+        },
+        {
+          "caller": "AppBody",
+          "callee": "siteGradient",
+          "lineNumber": 173
+        },
+        {
+          "caller": "AppBody",
+          "callee": "siteInitial",
+          "lineNumber": 175
+        },
+        {
+          "caller": "AppBody",
+          "callee": "hostOf",
+          "lineNumber": 180
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "useState",
+          "lineNumber": 195
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "useBookmarkStore",
+          "lineNumber": 196
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "useBookmarkStore",
+          "lineNumber": 197
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "useBookmarkStore",
+          "lineNumber": 198
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 199
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "useSidePanelStore",
+          "lineNumber": 200
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "useTabStore",
+          "lineNumber": 201
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "collectBookmarks",
+          "lineNumber": 203
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "filter.trim",
+          "lineNumber": 204
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "searchByPrefix",
+          "lineNumber": 204
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "filter.trim",
+          "lineNumber": 204
+        },
+        {
+          "caller": "open",
+          "callee": "navigate",
+          "lineNumber": 207
+        },
+        {
+          "caller": "open",
+          "callee": "closePanel",
+          "lineNumber": 209
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "setFilter",
+          "lineNumber": 217
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "filter.trim",
+          "lineNumber": 233
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "shown.map",
+          "lineNumber": 237
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "open",
+          "lineNumber": 243
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "siteGradient",
+          "lineNumber": 251
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "siteInitial",
+          "lineNumber": 253
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "hostOf",
+          "lineNumber": 258
+        },
+        {
+          "caller": "BookmarksBody",
+          "callee": "removeNode",
+          "lineNumber": 263
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 0,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/SideRail.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 152,
+      "nonEmptyLines": 140,
+      "functions": [
+        {
+          "name": "SideRail",
+          "startLine": 18,
+          "endLine": 90,
+          "params": []
+        },
+        {
+          "name": "RailAppButton",
+          "startLine": 99,
+          "endLine": 150,
+          "params": [
+            "{ item, active, onOpen, onRemove }"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SideRail",
+          "callee": "useSidePanelStore",
+          "lineNumber": 19
+        },
+        {
+          "caller": "SideRail",
+          "callee": "useSidePanelStore",
+          "lineNumber": 20
+        },
+        {
+          "caller": "SideRail",
+          "callee": "useSidePanelStore",
+          "lineNumber": 21
+        },
+        {
+          "caller": "SideRail",
+          "callee": "useSidePanelStore",
+          "lineNumber": 22
+        },
+        {
+          "caller": "SideRail",
+          "callee": "useSidePanelStore",
+          "lineNumber": 23
+        },
+        {
+          "caller": "SideRail",
+          "callee": "useSidePanelStore",
+          "lineNumber": 24
+        },
+        {
+          "caller": "SideRail",
+          "callee": "useSidePanelStore",
+          "lineNumber": 25
+        },
+        {
+          "caller": "SideRail",
+          "callee": "useThemeStore",
+          "lineNumber": 26
+        },
+        {
+          "caller": "SideRail",
+          "callee": "useThemeStore",
+          "lineNumber": 27
+        },
+        {
+          "caller": "SideRail",
+          "callee": "togglePanel",
+          "lineNumber": 35
+        },
+        {
+          "caller": "SideRail",
+          "callee": "items.map",
+          "lineNumber": 46
+        },
+        {
+          "caller": "SideRail",
+          "callee": "closePanel",
+          "lineNumber": 52
+        },
+        {
+          "caller": "SideRail",
+          "callee": "openApp",
+          "lineNumber": 52
+        },
+        {
+          "caller": "SideRail",
+          "callee": "removeItem",
+          "lineNumber": 54
+        },
+        {
+          "caller": "SideRail",
+          "callee": "togglePanel",
+          "lineNumber": 68
+        },
+        {
+          "caller": "RailAppButton",
+          "callee": "findApp",
+          "lineNumber": 100
+        },
+        {
+          "caller": "RailAppButton",
+          "callee": "hostOf",
+          "lineNumber": 105
+        },
+        {
+          "caller": "RailAppButton",
+          "callee": "siteGradient",
+          "lineNumber": 124
+        },
+        {
+          "caller": "RailAppButton",
+          "callee": "siteInitial",
+          "lineNumber": 126
+        },
+        {
+          "caller": "RailAppButton",
+          "callee": "e.stopPropagation",
+          "lineNumber": 137
+        },
+        {
+          "caller": "RailAppButton",
+          "callee": "onRemove",
+          "lineNumber": 138
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/TabBar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 252,
+      "nonEmptyLines": 226,
+      "functions": [
+        {
+          "name": "TabBar",
+          "startLine": 18,
+          "endLine": 57,
+          "params": []
+        },
+        {
+          "name": "Tab",
+          "startLine": 67,
+          "endLine": 152,
+          "params": [
+            "{ tab, active, single, onSelect, onClose }"
+          ]
+        },
+        {
+          "name": "WindowControls",
+          "startLine": 154,
+          "endLine": 198,
+          "params": []
+        },
+        {
+          "name": "useWindowDrag",
+          "startLine": 205,
+          "endLine": 250,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TabBar",
+          "callee": "useTabStore",
+          "lineNumber": 19
+        },
+        {
+          "caller": "TabBar",
+          "callee": "useTabStore",
+          "lineNumber": 20
+        },
+        {
+          "caller": "TabBar",
+          "callee": "useTabStore",
+          "lineNumber": 21
+        },
+        {
+          "caller": "TabBar",
+          "callee": "useTabStore",
+          "lineNumber": 22
+        },
+        {
+          "caller": "TabBar",
+          "callee": "useTabStore",
+          "lineNumber": 23
+        },
+        {
+          "caller": "TabBar",
+          "callee": "useWindowDrag",
+          "lineNumber": 24
+        },
+        {
+          "caller": "TabBar",
+          "callee": "tabs.map",
+          "lineNumber": 29
+        },
+        {
+          "caller": "TabBar",
+          "callee": "switchTab",
+          "lineNumber": 35
+        },
+        {
+          "caller": "TabBar",
+          "callee": "closeTab",
+          "lineNumber": 36
+        },
+        {
+          "caller": "TabBar",
+          "callee": "newTab",
+          "lineNumber": 41
+        },
+        {
+          "caller": "Tab",
+          "callee": "event.preventDefault",
+          "lineNumber": 76
+        },
+        {
+          "caller": "Tab",
+          "callee": "onClose",
+          "lineNumber": 77
+        },
+        {
+          "caller": "Tab",
+          "callee": "siteGradient",
+          "lineNumber": 117
+        },
+        {
+          "caller": "Tab",
+          "callee": "siteInitial",
+          "lineNumber": 119
+        },
+        {
+          "caller": "Tab",
+          "callee": "event.stopPropagation",
+          "lineNumber": 136
+        },
+        {
+          "caller": "Tab",
+          "callee": "onClose",
+          "lineNumber": 137
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "useState",
+          "lineNumber": 155
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "useEffect",
+          "lineNumber": 157
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "window.win.isMaximized().then",
+          "lineNumber": 158
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "window.win.isMaximized",
+          "lineNumber": 158
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "window.win.onMaximizeChanged",
+          "lineNumber": 159
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "window.win.minimize",
+          "lineNumber": 169
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "window.win.toggleMaximize().then",
+          "lineNumber": 177
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "window.win.toggleMaximize",
+          "lineNumber": 177
+        },
+        {
+          "caller": "WindowControls",
+          "callee": "window.win.close",
+          "lineNumber": 189
+        },
+        {
+          "caller": "useWindowDrag",
+          "callee": "useRef",
+          "lineNumber": 206
+        },
+        {
+          "caller": "useWindowDrag",
+          "callee": "useEffect",
+          "lineNumber": 208
+        },
+        {
+          "caller": "stop",
+          "callee": "window.win.dragEnd",
+          "lineNumber": 212
+        },
+        {
+          "caller": "useWindowDrag",
+          "callee": "window.addEventListener",
+          "lineNumber": 215
+        },
+        {
+          "caller": "useWindowDrag",
+          "callee": "window.addEventListener",
+          "lineNumber": 216
+        },
+        {
+          "caller": "useWindowDrag",
+          "callee": "window.removeEventListener",
+          "lineNumber": 218
+        },
+        {
+          "caller": "useWindowDrag",
+          "callee": "window.removeEventListener",
+          "lineNumber": 219
+        },
+        {
+          "caller": "cleanup",
+          "callee": "window.removeEventListener",
+          "lineNumber": 231
+        },
+        {
+          "caller": "cleanup",
+          "callee": "window.removeEventListener",
+          "lineNumber": 232
+        },
+        {
+          "caller": "onMove",
+          "callee": "Math.abs",
+          "lineNumber": 236
+        },
+        {
+          "caller": "onMove",
+          "callee": "Math.abs",
+          "lineNumber": 236
+        },
+        {
+          "caller": "onMove",
+          "callee": "cleanup",
+          "lineNumber": 240
+        },
+        {
+          "caller": "onMove",
+          "callee": "window.win.dragStart",
+          "lineNumber": 242
+        },
+        {
+          "caller": "onMouseDown",
+          "callee": "window.addEventListener",
+          "lineNumber": 245
+        },
+        {
+          "caller": "onMouseDown",
+          "callee": "window.addEventListener",
+          "lineNumber": 246
+        },
+        {
+          "caller": "useWindowDrag",
+          "callee": "window.win.toggleMaximize",
+          "lineNumber": 249
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/Toolbar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 156,
+      "nonEmptyLines": 144,
+      "functions": [
+        {
+          "name": "Toolbar",
+          "startLine": 18,
+          "endLine": 145,
+          "params": []
+        },
+        {
+          "name": "PopoverNote",
+          "startLine": 147,
+          "endLine": 154,
+          "params": [
+            "{ title, body }"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Toolbar",
+          "callee": "useState",
+          "lineNumber": 19
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "useState",
+          "lineNumber": 20
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "useState",
+          "lineNumber": 21
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "useSidePanelStore",
+          "lineNumber": 23
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "useSidePanelStore",
+          "lineNumber": 24
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "useSidePanelStore",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "useTabStore",
+          "lineNumber": 26
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "useTabStore",
+          "lineNumber": 27
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "state.tabs.find",
+          "lineNumber": 28
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "setExtensionsOpen",
+          "lineNumber": 57
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "setExtensionsOpen",
+          "lineNumber": 67
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "togglePanel",
+          "lineNumber": 79
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "setSplitOpen",
+          "lineNumber": 98
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "setSplitOpen",
+          "lineNumber": 108
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "openPanel",
+          "lineNumber": 124
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "setMenuOpen",
+          "lineNumber": 132
+        },
+        {
+          "caller": "Toolbar",
+          "callee": "setMenuOpen",
+          "lineNumber": 140
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/components/icons.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 670,
+      "nonEmptyLines": 602,
+      "functions": [
+        {
+          "name": "Icon",
+          "startLine": 5,
+          "endLine": 21,
+          "params": [
+            "{ children, ...props }"
+          ]
+        },
+        {
+          "name": "ArrowLeftIcon",
+          "startLine": 23,
+          "endLine": 29,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ArrowRightIcon",
+          "startLine": 31,
+          "endLine": 37,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ReloadIcon",
+          "startLine": 39,
+          "endLine": 46,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "HomeIcon",
+          "startLine": 48,
+          "endLine": 54,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SearchIcon",
+          "startLine": 56,
+          "endLine": 63,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "LockIcon",
+          "startLine": 65,
+          "endLine": 72,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "GlobeIcon",
+          "startLine": 74,
+          "endLine": 81,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "StarIcon",
+          "startLine": 83,
+          "endLine": 89,
+          "params": [
+            "{ filled, ...props }"
+          ]
+        },
+        {
+          "name": "PlusIcon",
+          "startLine": 91,
+          "endLine": 97,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "CloseIcon",
+          "startLine": 99,
+          "endLine": 105,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SunIcon",
+          "startLine": 107,
+          "endLine": 114,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "MoonIcon",
+          "startLine": 116,
+          "endLine": 122,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ClockIcon",
+          "startLine": 124,
+          "endLine": 131,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ChevronLeftIcon",
+          "startLine": 133,
+          "endLine": 139,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ChevronRightIcon",
+          "startLine": 141,
+          "endLine": 147,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SlidersIcon",
+          "startLine": 149,
+          "endLine": 157,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "BoltIcon",
+          "startLine": 159,
+          "endLine": 165,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "AlertIcon",
+          "startLine": 167,
+          "endLine": 174,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SpinnerIcon",
+          "startLine": 176,
+          "endLine": 190,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "BallIcon",
+          "startLine": 199,
+          "endLine": 207,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "TrophyIcon",
+          "startLine": 216,
+          "endLine": 224,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "UserCircleIcon",
+          "startLine": 227,
+          "endLine": 235,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ExternalLinkIcon",
+          "startLine": 238,
+          "endLine": 246,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "PuzzleIcon",
+          "startLine": 248,
+          "endLine": 254,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SparkleIcon",
+          "startLine": 256,
+          "endLine": 263,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SplitScreenIcon",
+          "startLine": 265,
+          "endLine": 272,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "DownloadIcon",
+          "startLine": 274,
+          "endLine": 281,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "MenuIcon",
+          "startLine": 283,
+          "endLine": 289,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "GridAppsIcon",
+          "startLine": 291,
+          "endLine": 305,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ChevronsRightIcon",
+          "startLine": 307,
+          "endLine": 313,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ChevronDownIcon",
+          "startLine": 315,
+          "endLine": 321,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "FolderIcon",
+          "startLine": 323,
+          "endLine": 329,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "MicIcon",
+          "startLine": 331,
+          "endLine": 338,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SunCloudIcon",
+          "startLine": 340,
+          "endLine": 348,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "MoonCloudIcon",
+          "startLine": 350,
+          "endLine": 357,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "PinIcon",
+          "startLine": 359,
+          "endLine": 365,
+          "params": [
+            "{ filled, ...props }"
+          ]
+        },
+        {
+          "name": "TranslateIcon",
+          "startLine": 367,
+          "endLine": 374,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SettingsIcon",
+          "startLine": 376,
+          "endLine": 383,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "WindowIcon",
+          "startLine": 385,
+          "endLine": 392,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "IncognitoIcon",
+          "startLine": 394,
+          "endLine": 403,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "PrintIcon",
+          "startLine": 405,
+          "endLine": 413,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "MinusIcon",
+          "startLine": 415,
+          "endLine": 421,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "FullscreenIcon",
+          "startLine": 423,
+          "endLine": 429,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "HelpIcon",
+          "startLine": 431,
+          "endLine": 438,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ExitIcon",
+          "startLine": 440,
+          "endLine": 447,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "DeviceIcon",
+          "startLine": 449,
+          "endLine": 456,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "TrashIcon",
+          "startLine": 458,
+          "endLine": 465,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "WinMinimizeIcon",
+          "startLine": 467,
+          "endLine": 473,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "WinMaximizeIcon",
+          "startLine": 475,
+          "endLine": 481,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "WinRestoreIcon",
+          "startLine": 483,
+          "endLine": 494,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "WinCloseIcon",
+          "startLine": 496,
+          "endLine": 502,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "VnSearchMark",
+          "startLine": 523,
+          "endLine": 576,
+          "params": [
+            "{ className }"
+          ]
+        },
+        {
+          "name": "ShieldIcon",
+          "startLine": 579,
+          "endLine": 585,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ShieldCheckIcon",
+          "startLine": 588,
+          "endLine": 595,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "KeyIcon",
+          "startLine": 597,
+          "endLine": 604,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "UsersIcon",
+          "startLine": 606,
+          "endLine": 614,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "LinkIcon",
+          "startLine": 616,
+          "endLine": 623,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "DatabaseIcon",
+          "startLine": 625,
+          "endLine": 633,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ChartIcon",
+          "startLine": 635,
+          "endLine": 642,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "UserIcon",
+          "startLine": 645,
+          "endLine": 652,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "EyeIcon",
+          "startLine": 654,
+          "endLine": 661,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "EyeOffIcon",
+          "startLine": 663,
+          "endLine": 670,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ArrowLeftIcon",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "ArrowRightIcon",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "ReloadIcon",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "HomeIcon",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "SearchIcon",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "LockIcon",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "GlobeIcon",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "StarIcon",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "PlusIcon",
+          "line": 91,
+          "isDefault": false
+        },
+        {
+          "name": "CloseIcon",
+          "line": 99,
+          "isDefault": false
+        },
+        {
+          "name": "SunIcon",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "MoonIcon",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "ClockIcon",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "ChevronLeftIcon",
+          "line": 133,
+          "isDefault": false
+        },
+        {
+          "name": "ChevronRightIcon",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "SlidersIcon",
+          "line": 149,
+          "isDefault": false
+        },
+        {
+          "name": "BoltIcon",
+          "line": 159,
+          "isDefault": false
+        },
+        {
+          "name": "AlertIcon",
+          "line": 167,
+          "isDefault": false
+        },
+        {
+          "name": "SpinnerIcon",
+          "line": 176,
+          "isDefault": false
+        },
+        {
+          "name": "BallIcon",
+          "line": 199,
+          "isDefault": false
+        },
+        {
+          "name": "TrophyIcon",
+          "line": 216,
+          "isDefault": false
+        },
+        {
+          "name": "UserCircleIcon",
+          "line": 227,
+          "isDefault": false
+        },
+        {
+          "name": "ExternalLinkIcon",
+          "line": 238,
+          "isDefault": false
+        },
+        {
+          "name": "PuzzleIcon",
+          "line": 248,
+          "isDefault": false
+        },
+        {
+          "name": "SparkleIcon",
+          "line": 256,
+          "isDefault": false
+        },
+        {
+          "name": "SplitScreenIcon",
+          "line": 265,
+          "isDefault": false
+        },
+        {
+          "name": "DownloadIcon",
+          "line": 274,
+          "isDefault": false
+        },
+        {
+          "name": "MenuIcon",
+          "line": 283,
+          "isDefault": false
+        },
+        {
+          "name": "GridAppsIcon",
+          "line": 291,
+          "isDefault": false
+        },
+        {
+          "name": "ChevronsRightIcon",
+          "line": 307,
+          "isDefault": false
+        },
+        {
+          "name": "ChevronDownIcon",
+          "line": 315,
+          "isDefault": false
+        },
+        {
+          "name": "FolderIcon",
+          "line": 323,
+          "isDefault": false
+        },
+        {
+          "name": "MicIcon",
+          "line": 331,
+          "isDefault": false
+        },
+        {
+          "name": "SunCloudIcon",
+          "line": 340,
+          "isDefault": false
+        },
+        {
+          "name": "MoonCloudIcon",
+          "line": 350,
+          "isDefault": false
+        },
+        {
+          "name": "PinIcon",
+          "line": 359,
+          "isDefault": false
+        },
+        {
+          "name": "TranslateIcon",
+          "line": 367,
+          "isDefault": false
+        },
+        {
+          "name": "SettingsIcon",
+          "line": 376,
+          "isDefault": false
+        },
+        {
+          "name": "WindowIcon",
+          "line": 385,
+          "isDefault": false
+        },
+        {
+          "name": "IncognitoIcon",
+          "line": 394,
+          "isDefault": false
+        },
+        {
+          "name": "PrintIcon",
+          "line": 405,
+          "isDefault": false
+        },
+        {
+          "name": "MinusIcon",
+          "line": 415,
+          "isDefault": false
+        },
+        {
+          "name": "FullscreenIcon",
+          "line": 423,
+          "isDefault": false
+        },
+        {
+          "name": "HelpIcon",
+          "line": 431,
+          "isDefault": false
+        },
+        {
+          "name": "ExitIcon",
+          "line": 440,
+          "isDefault": false
+        },
+        {
+          "name": "DeviceIcon",
+          "line": 449,
+          "isDefault": false
+        },
+        {
+          "name": "TrashIcon",
+          "line": 458,
+          "isDefault": false
+        },
+        {
+          "name": "WinMinimizeIcon",
+          "line": 467,
+          "isDefault": false
+        },
+        {
+          "name": "WinMaximizeIcon",
+          "line": 475,
+          "isDefault": false
+        },
+        {
+          "name": "WinRestoreIcon",
+          "line": 483,
+          "isDefault": false
+        },
+        {
+          "name": "WinCloseIcon",
+          "line": 496,
+          "isDefault": false
+        },
+        {
+          "name": "VnSearchMark",
+          "line": 523,
+          "isDefault": false
+        },
+        {
+          "name": "ShieldIcon",
+          "line": 579,
+          "isDefault": false
+        },
+        {
+          "name": "ShieldCheckIcon",
+          "line": 588,
+          "isDefault": false
+        },
+        {
+          "name": "KeyIcon",
+          "line": 597,
+          "isDefault": false
+        },
+        {
+          "name": "UsersIcon",
+          "line": 606,
+          "isDefault": false
+        },
+        {
+          "name": "LinkIcon",
+          "line": 616,
+          "isDefault": false
+        },
+        {
+          "name": "DatabaseIcon",
+          "line": 625,
+          "isDefault": false
+        },
+        {
+          "name": "ChartIcon",
+          "line": 635,
+          "isDefault": false
+        },
+        {
+          "name": "UserIcon",
+          "line": 645,
+          "isDefault": false
+        },
+        {
+          "name": "EyeIcon",
+          "line": 654,
+          "isDefault": false
+        },
+        {
+          "name": "EyeOffIcon",
+          "line": 663,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "VnSearchMark",
+          "callee": "useId",
+          "lineNumber": 524
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 62,
+        "functionCount": 63,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/apps.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 245,
+      "nonEmptyLines": 217,
+      "functions": [
+        {
+          "name": "letter",
+          "startLine": 12,
+          "endLine": 27,
+          "params": [
+            "text",
+            "size"
+          ]
+        },
+        {
+          "name": "findApp",
+          "startLine": 242,
+          "endLine": 245,
+          "params": [
+            "id"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RAIL_APPS",
+          "line": 235,
+          "isDefault": false
+        },
+        {
+          "name": "APP_GROUPS",
+          "line": 237,
+          "isDefault": false
+        },
+        {
+          "name": "findApp",
+          "line": 242,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "findApp",
+          "callee": "APP_GROUPS.flatMap",
+          "lineNumber": 243
+        },
+        {
+          "caller": "findApp",
+          "callee": "all.find",
+          "lineNumber": 244
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/format.test.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 91,
+      "nonEmptyLines": 75,
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "desktop-app/src/renderer/src/lib/format.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 167,
+      "nonEmptyLines": 154,
+      "functions": [
+        {
+          "name": "count",
+          "startLine": 14,
+          "endLine": 19,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "compact",
+          "startLine": 27,
+          "endLine": 39,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "percent",
+          "startLine": 42,
+          "endLine": 50,
+          "params": [
+            "ratio",
+            "digits"
+          ]
+        },
+        {
+          "name": "bytes",
+          "startLine": 53,
+          "endLine": 66,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "millis",
+          "startLine": 69,
+          "endLine": 77,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "dateTime",
+          "startLine": 86,
+          "endLine": 101,
+          "params": [
+            "iso"
+          ]
+        },
+        {
+          "name": "relativeTime",
+          "startLine": 111,
+          "endLine": 144,
+          "params": [
+            "iso"
+          ]
+        },
+        {
+          "name": "dayLabel",
+          "startLine": 147,
+          "endLine": 150,
+          "params": [
+            "isoDate"
+          ]
+        },
+        {
+          "name": "shortUrl",
+          "startLine": 159,
+          "endLine": 167,
+          "params": [
+            "url",
+            "maxChars"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "count",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "compact",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "percent",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "bytes",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "millis",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "dateTime",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "relativeTime",
+          "line": 111,
+          "isDefault": false
+        },
+        {
+          "name": "dayLabel",
+          "line": 147,
+          "isDefault": false
+        },
+        {
+          "name": "shortUrl",
+          "line": 159,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "count",
+          "callee": "Number.isFinite",
+          "lineNumber": 15
+        },
+        {
+          "caller": "count",
+          "callee": "Math.round(value).toLocaleString",
+          "lineNumber": 18
+        },
+        {
+          "caller": "count",
+          "callee": "Math.round",
+          "lineNumber": 18
+        },
+        {
+          "caller": "compact",
+          "callee": "Number.isFinite",
+          "lineNumber": 28
+        },
+        {
+          "caller": "compact",
+          "callee": "Math.abs",
+          "lineNumber": 31
+        },
+        {
+          "caller": "compact",
+          "callee": "(value / 1_000_000).toLocaleString",
+          "lineNumber": 33
+        },
+        {
+          "caller": "compact",
+          "callee": "(value / 1_000).toLocaleString",
+          "lineNumber": 36
+        },
+        {
+          "caller": "compact",
+          "callee": "count",
+          "lineNumber": 38
+        },
+        {
+          "caller": "percent",
+          "callee": "Number.isFinite",
+          "lineNumber": 43
+        },
+        {
+          "caller": "percent",
+          "callee": "(ratio * 100).toLocaleString",
+          "lineNumber": 46
+        },
+        {
+          "caller": "bytes",
+          "callee": "Number.isFinite",
+          "lineNumber": 54
+        },
+        {
+          "caller": "bytes",
+          "callee": "size.toLocaleString",
+          "lineNumber": 65
+        },
+        {
+          "caller": "millis",
+          "callee": "Number.isFinite",
+          "lineNumber": 70
+        },
+        {
+          "caller": "millis",
+          "callee": "Math.round(value).toLocaleString",
+          "lineNumber": 76
+        },
+        {
+          "caller": "millis",
+          "callee": "Math.round",
+          "lineNumber": 76
+        },
+        {
+          "caller": "dateTime",
+          "callee": "Number.isNaN",
+          "lineNumber": 91
+        },
+        {
+          "caller": "dateTime",
+          "callee": "parsed.getTime",
+          "lineNumber": 91
+        },
+        {
+          "caller": "dateTime",
+          "callee": "parsed.toLocaleString",
+          "lineNumber": 94
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "Number.isNaN",
+          "lineNumber": 116
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "parsed.getTime",
+          "lineNumber": 116
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "Math.round",
+          "lineNumber": 120
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "Date.now",
+          "lineNumber": 120
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "parsed.getTime",
+          "lineNumber": 120
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "Math.abs",
+          "lineNumber": 138
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "rtf.format",
+          "lineNumber": 139
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "Math.round",
+          "lineNumber": 139
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "rtf.format",
+          "lineNumber": 143
+        },
+        {
+          "caller": "relativeTime",
+          "callee": "Math.round",
+          "lineNumber": 143
+        },
+        {
+          "caller": "dayLabel",
+          "callee": "isoDate.split",
+          "lineNumber": 148
+        },
+        {
+          "caller": "shortUrl",
+          "callee": "url.replace(/^https?:\\/\\//, '').replace",
+          "lineNumber": 160
+        },
+        {
+          "caller": "shortUrl",
+          "callee": "url.replace",
+          "lineNumber": 160
+        },
+        {
+          "caller": "shortUrl",
+          "callee": "Math.ceil",
+          "lineNumber": 164
+        },
+        {
+          "caller": "shortUrl",
+          "callee": "Math.floor",
+          "lineNumber": 165
+        },
+        {
+          "caller": "shortUrl",
+          "callee": "stripped.slice",
+          "lineNumber": 166
+        },
+        {
+          "caller": "shortUrl",
+          "callee": "stripped.slice",
+          "lineNumber": 166
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 0
+      }
+    }
+  ]
+}

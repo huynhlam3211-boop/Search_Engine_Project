@@ -1,0 +1,60 @@
+{
+  "issues": [],
+  "warnings": [],
+  "stats": {
+    "inventoryFiles": 280,
+    "representedFiles": 280,
+    "nodes": 2333,
+    "edges": 4864,
+    "nodeTypes": {
+      "file": 256,
+      "class": 263,
+      "function": 1790,
+      "service": 5,
+      "document": 7,
+      "config": 12
+    },
+    "edgeTypes": {
+      "contains": 3483,
+      "calls": 916,
+      "implements": 19,
+      "tested_by": 36,
+      "deploys": 2,
+      "imports": 408
+    },
+    "layers": 10,
+    "tourSteps": 12,
+    "sourceLinksChecked": 2717,
+    "baselineFilesUnchanged": 282
+  },
+  "backendTests": {
+    "tests": 141,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": [
+      "com.vnsearch.crawler.bus.InProcessCrawlEventBusTest",
+      "com.vnsearch.crawler.frontier.UrlFrontierTest",
+      "com.vnsearch.datastructure.HeapifyAndFreezeTest",
+      "com.vnsearch.index.CompressedPostingsTest",
+      "com.vnsearch.index.InvertedIndexTest",
+      "com.vnsearch.index.PostingCursorTest",
+      "com.vnsearch.query.ast.QueryAstTest",
+      "com.vnsearch.query.CandidateResolverTest",
+      "com.vnsearch.query.PostingListMergerTest",
+      "com.vnsearch.query.QueryParserTest",
+      "com.vnsearch.ranking.BM25ScorerTest",
+      "com.vnsearch.ranking.PageRankServiceTest",
+      "com.vnsearch.ranking.ResultRankerTest",
+      "com.vnsearch.ranking.ScorerDecoratorTest",
+      "com.vnsearch.ranking.TfIdfScorerTest"
+    ]
+  },
+  "frontendTests": {
+    "numTotalTests": 73,
+    "numPassedTests": 73,
+    "numFailedTests": 0,
+    "numPendingTests": 0,
+    "success": true
+  }
+}

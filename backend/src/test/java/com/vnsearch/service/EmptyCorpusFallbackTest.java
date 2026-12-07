@@ -32,6 +32,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
         "app.index.data-path=target/test-data/empty-corpus-index.json",
         // Corpus "da crawl" RONG. Day la tang du phong DAU TIEN.
         "app.crawler.data-path=src/test/resources/fixtures/empty-corpus.json",
+        "app.crawler.fallback-data-path=target/test-data/no-multi-corpus.json",
         // Tang du phong CUOI: corpus mau that di kem repo.
         "app.seed.data-path=src/test/resources/fixtures/test-crawled-documents.json"
 })

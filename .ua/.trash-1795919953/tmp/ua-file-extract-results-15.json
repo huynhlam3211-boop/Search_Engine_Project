@@ -1,0 +1,112 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 2,
+  "filesSkipped": [
+    "crawl-stats.bat",
+    "crawl-stats.ps1",
+    "crawl.bat",
+    "start.bat",
+    "stop.bat"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 2,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 2
+    }
+  },
+  "results": [
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 180,
+      "nonEmptyLines": 137,
+      "sections": [
+        {
+          "heading": "CocCoc-Plus — a Vietnamese search engine built on hand-written DSA",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Hướng dẫn cài đặt",
+          "level": 2,
+          "line": 41
+        },
+        {
+          "heading": "Cách 1 — Chạy bằng `start.bat` (khuyên dùng, Windows)",
+          "level": 3,
+          "line": 43
+        },
+        {
+          "heading": "Cách 2 — Chạy thủ công (không cần Docker)",
+          "level": 3,
+          "line": 74
+        },
+        {
+          "heading": "Crawl dữ liệu riêng",
+          "level": 3,
+          "line": 93
+        },
+        {
+          "heading": "Lỗi thường gặp",
+          "level": 3,
+          "line": 106
+        },
+        {
+          "heading": "API",
+          "level": 2,
+          "line": 117
+        },
+        {
+          "heading": "Configuration",
+          "level": 2,
+          "line": 132
+        },
+        {
+          "heading": "Development",
+          "level": 2,
+          "line": 147
+        },
+        {
+          "heading": "Repository layout",
+          "level": 2,
+          "line": 157
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 10
+      }
+    },
+    {
+      "path": "docker-compose.yml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 34,
+      "nonEmptyLines": 32,
+      "sections": [
+        {
+          "heading": "services",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    }
+  ]
+}

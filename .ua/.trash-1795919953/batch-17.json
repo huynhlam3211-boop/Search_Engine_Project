@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {
+      "id": "config:desktop-app/.prettierrc.yaml",
+      "type": "config",
+      "name": ".prettierrc.yaml",
+      "filePath": "desktop-app/.prettierrc.yaml",
+      "summary": "Configuration or persisted data for desktop-app/.prettierrc.yaml; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "yaml"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:desktop-app/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "desktop-app/README.md",
+      "summary": "Project documentation or language-resource data in desktop-app/README.md.",
+      "tags": [
+        "docs",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:desktop-app/docker-entrypoint.sh",
+      "type": "file",
+      "name": "docker-entrypoint.sh",
+      "filePath": "desktop-app/docker-entrypoint.sh",
+      "summary": "Provides docker-entrypoint application support and launch behavior.",
+      "tags": [
+        "script",
+        "shell"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:desktop-app/electron-builder.yml",
+      "type": "config",
+      "name": "electron-builder.yml",
+      "filePath": "desktop-app/electron-builder.yml",
+      "summary": "Configuration or persisted data for desktop-app/electron-builder.yml; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "yaml"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:desktop-app/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "desktop-app/package.json",
+      "summary": "Configuration or persisted data for desktop-app/package.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:desktop-app/tsconfig.json",
+      "type": "config",
+      "name": "tsconfig.json",
+      "filePath": "desktop-app/tsconfig.json",
+      "summary": "Configuration or persisted data for desktop-app/tsconfig.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:desktop-app/tsconfig.node.json",
+      "type": "config",
+      "name": "tsconfig.node.json",
+      "filePath": "desktop-app/tsconfig.node.json",
+      "summary": "Configuration or persisted data for desktop-app/tsconfig.node.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:desktop-app/tsconfig.web.json",
+      "type": "config",
+      "name": "tsconfig.web.json",
+      "filePath": "desktop-app/tsconfig.web.json",
+      "summary": "Configuration or persisted data for desktop-app/tsconfig.web.json; controls the corresponding build, packaging, runtime, or data settings.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

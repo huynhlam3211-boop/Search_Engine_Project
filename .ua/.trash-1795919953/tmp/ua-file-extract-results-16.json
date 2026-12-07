@@ -1,0 +1,23 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 0,
+  "filesSkipped": [
+    "backend/src/main/resources/application.properties",
+    "backend/src/main/resources/vietnamese-bigrams.txt",
+    "backend/src/main/resources/vietnamese-stopwords.txt",
+    "backend/src/main/resources/vietnamese-words.txt"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 0,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": []
+}

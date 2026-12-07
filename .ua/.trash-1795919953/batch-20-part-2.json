@@ -1,0 +1,1842 @@
+{
+  "nodes": [
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.domainCountShrinksWhenUrlsAreHandedOut",
+      "type": "function",
+      "name": "UrlFrontierTest.domainCountShrinksWhenUrlsAreHandedOut",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        178,
+        189
+      ],
+      "summary": "Tests domain count shrinks when urls are handed out using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.urlsMoveFromFrontTierToBackTier",
+      "type": "function",
+      "name": "UrlFrontierTest.urlsMoveFromFrontTierToBackTier",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        192,
+        205
+      ],
+      "summary": "Tests urls move from front tier to back tier using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.neverHandsOutSameUrlTwiceUnderConcurrency",
+      "type": "function",
+      "name": "UrlFrontierTest.neverHandsOutSameUrlTwiceUnderConcurrency",
+      "filePath": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "lineRange": [
+        207,
+        246
+      ],
+      "summary": "Tests never hands out same url twice under concurrency using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "type": "file",
+      "name": "BloomFilterTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "summary": "Test fixtures and regression assertions for BloomFilter.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "type": "class",
+      "name": "BloomFilterTest",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "lineRange": [
+        9,
+        81
+      ],
+      "summary": "Test fixtures and regression assertions for BloomFilter.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.constructorRejectsInvalidArguments",
+      "type": "function",
+      "name": "BloomFilterTest.constructorRejectsInvalidArguments",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "lineRange": [
+        11,
+        16
+      ],
+      "summary": "Tests constructor rejects invalid arguments using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.mightContainOnEmptyFilterIsFalse",
+      "type": "function",
+      "name": "BloomFilterTest.mightContainOnEmptyFilterIsFalse",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "lineRange": [
+        18,
+        22
+      ],
+      "summary": "Tests might contain on empty filter is false using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.singleItemAddedIsAlwaysFound",
+      "type": "function",
+      "name": "BloomFilterTest.singleItemAddedIsAlwaysFound",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "lineRange": [
+        24,
+        29
+      ],
+      "summary": "Tests single item added is always found using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.addingSameItemTwiceIsIdempotent",
+      "type": "function",
+      "name": "BloomFilterTest.addingSameItemTwiceIsIdempotent",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "lineRange": [
+        31,
+        37
+      ],
+      "summary": "Tests adding same item twice is idempotent using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.neverProducesFalseNegative",
+      "type": "function",
+      "name": "BloomFilterTest.neverProducesFalseNegative",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "lineRange": [
+        39,
+        50
+      ],
+      "summary": "Tests never produces false negative using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.falsePositiveRateIsApproximatelyAsConfigured",
+      "type": "function",
+      "name": "BloomFilterTest.falsePositiveRateIsApproximatelyAsConfigured",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "lineRange": [
+        52,
+        71
+      ],
+      "summary": "Tests false positive rate is approximately as configured using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.vietnameseUrlsWithDiacritics",
+      "type": "function",
+      "name": "BloomFilterTest.vietnameseUrlsWithDiacritics",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "lineRange": [
+        73,
+        80
+      ],
+      "summary": "Tests vietnamese urls with diacritics using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "type": "file",
+      "name": "HeapifyAndFreezeTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "summary": "Test fixtures and regression assertions for HeapifyAndFreeze.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "type": "class",
+      "name": "HeapifyAndFreezeTest",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        17,
+        153
+      ],
+      "summary": "Test fixtures and regression assertions for HeapifyAndFreeze.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyProducesValidHeapOrder",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.heapifyProducesValidHeapOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        21,
+        31
+      ],
+      "summary": "Tests heapify produces valid heap order using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyOnEmptyCollectionWorks",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.heapifyOnEmptyCollectionWorks",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        33,
+        38
+      ],
+      "summary": "Tests heapify on empty collection works using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyMatchesRepeatedInsertOnRandomData",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.heapifyMatchesRepeatedInsertOnRandomData",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        40,
+        58
+      ],
+      "summary": "Tests heapify matches repeated insert on random data using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapMaintainsMinimumAfterMixedOperations",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.heapMaintainsMinimumAfterMixedOperations",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        60,
+        69
+      ],
+      "summary": "Tests heap maintains minimum after mixed operations using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.topKStillCorrectAfterHoleOptimisation",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.topKStillCorrectAfterHoleOptimisation",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        71,
+        77
+      ],
+      "summary": "Tests top k still correct after hole optimisation using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.frozenMatrixProducesSameResultAsAdjacencyList",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.frozenMatrixProducesSameResultAsAdjacencyList",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        81,
+        98
+      ],
+      "summary": "Tests frozen matrix produces same result as adjacency list using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezePreservesNnz",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.freezePreservesNnz",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        100,
+        110
+      ],
+      "summary": "Tests freeze preserves nnz using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezeReducesEstimatedMemory",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.freezeReducesEstimatedMemory",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        112,
+        122
+      ],
+      "summary": "Tests freeze reduces estimated memory using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.setAfterFreezeIsRejected",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.setAfterFreezeIsRejected",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        124,
+        130
+      ],
+      "summary": "Tests set after freeze is rejected using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezeIsIdempotent",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.freezeIsIdempotent",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        132,
+        138
+      ],
+      "summary": "Tests freeze is idempotent using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.densityMatchesNnzOverCells",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.densityMatchesNnzOverCells",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        140,
+        146
+      ],
+      "summary": "Tests density matches nnz over cells using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.emptyFrozenMatrixMultipliesToZeros",
+      "type": "function",
+      "name": "HeapifyAndFreezeTest.emptyFrozenMatrixMultipliesToZeros",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "lineRange": [
+        148,
+        152
+      ],
+      "summary": "Tests empty frozen matrix multiplies to zeros using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "type": "file",
+      "name": "LRUCacheTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "summary": "Test fixtures and regression assertions for LRUCache.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "type": "class",
+      "name": "LRUCacheTest",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "lineRange": [
+        14,
+        99
+      ],
+      "summary": "Test fixtures and regression assertions for LRUCache.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.constructorRejectsNonPositiveCapacity",
+      "type": "function",
+      "name": "LRUCacheTest.constructorRejectsNonPositiveCapacity",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "lineRange": [
+        16,
+        19
+      ],
+      "summary": "Tests constructor rejects non positive capacity using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.getOnEmptyCacheReturnsNull",
+      "type": "function",
+      "name": "LRUCacheTest.getOnEmptyCacheReturnsNull",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "lineRange": [
+        21,
+        25
+      ],
+      "summary": "Tests get on empty cache returns null using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.singleEntryPutAndGet",
+      "type": "function",
+      "name": "LRUCacheTest.singleEntryPutAndGet",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "lineRange": [
+        27,
+        32
+      ],
+      "summary": "Tests single entry put and get using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.evictsLeastRecentlyUsedWhenOverCapacity",
+      "type": "function",
+      "name": "LRUCacheTest.evictsLeastRecentlyUsedWhenOverCapacity",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "lineRange": [
+        34,
+        45
+      ],
+      "summary": "Tests evicts least recently used when over capacity using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.puttingExistingKeyUpdatesValueAndRecency",
+      "type": "function",
+      "name": "LRUCacheTest.puttingExistingKeyUpdatesValueAndRecency",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "lineRange": [
+        47,
+        58
+      ],
+      "summary": "Tests putting existing key updates value and recency using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.duplicatePutsDoNotGrowSize",
+      "type": "function",
+      "name": "LRUCacheTest.duplicatePutsDoNotGrowSize",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "lineRange": [
+        60,
+        68
+      ],
+      "summary": "Tests duplicate puts do not grow size using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.concurrentAccessDoesNotCorruptState",
+      "type": "function",
+      "name": "LRUCacheTest.concurrentAccessDoesNotCorruptState",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "lineRange": [
+        70,
+        98
+      ],
+      "summary": "Tests concurrent access does not corrupt state using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "type": "file",
+      "name": "MinHeapTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "summary": "Test fixtures and regression assertions for MinHeap.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "type": "class",
+      "name": "MinHeapTest",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        13,
+        85
+      ],
+      "summary": "Test fixtures and regression assertions for MinHeap.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.peekAndExtractOnEmptyHeapThrows",
+      "type": "function",
+      "name": "MinHeapTest.peekAndExtractOnEmptyHeapThrows",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        15,
+        21
+      ],
+      "summary": "Tests peek and extract on empty heap throws using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.singleElement",
+      "type": "function",
+      "name": "MinHeapTest.singleElement",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        23,
+        30
+      ],
+      "summary": "Tests single element using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.extractsInAscendingOrder",
+      "type": "function",
+      "name": "MinHeapTest.extractsInAscendingOrder",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        32,
+        45
+      ],
+      "summary": "Tests extracts in ascending order using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.duplicateValuesHandledCorrectly",
+      "type": "function",
+      "name": "MinHeapTest.duplicateValuesHandledCorrectly",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        47,
+        58
+      ],
+      "summary": "Tests duplicate values handled correctly using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKReturnsDescendingLargest",
+      "type": "function",
+      "name": "MinHeapTest.topKReturnsDescendingLargest",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        60,
+        65
+      ],
+      "summary": "Tests top k returns descending largest using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithEmptyCollectionReturnsEmpty",
+      "type": "function",
+      "name": "MinHeapTest.topKWithEmptyCollectionReturnsEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        67,
+        71
+      ],
+      "summary": "Tests top k with empty collection returns empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithKGreaterThanSizeReturnsAllSorted",
+      "type": "function",
+      "name": "MinHeapTest.topKWithKGreaterThanSizeReturnsAllSorted",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        73,
+        78
+      ],
+      "summary": "Tests top k with k greater than size returns all sorted using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithKZeroReturnsEmpty",
+      "type": "function",
+      "name": "MinHeapTest.topKWithKZeroReturnsEmpty",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "lineRange": [
+        80,
+        84
+      ],
+      "summary": "Tests top k with k zero returns empty using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "type": "file",
+      "name": "SparseMatrixTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "summary": "Test fixtures and regression assertions for SparseMatrix.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest",
+      "type": "class",
+      "name": "SparseMatrixTest",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "lineRange": [
+        9,
+        58
+      ],
+      "summary": "Test fixtures and regression assertions for SparseMatrix.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multiplyOnEmptyMatrixReturnsZeroVector",
+      "type": "function",
+      "name": "SparseMatrixTest.multiplyOnEmptyMatrixReturnsZeroVector",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "lineRange": [
+        11,
+        17
+      ],
+      "summary": "Tests multiply on empty matrix returns zero vector using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.singleEntryMultiply",
+      "type": "function",
+      "name": "SparseMatrixTest.singleEntryMultiply",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "lineRange": [
+        19,
+        25
+      ],
+      "summary": "Tests single entry multiply using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multipleEntriesSameRowAreSummed",
+      "type": "function",
+      "name": "SparseMatrixTest.multipleEntriesSameRowAreSummed",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "lineRange": [
+        27,
+        35
+      ],
+      "summary": "Tests multiple entries same row are summed using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.outOfBoundsSetThrows",
+      "type": "function",
+      "name": "SparseMatrixTest.outOfBoundsSetThrows",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "lineRange": [
+        37,
+        42
+      ],
+      "summary": "Tests out of bounds set throws using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multiplyWithWrongVectorLengthThrows",
+      "type": "function",
+      "name": "SparseMatrixTest.multiplyWithWrongVectorLengthThrows",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "lineRange": [
+        44,
+        48
+      ],
+      "summary": "Tests multiply with wrong vector length throws using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.nnzCountsOnlyExplicitlySetEntries",
+      "type": "function",
+      "name": "SparseMatrixTest.nnzCountsOnlyExplicitlySetEntries",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "lineRange": [
+        50,
+        57
+      ],
+      "summary": "Tests nnz counts only explicitly set entries using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "type": "file",
+      "name": "SyllableTrieTest.java",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "summary": "Test fixtures and regression assertions for SyllableTrie.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "type": "class",
+      "name": "SyllableTrieTest",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "lineRange": [
+        11,
+        145
+      ],
+      "summary": "Test fixtures and regression assertions for SyllableTrie.",
+      "tags": [
+        "test",
+        "regression",
+        "fixtures"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.syllables",
+      "type": "function",
+      "name": "SyllableTrieTest.syllables",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "lineRange": [
+        13,
+        15
+      ],
+      "summary": "Tests syllables using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.storesAndRetrievesWordWeight",
+      "type": "function",
+      "name": "SyllableTrieTest.storesAndRetrievesWordWeight",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "lineRange": [
+        17,
+        25
+      ],
+      "summary": "Tests stores and retrieves word weight using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.prefixOfAWordIsNotItselfAWord",
+      "type": "function",
+      "name": "SyllableTrieTest.prefixOfAWordIsNotItselfAWord",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "lineRange": [
+        27,
+        35
+      ],
+      "summary": "Tests prefix of a word is not itself a word using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.childReturnsNoneForUnknownSyllable",
+      "type": "function",
+      "name": "SyllableTrieTest.childReturnsNoneForUnknownSyllable",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "lineRange": [
+        37,
+        45
+      ],
+      "summary": "Tests child returns none for unknown syllable using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.deadEndIsDetectableAfterOneStep",
+      "type": "function",
+      "name": "SyllableTrieTest.deadEndIsDetectableAfterOneStep",
+      "filePath": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "lineRange": [
+        51,
+        60
+      ],
+      "summary": "Tests dead end is detectable after one step using the assertions and fixtures in this method.",
+      "tags": [
+        "test",
+        "assertion",
+        "regression"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.doesNotBlockForeverWhenOnlyDelayedDomainRemains",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.doesNotBlockForeverWhenOnlyDelayedDomainRemains",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.respectsMaxSizeCap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.respectsMaxSizeCap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.rejectsInvalidConstructorArguments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.rejectsInvalidConstructorArguments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.tracksDistinctDomainCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.tracksDistinctDomainCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.domainCountShrinksWhenUrlsAreHandedOut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.domainCountShrinksWhenUrlsAreHandedOut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.urlsMoveFromFrontTierToBackTier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.urlsMoveFromFrontTierToBackTier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.neverHandsOutSameUrlTwiceUnderConcurrency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest",
+      "target": "function:backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java:UrlFrontierTest.neverHandsOutSameUrlTwiceUnderConcurrency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.constructorRejectsInvalidArguments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.constructorRejectsInvalidArguments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.mightContainOnEmptyFilterIsFalse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.mightContainOnEmptyFilterIsFalse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.singleItemAddedIsAlwaysFound",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.singleItemAddedIsAlwaysFound",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.addingSameItemTwiceIsIdempotent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.addingSameItemTwiceIsIdempotent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.neverProducesFalseNegative",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.neverProducesFalseNegative",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.falsePositiveRateIsApproximatelyAsConfigured",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.falsePositiveRateIsApproximatelyAsConfigured",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.vietnameseUrlsWithDiacritics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java:BloomFilterTest.vietnameseUrlsWithDiacritics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyProducesValidHeapOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyProducesValidHeapOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyOnEmptyCollectionWorks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyOnEmptyCollectionWorks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyMatchesRepeatedInsertOnRandomData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapifyMatchesRepeatedInsertOnRandomData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapMaintainsMinimumAfterMixedOperations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.heapMaintainsMinimumAfterMixedOperations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.topKStillCorrectAfterHoleOptimisation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.topKStillCorrectAfterHoleOptimisation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.frozenMatrixProducesSameResultAsAdjacencyList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.frozenMatrixProducesSameResultAsAdjacencyList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezePreservesNnz",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezePreservesNnz",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezeReducesEstimatedMemory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezeReducesEstimatedMemory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.setAfterFreezeIsRejected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.setAfterFreezeIsRejected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezeIsIdempotent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.freezeIsIdempotent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.densityMatchesNnzOverCells",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.densityMatchesNnzOverCells",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.emptyFrozenMatrixMultipliesToZeros",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java:HeapifyAndFreezeTest.emptyFrozenMatrixMultipliesToZeros",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.constructorRejectsNonPositiveCapacity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.constructorRejectsNonPositiveCapacity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.getOnEmptyCacheReturnsNull",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.getOnEmptyCacheReturnsNull",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.singleEntryPutAndGet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.singleEntryPutAndGet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.evictsLeastRecentlyUsedWhenOverCapacity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.evictsLeastRecentlyUsedWhenOverCapacity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.puttingExistingKeyUpdatesValueAndRecency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.puttingExistingKeyUpdatesValueAndRecency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.duplicatePutsDoNotGrowSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.duplicatePutsDoNotGrowSize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.concurrentAccessDoesNotCorruptState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java:LRUCacheTest.concurrentAccessDoesNotCorruptState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.peekAndExtractOnEmptyHeapThrows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.peekAndExtractOnEmptyHeapThrows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.singleElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.singleElement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.extractsInAscendingOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.extractsInAscendingOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.duplicateValuesHandledCorrectly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.duplicateValuesHandledCorrectly",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKReturnsDescendingLargest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKReturnsDescendingLargest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithEmptyCollectionReturnsEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithEmptyCollectionReturnsEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithKGreaterThanSizeReturnsAllSorted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithKGreaterThanSizeReturnsAllSorted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithKZeroReturnsEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java:MinHeapTest.topKWithKZeroReturnsEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multiplyOnEmptyMatrixReturnsZeroVector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multiplyOnEmptyMatrixReturnsZeroVector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.singleEntryMultiply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.singleEntryMultiply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multipleEntriesSameRowAreSummed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multipleEntriesSameRowAreSummed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.outOfBoundsSetThrows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.outOfBoundsSetThrows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multiplyWithWrongVectorLengthThrows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.multiplyWithWrongVectorLengthThrows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.nnzCountsOnlyExplicitlySetEntries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java:SparseMatrixTest.nnzCountsOnlyExplicitlySetEntries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.syllables",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.syllables",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.storesAndRetrievesWordWeight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.storesAndRetrievesWordWeight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.prefixOfAWordIsNotItselfAWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.prefixOfAWordIsNotItselfAWord",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.childReturnsNoneForUnknownSyllable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.childReturnsNoneForUnknownSyllable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.deadEndIsDetectableAfterOneStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.deadEndIsDetectableAfterOneStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.sameWordFromTwoSourcesKeepsLargerWeight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.sameWordFromTwoSourcesKeepsLargerWeight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.wordsSharingPrefixShareNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.wordsSharingPrefixShareNodes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.survivesRehashingWithManyWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.survivesRehashingWithManyWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.sameSyllableUnderManyParentsStaysCorrect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.sameSyllableUnderManyParentsStaysCorrect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.emptyInsertIsIgnored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "class:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest",
+      "target": "function:backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java:SyllableTrieTest.emptyInsertIsIgnored",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

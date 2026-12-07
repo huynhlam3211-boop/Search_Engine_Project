@@ -23,7 +23,7 @@ import java.util.Map;
  *
  * <p>Nay chi can doi mot dong trong {@code application.properties}:
  * <pre>
- *   app.ranking.scorer=bm25
+ *   app.ranking.scorer=bm25f
  *   app.ranking.bm25.k1=1.2
  *   app.ranking.bm25.b=0.75
  *   app.ranking.beta=0.30     # trong so PageRank
@@ -38,8 +38,13 @@ import java.util.Map;
 @Component
 public class ScorerFactory {
 
-    @Value("${app.ranking.scorer:tfidf}")
-    private String scorerType = "tfidf";
+    @Value("${app.ranking.scorer:bm25f}")
+    private String scorerType = "bm25f";
+
+    @org.springframework.beans.factory.annotation.Autowired
+    private RankingSettings settings = new RankingSettings();
+
+    public boolean accentInsensitive() { return settings.accentInsensitive(); }
 
     @Value("${app.ranking.bm25.k1:1.2}")
     private double k1 = BM25Scorer.DEFAULT_K1;
@@ -77,17 +82,18 @@ public class ScorerFactory {
 
     /** Tao scorer CO SO (chua boc tin hieu bo sung). */
     public RelevanceScorer createBase() {
-        String type = scorerType == null ? "tfidf" : scorerType.trim().toLowerCase(Locale.ROOT);
+        String type = scorerType == null ? "bm25f" : scorerType.trim().toLowerCase(Locale.ROOT);
         return switch (type) {
+            case "bm25f" -> new BM25FScorer(settings, k1, b);
             case "bm25" -> new BM25Scorer(k1, b);
             case "tfidf", "tf-idf" -> new TfIdfScorer();
             default -> throw new IllegalArgumentException(
-                    "app.ranking.scorer phai la 'tfidf' hoac 'bm25', nhan duoc: " + scorerType);
+                    "app.ranking.scorer phai la 'bm25f', 'tfidf' hoac 'bm25', nhan duoc: " + scorerType);
         };
     }
 
     /**
-     * Tao scorer DAY DU: scorer co so, boc them PageRank va khop tieu de.
+     * Tao scorer DAY DU: BM25F integrates bounded secondary signals; legacy models use decorators.
      *
      * <p>Trong so bang 0 thi lop boc tuong ung duoc bo han — khong tra chi phi
      * cho mot tin hieu bi tat.
@@ -99,6 +105,12 @@ public class ScorerFactory {
     public RelevanceScorer create(Map<Integer, Double> pageRankScores,
                                    Map<Integer, Long> crawledAtEpochMillis) {
         RelevanceScorer scorer = createBase();
+        if (scorer instanceof BM25FScorer) {
+            return new BM25FScorer(settings, k1, b,
+                    pageRankScores == null ? Map.of() : pageRankScores,
+                    crawledAtEpochMillis == null ? Map.of() : crawledAtEpochMillis,
+                    pageRankWeight, recencyWeight);
+        }
         if (pageRankWeight > 0 && pageRankScores != null && !pageRankScores.isEmpty()) {
             scorer = new PageRankBoostScorer(scorer, pageRankScores, pageRankWeight);
         }

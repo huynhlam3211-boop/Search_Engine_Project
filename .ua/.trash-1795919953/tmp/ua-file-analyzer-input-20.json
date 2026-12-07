@@ -1,0 +1,182 @@
+{
+  "batchFiles": [
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java",
+      "language": "java",
+      "sizeLines": 193,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java",
+      "language": "java",
+      "sizeLines": 150,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java",
+      "language": "java",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java",
+      "language": "java",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java",
+      "language": "java",
+      "sizeLines": 247,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java",
+      "language": "java",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java",
+      "language": "java",
+      "sizeLines": 153,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java",
+      "language": "java",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java",
+      "language": "java",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java",
+      "language": "java",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java",
+      "language": "java",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/datastructure/TrieTest.java",
+      "language": "java",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java",
+      "language": "java",
+      "sizeLines": 199,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java",
+      "language": "java",
+      "sizeLines": 298,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java",
+      "language": "java",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java",
+      "language": "java",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java",
+      "language": "java",
+      "sizeLines": 153,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java",
+      "language": "java",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/query/QueryParserTest.java",
+      "language": "java",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java",
+      "language": "java",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java",
+      "language": "java",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java",
+      "language": "java",
+      "sizeLines": 103,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/test/resources/fixtures/empty-corpus.json",
+      "language": "json",
+      "sizeLines": 1,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/src/test/resources/fixtures/test-crawled-documents.json",
+      "language": "json",
+      "sizeLines": 29,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/tools/build_dict.py",
+      "language": "python",
+      "sizeLines": 126,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "backend/src/test/java/com/vnsearch/crawler/bus/InProcessCrawlEventBusTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/BackQueuesTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/DefaultPrioritizerTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/FrontQueuesTest.java": [],
+    "backend/src/test/java/com/vnsearch/crawler/frontier/UrlFrontierTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/BloomFilterTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/HeapifyAndFreezeTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/LRUCacheTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/MinHeapTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/SparseMatrixTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/SyllableTrieTest.java": [],
+    "backend/src/test/java/com/vnsearch/datastructure/TrieTest.java": [],
+    "backend/src/test/java/com/vnsearch/eval/EvaluationMetricsTest.java": [],
+    "backend/src/test/java/com/vnsearch/eval/SignificanceTestTest.java": [],
+    "backend/src/test/java/com/vnsearch/index/CompressedPostingsTest.java": [],
+    "backend/src/test/java/com/vnsearch/index/PostingCursorTest.java": [],
+    "backend/src/test/java/com/vnsearch/index/VByteCodecTest.java": [],
+    "backend/src/test/java/com/vnsearch/index/VietnameseTokenizerTest.java": [],
+    "backend/src/test/java/com/vnsearch/query/QueryParserTest.java": [],
+    "backend/src/test/java/com/vnsearch/service/CrawlStatusTest.java": [],
+    "backend/src/test/java/com/vnsearch/service/EmptyCorpusFallbackTest.java": [],
+    "backend/src/test/java/com/vnsearch/service/SearchEngineFacadeApiTest.java": [],
+    "backend/src/test/resources/fixtures/empty-corpus.json": [],
+    "backend/src/test/resources/fixtures/test-crawled-documents.json": [],
+    "backend/tools/build_dict.py": []
+  },
+  "projectRoot": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus"
+}

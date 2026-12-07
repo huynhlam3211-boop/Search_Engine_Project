@@ -4,7 +4,6 @@ import com.vnsearch.index.SearchIndex;
 import com.vnsearch.query.ast.QueryNode;
 import com.vnsearch.query.filter.CandidateFilter;
 import com.vnsearch.query.filter.DomainFilter;
-import com.vnsearch.query.filter.MaxCandidatesFilter;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -55,8 +54,7 @@ public final class CandidateResolver {
      * {@code apply} de in bang "tang nao loai bao nhieu, ton bao nhieu ms".
      */
     private static final List<CandidateFilter> FILTERS = List.of(
-            new DomainFilter(),
-            new MaxCandidatesFilter());
+            new DomainFilter());
 
     private static final QueryParser AST_BUILDER = new QueryParser();
 
@@ -88,6 +86,33 @@ public final class CandidateResolver {
     }
 
     public static ResolvedQuery resolve(SearchIndex index, QueryParser.ParsedQuery parsed) {
+        return resolve(index, parsed, true);
+    }
+
+    public static ResolvedQuery resolve(SearchIndex index, QueryParser.ParsedQuery parsed,
+                                        boolean accentInsensitive) {
+        if (parsed.phrases().isEmpty() && parsed.orGroups().isEmpty()
+                && parsed.excludedTerms().isEmpty() && parsed.siteFilter() == null
+                && !parsed.normalizedText().isBlank()) {
+            // Standard keyword search: union every query syllable across every field.
+            // Do not discard partial matches, title-only pages, or stopwords before ranking.
+            SearchIndex fields = index.forCandidates(accentInsensitive);
+            Map<String, Integer> frequency = new java.util.LinkedHashMap<>();
+            List<Integer> candidates = List.of();
+            for (String term : com.vnsearch.ranking.SearchText.syllables(parsed.normalizedText())) {
+                frequency.merge(term, 1, Integer::sum);
+                candidates = PostingListMerger.union(candidates, PostingListMerger.docIdsOf(fields.getPostings(term)));
+            }
+            return new ResolvedQuery(candidates, frequency);
+        }
+        return resolveConjunctive(index, parsed, accentInsensitive);
+    }
+
+    /** Explicit boolean/phrase syntax retains the existing conjunction and relaxation rules. */
+    public static ResolvedQuery resolveConjunctive(SearchIndex index, QueryParser.ParsedQuery parsed,
+                                                   boolean accentInsensitive) {
+        // Query-local posting unions/intersections; never scan the corpus.
+        index = index.forCandidates(accentInsensitive);
         Map<String, Integer> queryTermFrequency = buildQueryTermFrequency(parsed);
 
         // --- Giai doan 1: truy hoi boolean bang cay bieu thuc (Composite) ---
@@ -208,7 +233,7 @@ public final class CandidateResolver {
                                           List<String> remainingTerms, List<String> dropped) {
         QueryParser.ParsedQuery relaxed = new QueryParser.ParsedQuery(
                 List.copyOf(remainingTerms), parsed.phrases(), parsed.excludedTerms(),
-                parsed.orGroups(), parsed.siteFilter());
+                parsed.orGroups(), parsed.siteFilter(), parsed.normalizedText(), parsed.originalPhrases());
 
         QueryNode ast = AST_BUILDER.buildAst(relaxed);
         if (ast == null) {

@@ -32,5 +32,11 @@ import java.util.List;
  */
 public record SearchResponse(String query, int totalResults, int page, int pageSize,
                               long timeTakenMs, List<SearchResult> results,
-                              List<String> droppedTerms) {
+                              List<String> droppedTerms,
+                              @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL)
+                              java.util.Map<String, Object> diagnostics) {
+    public SearchResponse(String query, int totalResults, int page, int pageSize,
+                          long timeTakenMs, List<SearchResult> results, List<String> droppedTerms) {
+        this(query, totalResults, page, pageSize, timeTakenMs, results, droppedTerms, null);
+    }
 }
