@@ -1,8 +1,3 @@
-data/*
-!data/seed-documents.json
-
-target/
+target
+data
 .mvn/wrapper/maven-wrapper.jar
-*.class
-Dockerfile
-.dockerignore

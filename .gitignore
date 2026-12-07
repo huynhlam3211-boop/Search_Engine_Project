@@ -1,19 +1,33 @@
-search-engine/target/
-search-engine/.mvn/wrapper/maven-wrapper.jar
+# Backend (Maven / Java)
+backend/**/target/
+backend/.mvn/wrapper/maven-wrapper.jar
 *.class
 
-browser-app/node_modules/
-browser-app/out/
-browser-app/dist/
+# Frontend (Electron / Node)
+desktop-app/node_modules/
+desktop-app/out/
+desktop-app/dist/
+*.tsbuildinfo
 
-search-engine/data/*.json
-!search-engine/data/seed-documents.json
+# Data / runtime (nhung van commit mot mau seed nho de demo khong can crawl lai)
+backend/data/*.json
+!backend/data/seed-documents.json
 
-.env
-
+# IDE / OS
 .idea/
 .vscode/
 .claude/settings.local.json
 *.iml
 .DS_Store
 Thumbs.db
+
+# Bao loi cua JVM khi may het RAM.
+backend/**/hs_err_pid*.log
+backend/**/replay_pid*.log
+
+# Ban sao humanizer (repo rieng, co .git)
+/humanizer/
+
+# File trung gian khi build LaTeX
+docs/report/
+
