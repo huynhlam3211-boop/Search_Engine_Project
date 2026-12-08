@@ -1,0 +1,46 @@
+{
+  "tests": 186,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "groups": {
+    "MinHeap": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "SparseMatrix": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Index": {
+      "tests": 62,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Query và AST": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Ranking": {
+      "tests": 67,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "executedDate": "2026-12-08",
+  "mavenBuildSuccess": true,
+  "document": {
+    "pages": 30,
+    "coverEdit": "Removed student name and student ID lines",
+    "coverVisualReview": "Passed",
+    "pdfSha256": "2b410a1e89b6ac861b682a6886e81844c17f9e449b0b4054b6ddb3db00ec3e9c"
+  }
+}

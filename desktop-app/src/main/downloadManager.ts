@@ -8,6 +8,7 @@ import {
 } from 'electron'
 import { randomUUID } from 'crypto'
 import { basename } from 'path'
+import { subscribe } from './lifecycle'
 
 /**
  * Trạng thái một lượt tải.
@@ -53,26 +54,48 @@ export class DownloadManager {
   private readonly infos = new Map<string, DownloadInfo>()
   /** Mốc đo tốc độ gần nhất: [thời điểm ms, số byte đã nhận]. */
   private readonly speedSamples = new Map<string, [number, number]>()
-  private readonly sessions = new WeakSet<Session>()
+  private readonly sessions = new Map<Session, () => void>()
+  private readonly itemCleanup = new Map<string, () => void>()
+  private disposed = false
 
-  constructor(private readonly chrome: WebContents) {}
+  constructor(
+    private readonly chrome: WebContents,
+    private readonly ownsContents: (contents: WebContents) => boolean = (contents) =>
+      contents === chrome
+  ) {}
 
-  /**
-   * Đăng ký lắng nghe cho một session.
-   *
-   * Gọi lại nhiều lần với cùng một session là an toàn — `WeakSet` chặn đăng ký
-   * trùng. Điều đó cần thiết vì mỗi tab mới có thể mang một session mới, và
-   * nơi gọi không nên phải tự nhớ đã đăng ký cái nào.
-   *
-   * Dùng `WeakSet` chứ không `Set`: session của một cửa sổ ẩn danh đã đóng
-   * phải được thu hồi bộ nhớ, và một `Set` thường sẽ giữ nó sống mãi.
-   */
+  dispose(): void {
+    if (this.disposed) return
+    this.disposed = true
+    for (const cleanup of this.sessions.values()) cleanup()
+    this.sessions.clear()
+    for (const id of this.items.keys()) this.releaseItem(id)
+    this.infos.clear()
+  }
+
+  private releaseItem(id: string): void {
+    this.itemCleanup.get(id)?.()
+    this.itemCleanup.delete(id)
+    this.items.delete(id)
+    this.speedSamples.delete(id)
+  }
+
+  /** Sessions are shared across windows; filter by origin and release our exact listener on close. */
   watch(session: Session, incognito: boolean): void {
-    if (this.sessions.has(session)) {
+    if (this.disposed || this.sessions.has(session)) {
       return
     }
-    this.sessions.add(session)
-    session.on('will-download', (_event, item) => this.startTracking(item, incognito))
+    this.sessions.set(
+      session,
+      subscribe(
+        session,
+        'will-download',
+        (_event: unknown, item: DownloadItem, contents: WebContents) => {
+          if (!this.disposed && contents && this.ownsContents(contents))
+            this.startTracking(item, incognito)
+        }
+      )
+    )
   }
 
   private startTracking(item: DownloadItem, incognito: boolean): void {
@@ -98,42 +121,54 @@ export class DownloadManager {
     this.items.set(id, item)
     this.infos.set(id, info)
     this.speedSamples.set(id, [Date.now(), 0])
+
+    const cleanup = [
+      subscribe(item, 'updated', (_event: unknown, state: string) => {
+        const current = this.infos.get(id)
+        if (this.disposed || this.items.get(id) !== item || !current) {
+          return
+        }
+        current.receivedBytes = item.getReceivedBytes()
+        current.savePath = item.getSavePath()
+        if (current.totalBytes === null && item.getTotalBytes() > 0) {
+          current.totalBytes = item.getTotalBytes()
+        }
+        current.state =
+          state === 'interrupted' ? 'INTERRUPTED' : item.isPaused() ? 'PAUSED' : 'IN_PROGRESS'
+        current.speedBytesPerSecond = this.measureSpeed(id, current.receivedBytes)
+        this.emit()
+      }),
+      subscribe(
+        item,
+        'done',
+        (_event: unknown, state: string) => {
+          const current = this.infos.get(id)
+          if (this.disposed || this.items.get(id) !== item || !current) {
+            return
+          }
+          current.receivedBytes = item.getReceivedBytes()
+          current.savePath = item.getSavePath()
+          current.speedBytesPerSecond = null
+          current.state =
+            state === 'completed'
+              ? 'COMPLETED'
+              : state === 'cancelled'
+                ? 'CANCELLED'
+                : 'INTERRUPTED'
+
+          // Bỏ tham chiếu tới DownloadItem nhưng GIỮ LẠI thông tin: người dùng vẫn
+          // muốn thấy tệp đã tải trong danh sách. Giữ cả DownloadItem thì mỗi lượt
+          // tải để lại một đối tượng gốc C++ sống mãi.
+          this.releaseItem(id)
+          this.emit()
+        },
+        true
+      )
+    ]
+    this.itemCleanup.set(id, () => {
+      for (const dispose of cleanup) dispose()
+    })
     this.emit()
-
-    item.on('updated', (_e, state) => {
-      const current = this.infos.get(id)
-      if (!current) {
-        return
-      }
-      current.receivedBytes = item.getReceivedBytes()
-      current.savePath = item.getSavePath()
-      if (current.totalBytes === null && item.getTotalBytes() > 0) {
-        current.totalBytes = item.getTotalBytes()
-      }
-      current.state =
-        state === 'interrupted' ? 'INTERRUPTED' : item.isPaused() ? 'PAUSED' : 'IN_PROGRESS'
-      current.speedBytesPerSecond = this.measureSpeed(id, current.receivedBytes)
-      this.emit()
-    })
-
-    item.once('done', (_e, state) => {
-      const current = this.infos.get(id)
-      if (!current) {
-        return
-      }
-      current.receivedBytes = item.getReceivedBytes()
-      current.savePath = item.getSavePath()
-      current.speedBytesPerSecond = null
-      current.state =
-        state === 'completed' ? 'COMPLETED' : state === 'cancelled' ? 'CANCELLED' : 'INTERRUPTED'
-
-      // Bỏ tham chiếu tới DownloadItem nhưng GIỮ LẠI thông tin: người dùng vẫn
-      // muốn thấy tệp đã tải trong danh sách. Giữ cả DownloadItem thì mỗi lượt
-      // tải để lại một đối tượng gốc C++ sống mãi.
-      this.items.delete(id)
-      this.speedSamples.delete(id)
-      this.emit()
-    })
   }
 
   /**
@@ -215,10 +250,10 @@ export class DownloadManager {
    * khỏi danh sách".
    */
   remove(id: string): void {
-    this.items.get(id)?.cancel()
-    this.items.delete(id)
+    const item = this.items.get(id)
+    this.releaseItem(id)
     this.infos.delete(id)
-    this.speedSamples.delete(id)
+    item?.cancel()
     this.emit()
   }
 
@@ -240,7 +275,7 @@ export class DownloadManager {
   }
 
   private emit(): void {
-    if (!this.chrome.isDestroyed()) {
+    if (!this.disposed && !this.chrome.isDestroyed()) {
       this.chrome.send('downloads:changed', this.list())
     }
   }

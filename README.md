@@ -46,7 +46,7 @@ flowchart LR
 
 | Phần mềm | Dùng để | Tải |
 |---|---|---|
-| Docker Desktop (đang chạy) | Build và chạy backend | https://www.docker.com/products/docker-desktop |
+| Docker Desktop (đã cài đặt) | Build và chạy backend | https://www.docker.com/products/docker-desktop |
 | Node.js 22+ | Chạy giao diện Electron | https://nodejs.org |
 
 **Các bước:**
@@ -57,9 +57,16 @@ cd CocCoc-Plus
 start.bat
 ```
 
-`start.bat` tự làm 3 việc: build và chạy backend trong Docker (chờ đến khi
-sẵn sàng), chạy `npm install` + tải Electron ở lần đầu, rồi mở cửa sổ trình duyệt.
-Lần đầu mất vài phút. Kiểm tra backend:
+`start.bat` kiểm tra Docker Desktop và tự mở nếu engine chưa chạy (chờ tối đa
+120 giây). Script kiểm tra cổng 8080, build/chạy riêng backend bằng Compose, rồi
+đợi cả container và `/api/health` sẵn sàng trước khi cài dependency và mở Electron.
+Nếu cổng 8080 thuộc backend của chính Compose project này, script cho phép dùng lại;
+nếu thuộc ứng dụng khác, script báo lỗi kèm PID và không tự tắt ứng dụng đó.
+Cấu hình Compose, biến môi trường, corpus, index và volumes được giữ nguyên.
+Script không bật profile `crawl` và không khởi động crawler.
+Lần đầu mất vài phút. Chạy kiểm thử launcher bằng
+`powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-startup.ps1`.
+Kiểm tra backend:
 
 ```bash
 curl "http://localhost:8080/api/health"
@@ -107,7 +114,9 @@ chỉ mục từ corpus mới. `crawl-stats.bat` thống kê corpus (số trang,
 
 | Triệu chứng | Cách xử lý |
 |---|---|
-| `Chua cai Docker Desktop` | Cài Docker Desktop và mở nó lên trước khi chạy `start.bat` |
+| `Docker Desktop is not installed` | Cài Docker Desktop, sau đó chạy lại `start.bat` |
+| `Docker Engine was not ready within 120 seconds` | Mở Docker Desktop, kiểm tra WSL/engine và Docker context đang chọn |
+| `Port 8080 is already used` | Dừng ứng dụng có PID được báo, sau đó chạy lại script |
 | Backend không lên / treo ở bước 1 | Kiểm tra cổng 8080 có bị chiếm không; xem log bằng `docker compose logs backend` |
 | `Khong tai duoc Electron` | Lỗi mạng. Chạy lại `start.bat`, hoặc `node node_modules\electron\install.js` trong `desktop-app/` |
 | Kết quả cũ sau khi crawl | Xoá `backend/data/index.json` rồi chạy lại `start.bat` |

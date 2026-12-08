@@ -1,0 +1,18 @@
+[
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.startup-fix\\start.bat",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\start.bat"
+  },
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.startup-fix\\start-backend.ps1",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\scripts\\start-backend.ps1"
+  },
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.startup-fix\\test-startup.ps1",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\scripts\\test-startup.ps1"
+  },
+  {
+    "source": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\backend\\src\\main\\java\\com\\vnsearch\\ranking\\.startup-fix\\README.md",
+    "target": "C:\\Users\\ThinkPad\\Desktop\\2026 kì 1\\DSA\\project\\CocCoc-Plus\\README.md"
+  }
+]

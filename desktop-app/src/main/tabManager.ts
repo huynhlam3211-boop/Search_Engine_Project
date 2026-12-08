@@ -9,6 +9,7 @@ import {
 import { join } from 'path'
 import { is } from '@electron-toolkit/utils'
 import { HOME_URL, clampZoomFactor, resolveNavigable } from './urlPolicy'
+import { subscribe } from './lifecycle'
 
 const CHROME_HEIGHT = 122
 const SIDE_RAIL_WIDTH = 48
@@ -54,6 +55,9 @@ export interface TabsSnapshot {
 interface TabEntry {
   state: TabState
   view: WebContentsView | null
+  contents: WebContents | null
+  navigationVersion: number
+  cleanupView: (() => void) | null
 }
 
 function shortcutName(input: Input): string | null {
@@ -101,6 +105,10 @@ export class TabManager {
   private nextTabId = 1
   private panelWidth = 0
   private overlay = false
+  private disposed = false
+  private chromeReady = false
+  private readonly cleanup: (() => void)[] = []
+  private readonly chrome: WebContents
 
   /**
    * Được gọi mỗi khi một session mới xuất hiện, để nơi khác gắn thêm phần
@@ -133,41 +141,94 @@ export class TabManager {
       }
     })
 
+    this.chrome = this.chromeView.webContents
+    this.cleanup.push(subscribe(this.window, 'closed', () => this.dispose(), true))
+    this.cleanup.push(subscribe(this.chrome, 'destroyed', () => this.dispose(), true))
+    this.cleanup.push(
+      subscribe(
+        this.chrome,
+        'did-finish-load',
+        () => {
+          this.chromeReady = true
+        },
+        true
+      )
+    )
+
     // Vỏ giao diện KHÔNG được rời khỏi trang của chính nó.
     //
     // Đây là khung có preload. Nếu một liên kết trong giao diện (hoặc một lỗi
     // lập trình) khiến nó điều hướng sang một trang ngoài, thì trang ngoài đó
     // thừa hưởng luôn cầu nối IPC. Nội dung web phải sống trong các tab, và
     // các tab thì không có preload.
-    this.chromeView.webContents.on('will-navigate', (event, url) => {
-      const current = this.chromeView.webContents.getURL()
-      if (url !== current) {
-        event.preventDefault()
-        this.createTab(url)
-      }
-    })
+    this.cleanup.push(
+      subscribe(
+        this.chrome,
+        'will-navigate',
+        (event: { preventDefault: () => void }, url: string) => {
+          if (!this.alive) return
+          const current = this.chrome.getURL()
+          if (url !== current) {
+            event.preventDefault()
+            this.createTab(url)
+          }
+        }
+      )
+    )
     // `target="_blank"` trong vỏ giao diện cũng vậy: mở thành tab, không mở
     // thành một cửa sổ mới nằm ngoài mọi ràng buộc ở trên.
-    this.chromeView.webContents.setWindowOpenHandler(({ url }) => {
-      this.createTab(url)
+    this.chrome.setWindowOpenHandler(({ url }) => {
+      if (this.alive) this.createTab(url)
       return { action: 'deny' }
     })
     this.window.contentView.addChildView(this.chromeView)
     this.layoutChrome()
 
-    if (is.dev && process.env['ELECTRON_RENDERER_URL']) {
-      this.chromeView.webContents.loadURL(process.env['ELECTRON_RENDERER_URL'])
-    } else {
-      this.chromeView.webContents.loadFile(join(__dirname, '../renderer/index.html'))
-    }
-
-    this.window.on('resize', () => this.layoutAll())
+    const loading =
+      is.dev && process.env['ELECTRON_RENDERER_URL']
+        ? this.chrome.loadURL(process.env['ELECTRON_RENDERER_URL'])
+        : this.chrome.loadFile(join(__dirname, '../renderer/index.html'))
+    void loading.catch((error: unknown) => {
+      if (this.alive) console.error('[browser] Failed to load the browser interface:', error)
+    })
+    this.cleanup.push(subscribe(this.window, 'resize', () => this.layoutAll()))
 
     this.createTab(HOME_URL)
   }
 
   get chromeContents(): WebContents {
-    return this.chromeView.webContents
+    return this.chrome
+  }
+
+  private get alive(): boolean {
+    return !this.disposed && !this.window.isDestroyed() && !this.chrome.isDestroyed()
+  }
+
+  ownsWebContents(contents: WebContents): boolean {
+    return (
+      this.alive &&
+      !contents.isDestroyed() &&
+      (contents === this.chrome ||
+        [...this.tabs.values()].some((entry) => entry.contents === contents))
+    )
+  }
+
+  dispose(): void {
+    if (this.disposed) return
+    this.disposed = true
+    this.onSessionCreated = null
+    for (const cleanup of this.cleanup.splice(0)) cleanup()
+    for (const entry of this.tabs.values()) this.destroyView(entry)
+    this.tabs.clear()
+    this.order = []
+    this.activeTabId = null
+    if (!this.chrome.isDestroyed()) this.chrome.close({ waitForBeforeUnload: false })
+  }
+
+  private contentsFor(id: string): WebContents | null {
+    if (!this.alive) return null
+    const contents = this.tabs.get(id)?.contents
+    return contents && !contents.isDestroyed() ? contents : null
   }
 
   /**
@@ -180,6 +241,7 @@ export class TabManager {
    * hoàn toàn ngẫu nhiên.
    */
   onSession(callback: (session: Session, incognito: boolean) => void): void {
+    if (!this.alive) return
     this.onSessionCreated = callback
     callback(session.defaultSession, false)
   }
@@ -190,7 +252,19 @@ export class TabManager {
   }
 
   onChromeReady(callback: () => void): void {
-    this.chromeView.webContents.once('did-finish-load', callback)
+    if (!this.alive) return
+    if (this.chromeReady) callback()
+    else
+      this.cleanup.push(
+        subscribe(
+          this.chrome,
+          'did-finish-load',
+          () => {
+            if (this.alive) callback()
+          },
+          true
+        )
+      )
   }
 
   snapshot(): TabsSnapshot {
@@ -201,10 +275,14 @@ export class TabManager {
   }
 
   createTab(url: string = HOME_URL, incognito = false): string {
+    if (!this.alive) return ''
     const id = `tab-${this.nextTabId++}`
     this.tabs.set(id, {
       state: { id, url: HOME_URL, title: 'Tab mới', loading: false, incognito },
-      view: null
+      view: null,
+      contents: null,
+      navigationVersion: 0,
+      cleanupView: null
     })
     this.order.push(id)
     this.activeTabId = id
@@ -220,18 +298,18 @@ export class TabManager {
 
   closeTab(id: string): void {
     const entry = this.tabs.get(id)
-    if (!entry) {
+    if (!this.alive || !entry) {
       return
     }
 
-    this.destroyView(entry)
     this.tabs.delete(id)
+    this.destroyView(entry)
     const index = this.order.indexOf(id)
     this.order = this.order.filter((tabId) => tabId !== id)
 
     if (this.order.length === 0) {
       this.activeTabId = null
-      this.createTab(HOME_URL)
+      this.createTab(HOME_URL, entry.state.incognito)
       return
     }
 
@@ -243,7 +321,7 @@ export class TabManager {
   }
 
   switchTab(id: string): void {
-    if (!this.tabs.has(id)) {
+    if (!this.alive || !this.tabs.has(id)) {
       return
     }
     this.activeTabId = id
@@ -253,9 +331,10 @@ export class TabManager {
 
   navigate(id: string, url: string): void {
     const entry = this.tabs.get(id)
-    if (!entry) {
+    if (!this.alive || !entry) {
       return
     }
+    ++entry.navigationVersion
 
     if (url === HOME_URL) {
       this.destroyView(entry)
@@ -280,19 +359,27 @@ export class TabManager {
       return
     }
 
+    if (entry.contents?.isDestroyed()) this.destroyView(entry)
     const view = entry.view ?? this.createView(entry)
+    const contents = entry.contents!
+    const navigationVersion = entry.navigationVersion
     entry.state = { ...entry.state, url: target, loading: true }
     this.layoutAll()
     this.emit()
 
-    view.webContents.loadURL(target).catch(() => {
+    void contents.loadURL(target).catch(() => {
+      if (
+        !this.isCurrentView(entry, view, contents) ||
+        entry.navigationVersion !== navigationVersion
+      )
+        return
       entry.state = { ...entry.state, loading: false, title: 'Không mở được trang' }
       this.emit()
     })
   }
 
   reload(id: string): void {
-    this.tabs.get(id)?.view?.webContents.reload()
+    this.contentsFor(id)?.reload()
   }
 
   /**
@@ -307,7 +394,7 @@ export class TabManager {
    * `found-in-page` — xem {@link #bindViewEvents}.
    */
   findInPage(id: string, text: string, options: { forward: boolean; findNext: boolean }): void {
-    const contents = this.tabs.get(id)?.view?.webContents
+    const contents = this.contentsFor(id)
     if (!contents) {
       return
     }
@@ -326,18 +413,18 @@ export class TabManager {
    * như một lỗi hiển thị.
    */
   stopFindInPage(id: string): void {
-    this.tabs.get(id)?.view?.webContents.stopFindInPage('clearSelection')
+    this.contentsFor(id)?.stopFindInPage('clearSelection')
   }
 
   print(id: string): void {
-    this.tabs.get(id)?.view?.webContents.print({}, () => undefined)
+    this.contentsFor(id)?.print({}, () => undefined)
   }
 
   setZoom(id: string, factor: number): void {
     // Ép về dải hợp lệ: giá trị này đến từ renderer qua IPC nên có thể là NaN,
     // 0 hay số âm — và `setZoomFactor(0)` làm nội dung biến mất hẳn, không có
     // cách nào phục hồi bằng giao diện.
-    this.tabs.get(id)?.view?.webContents.setZoomFactor(clampZoomFactor(factor))
+    this.contentsFor(id)?.setZoomFactor(clampZoomFactor(factor))
   }
 
   setPanelWidth(px: number): void {
@@ -351,11 +438,13 @@ export class TabManager {
   }
 
   private layoutChrome(): void {
+    if (!this.alive) return
     const { width, height } = this.window.getContentBounds()
     this.chromeView.setBounds({ x: 0, y: 0, width, height })
   }
 
   private layoutTabView(view: WebContentsView): void {
+    if (!this.alive) return
     const { width, height } = this.window.getContentBounds()
     view.setBounds({
       x: 0,
@@ -366,9 +455,10 @@ export class TabManager {
   }
 
   private layoutAll(): void {
+    if (!this.alive) return
     this.layoutChrome()
     for (const [id, entry] of this.tabs) {
-      if (!entry.view) {
+      if (!entry.view || !entry.contents || entry.contents.isDestroyed()) {
         continue
       }
       const visible = id === this.activeTabId && !this.overlay
@@ -396,75 +486,102 @@ export class TabManager {
       }
     })
     entry.view = view
+    entry.contents = view.webContents
     this.window.contentView.addChildView(view)
     this.layoutTabView(view)
     this.bindViewEvents(entry, view)
-    this.forwardShortcuts(view.webContents)
     return view
   }
 
   private destroyView(entry: TabEntry): void {
-    if (!entry.view) {
-      return
-    }
-    this.window.contentView.removeChildView(entry.view)
-    entry.view.webContents.close()
+    const view = entry.view
+    const contents = entry.contents
+    // Invalidate ownership BEFORE close() can emit events or reject pending navigation.
     entry.view = null
+    entry.contents = null
+    entry.navigationVersion++
+    entry.cleanupView?.()
+    entry.cleanupView = null
+    if (view && !this.window.isDestroyed()) this.window.contentView.removeChildView(view)
+    if (contents && !contents.isDestroyed()) contents.close({ waitForBeforeUnload: false })
+  }
+
+  private isCurrentView(entry: TabEntry, view: WebContentsView, contents: WebContents): boolean {
+    return (
+      this.alive &&
+      this.tabs.get(entry.state.id) === entry &&
+      entry.view === view &&
+      entry.contents === contents &&
+      !contents.isDestroyed()
+    )
   }
 
   private bindViewEvents(entry: TabEntry, view: WebContentsView): void {
-    const wc = view.webContents
+    const wc = entry.contents!
+    const current = (): boolean => this.isCurrentView(entry, view, wc)
     const sync = (patch: Partial<TabState>): void => {
+      if (!current()) return
       entry.state = { ...entry.state, ...patch }
       this.emit()
     }
-
-    wc.on('did-start-loading', () => sync({ loading: true }))
-    wc.on('did-stop-loading', () => sync({ loading: false }))
-    wc.on('page-title-updated', (_e, title) => sync({ title }))
-    wc.on('did-navigate', (_e, url) => sync({ url }))
-    wc.on('did-navigate-in-page', (_e, url) => sync({ url }))
-    // Kết quả tìm trong trang. Điều hướng sang trang khác thì mọi kết quả cũ
-    // mất hiệu lực, nên phải báo về giao diện để nó xoá bộ đếm — nếu không,
-    // ô tìm sẽ hiện "3/17" cho một trang không còn chữ nào khớp.
-    wc.on('found-in-page', (_e, result) => {
-      if (this.chromeView.webContents.isDestroyed()) {
-        return
-      }
-      this.chromeView.webContents.send('browser:foundInPage', {
-        tabId: entry.state.id,
-        activeMatchOrdinal: result.activeMatchOrdinal,
-        matches: result.matches
-      })
-    })
-
-    // Liên kết mở trong thẻ mới GIỮ NGUYÊN chế độ ẩn danh của thẻ gốc.
-    // Không giữ thì một cú Ctrl+click trong thẻ ẩn danh sẽ lặng lẽ mở một thẻ
-    // thường — và người dùng vẫn tin rằng mình đang duyệt riêng tư.
+    const cleanup = [
+      subscribe(wc, 'did-start-loading', () => sync({ loading: true })),
+      subscribe(wc, 'did-stop-loading', () => sync({ loading: false })),
+      subscribe(wc, 'page-title-updated', (_event: unknown, title: string) => sync({ title })),
+      subscribe(wc, 'did-navigate', (_event: unknown, url: string) => sync({ url })),
+      subscribe(wc, 'did-navigate-in-page', (_event: unknown, url: string) => sync({ url })),
+      subscribe(
+        wc,
+        'found-in-page',
+        (_event: unknown, result: { activeMatchOrdinal: number; matches: number }) => {
+          if (current())
+            this.chrome.send('browser:foundInPage', {
+              tabId: entry.state.id,
+              activeMatchOrdinal: result.activeMatchOrdinal,
+              matches: result.matches
+            })
+        }
+      ),
+      subscribe(
+        wc,
+        'destroyed',
+        () => {
+          if (this.tabs.get(entry.state.id) !== entry || entry.contents !== wc) return
+          this.destroyView(entry)
+          entry.state = { ...entry.state, loading: false }
+          this.emit()
+        },
+        true
+      ),
+      this.forwardShortcuts(wc, current)
+    ]
+    entry.cleanupView = (): void => {
+      for (const dispose of cleanup) dispose()
+    }
     wc.setWindowOpenHandler(({ url }) => {
-      this.createTab(url, entry.state.incognito)
+      if (current()) this.createTab(url, entry.state.incognito)
       return { action: 'deny' }
     })
   }
 
-  private forwardShortcuts(wc: WebContents): void {
-    wc.on('before-input-event', (event, input) => {
-      if (input.type !== 'keyDown') {
-        return
+  private forwardShortcuts(wc: WebContents, current: () => boolean): () => void {
+    return subscribe(
+      wc,
+      'before-input-event',
+      (event: { preventDefault: () => void }, input: Input) => {
+        if (!current() || input.type !== 'keyDown') return
+        const name = shortcutName(input)
+        if (!name) return
+        event.preventDefault()
+        this.chrome.send('browser:shortcut', name)
       }
-      const name = shortcutName(input)
-      if (!name) {
-        return
-      }
-      event.preventDefault()
-      this.chromeView.webContents.send('browser:shortcut', name)
-    })
+    )
   }
 
   private emit(): void {
-    if (this.chromeView.webContents.isDestroyed()) {
+    if (!this.alive) {
       return
     }
-    this.chromeView.webContents.send('browser:tabs', this.snapshot())
+    this.chrome.send('browser:tabs', this.snapshot())
   }
 }

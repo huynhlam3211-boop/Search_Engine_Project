@@ -204,9 +204,11 @@ interface WindowDragHandlers {
 
 function useWindowDrag(): WindowDragHandlers {
   const dragging = useRef(false)
+  const pendingGesture = useRef<(() => void) | null>(null)
 
   useEffect(() => {
     const stop = (): void => {
+      pendingGesture.current?.()
       if (dragging.current) {
         dragging.current = false
         window.win.dragEnd()
@@ -215,6 +217,7 @@ function useWindowDrag(): WindowDragHandlers {
     window.addEventListener('mouseup', stop)
     window.addEventListener('blur', stop)
     return () => {
+      stop()
       window.removeEventListener('mouseup', stop)
       window.removeEventListener('blur', stop)
     }
@@ -224,12 +227,14 @@ function useWindowDrag(): WindowDragHandlers {
     if (event.button !== 0) {
       return
     }
+    pendingGesture.current?.()
     const startX = event.screenX
     const startY = event.screenY
 
     const cleanup = (): void => {
       window.removeEventListener('mousemove', onMove)
       window.removeEventListener('mouseup', cleanup)
+      if (pendingGesture.current === cleanup) pendingGesture.current = null
     }
 
     function onMove(move: MouseEvent): void {
@@ -242,6 +247,7 @@ function useWindowDrag(): WindowDragHandlers {
       window.win.dragStart()
     }
 
+    pendingGesture.current = cleanup
     window.addEventListener('mousemove', onMove)
     window.addEventListener('mouseup', cleanup)
   }

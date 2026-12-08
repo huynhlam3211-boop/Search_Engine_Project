@@ -1,0 +1,17 @@
+{
+  "documents": 11058,
+  "hosts": 55,
+  "missing": {
+    "title": 87,
+    "metaDescription": 681,
+    "bodyText": 75
+  },
+  "languages": {
+    "vi": 8560,
+    "en": 2448,
+    "und": 50
+  },
+  "links": 823104,
+  "corpusBytes": 152457006,
+  "indexBytes": 270518592
+}
