@@ -265,4 +265,37 @@ class BM25FScorerTest {
         var ranked = rank(index, "món ăn mỗi ngày", scorer);
         assertEquals(List.of(1, 0), ranked.stream().map(r -> r.document().getDocId()).toList());
     }
+
+    @Test void compoundWordHomNayAloneCannotMatchHomNayAnGi() {
+        var index = index(
+                doc(0, "Cứ bảo không biết hôm nay ăn gì, xem 15 mâm cơm ngon", "", "Bếp Eva gợi ý hôm nay ăn gì cho gia đình."),
+                doc(1, "Tin bóng đá Việt Nam - Lịch thi đấu, bảng xếp hạng hôm nay", "", "Lịch thi đấu V-League hôm nay rất hấp dẫn."),
+                doc(2, "Video - Clip tin tức nhanh, nóng 24h mới nhất hôm nay", "", "Cư dân mong điều gì hôm nay."),
+                doc(3, "Ngày hôm qua", "", "Hôm nay là ngày nghỉ lễ cùng gia đình."),
+                doc(4, "Gợi ý thực đơn cơm trưa", "", "Hôm nay nấu món gì để cả nhà ăn ngon miệng."));
+
+        var ranked = rank(index, "hôm nay ăn gì", scorer);
+        var ids = ranked.stream().map(r -> r.document().getDocId()).toList();
+        assertEquals(List.of(0, 4), ids);
+        assertFalse(ids.contains(1), "Football page with only 'hôm nay' must not match 'hôm nay ăn gì'");
+        assertFalse(ids.contains(2), "News video page with only 'hôm nay' + stopword 'gì' must not match");
+        assertFalse(ids.contains(3), "Story page with only 'hôm nay' must not match");
+    }
+
+    @Test void giaVangHomNayRejectsSportsAndRanksGoldPhraseAboveScatteredMatches() {
+        var index = index(
+                doc(0, "Giá Vàng Hôm Nay: PNJ, SJC, DOJI mới nhất", "", "Giá vàng hôm nay SJC tăng mạnh."),
+                doc(1, "Giá vàng | VOV.VN", "", "Giá vàng thế giới. Giá vàng hôm nay 26/11 tăng mạnh."),
+                doc(2, "Tin bóng đá Việt Nam - Lịch thi đấu, bảng xếp hạng hôm nay", "",
+                        "Đánh giá đội tuyển hôm nay, trọng tài rút thẻ vàng trong hiệp hai."),
+                doc(3, "Thể thao - tin tức mới nhất, lịch thi đấu hôm nay", "", "Tin tức thể thao hôm nay cập nhật liên tục."),
+                doc(4, "Thị trường tài chính sáng thứ hai", "", "Cập nhật giá vàng hôm nay tại PNJ và DOJI ổn định."));
+
+        var ranked = rank(index, "giá vàng hôm nay", scorer);
+        var ids = ranked.stream().map(r -> r.document().getDocId()).toList();
+        assertFalse(ids.contains(3), "Sports page without 'giá' and 'vàng' must be excluded");
+        // Real gold articles (0, 1, 4) must ALL outrank the sports page (2) that only
+        // incidentally mentions "đánh giá" + "thẻ vàng" alongside "hôm nay" in its title.
+        assertEquals(List.of(0, 1, 4), ids.subList(0, 3));
+    }
 }

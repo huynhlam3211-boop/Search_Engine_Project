@@ -78,7 +78,12 @@ public final class BM25FScorer implements RelevanceScorer {
         }
         String normalizedPhrase = SearchText.normalize(original);
         List<String> orderedSyllables = SearchText.syllables(normalizedPhrase);
-        return new Prepared(index, sorted, idfs, sum, normalizedPhrase, orderedSyllables);
+        double[] orderedIdfs = new double[orderedSyllables.size()];
+        for (int i = 0; i < orderedSyllables.size(); i++) {
+            orderedIdfs[i] = BM25Scorer.idf(index.getTotalDocs(),
+                    candidates.getDocumentFrequency(orderedSyllables.get(i)));
+        }
+        return new Prepared(index, sorted, idfs, sum, normalizedPhrase, orderedSyllables, orderedIdfs);
     }
 
     public final class Prepared {
@@ -88,10 +93,11 @@ public final class BM25FScorer implements RelevanceScorer {
         private final double idfSum;
         private final String phrase;
         private final List<String> orderedSyllables;
+        private final double[] orderedIdfs;
         private Prepared(SearchIndex index, List<String> terms, double[] idfs, double idfSum,
-                         String phrase, List<String> orderedSyllables) {
+                         String phrase, List<String> orderedSyllables, double[] orderedIdfs) {
             this.index = index; this.terms = terms; this.idfs = idfs; this.idfSum = idfSum;
-            this.phrase = phrase; this.orderedSyllables = orderedSyllables;
+            this.phrase = phrase; this.orderedSyllables = orderedSyllables; this.orderedIdfs = orderedIdfs;
         }
         public Breakdown explain(int docId) {
             WebDocument document = index.getDocument(docId);
@@ -136,9 +142,18 @@ public final class BM25FScorer implements RelevanceScorer {
                     ? coverage
                     : phraseProximity(fields, docId);
             double baseRelevance = scores[0] + scores[1] + scores[2] + scores[3];
-            // Combine field relevance with IDF-weighted query coverage and adjacent phrase
-            // proximity while staying strictly bounded inside [0, 1) so tier bands never overlap.
-            double relevance = baseRelevance * (0.55 + 0.30 * coverage + 0.15 * proximity);
+            // Strongly reward full IDF coverage (squared) and IDF-weighted adjacent phrases
+            // so a high-weight title hit on a generic filler ("hôm nay") cannot outrank pages
+            // covering the rare topic terms ("giá vàng", "ăn") in exact phrase proximity.
+            double relevance = baseRelevance * (0.15 + 0.55 * coverage * coverage + 0.30 * proximity);
+            if (orderedSyllables.size() >= 2) {
+                if (fields.matchesPhraseInField(FieldIndex.Field.BODY, orderedSyllables, docId, false)) {
+                    relevance = Math.min(0.999999, relevance + 0.12);
+                } else if (settings.accentInsensitive()
+                        && fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, orderedSyllables, docId)) {
+                    relevance = Math.min(0.999999, relevance + 0.12 * settings.accentDiscount());
+                }
+            }
             // Quality is a tie-breaker AFTER field relevance, never a multiplier of it.
             double pr = maxPageRank <= 0 ? 0 : Math.max(0, Math.min(1, pageRank.getOrDefault(docId, 0.0) / maxPageRank));
             double ageDays = Math.max(0, ((double) newest - crawledAt.getOrDefault(docId, 0L)) / 86_400_000.0);
@@ -165,8 +180,11 @@ public final class BM25FScorer implements RelevanceScorer {
 
         private double phraseProximity(FieldIndex fields, int docId) {
             int bigrams = orderedSyllables.size() - 1;
-            double sum = 0;
+            double weightedSum = 0;
+            double weightTotal = 0;
             for (int i = 0; i < bigrams; i++) {
+                double pairWeight = Math.max(1e-6, orderedIdfs[i] + orderedIdfs[i + 1]);
+                weightTotal += pairWeight;
                 List<String> pair = List.of(orderedSyllables.get(i), orderedSyllables.get(i + 1));
                 double pairScore = 0;
                 if (fields.matchesPhraseInField(FieldIndex.Field.TITLE, pair, docId, false)) pairScore = 1.0;
@@ -181,9 +199,9 @@ public final class BM25FScorer implements RelevanceScorer {
                             || fields.matchesPhraseInFieldSmart(FieldIndex.Field.URL, pair, docId)) smart = 0.45;
                     pairScore = Math.max(pairScore, settings.accentDiscount() * smart);
                 }
-                sum += pairScore;
+                weightedSum += pairWeight * pairScore;
             }
-            double ratio = sum / bigrams;
+            double ratio = weightTotal == 0 ? 0 : weightedSum / weightTotal;
             if (fields.matchesPhraseInField(FieldIndex.Field.BODY, orderedSyllables, docId, false)) {
                 ratio = Math.max(ratio, 0.75);
             } else if (settings.accentInsensitive()
