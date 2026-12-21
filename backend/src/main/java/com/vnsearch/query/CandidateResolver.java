@@ -136,7 +136,7 @@ public final class CandidateResolver {
             double[] conceptIdfs = new double[conceptCount];
             int rarestExistingIdx = -1;
             int minExistingDf = Integer.MAX_VALUE;
-            double existingIdfSum = 0;
+            double totalIdfSum = 0;
 
             for (int c = 0; c < conceptCount; c++) {
                 List<String> conceptSyllables = SearchText.syllables(concepts.get(c));
@@ -150,7 +150,7 @@ public final class CandidateResolver {
                                 PostingListMerger.docIdsOf(fieldIndex.postings(field, syllable, false)));
                         if (accentInsensitive) {
                             sAlias = PostingListMerger.union(sAlias,
-                                    PostingListMerger.docIdsOf(fieldIndex.aliasPostings(field, syllable)));
+                                    PostingListMerger.docIdsOf(fieldIndex.aliasPostings(field, syllable, queryHasDiacritics)));
                         }
                     }
                     List<Integer> sSmart = accentInsensitive
@@ -161,22 +161,50 @@ public final class CandidateResolver {
                 }
                 if (exactDocs == null) exactDocs = List.of();
                 if (smartDocs == null) smartDocs = List.of();
+                // For multi-concept queries containing Vietnamese dictionary compounds
+                // (e.g. "tiểu_đường", "mất_ngủ", "hà_giang", "tự_túc", "xe_điện", "hành_tinh",
+                // "xổ_số"), require the compound's syllables to appear ADJACENTLY in at least
+                // one field so scattered unrelated words ("tiểu"+"đường", "mất"+"ngủ") cannot
+                // fabricate fake matches.
+                if (conceptCount >= 2 && conceptSyllables.size() > 1) {
+                    String compoundPhrase = String.join(" ", conceptSyllables);
+                    List<Integer> adjacentExact = new ArrayList<>(exactDocs.size());
+                    for (int docId : exactDocs) {
+                        if (fieldIndex.matchesPhrase(compoundPhrase, docId, false)) {
+                            adjacentExact.add(docId);
+                        }
+                    }
+                    exactDocs = adjacentExact;
+
+                    List<Integer> adjacentSmart = new ArrayList<>(smartDocs.size());
+                    for (int docId : smartDocs) {
+                        if (fieldIndex.matchesPhrase(compoundPhrase, docId, false)
+                                || (accentInsensitive
+                                        && fieldIndex.matchesPhraseSmart(compoundPhrase, docId, queryHasDiacritics))) {
+                            adjacentSmart.add(docId);
+                        }
+                    }
+                    smartDocs = adjacentSmart;
+                }
                 exactConceptDocs.add(exactDocs);
                 smartConceptDocs.add(smartDocs);
 
                 int df = smartDocs.size();
-                if (df > 0) {
-                    double idf = BM25Scorer.idf(totalDocs, df);
-                    conceptIdfs[c] = idf;
-                    existingIdfSum += idf;
-                    if (df < minExistingDf) {
-                        minExistingDf = df;
-                        rarestExistingIdx = c;
-                    }
+                // A missing concept (df == 0) carries maximum IDF weight in totalIdfSum so
+                // queries missing their core topic (e.g. "mất_ngủ") cannot match on generic
+                // words ("cách", "trị") alone.
+                double idf = df == 0
+                        ? Math.log(1.0 + (totalDocs + 0.5) / 0.5)
+                        : BM25Scorer.idf(totalDocs, df);
+                conceptIdfs[c] = idf;
+                totalIdfSum += idf;
+                if (df > 0 && df < minExistingDf) {
+                    minExistingDf = df;
+                    rarestExistingIdx = c;
                 }
             }
 
-            if (rarestExistingIdx < 0 || existingIdfSum == 0) {
+            if (rarestExistingIdx < 0 || totalIdfSum == 0) {
                 return new ResolvedQuery(List.of(), frequency);
             }
 
@@ -190,9 +218,9 @@ public final class CandidateResolver {
             if (conceptCount >= 2 && existingConceptCount < Math.max(2, (int) Math.ceil(conceptCount * 0.5))) {
                 return new ResolvedQuery(List.of(), frequency);
             }
-            int minConcepts = existingConceptCount <= 2
-                    ? existingConceptCount
-                    : Math.max(2, (int) Math.ceil(existingConceptCount * 0.70));
+            int minConcepts = conceptCount <= 2
+                    ? conceptCount
+                    : Math.max(2, (int) Math.ceil(conceptCount * 0.70));
 
             Map<Integer, Integer> exactConceptCounts = new HashMap<>();
             Map<Integer, Integer> smartConceptCounts = new HashMap<>();
@@ -218,18 +246,19 @@ public final class CandidateResolver {
                 int docId = entry.getKey();
                 int smartMatched = entry.getValue();
                 int exactMatched = exactConceptCounts.getOrDefault(docId, 0);
-                double exactIdfRatio = exactIdfCovered.getOrDefault(docId, 0.0) / existingIdfSum;
-                double smartIdfRatio = smartIdfCovered.getOrDefault(docId, 0.0) / existingIdfSum;
+                double exactIdfRatio = exactIdfCovered.getOrDefault(docId, 0.0) / totalIdfSum;
+                double smartIdfRatio = smartIdfCovered.getOrDefault(docId, 0.0) / totalIdfSum;
 
-                boolean fullExact = exactMatched >= existingConceptCount;
-                boolean fullSmart = accentInsensitive && smartMatched >= existingConceptCount;
+                boolean fullExact = exactMatched >= conceptCount;
+                boolean fullSmart = accentInsensitive && smartMatched >= conceptCount;
                 // Partial match: MUST include the rarest (highest-IDF) core topic concept
-                // AND cover at least 65% of total concept IDF (or meet minConcepts when K >= 3),
-                // so low-IDF filler words like "hôm nay" or "ngày" can never match on their own.
+                // AND cover at least 65% of total concept IDF (including missing concepts,
+                // so a query missing its main compound topic like "mất_ngủ" cannot match
+                // solely on generic words like "cách" + "trị").
                 boolean strongPartialExact = hasRarestExact.contains(docId)
-                        && (exactIdfRatio >= 0.65 || (existingConceptCount >= 3 && exactMatched >= minConcepts));
+                        && (exactIdfRatio >= 0.65 || (conceptCount >= 3 && exactMatched >= minConcepts && exactIdfRatio >= 0.55));
                 boolean strongPartialSmart = !queryHasDiacritics && hasRarestSmart.contains(docId)
-                        && (smartIdfRatio >= 0.65 || (existingConceptCount >= 3 && smartMatched >= minConcepts));
+                        && (smartIdfRatio >= 0.65 || (conceptCount >= 3 && smartMatched >= minConcepts && smartIdfRatio >= 0.55));
 
                 if (fullExact || fullSmart || strongPartialExact || strongPartialSmart) {
                     candidates.add(docId);

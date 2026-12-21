@@ -78,12 +78,14 @@ public final class BM25FScorer implements RelevanceScorer {
         }
         String normalizedPhrase = SearchText.normalize(original);
         List<String> orderedSyllables = SearchText.syllables(normalizedPhrase);
+        boolean queryHasDiacritics = SearchText.hasDiacritics(normalizedPhrase)
+                || sorted.stream().anyMatch(SearchText::hasDiacritics);
         double[] orderedIdfs = new double[orderedSyllables.size()];
         for (int i = 0; i < orderedSyllables.size(); i++) {
             orderedIdfs[i] = BM25Scorer.idf(index.getTotalDocs(),
                     candidates.getDocumentFrequency(orderedSyllables.get(i)));
         }
-        return new Prepared(index, sorted, idfs, sum, normalizedPhrase, orderedSyllables, orderedIdfs);
+        return new Prepared(index, sorted, idfs, sum, normalizedPhrase, orderedSyllables, orderedIdfs, queryHasDiacritics);
     }
 
     public final class Prepared {
@@ -94,10 +96,13 @@ public final class BM25FScorer implements RelevanceScorer {
         private final String phrase;
         private final List<String> orderedSyllables;
         private final double[] orderedIdfs;
+        private final boolean queryHasDiacritics;
         private Prepared(SearchIndex index, List<String> terms, double[] idfs, double idfSum,
-                         String phrase, List<String> orderedSyllables, double[] orderedIdfs) {
+                         String phrase, List<String> orderedSyllables, double[] orderedIdfs,
+                         boolean queryHasDiacritics) {
             this.index = index; this.terms = terms; this.idfs = idfs; this.idfSum = idfSum;
             this.phrase = phrase; this.orderedSyllables = orderedSyllables; this.orderedIdfs = orderedIdfs;
+            this.queryHasDiacritics = queryHasDiacritics;
         }
         public Breakdown explain(int docId) {
             WebDocument document = index.getDocument(docId);
@@ -116,7 +121,7 @@ public final class BM25FScorer implements RelevanceScorer {
                     if (exact > 0) matchedExact[i] = true;
                     double value = saturate(exact, norm);
                     if (settings.accentInsensitive()) {
-                        int alias = fields.aliasFrequency(field, term, docId);
+                        int alias = fields.aliasFrequency(field, term, docId, queryHasDiacritics);
                         if (alias > 0) matchedAlias[i] = true;
                         value = Math.max(value, settings.accentDiscount() * saturate(alias, norm));
                     }
@@ -150,7 +155,7 @@ public final class BM25FScorer implements RelevanceScorer {
                 if (fields.matchesPhraseInField(FieldIndex.Field.BODY, orderedSyllables, docId, false)) {
                     relevance = Math.min(0.999999, relevance + 0.12);
                 } else if (settings.accentInsensitive()
-                        && fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, orderedSyllables, docId)) {
+                        && fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, orderedSyllables, docId, queryHasDiacritics)) {
                     relevance = Math.min(0.999999, relevance + 0.12 * settings.accentDiscount());
                 }
             }
@@ -162,13 +167,15 @@ public final class BM25FScorer implements RelevanceScorer {
             String description = SearchText.normalize(document.getMetaDescription());
             int exactTier = tier(title, description, phrase, terms);
             int foldedTier = settings.accentInsensitive()
-                    ? tierSmart(title, description, orderedSyllables, terms) : 0;
+                    ? tierSmart(title, description, orderedSyllables, terms, queryHasDiacritics) : 0;
             int tier = Math.max(exactTier, foldedTier);
             if (relevance == 0 && tier <= 1) return new Breakdown(0,0,0,0,0,false,0,0,0);
             boolean exactAccents = exactTier >= foldedTier;
-            // For tier 1, require all matched query terms to match with exact accents.
+            // For tier 1: only award the +1.0 exact-accent band when the query actually has
+            // diacritics; for unaccented queries ("thuc don giam can"), awarding +1.0 on
+            // literal URL slugs or English words ("can") would outrank real accented articles.
             if (tier <= 1) {
-                exactAccents = exactCount > 0 && exactCount == anyCount;
+                exactAccents = queryHasDiacritics && exactCount > 0 && exactCount == anyCount;
             }
             // Disjoint score bands encode the lexicographic tier/precision order for API clients.
             // MinHeap still compares the separate fields explicitly.
@@ -193,10 +200,10 @@ public final class BM25FScorer implements RelevanceScorer {
                         || fields.matchesPhraseInField(FieldIndex.Field.URL, pair, docId, false)) pairScore = 0.45;
                 if (settings.accentInsensitive() && pairScore < 1.0) {
                     double smart = 0;
-                    if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.TITLE, pair, docId)) smart = 1.0;
-                    else if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.DESCRIPTION, pair, docId)) smart = 0.70;
-                    else if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, pair, docId)
-                            || fields.matchesPhraseInFieldSmart(FieldIndex.Field.URL, pair, docId)) smart = 0.45;
+                    if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.TITLE, pair, docId, queryHasDiacritics)) smart = 1.0;
+                    else if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.DESCRIPTION, pair, docId, queryHasDiacritics)) smart = 0.70;
+                    else if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, pair, docId, queryHasDiacritics)
+                            || fields.matchesPhraseInFieldSmart(FieldIndex.Field.URL, pair, docId, queryHasDiacritics)) smart = 0.45;
                     pairScore = Math.max(pairScore, settings.accentDiscount() * smart);
                 }
                 weightedSum += pairWeight * pairScore;
@@ -205,7 +212,7 @@ public final class BM25FScorer implements RelevanceScorer {
             if (fields.matchesPhraseInField(FieldIndex.Field.BODY, orderedSyllables, docId, false)) {
                 ratio = Math.max(ratio, 0.75);
             } else if (settings.accentInsensitive()
-                    && fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, orderedSyllables, docId)) {
+                    && fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, orderedSyllables, docId, queryHasDiacritics)) {
                 ratio = Math.max(ratio, 0.75 * settings.accentDiscount());
             }
             return ratio;
@@ -225,12 +232,13 @@ public final class BM25FScorer implements RelevanceScorer {
         if (SearchText.containsPhrase(description, phrase)) return 2;
         return 1;
     }
-    private static int tierSmart(String title, String description, List<String> orderedPhrase, List<String> queryTerms) {
+    private static int tierSmart(String title, String description, List<String> orderedPhrase,
+                                 List<String> queryTerms, boolean queryHasDiacritics) {
         List<String> titleSyllables = SearchText.syllables(title);
-        if (SearchText.equalsPhraseSmart(titleSyllables, orderedPhrase)) return 5;
-        if (SearchText.containsPhraseSmart(titleSyllables, orderedPhrase)) return 4;
-        if (SearchText.containsAllTermsSmart(titleSyllables, queryTerms)) return 3;
-        if (SearchText.containsPhraseSmart(SearchText.syllables(description), orderedPhrase)) return 2;
+        if (SearchText.equalsPhraseSmart(titleSyllables, orderedPhrase, queryHasDiacritics)) return 5;
+        if (SearchText.containsPhraseSmart(titleSyllables, orderedPhrase, queryHasDiacritics)) return 4;
+        if (SearchText.containsAllTermsSmart(titleSyllables, queryTerms, queryHasDiacritics)) return 3;
+        if (SearchText.containsPhraseSmart(SearchText.syllables(description), orderedPhrase, queryHasDiacritics)) return 2;
         return 1;
     }
     @Override public String name() { return "BM25F (strict tiers v2; 60/20/15/5 configurable fields)"; }

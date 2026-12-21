@@ -46,12 +46,17 @@ public final class FieldIndex {
 
     /**
      * Smart Vietnamese accent alias lookup:
-     * accented query syllable -> literally unaccented postings only (e.g. "món" -> "mon", not "môn");
-     * unaccented query syllable -> all accented variants via folded=true (e.g. "mon" -> "món", "môn", "mon").
+     * when the query contains diacritics, even ngang-tone syllables (e.g. "giao", "da", "an")
+     * only alias to literally unaccented postings (folded=false) so "giao" never matches "giáo"
+     * and "da" never matches "đã"; when the entire query is unaccented, match all accented forms.
      */
-    public List<Posting> aliasPostings(Field field, String syllable) {
+    public List<Posting> aliasPostings(Field field, String syllable, boolean queryHasDiacritics) {
         String folded = SearchText.fold(syllable);
-        return postings(field, folded, syllable.equals(folded));
+        return postings(field, folded, !queryHasDiacritics);
+    }
+
+    public List<Posting> aliasPostings(Field field, String syllable) {
+        return aliasPostings(field, syllable, SearchText.hasDiacritics(syllable));
     }
 
     private Posting posting(Field field, String term, int docId, boolean folded) {
@@ -71,9 +76,13 @@ public final class FieldIndex {
         return posting == null ? 0 : posting.termFrequency();
     }
 
-    public int aliasFrequency(Field field, String syllable, int docId) {
+    public int aliasFrequency(Field field, String syllable, int docId, boolean queryHasDiacritics) {
         String folded = SearchText.fold(syllable);
-        return frequency(field, folded, docId, syllable.equals(folded));
+        return frequency(field, folded, docId, !queryHasDiacritics);
+    }
+
+    public int aliasFrequency(Field field, String syllable, int docId) {
+        return aliasFrequency(field, syllable, docId, SearchText.hasDiacritics(syllable));
     }
 
     public int length(Field field, int docId) {
@@ -94,13 +103,17 @@ public final class FieldIndex {
         return false;
     }
 
-    public boolean matchesPhraseSmart(String text, int docId) {
+    public boolean matchesPhraseSmart(String text, int docId, boolean queryHasDiacritics) {
         List<String> terms = SearchText.syllables(text);
         if (terms.isEmpty()) return false;
         for (Field field : Field.values()) {
-            if (matchesPhraseInFieldSmart(field, terms, docId)) return true;
+            if (matchesPhraseInFieldSmart(field, terms, docId, queryHasDiacritics)) return true;
         }
         return false;
+    }
+
+    public boolean matchesPhraseSmart(String text, int docId) {
+        return matchesPhraseSmart(text, docId, SearchText.hasDiacritics(text));
     }
 
     public boolean matchesPhraseInField(Field field, List<String> terms, int docId, boolean folded) {
@@ -114,16 +127,21 @@ public final class FieldIndex {
         return hasAdjacentSequence(positions);
     }
 
-    public boolean matchesPhraseInFieldSmart(Field field, List<String> terms, int docId) {
+    public boolean matchesPhraseInFieldSmart(Field field, List<String> terms, int docId,
+                                             boolean queryHasDiacritics) {
         if (terms.isEmpty()) return false;
         int[][] positions = new int[terms.size()][];
         for (int i = 0; i < terms.size(); i++) {
             String term = terms.get(i);
             String folded = SearchText.fold(term);
-            if (term.equals(folded)) {
+            if (!queryHasDiacritics) {
                 Posting p = posting(field, folded, docId, true);
                 if (p == null) return false;
                 positions[i] = p.positions();
+            } else if (term.equals(folded)) {
+                Posting exact = posting(field, term, docId, false);
+                if (exact == null) return false;
+                positions[i] = exact.positions();
             } else {
                 Posting exact = posting(field, term, docId, false);
                 Posting unaccented = posting(field, folded, docId, false);
@@ -134,6 +152,11 @@ public final class FieldIndex {
             }
         }
         return hasAdjacentSequence(positions);
+    }
+
+    public boolean matchesPhraseInFieldSmart(Field field, List<String> terms, int docId) {
+        return matchesPhraseInFieldSmart(field, terms, docId,
+                terms.stream().anyMatch(SearchText::hasDiacritics));
     }
 
     private static boolean hasAdjacentSequence(int[][] positions) {

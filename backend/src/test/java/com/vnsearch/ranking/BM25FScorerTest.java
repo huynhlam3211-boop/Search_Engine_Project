@@ -259,10 +259,10 @@ class BM25FScorerTest {
 
     @Test void adjacentBigramProximityOutranksScatteredTerms() {
         var index = index(
-                doc(0, "Gợi ý thực đơn gia đình", "", "Đây là món ngon cho gia đình ăn tối cùng bạn bè cuối ngày."),
-                doc(1, "Gợi ý thực đơn gia đình", "", "Tổng hợp các món ăn ngon cho bữa cơm mỗi ngày."));
+                doc(0, "Gợi ý thực đơn gia đình", "", "Đây là món canh cho gia đình vị ngon cuối ngày."),
+                doc(1, "Gợi ý thực đơn gia đình", "", "Tổng hợp các món ngon cho bữa cơm mỗi ngày."));
 
-        var ranked = rank(index, "món ăn mỗi ngày", scorer);
+        var ranked = rank(index, "món ngon mỗi ngày", scorer);
         assertEquals(List.of(1, 0), ranked.stream().map(r -> r.document().getDocId()).toList());
     }
 
@@ -297,5 +297,37 @@ class BM25FScorerTest {
         // Real gold articles (0, 1, 4) must ALL outrank the sports page (2) that only
         // incidentally mentions "đánh giá" + "thẻ vàng" alongside "hôm nay" in its title.
         assertEquals(List.of(0, 1, 4), ids.subList(0, 3));
+    }
+
+    @Test void unaccentedTier1QueryIsNotHijackedByEnglishWordsOrUrlSlugs() {
+        var englishDoc = doc(0, "HANIFF 2026 positions Vietnamese cinema", "", "Cinema can grow and don new styles.");
+        englishDoc.setUrl("https://en.test.local/thuc-don-giam-can-cinema");
+        var weatherDoc = doc(1, "Miền Bắc đón không khí lạnh, thời tiết giảm thấp", "", "Nhiệt độ giảm mạnh.");
+        weatherDoc.setUrl("https://test.local/don-khong-khi-lanh-giam-thap-can");
+        var realDoc = doc(2, "Nữ MC ăn đủ 3 bữa, giảm cân sau 6 tuần", "", "Thực đơn giảm cân an toàn cho mọi người.");
+        var index = index(englishDoc, weatherDoc, realDoc);
+
+        var ranked = rank(index, "thuc don giam can", scorer);
+        assertEquals(2, ranked.get(0).document().getDocId());
+    }
+
+    @Test void ngangToneSyllableInAccentedQueryDoesNotMatchDifferentAccent() {
+        var index = index(
+                doc(0, "Giáo dục - Chuyên trang thông tin 1000 năm Thăng Long - Hà Nội", "", "Tin giáo dục Hà Nội."),
+                doc(1, "Hà Nội xây dựng hệ sinh thái giao thông thông minh", "", "Giao thông Hà Nội cải thiện."));
+
+        assertEquals(1, explain(index, "giao thông Hà Nội", 0).tier());
+        assertEquals(3, explain(index, "giao thông Hà Nội", 1).tier());
+        assertEquals(List.of(1), rank(index, "giao thông Hà Nội", scorer).stream().map(r -> r.document().getDocId()).toList());
+    }
+
+    @Test void compoundWordRequiresAdjacencyInMultiWordQueries() {
+        var index = index(
+                doc(0, "Dấu hiệu bệnh thận thường gặp", "", "Người bệnh thường đi tiểu đêm và viêm đường tiết niệu."),
+                doc(1, "Kiểm soát bệnh tiểu đường tại nhà", "", "Chế độ ăn cho người bệnh tiểu đường rất quan trọng."),
+                doc(2, "Nỗi sợ AI không dừng ở chuyện mất việc làm", "", "Nhiều người làm việc quên ngủ vì lo lắng cách trị stress."));
+
+        assertEquals(List.of(1), rank(index, "bệnh tiểu đường", scorer).stream().map(r -> r.document().getDocId()).toList());
+        assertTrue(rank(index, "cách trị mất ngủ", scorer).isEmpty());
     }
 }

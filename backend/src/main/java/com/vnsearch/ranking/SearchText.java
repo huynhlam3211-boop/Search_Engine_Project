@@ -36,34 +36,40 @@ public final class SearchText {
 
     /**
      * Vietnamese-aware syllable compatibility for accent-insensitive fallback:
-     * - If the query syllable has diacritics (e.g. "món"), it matches exact ("món")
-     *   or literally unaccented ("mon"), NEVER a differently-accented word ("môn").
-     * - If the query syllable is unaccented (e.g. "mon"), it matches any accented form.
+     * - If the query contains Vietnamese diacritics (user has accented input on),
+     *   every syllable (including ngang-tone syllables like "giao", "da", "an")
+     *   matches exact or literally unaccented ("món"->"mon", "giao"->"giao"),
+     *   NEVER a differently-accented word ("môn", "giáo", "đã", "ăn").
+     * - If the entire query is unaccented (e.g. "giao thong ha noi"), every syllable
+     *   matches any accented form.
      */
-    public static boolean syllableMatchesSmart(String docSyllable, String querySyllable) {
+    public static boolean syllableMatchesSmart(String docSyllable, String querySyllable,
+                                               boolean queryHasDiacritics) {
         if (docSyllable.equals(querySyllable)) return true;
         String foldedQuery = fold(querySyllable);
-        if (querySyllable.equals(foldedQuery)) {
+        if (!queryHasDiacritics) {
             return fold(docSyllable).equals(foldedQuery);
         }
         return docSyllable.equals(foldedQuery);
     }
 
-    public static boolean equalsPhraseSmart(List<String> docSyllables, List<String> querySyllables) {
+    public static boolean equalsPhraseSmart(List<String> docSyllables, List<String> querySyllables,
+                                            boolean queryHasDiacritics) {
         if (querySyllables.isEmpty() || docSyllables.size() != querySyllables.size()) return false;
         for (int i = 0; i < querySyllables.size(); i++) {
-            if (!syllableMatchesSmart(docSyllables.get(i), querySyllables.get(i))) return false;
+            if (!syllableMatchesSmart(docSyllables.get(i), querySyllables.get(i), queryHasDiacritics)) return false;
         }
         return true;
     }
 
-    public static boolean containsPhraseSmart(List<String> docSyllables, List<String> querySyllables) {
+    public static boolean containsPhraseSmart(List<String> docSyllables, List<String> querySyllables,
+                                              boolean queryHasDiacritics) {
         if (querySyllables.isEmpty() || docSyllables.size() < querySyllables.size()) return false;
         int limit = docSyllables.size() - querySyllables.size();
         for (int start = 0; start <= limit; start++) {
             boolean match = true;
             for (int i = 0; i < querySyllables.size(); i++) {
-                if (!syllableMatchesSmart(docSyllables.get(start + i), querySyllables.get(i))) {
+                if (!syllableMatchesSmart(docSyllables.get(start + i), querySyllables.get(i), queryHasDiacritics)) {
                     match = false;
                     break;
                 }
@@ -73,12 +79,13 @@ public final class SearchText {
         return false;
     }
 
-    public static boolean containsAllTermsSmart(List<String> docSyllables, List<String> queryTerms) {
+    public static boolean containsAllTermsSmart(List<String> docSyllables, List<String> queryTerms,
+                                                boolean queryHasDiacritics) {
         if (queryTerms.isEmpty()) return false;
         for (String q : queryTerms) {
             boolean found = false;
             for (String d : docSyllables) {
-                if (syllableMatchesSmart(d, q)) {
+                if (syllableMatchesSmart(d, q, queryHasDiacritics)) {
                     found = true;
                     break;
                 }

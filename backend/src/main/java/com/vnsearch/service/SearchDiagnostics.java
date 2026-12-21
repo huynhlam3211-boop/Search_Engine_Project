@@ -37,13 +37,14 @@ public final class SearchDiagnostics {
         Map<String, List<Integer>> matches = new LinkedHashMap<>();
         List<Integer> before = List.of();
         FieldIndex fields = index.fieldIndex();
+        boolean queryHasDiacritics = SearchText.hasDiacritics(parsed.normalizedText());
         if (fields != null) {
             for (FieldIndex.Field field : FieldIndex.Field.values()) {
                 List<Integer> ids = List.of();
                 for (String term : terms) {
                     ids = PostingListMerger.union(ids, PostingListMerger.docIdsOf(fields.postings(field, term, false)));
                     if (folded) ids = PostingListMerger.union(ids,
-                            PostingListMerger.docIdsOf(fields.aliasPostings(field, term)));
+                            PostingListMerger.docIdsOf(fields.aliasPostings(field, term, queryHasDiacritics)));
                 }
                 matches.put(field.name().toLowerCase(java.util.Locale.ROOT), ids);
                 before = PostingListMerger.union(before, ids);
