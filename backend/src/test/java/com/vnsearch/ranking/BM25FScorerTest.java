@@ -220,4 +220,49 @@ class BM25FScorerTest {
         assertEquals(2,report.get("candidateCountAfterFiltering"));
         assertTrue(report.get("documents").toString().contains("outside requested page"));
     }
+
+    @Test void multiWordAccentedQueryRejectsSingleCommonWordAndCrossDiacriticNoise() {
+        var index = index(
+                doc(0, "Tin tức TP HCM 24h mới nhất, báo Sài Gòn mới hàng ngày", "", "Cập nhật tin tức mỗi ngày."),
+                doc(1, "Cựu trưởng công an phường bỏ trốn", "", "Công an điều tra vụ án ngày 15 tháng 10."),
+                doc(2, "Hành động lạ của thủ môn Lào", "", "Thủ môn bắt bóng trong ngày thi đấu."),
+                doc(3, "Thực đơn món ăn mỗi ngày cho gia đình", "", "Gợi ý các món ăn mỗi ngày ngon dễ làm."),
+                doc(4, "50 món ăn gia đình dễ làm", "", "Tổng hợp công thức nấu các món ăn ngon."),
+                doc(5, "mon an moi ngay cho gia dinh", "", "thuc don mon an moi ngay de lam"));
+
+        var ranked = rank(index, "món ăn mỗi ngày", scorer);
+        var ids = ranked.stream().map(r -> r.document().getDocId()).toList();
+        assertEquals(List.of(3, 5, 4), ids);
+        assertFalse(ids.contains(0), "Single common syllable 'ngày' + cross-diacritic 'mới' must not match");
+        assertFalse(ids.contains(1), "Unrelated 'công an' + 'ngày' must not match accented 'món ăn mỗi ngày'");
+        assertFalse(ids.contains(2), "Cross-diacritic 'thủ môn' must not match 'món'");
+    }
+
+    @Test void unaccentedMultiWordQueryStillFindsAccentedVietnameseDocuments() {
+        var index = index(
+                doc(0, "Thực đơn món ăn mỗi ngày cho gia đình", "", "Gợi ý món ăn ngon mỗi ngày."),
+                doc(1, "Tin tức thể thao quốc tế", "", "Giải bóng đá châu Âu."));
+
+        var ranked = rank(index, "mon an moi ngay", scorer);
+        assertEquals(List.of(0), ranked.stream().map(r -> r.document().getDocId()).toList());
+    }
+
+    @Test void crossDiacriticWordsDoNotMatchAccentedQueryTierOrScore() {
+        var index = index(
+                doc(0, "Môn an", "", "Môn học an toàn"),
+                doc(1, "Món ăn", "", "Công thức nấu món ăn ngon"));
+
+        assertEquals(1, explain(index, "món ăn", 0).tier());
+        assertEquals(5, explain(index, "món ăn", 1).tier());
+        assertEquals(1, rank(index, "món ăn", scorer).get(0).document().getDocId());
+    }
+
+    @Test void adjacentBigramProximityOutranksScatteredTerms() {
+        var index = index(
+                doc(0, "Gợi ý thực đơn gia đình", "", "Đây là món ngon cho gia đình ăn tối cùng bạn bè cuối ngày."),
+                doc(1, "Gợi ý thực đơn gia đình", "", "Tổng hợp các món ăn ngon cho bữa cơm mỗi ngày."));
+
+        var ranked = rank(index, "món ăn mỗi ngày", scorer);
+        assertEquals(List.of(1, 0), ranked.stream().map(r -> r.document().getDocId()).toList());
+    }
 }

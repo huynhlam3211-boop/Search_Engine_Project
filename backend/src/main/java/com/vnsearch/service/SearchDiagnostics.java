@@ -43,7 +43,7 @@ public final class SearchDiagnostics {
                 for (String term : terms) {
                     ids = PostingListMerger.union(ids, PostingListMerger.docIdsOf(fields.postings(field, term, false)));
                     if (folded) ids = PostingListMerger.union(ids,
-                            PostingListMerger.docIdsOf(fields.postings(field, SearchText.fold(term), true)));
+                            PostingListMerger.docIdsOf(fields.aliasPostings(field, term)));
                 }
                 matches.put(field.name().toLowerCase(java.util.Locale.ROOT), ids);
                 before = PostingListMerger.union(before, ids);
@@ -84,7 +84,12 @@ public final class SearchDiagnostics {
                             break;
                         }
                     }
-                    if (reason == null) reason = "does not satisfy required boolean terms or quoted phrase";
+                    if (reason == null) {
+                        reason = parsed.phrases().isEmpty() && parsed.orGroups().isEmpty()
+                                && parsed.excludedTerms().isEmpty() && parsed.siteFilter() == null
+                                ? "insufficient query term coverage"
+                                : "does not satisfy required boolean terms or quoted phrase";
+                    }
                 }
             } else if (!displayed.contains(id)) reason = "outside requested page after ranking";
             entry.put("eligible", eligible.contains(id));

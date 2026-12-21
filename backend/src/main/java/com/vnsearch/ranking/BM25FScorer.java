@@ -76,7 +76,9 @@ public final class BM25FScorer implements RelevanceScorer {
             idfs[i] = BM25Scorer.idf(index.getTotalDocs(), candidates.getDocumentFrequency(sorted.get(i)));
             sum += idfs[i];
         }
-        return new Prepared(index, sorted, idfs, sum, SearchText.normalize(original));
+        String normalizedPhrase = SearchText.normalize(original);
+        List<String> orderedSyllables = SearchText.syllables(normalizedPhrase);
+        return new Prepared(index, sorted, idfs, sum, normalizedPhrase, orderedSyllables);
     }
 
     public final class Prepared {
@@ -85,30 +87,58 @@ public final class BM25FScorer implements RelevanceScorer {
         private final double[] idfs;
         private final double idfSum;
         private final String phrase;
-        private Prepared(SearchIndex index, List<String> terms, double[] idfs, double idfSum, String phrase) {
-            this.index = index; this.terms = terms; this.idfs = idfs; this.idfSum = idfSum; this.phrase = phrase;
+        private final List<String> orderedSyllables;
+        private Prepared(SearchIndex index, List<String> terms, double[] idfs, double idfSum,
+                         String phrase, List<String> orderedSyllables) {
+            this.index = index; this.terms = terms; this.idfs = idfs; this.idfSum = idfSum;
+            this.phrase = phrase; this.orderedSyllables = orderedSyllables;
         }
         public Breakdown explain(int docId) {
             WebDocument document = index.getDocument(docId);
             if (document == null || terms.isEmpty() || idfSum == 0) return new Breakdown(0,0,0,0,0,false,0,0,0);
             FieldIndex fields = index.fieldIndex();
             double[] scores = new double[weights.length];
+            boolean[] matchedExact = new boolean[terms.size()];
+            boolean[] matchedAlias = new boolean[terms.size()];
             for (FieldIndex.Field field : FieldIndex.Field.values()) {
                 double avg = fields.averageLength(field);
                 double norm = k1 * (1 - b + b * fields.length(field, docId) / Math.max(1, avg));
                 double score = 0;
                 for (int i = 0; i < terms.size(); i++) {
-                    int exact = fields.frequency(field, terms.get(i), docId, false);
+                    String term = terms.get(i);
+                    int exact = fields.frequency(field, term, docId, false);
+                    if (exact > 0) matchedExact[i] = true;
                     double value = saturate(exact, norm);
                     if (settings.accentInsensitive()) {
-                        int folded = fields.frequency(field, SearchText.fold(terms.get(i)), docId, true);
-                        value = Math.max(value, settings.accentDiscount() * saturate(folded, norm));
+                        int alias = fields.aliasFrequency(field, term, docId);
+                        if (alias > 0) matchedAlias[i] = true;
+                        value = Math.max(value, settings.accentDiscount() * saturate(alias, norm));
                     }
                     score += idfs[i] * value;
                 }
                 scores[field.ordinal()] = weights[field.ordinal()] * score / idfSum;
             }
-            double relevance = scores[0] + scores[1] + scores[2] + scores[3];
+            double coveredIdf = 0;
+            int exactCount = 0;
+            int anyCount = 0;
+            for (int i = 0; i < terms.size(); i++) {
+                if (matchedExact[i]) {
+                    coveredIdf += idfs[i];
+                    exactCount++;
+                    anyCount++;
+                } else if (matchedAlias[i]) {
+                    coveredIdf += idfs[i] * settings.accentDiscount();
+                    anyCount++;
+                }
+            }
+            double coverage = coveredIdf / idfSum;
+            double proximity = orderedSyllables.size() < 2
+                    ? coverage
+                    : phraseProximity(fields, docId);
+            double baseRelevance = scores[0] + scores[1] + scores[2] + scores[3];
+            // Combine field relevance with IDF-weighted query coverage and adjacent phrase
+            // proximity while staying strictly bounded inside [0, 1) so tier bands never overlap.
+            double relevance = baseRelevance * (0.55 + 0.30 * coverage + 0.15 * proximity);
             // Quality is a tie-breaker AFTER field relevance, never a multiplier of it.
             double pr = maxPageRank <= 0 ? 0 : Math.max(0, Math.min(1, pageRank.getOrDefault(docId, 0.0) / maxPageRank));
             double ageDays = Math.max(0, ((double) newest - crawledAt.getOrDefault(docId, 0L)) / 86_400_000.0);
@@ -117,19 +147,13 @@ public final class BM25FScorer implements RelevanceScorer {
             String description = SearchText.normalize(document.getMetaDescription());
             int exactTier = tier(title, description, phrase, terms);
             int foldedTier = settings.accentInsensitive()
-                    ? tier(SearchText.fold(title), SearchText.fold(description), SearchText.fold(phrase),
-                            terms.stream().map(SearchText::fold).toList()) : 0;
+                    ? tierSmart(title, description, orderedSyllables, terms) : 0;
             int tier = Math.max(exactTier, foldedTier);
             if (relevance == 0 && tier <= 1) return new Breakdown(0,0,0,0,0,false,0,0,0);
             boolean exactAccents = exactTier >= foldedTier;
-            // For tier 1, determine accent precision from postings, without reading body text.
+            // For tier 1, require all matched query terms to match with exact accents.
             if (tier <= 1) {
-                exactAccents = false;
-                for (FieldIndex.Field field : FieldIndex.Field.values()) {
-                    for (String term : terms) {
-                        if (fields.frequency(field, term, docId, false) > 0) exactAccents = true;
-                    }
-                }
+                exactAccents = exactCount > 0 && exactCount == anyCount;
             }
             // Disjoint score bands encode the lexicographic tier/precision order for API clients.
             // MinHeap still compares the separate fields explicitly.
@@ -137,6 +161,36 @@ public final class BM25FScorer implements RelevanceScorer {
             double finalScore = tier * 2.0 + fieldScore;
             return new Breakdown(scores[0], scores[1], scores[2], scores[3], tier, exactAccents,
                     fieldScore, beta * pr + delta * recency, finalScore);
+        }
+
+        private double phraseProximity(FieldIndex fields, int docId) {
+            int bigrams = orderedSyllables.size() - 1;
+            double sum = 0;
+            for (int i = 0; i < bigrams; i++) {
+                List<String> pair = List.of(orderedSyllables.get(i), orderedSyllables.get(i + 1));
+                double pairScore = 0;
+                if (fields.matchesPhraseInField(FieldIndex.Field.TITLE, pair, docId, false)) pairScore = 1.0;
+                else if (fields.matchesPhraseInField(FieldIndex.Field.DESCRIPTION, pair, docId, false)) pairScore = 0.70;
+                else if (fields.matchesPhraseInField(FieldIndex.Field.BODY, pair, docId, false)
+                        || fields.matchesPhraseInField(FieldIndex.Field.URL, pair, docId, false)) pairScore = 0.45;
+                if (settings.accentInsensitive() && pairScore < 1.0) {
+                    double smart = 0;
+                    if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.TITLE, pair, docId)) smart = 1.0;
+                    else if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.DESCRIPTION, pair, docId)) smart = 0.70;
+                    else if (fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, pair, docId)
+                            || fields.matchesPhraseInFieldSmart(FieldIndex.Field.URL, pair, docId)) smart = 0.45;
+                    pairScore = Math.max(pairScore, settings.accentDiscount() * smart);
+                }
+                sum += pairScore;
+            }
+            double ratio = sum / bigrams;
+            if (fields.matchesPhraseInField(FieldIndex.Field.BODY, orderedSyllables, docId, false)) {
+                ratio = Math.max(ratio, 0.75);
+            } else if (settings.accentInsensitive()
+                    && fields.matchesPhraseInFieldSmart(FieldIndex.Field.BODY, orderedSyllables, docId)) {
+                ratio = Math.max(ratio, 0.75 * settings.accentDiscount());
+            }
+            return ratio;
         }
     }
 
@@ -151,6 +205,14 @@ public final class BM25FScorer implements RelevanceScorer {
         long count = uniqueQuery.stream().filter(titleTerms::contains).count();
         if (count == uniqueQuery.size() && count > 0) return 3;
         if (SearchText.containsPhrase(description, phrase)) return 2;
+        return 1;
+    }
+    private static int tierSmart(String title, String description, List<String> orderedPhrase, List<String> queryTerms) {
+        List<String> titleSyllables = SearchText.syllables(title);
+        if (SearchText.equalsPhraseSmart(titleSyllables, orderedPhrase)) return 5;
+        if (SearchText.containsPhraseSmart(titleSyllables, orderedPhrase)) return 4;
+        if (SearchText.containsAllTermsSmart(titleSyllables, queryTerms)) return 3;
+        if (SearchText.containsPhraseSmart(SearchText.syllables(description), orderedPhrase)) return 2;
         return 1;
     }
     @Override public String name() { return "BM25F (strict tiers v2; 60/20/15/5 configurable fields)"; }

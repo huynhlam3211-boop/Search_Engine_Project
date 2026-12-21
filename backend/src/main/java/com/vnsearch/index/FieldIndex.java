@@ -44,6 +44,16 @@ public final class FieldIndex {
         return postings.getOrDefault(key(field, term, folded), List.of());
     }
 
+    /**
+     * Smart Vietnamese accent alias lookup:
+     * accented query syllable -> literally unaccented postings only (e.g. "món" -> "mon", not "môn");
+     * unaccented query syllable -> all accented variants via folded=true (e.g. "mon" -> "món", "môn", "mon").
+     */
+    public List<Posting> aliasPostings(Field field, String syllable) {
+        String folded = SearchText.fold(syllable);
+        return postings(field, folded, syllable.equals(folded));
+    }
+
     private Posting posting(Field field, String term, int docId, boolean folded) {
         List<Posting> list = postings(field, term, folded);
         int low = 0, high = list.size() - 1;
@@ -61,6 +71,11 @@ public final class FieldIndex {
         return posting == null ? 0 : posting.termFrequency();
     }
 
+    public int aliasFrequency(Field field, String syllable, int docId) {
+        String folded = SearchText.fold(syllable);
+        return frequency(field, folded, docId, syllable.equals(folded));
+    }
+
     public int length(Field field, int docId) {
         int[] sizes = lengths.get(docId);
         return sizes == null ? 0 : sizes[field.ordinal()];
@@ -74,23 +89,80 @@ public final class FieldIndex {
         List<String> terms = SearchText.syllables(folded ? SearchText.fold(text) : text);
         if (terms.isEmpty()) return false;
         for (Field field : Field.values()) {
-            int[][] positions = new int[terms.size()][];
-            boolean present = true;
-            for (int i = 0; i < terms.size(); i++) {
-                Posting posting = posting(field, terms.get(i), docId, folded);
-                if (posting == null) { present = false; break; }
-                positions[i] = posting.positions();
-            }
-            if (!present) continue;
-            for (int start : positions[0]) {
-                boolean match = true;
-                for (int i = 1; i < terms.size(); i++) {
-                    if (Arrays.binarySearch(positions[i], start + i) < 0) { match = false; break; }
-                }
-                if (match) return true;
-            }
+            if (matchesPhraseInField(field, terms, docId, folded)) return true;
         }
         return false;
+    }
+
+    public boolean matchesPhraseSmart(String text, int docId) {
+        List<String> terms = SearchText.syllables(text);
+        if (terms.isEmpty()) return false;
+        for (Field field : Field.values()) {
+            if (matchesPhraseInFieldSmart(field, terms, docId)) return true;
+        }
+        return false;
+    }
+
+    public boolean matchesPhraseInField(Field field, List<String> terms, int docId, boolean folded) {
+        if (terms.isEmpty()) return false;
+        int[][] positions = new int[terms.size()][];
+        for (int i = 0; i < terms.size(); i++) {
+            Posting posting = posting(field, terms.get(i), docId, folded);
+            if (posting == null) return false;
+            positions[i] = posting.positions();
+        }
+        return hasAdjacentSequence(positions);
+    }
+
+    public boolean matchesPhraseInFieldSmart(Field field, List<String> terms, int docId) {
+        if (terms.isEmpty()) return false;
+        int[][] positions = new int[terms.size()][];
+        for (int i = 0; i < terms.size(); i++) {
+            String term = terms.get(i);
+            String folded = SearchText.fold(term);
+            if (term.equals(folded)) {
+                Posting p = posting(field, folded, docId, true);
+                if (p == null) return false;
+                positions[i] = p.positions();
+            } else {
+                Posting exact = posting(field, term, docId, false);
+                Posting unaccented = posting(field, folded, docId, false);
+                if (exact == null && unaccented == null) return false;
+                positions[i] = mergeSortedPositions(
+                        exact == null ? null : exact.positions(),
+                        unaccented == null ? null : unaccented.positions());
+            }
+        }
+        return hasAdjacentSequence(positions);
+    }
+
+    private static boolean hasAdjacentSequence(int[][] positions) {
+        for (int start : positions[0]) {
+            boolean match = true;
+            for (int i = 1; i < positions.length; i++) {
+                if (Arrays.binarySearch(positions[i], start + i) < 0) {
+                    match = false;
+                    break;
+                }
+            }
+            if (match) return true;
+        }
+        return false;
+    }
+
+    private static int[] mergeSortedPositions(int[] a, int[] b) {
+        if (a == null || a.length == 0) return b == null ? new int[0] : b;
+        if (b == null || b.length == 0) return a;
+        int[] out = new int[a.length + b.length];
+        int i = 0, j = 0, k = 0;
+        while (i < a.length && j < b.length) {
+            if (a[i] < b[j]) out[k++] = a[i++];
+            else if (b[j] < a[i]) out[k++] = b[j++];
+            else { out[k++] = a[i++]; j++; }
+        }
+        while (i < a.length) out[k++] = a[i++];
+        while (j < b.length) out[k++] = b[j++];
+        return k == out.length ? out : Arrays.copyOf(out, k);
     }
 
     /** Compressed with the project's existing handwritten delta/VByte codec. */

@@ -1,13 +1,17 @@
 package com.vnsearch.query;
 
+import com.vnsearch.index.FieldIndex;
 import com.vnsearch.index.SearchIndex;
 import com.vnsearch.query.ast.QueryNode;
 import com.vnsearch.query.filter.CandidateFilter;
 import com.vnsearch.query.filter.DomainFilter;
+import com.vnsearch.ranking.SearchText;
 
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 
@@ -94,15 +98,80 @@ public final class CandidateResolver {
         if (parsed.phrases().isEmpty() && parsed.orGroups().isEmpty()
                 && parsed.excludedTerms().isEmpty() && parsed.siteFilter() == null
                 && !parsed.normalizedText().isBlank()) {
-            // Standard keyword search: union every query syllable across every field.
-            // Do not discard partial matches, title-only pages, or stopwords before ranking.
-            SearchIndex fields = index.forCandidates(accentInsensitive);
-            Map<String, Integer> frequency = new java.util.LinkedHashMap<>();
-            List<Integer> candidates = List.of();
-            for (String term : com.vnsearch.ranking.SearchText.syllables(parsed.normalizedText())) {
+            List<String> orderedSyllables = SearchText.syllables(parsed.normalizedText());
+            Map<String, Integer> frequency = new LinkedHashMap<>();
+            for (String term : orderedSyllables) {
                 frequency.merge(term, 1, Integer::sum);
-                candidates = PostingListMerger.union(candidates, PostingListMerger.docIdsOf(fields.getPostings(term)));
             }
+            List<String> uniqueSyllables = List.copyOf(frequency.keySet());
+            FieldIndex fieldIndex = index.fieldIndex();
+            SearchIndex fields = index.forCandidates(accentInsensitive);
+
+            // Short queries (1-2 unique syllables) or legacy indexes without FieldIndex:
+            // union across every field so partial, metadata-only, and URL matches stay eligible.
+            if (uniqueSyllables.size() < 3 || fieldIndex == null) {
+                List<Integer> candidates = List.of();
+                for (String term : uniqueSyllables) {
+                    candidates = PostingListMerger.union(candidates, PostingListMerger.docIdsOf(fields.getPostings(term)));
+                }
+                return new ResolvedQuery(candidates, frequency);
+            }
+
+            // Multi-word queries (3+ unique syllables): enforce Minimum Should Match over
+            // content syllables (stopwords already filtered by QueryParser/VietnameseTokenizer)
+            // so a single common word like "ngày" or an accent-folded "an" ("công an")
+            // cannot flood results for queries like "món ăn mỗi ngày".
+            LinkedHashSet<String> contentSet = new LinkedHashSet<>();
+            for (String token : parsed.mustTerms()) {
+                contentSet.addAll(SearchText.syllables(token));
+            }
+            List<String> targetSyllables = contentSet.isEmpty() ? uniqueSyllables : List.copyOf(contentSet);
+            int minRequired = targetSyllables.size() <= 1
+                    ? 1
+                    : Math.max(2, (int) Math.ceil(targetSyllables.size() * 0.6));
+            boolean queryHasDiacritics = SearchText.hasDiacritics(parsed.normalizedText());
+
+            Map<Integer, Integer> exactContentCounts = new HashMap<>();
+            Map<Integer, Integer> smartContentCounts = new HashMap<>();
+            for (String term : targetSyllables) {
+                List<Integer> exactDocs = List.of();
+                List<Integer> aliasDocs = List.of();
+                for (FieldIndex.Field field : FieldIndex.Field.values()) {
+                    exactDocs = PostingListMerger.union(exactDocs,
+                            PostingListMerger.docIdsOf(fieldIndex.postings(field, term, false)));
+                    if (accentInsensitive) {
+                        aliasDocs = PostingListMerger.union(aliasDocs,
+                                PostingListMerger.docIdsOf(fieldIndex.aliasPostings(field, term)));
+                    }
+                }
+                for (int docId : exactDocs) {
+                    exactContentCounts.merge(docId, 1, Integer::sum);
+                }
+                List<Integer> combined = accentInsensitive
+                        ? PostingListMerger.union(exactDocs, aliasDocs)
+                        : exactDocs;
+                for (int docId : combined) {
+                    smartContentCounts.merge(docId, 1, Integer::sum);
+                }
+            }
+
+            List<Integer> candidates = new ArrayList<>();
+            for (Map.Entry<Integer, Integer> entry : smartContentCounts.entrySet()) {
+                int docId = entry.getKey();
+                int smartCount = entry.getValue();
+                if (smartCount < minRequired) {
+                    continue;
+                }
+                int exactCount = exactContentCounts.getOrDefault(docId, 0);
+                // When the user deliberately typed Vietnamese diacritics, require either enough
+                // exact-accent content terms or full unaccented coverage of all content terms
+                // (e.g. unaccented page/URL "mon an moi ngay").
+                if (!queryHasDiacritics || exactCount >= minRequired
+                        || (accentInsensitive && smartCount == targetSyllables.size())) {
+                    candidates.add(docId);
+                }
+            }
+            candidates.sort(Integer::compareTo);
             return new ResolvedQuery(candidates, frequency);
         }
         return resolveConjunctive(index, parsed, accentInsensitive);

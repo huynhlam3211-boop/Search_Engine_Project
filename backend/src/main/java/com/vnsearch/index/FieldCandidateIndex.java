@@ -32,7 +32,7 @@ public final class FieldCandidateIndex implements SearchIndex {
             for (FieldIndex.Field field : FieldIndex.Field.values()) {
                 union = PostingListMerger.union(union, PostingListMerger.docIdsOf(fields.postings(field, syllable, false)));
                 if (accentInsensitive) union = PostingListMerger.union(union,
-                        PostingListMerger.docIdsOf(fields.postings(field, SearchText.fold(syllable), true)));
+                        PostingListMerger.docIdsOf(fields.aliasPostings(field, syllable)));
             }
             intersection = intersection == null ? union : PostingListMerger.intersect(intersection, union);
             if (intersection.isEmpty()) return List.of();
@@ -46,7 +46,7 @@ public final class FieldCandidateIndex implements SearchIndex {
     @Override public boolean matchesPhrase(List<String> terms, String original, int docId) {
         String phrase = original == null ? String.join(" ", terms).replace('_', ' ') : original;
         return fields.matchesPhrase(phrase, docId, false)
-                || (accentInsensitive && fields.matchesPhrase(phrase, docId, true));
+                || (accentInsensitive && fields.matchesPhraseSmart(phrase, docId));
     }
     @Override public PostingCursor cursor(String term) { return PostingCursor.of(getPostings(term)); }
     @Override public int getDocumentFrequency(String term) { return getPostings(term).size(); }
