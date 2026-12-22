@@ -1,13 +1,18 @@
 package com.vnsearch.query;
 
+import com.vnsearch.index.FieldIndex;
 import com.vnsearch.index.SearchIndex;
 import com.vnsearch.query.ast.QueryNode;
 import com.vnsearch.query.filter.CandidateFilter;
 import com.vnsearch.query.filter.DomainFilter;
+import com.vnsearch.ranking.BM25Scorer;
+import com.vnsearch.ranking.SearchText;
 
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 
@@ -94,15 +99,172 @@ public final class CandidateResolver {
         if (parsed.phrases().isEmpty() && parsed.orGroups().isEmpty()
                 && parsed.excludedTerms().isEmpty() && parsed.siteFilter() == null
                 && !parsed.normalizedText().isBlank()) {
-            // Standard keyword search: union every query syllable across every field.
-            // Do not discard partial matches, title-only pages, or stopwords before ranking.
-            SearchIndex fields = index.forCandidates(accentInsensitive);
-            Map<String, Integer> frequency = new java.util.LinkedHashMap<>();
-            List<Integer> candidates = List.of();
-            for (String term : com.vnsearch.ranking.SearchText.syllables(parsed.normalizedText())) {
+            List<String> orderedSyllables = SearchText.syllables(parsed.normalizedText());
+            Map<String, Integer> frequency = new LinkedHashMap<>();
+            for (String term : orderedSyllables) {
                 frequency.merge(term, 1, Integer::sum);
-                candidates = PostingListMerger.union(candidates, PostingListMerger.docIdsOf(fields.getPostings(term)));
             }
+            List<String> uniqueSyllables = List.copyOf(frequency.keySet());
+            FieldIndex fieldIndex = index.fieldIndex();
+            SearchIndex fields = index.forCandidates(accentInsensitive);
+
+            // Short queries (1-2 unique syllables) or legacy indexes without FieldIndex:
+            // union across every field so partial, metadata-only, and URL matches stay eligible.
+            if (uniqueSyllables.size() < 3 || fieldIndex == null) {
+                List<Integer> candidates = List.of();
+                for (String term : uniqueSyllables) {
+                    candidates = PostingListMerger.union(candidates, PostingListMerger.docIdsOf(fields.getPostings(term)));
+                }
+                return new ResolvedQuery(candidates, frequency);
+            }
+
+            // Multi-word queries (3+ unique syllables): match at the Vietnamese WORD/CONCEPT
+            // level (using QueryParser/VietnameseTokenizer's segmented mustTerms) instead of
+            // flattening compound words like "hôm_nay" into 2 separate syllable votes.
+            // This stops pages containing only "hôm nay" (e.g. football/news) from matching
+            // queries like "hôm nay ăn gì" or "giá vàng hôm nay".
+            List<String> concepts = new ArrayList<>(new LinkedHashSet<>(parsed.mustTerms()));
+            if (concepts.isEmpty()) {
+                concepts = uniqueSyllables;
+            }
+            boolean queryHasDiacritics = SearchText.hasDiacritics(parsed.normalizedText());
+            int totalDocs = Math.max(1, index.getTotalDocs());
+
+            int conceptCount = concepts.size();
+            List<List<Integer>> exactConceptDocs = new ArrayList<>(conceptCount);
+            List<List<Integer>> smartConceptDocs = new ArrayList<>(conceptCount);
+            double[] conceptIdfs = new double[conceptCount];
+            int rarestExistingIdx = -1;
+            int minExistingDf = Integer.MAX_VALUE;
+            double totalIdfSum = 0;
+
+            for (int c = 0; c < conceptCount; c++) {
+                List<String> conceptSyllables = SearchText.syllables(concepts.get(c));
+                List<Integer> exactDocs = null;
+                List<Integer> smartDocs = null;
+                for (String syllable : conceptSyllables) {
+                    List<Integer> sExact = List.of();
+                    List<Integer> sAlias = List.of();
+                    for (FieldIndex.Field field : FieldIndex.Field.values()) {
+                        sExact = PostingListMerger.union(sExact,
+                                PostingListMerger.docIdsOf(fieldIndex.postings(field, syllable, false)));
+                        if (accentInsensitive) {
+                            sAlias = PostingListMerger.union(sAlias,
+                                    PostingListMerger.docIdsOf(fieldIndex.aliasPostings(field, syllable, queryHasDiacritics)));
+                        }
+                    }
+                    List<Integer> sSmart = accentInsensitive
+                            ? PostingListMerger.union(sExact, sAlias)
+                            : sExact;
+                    exactDocs = exactDocs == null ? sExact : PostingListMerger.intersect(exactDocs, sExact);
+                    smartDocs = smartDocs == null ? sSmart : PostingListMerger.intersect(smartDocs, sSmart);
+                }
+                if (exactDocs == null) exactDocs = List.of();
+                if (smartDocs == null) smartDocs = List.of();
+                // For multi-concept queries containing Vietnamese dictionary compounds
+                // (e.g. "tiểu_đường", "mất_ngủ", "hà_giang", "tự_túc", "xe_điện", "hành_tinh",
+                // "xổ_số"), require the compound's syllables to appear ADJACENTLY in at least
+                // one field so scattered unrelated words ("tiểu"+"đường", "mất"+"ngủ") cannot
+                // fabricate fake matches.
+                if (conceptCount >= 2 && conceptSyllables.size() > 1) {
+                    String compoundPhrase = String.join(" ", conceptSyllables);
+                    List<Integer> adjacentExact = new ArrayList<>(exactDocs.size());
+                    for (int docId : exactDocs) {
+                        if (fieldIndex.matchesPhrase(compoundPhrase, docId, false)) {
+                            adjacentExact.add(docId);
+                        }
+                    }
+                    exactDocs = adjacentExact;
+
+                    List<Integer> adjacentSmart = new ArrayList<>(smartDocs.size());
+                    for (int docId : smartDocs) {
+                        if (fieldIndex.matchesPhrase(compoundPhrase, docId, false)
+                                || (accentInsensitive
+                                        && fieldIndex.matchesPhraseSmart(compoundPhrase, docId, queryHasDiacritics))) {
+                            adjacentSmart.add(docId);
+                        }
+                    }
+                    smartDocs = adjacentSmart;
+                }
+                exactConceptDocs.add(exactDocs);
+                smartConceptDocs.add(smartDocs);
+
+                int df = smartDocs.size();
+                // A missing concept (df == 0) carries maximum IDF weight in totalIdfSum so
+                // queries missing their core topic (e.g. "mất_ngủ") cannot match on generic
+                // words ("cách", "trị") alone.
+                double idf = df == 0
+                        ? Math.log(1.0 + (totalDocs + 0.5) / 0.5)
+                        : BM25Scorer.idf(totalDocs, df);
+                conceptIdfs[c] = idf;
+                totalIdfSum += idf;
+                if (df > 0 && df < minExistingDf) {
+                    minExistingDf = df;
+                    rarestExistingIdx = c;
+                }
+            }
+
+            if (rarestExistingIdx < 0 || totalIdfSum == 0) {
+                return new ResolvedQuery(List.of(), frequency);
+            }
+
+            int existingConceptCount = 0;
+            for (int c = 0; c < conceptCount; c++) {
+                if (!smartConceptDocs.get(c).isEmpty()) existingConceptCount++;
+            }
+            // If a multi-concept query is missing most of its concepts in the corpus
+            // (e.g. "món_ăn" missing and only generic "ngày" exists), return empty rather
+            // than flooding results with the single surviving common word.
+            if (conceptCount >= 2 && existingConceptCount < Math.max(2, (int) Math.ceil(conceptCount * 0.5))) {
+                return new ResolvedQuery(List.of(), frequency);
+            }
+            int minConcepts = conceptCount <= 2
+                    ? conceptCount
+                    : Math.max(2, (int) Math.ceil(conceptCount * 0.70));
+
+            Map<Integer, Integer> exactConceptCounts = new HashMap<>();
+            Map<Integer, Integer> smartConceptCounts = new HashMap<>();
+            Map<Integer, Double> exactIdfCovered = new HashMap<>();
+            Map<Integer, Double> smartIdfCovered = new HashMap<>();
+            java.util.Set<Integer> hasRarestExact = new java.util.HashSet<>(exactConceptDocs.get(rarestExistingIdx));
+            java.util.Set<Integer> hasRarestSmart = new java.util.HashSet<>(smartConceptDocs.get(rarestExistingIdx));
+
+            for (int c = 0; c < conceptCount; c++) {
+                double idf = conceptIdfs[c];
+                for (int docId : exactConceptDocs.get(c)) {
+                    exactConceptCounts.merge(docId, 1, Integer::sum);
+                    exactIdfCovered.merge(docId, idf, Double::sum);
+                }
+                for (int docId : smartConceptDocs.get(c)) {
+                    smartConceptCounts.merge(docId, 1, Integer::sum);
+                    smartIdfCovered.merge(docId, idf, Double::sum);
+                }
+            }
+
+            List<Integer> candidates = new ArrayList<>();
+            for (Map.Entry<Integer, Integer> entry : smartConceptCounts.entrySet()) {
+                int docId = entry.getKey();
+                int smartMatched = entry.getValue();
+                int exactMatched = exactConceptCounts.getOrDefault(docId, 0);
+                double exactIdfRatio = exactIdfCovered.getOrDefault(docId, 0.0) / totalIdfSum;
+                double smartIdfRatio = smartIdfCovered.getOrDefault(docId, 0.0) / totalIdfSum;
+
+                boolean fullExact = exactMatched >= conceptCount;
+                boolean fullSmart = accentInsensitive && smartMatched >= conceptCount;
+                // Partial match: MUST include the rarest (highest-IDF) core topic concept
+                // AND cover at least 65% of total concept IDF (including missing concepts,
+                // so a query missing its main compound topic like "mất_ngủ" cannot match
+                // solely on generic words like "cách" + "trị").
+                boolean strongPartialExact = hasRarestExact.contains(docId)
+                        && (exactIdfRatio >= 0.65 || (conceptCount >= 3 && exactMatched >= minConcepts && exactIdfRatio >= 0.55));
+                boolean strongPartialSmart = !queryHasDiacritics && hasRarestSmart.contains(docId)
+                        && (smartIdfRatio >= 0.65 || (conceptCount >= 3 && smartMatched >= minConcepts && smartIdfRatio >= 0.55));
+
+                if (fullExact || fullSmart || strongPartialExact || strongPartialSmart) {
+                    candidates.add(docId);
+                }
+            }
+            candidates.sort(Integer::compareTo);
             return new ResolvedQuery(candidates, frequency);
         }
         return resolveConjunctive(index, parsed, accentInsensitive);

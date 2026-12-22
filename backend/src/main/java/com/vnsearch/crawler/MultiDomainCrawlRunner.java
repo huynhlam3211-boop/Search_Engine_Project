@@ -59,20 +59,41 @@ import java.util.Set;
  */
 public class MultiDomainCrawlRunner {
 
-    /** Các báo điện tử lớn của Việt Nam, đủ độc lập để có liên kết chéo thật. */
+    /**
+     * Các báo điện tử và chuyên trang lớn của Việt Nam, đa dạng chủ đề
+     * (ẩm thực/nấu ăn, đời sống, sức khỏe, du lịch, giáo dục, công nghệ, thể thao, kinh doanh)
+     * và đủ độc lập để có liên kết chéo thật cho PageRank.
+     */
     private static final List<String> VIETNAMESE_SEEDS = List.of(
+            // Ẩm thực, món ăn mỗi ngày & đời sống
+            "https://vnexpress.net/doi-song/cooking",
+            "https://vnexpress.net/doi-song",
+            "https://vnexpress.net/du-lich/am-thuc",
+            "https://thanhnien.vn/am-thuc.htm",
+            "https://tuoitre.vn/van-hoa/am-thuc.htm",
+            "https://vietnamnet.vn/doi-song/am-thuc",
+            "https://eva.vn/bep-eva-c162.html",
+            "https://afamily.vn/an-ngon.chn",
+            // Công nghệ, khoa học, giáo dục, sức khỏe, du lịch
             "https://vnexpress.net/khoa-hoc-cong-nghe",
+            "https://vnexpress.net/suc-khoe",
+            "https://vnexpress.net/giao-duc",
             "https://dantri.com.vn/the-thao.htm",
+            "https://dantri.com.vn/suc-khoe.htm",
+            "https://dantri.com.vn/giao-duc.htm",
+            "https://dantri.com.vn/du-lich.htm",
             "https://thanhnien.vn/the-thao.htm",
             "https://thanhnien.vn/cong-nghe.htm",
+            "https://tuoitre.vn/cong-nghe.htm",
+            "https://tuoitre.vn/du-lich.htm",
+            // Tin tức tổng hợp & kinh doanh
             "https://vietnamnet.vn/",
+            "https://vietnamnet.vn/kinh-doanh",
             "https://nhandan.vn/",
             "https://hanoimoi.vn/",
             "https://baochinhphu.vn/",
             "https://www.vietnamplus.vn/",
-            "https://tuyensinhso.vn/",
-            "https://tuoitre.vn/cong-nghe.htm",
-            "https://vietnamnet.vn/kinh-doanh");
+            "https://tuyensinhso.vn/");
 
     private static final List<String> ENGLISH_SEEDS = List.of(
             "https://e.vnexpress.net/",
